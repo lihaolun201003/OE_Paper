@@ -1,0 +1,977 @@
+
+PAGE 1
+1614
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+Optical Design and Applications for Ion-Exchanged
+Glass Waveguide Circuits
+Lars Brusberg , Marissa Granados-Baez, Ryan D. Schilling, Jorge A. Holguin-Lerma, Member, IEEE,
+Janderson R. Rodrigues , Lucas W. Yeary, Aramais R. Zakharian,
+Betsy J. Johnson, and Matthew J. Dejneka
+Abstract— Glass provides high-dimensional stability and flat-
+ness, enabling high-throughput electronic assembly with high-
+precision
+optical
+alignment
+for
+co-packaged
+optics
+(CPO)
+applications. Optical waveguides can be integrated in the glass
+core material by the thermal silver ion-exchange (IOX) process
+at temperatures around 350
+◦C for fiber-to-chip connectivity.
+Currently available IOX glasses degrade due to ion mobility at
+operating conditions, so we designed a new glass composition
+enabling waveguides to be stable over a lifetime of five years at
+an elevated temperature of 85 ◦C or higher without performance
+degradation, which could impact the integrity of the optical
+signal. The glass composition was optimized for thermal stability
+and low-loss IOX waveguides were fabricated with a propagation
+loss of only 0.034 dB/cm. Waveguide designs are studied and
+evaluated for waveguide crossings, high-density spacing, tight
+bends, high-optical power transmission, and polarization depen-
+dency. The waveguide technology is demonstrated for different
+applications, including glass waveguide bridge for fiber-to-chip
+coupling, multicore fan-out, optical waveguide shuffle, and an
+optical waveguide circuit for CPO with over 1024 waveguide
+interconnects.
+Index
+Terms— Connectors,
+optical
+coupling,
+optical
+waveguides.
+I. INTRODUCTION
+A
+S THE world continues its rapid digital transformation,
+powered by advancements in artificial intelligence (AI)
+computer clusters [1], data centers [2], and the prospective
+6G networks [3], the demand for higher bandwidth and faster
+data transmission has never been greater. Co-packaged optics
+(CPO) integrates optical components directly with electronic
+chips, providing a high bandwidth, power-efficient, and low-
+latency solution for data transmission, a promising technology
+that has the potential to meet these growing needs [4]. Silicon
+photonics integrated circuits (PICs) have emerged as a pivotal
+technology in advancing CPO. The inherent compatibility of
+silicon photonics with CMOS fabrication processes enables
+large-scale integration of optical and electronic components
+on a single chip for low-cost high-volume manufacturing
+and wafer-level packaging, making it an ideal technology
+to enable CPO [5]. The high refractive index contrast of
+Received 6 July 2024; revised 16 December 2024; accepted 21 December
+2024. Date of publication 6 January 2025; date of current version 22 August
+2025. Recommended for publication by Associate Editor R. A. Pitwon upon
+evaluation of reviewers’ comments. (Corresponding author: Lars Brusberg.)
+The authors are with Corning Research and Development Corporation,
+Corning, NY 14831 USA (e-mail: brusbergl@corning.com).
+Digital Object Identifier 10.1109/TCPMT.2025.3526500
+silicon waveguides allows for the creation of compact, high-
+density PICs, thereby significantly reducing the footprint of
+key components for light modulation, such as microrings in
+combination with integrated lasers [6]. Fiber-to-chip coupling
+is a critical aspect of optical communication systems, serving
+as the bridge between fiber cable network and transceiver and
+providing the possibility to couple light into the PIC from
+an external laser source via polarization maintaining (PM)
+fibers increasing reliability and serviceability. A variety of
+fiber-to-chip coupling solutions exist, each with its own set
+of advantages and drawbacks. Butt (or endfire) coupling is a
+simple direct coupling mechanism where the fiber is aligned
+and attached directly to the PIC. Due to the significant mode
+size mismatch between the fiber and the PIC waveguides [7]
+that would cause high coupling loss, tapered waveguides
+gradually transform the mode size, achieving a better match
+between the fiber and PIC waveguides. This method improves
+coupling efficiency but at the cost of increased fabrication
+complexity [8]. Integrated mode expansion into the chip has
+been developed with a coupling loss of <0.8 dB in combina-
+tion with passive V-groove alignment features etched into the
+silicon photonic chip for passive fiber array attachment [9].
+Grating couplers use a periodic structure etched into the PIC
+to couple light from the fiber. This allows for wafer scale
+testing, but the grating design can be complex, as well as
+polarization and wavelength-dependent [10]. Evanescent or
+adiabatic coupling, on the other hand, offers a robust, efficient,
+and compact solution demonstrated for 1-mm tapered silicon
+nitride (SiN) waveguide to polymer waveguide coupling with
+<1-dB loss for O-band [11], which was achieved by direct
+deposition of polymer waveguide on wafer-level processing.
+For CPO, a transfer waveguide made of a polymer was
+assembled to the PIC and <2.5-dB loss for the C-band was
+demonstrated, including end-face fiber coupling loss to the
+polymer waveguide [12].
+However, a crucial requirement for a low-cost high-volume
+CPO solution is the need for advanced methods of high-
+density optical chip interconnects and detachable optical fiber
+connectivity, particularly by integrated waveguides for very-
+short reach fan-out interconnects in packages and at the
+board level. The incorporation of integrated waveguides in
+CPO provides critical solutions to the inherent challenges of
+optical–electrical integration, interface density, and detachable
+fiber cable network. The performance of waveguide materials,
+2156-3985 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence
+and similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.
+See https://www.ieee.org/publications/rights/index.html for more information.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 2
+BRUSBERG et al.: OPTICAL DESIGN AND APPLICATIONS FOR IOX GLASS WAVEGUIDE CIRCUITS
+1615
+Fig. 1.
+Glass waveguide sample with 16 waveguides fabricated via IOX.
+The samples were laser cut to size of (a) 15 mm × 15 mm and (b) 6.5 mm×
+15 mm. Passive alignment features are added for connector pin assembly. The
+glass has fiducials at the surface for flip-chip assembly and supports edge and
+evanescent coupling to the chip.
+particularly in terms of optical loss at specific wavelengths,
+is also crucial in the realm of optical communication systems.
+For fiber-to-chip transfer waveguides or passive optical routing
+at board level, polymer, glass, and SiN integrated waveguide
+platforms could be considered based on their attributes and
+performance in the C- and O-wavelength bands. SiN waveg-
+uides fabricated by low-temperature (<400 ◦C) deposition
+provide a low-loss platform, with achievable loss coefficients
+of 0.2 and 0.4 dB/cm for the C-band and O-band [13],
+respectively. Their compatibility with CMOS technology
+makes them favorable for wafer-level processing and pack-
+aging. Polymer waveguides, fabricated using materials such
+as polyimide and acrylate, offer processability and flexibility
+at a panel scale. However, they exhibit a comparatively higher
+optical loss, usually in the range of 0.3–0.4 and 0.8 dB/cm
+at wavelengths of 1310 and 1550 nm, respectively [14],
+[15], which can restrict their application for interconnects
+that are multiple centimeters long, where propagation loss
+will dominate. Glass waveguides exhibit superior performance
+in the C-band and O-band, with low optical loss levels of
+<0.1 dB/cm [16]. Their high thermal stability and single-mode
+fiber mode matching contribute to their efficient performance.
+The fabrication of glass waveguides by ion-exchange (IOX)
+technology has been demonstrated on panels suitable for
+optical circuit board applications [17].
+This work provides an in-depth evaluation of the cur-
+rent IOX glass waveguide technology and capabilities for
+future applications. It provides design rules and discusses key
+attributes of glass waveguide performance and interfaces to
+optical fibers and photonic chips.
+II. GLASS WAVEGUIDE PROCESS
+The thermal IOX process was chosen for creating waveg-
+uides due to its suitability for handling multiple glass
+substrates simultaneously and its scalability for panel-level
+processing. The creation of the waveguide components shown
+in Fig. 1 involves multiple process steps.
+Initially, a thin-film mask layer is formed through depo-
+sition, lithography, and etching. The masked glass is then
+submerged in a molten salt bath solution that contains a
+blend of silver and sodium ions. Following this, fiducials,
+specified in the mask layer, are shielded during the mask
+etching process. The final step involves a sodium IOX to
+sink the waveguide core beneath the glass surface. The time
+needed for the IOX depends on the diffusivity of the glass,
+which is impacted by temperature. The layout of the optical
+circuit is determined by the diffusion mask on the glass surface
+during the primary IOX. The waveguides are integrated near
+the glass surface. Control over the waveguide index contrast
+is managed by the parameters of the IOX process such as
+time and bath concentration, the mask, and the composition
+of the glass. The index profile after primary IOX was analyzed
+for three processed wafers each measured at five different
+locations. The measurements show a small standard deviation
+of ±5 × 10−5 for target refractive index modification and a
+small standard deviation of ±0.013 µm for diffusion depth,
+which demonstrates the high uniformity and reproducibility
+of the IOX process. The IOX waveguide glass compositions
+require alkali ions to exchange with silver ions to create
+the index modification for the waveguides. Greater initial
+alkali ion contents in the glass increase the index change
+by providing more sites to exchange for Ag+ ions. Higher
+Ag+ concentrations of the molten salt bath will increase the
+refractive index, while longer times and higher temperatures
+result in greater diffusion depths.
+III. OPTIMIZED GLASS FOR PHOTONIC PACKAGING
+In applications involving CPO, the optical waveguides will
+be positioned just a few millimeters from the heat-emitting
+electrical computing chips. These chips can dissipate hundreds
+of watts of thermal power. While their operating temperatures
+are substantially lower than the IOX process temperature, they
+are still high enough to cause further diffusion of silver ions
+and degradation of the waveguides over the span of several
+years. In order to overcome these challenges, we created a
+model to predict the lifespan and functionality of waveg-
+uide profiles and optical mode analysis based on operational
+temperature and service duration. Using the finite element
+method (FEM), we model the refractive index changes in glass
+waveguides as a function of time and temperature.
+We custom-designed a glass composition specifically for
+CPO applications, by investigating temperature-dependent dif-
+fusion as a function of glass composition. Our primary
+objectives were to develop a glass with a Ag+ ion diffu-
+sivity of 1 × 10−21 m/s2 or less, capable of withstanding
+a temperature of at least 85
+◦C for five years, ensuring
+low bulk absorption for the construction of low-loss IOX
+waveguides. This also included compatibility with postpro-
+cess procedures such as laser singulation and suitability for
+panel-scale fabrication techniques. High-purity batch materi-
+als were used to minimize absorption from transition metal
+contaminants. These batch materials were then mixed and
+calcined to minimize the hydroxyl content and minimize loss
+due to OH absorption. By optimizing the composition and
+the fabrication process and by reducing the β-OH content,
+we have proven that our high-purity glass, with reduced tramp,
+meets the longevity requirements of CPO and minimizes
+the intrinsic loss (0.008 dB/cm). The fabricated waveguides
+exhibited a propagation loss of 0.034 dB/cm at a wavelength
+of 1310 nm [16]. The glass was tested for solder reflow with
+a peak temperature of 5 min at 260 ◦C. The graded index
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 3
+1616
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+profile was measured before and after thermal exposure and
+waveguide stability was confirmed.
+For the waveguide design and study of different appli-
+cations, the evaluation of key attributes and demonstration
+of different waveguide circuits was done with fusion-drawn
+aluminosilicate glass in this work. Eventually, these explored
+waveguide designs will be transferred to the optimized glass
+if the target application requires lower loss and longevity.
+IV. WAVEGUIDE DESIGN ATTRIBUTES
+A. Waveguide Design
+The waveguides were designed by modeling their cross
+section using 2-D diffusion simulations. We simulated the
+diffusion resulting from the masked glass submersion in the
+salt bath and the sodium IOX after the mask had been
+removed.
+We use a nonlinear diffusion model to define the diffusivity
+parameters used in the simulation process. The chosen method
+results in profiles with close agreement to the measured refrac-
+tive index. We defined the diffusion parameters used in the
+simulation from experimental results obtained by submerging
+the glass, without mask, in the salt bath for a defined amount of
+time and temperature. These parameters are then used to model
+the two-step IOX process and define the process conditions for
+optimized waveguides to be single mode in the O-band. The
+simulated profiles were used to calculate fiber and evanescent
+coupling loss, bending losses, and other waveguide features.
+The optical modes supported by the waveguide were calcu-
+lated by using the FEM frequency-domain solver of Maxwell’s
+equations, as shown in Fig. 2. The mode calculation allows us
+to design single-mode waveguide profiles that only support
+the fundamental TE and TM modes at the target wavelength.
+The waveguides were designed to optimize fiber coupling for
+multiple coupling conditions. The coupling loss was obtained
+by calculating the overlap integral of the complex-valued
+electric field of the mode supported by the waveguide and
+the mode of an SMF-28 ultrafiber, which has a mode-field
+diameter of 9.2 µm (1/e2) at a wavelength of 1310 nm. The
+mode of the waveguide was calculated with air on top of the
+waveguide. The single-mode behavior of the chosen design
+was verified at 1260 nm, the extreme of the O-band. The
+optimization process can be repeated using different cladding
+materials for the waveguide. We chose a waveguide design that
+presents a coupling loss of approximately 0.33 dB. Additional
+loss can occur due to passive alignment and loss increases to
+0.6 and 0.9 dB for ±1.5-µm lateral offset in the horizontal and
+vertical directions, respectively. The chosen solution represents
+a tradeoff between higher loss and more robust design to over-
+come process tolerances and coupling to higher order modes.
+Waveguides were fabricated at the wafer level in fusion-drawn
+aluminosilicate glass and were tested for insertion loss using
+a cutback method. The waveguides of different lengths were
+measured by the active alignment of single-mode fibers on the
+input and output sides. The gap between single-mode fiber and
+glass was filled with refractive index oil. The waveguides show
+a propagation loss of 0.08 dB/cm at a wavelength of 1310 nm.
+Fig. 2.
+Optical mode distribution profile supported by a waveguide at
+1310 nm. White lines correspond to refractive index contour lines and the
+color map corresponds to the optical mode electric field magnitude.
+B. Tight Waveguide Bends
+Waveguide bends are required to route waveguides in the
+glass optical circuit. Typical IOX waveguides have a relatively
+low refractive index contrast (1n) on the order of ∼0.005.
+These designs enable efficient coupling between a glass sub-
+strate and an optical fiber with a loss of 0.1–0.3 dB. However,
+the minimum bend radius in these planar optical circuit waveg-
+uides can be around 20–30 mm. A relatively large bend radius
+is acceptable for several applications such as optical shuffles or
+optical circuit board applications. Nonetheless, we developed
+a process to selectively increase the IOX concentration in the
+bend region by enlarging the IOX area and increasing the local
+refractive index contrast up to 1n ∼0.008 for applications that
+require a smaller footprint and a reduced propagation loss. This
+modification is compatible with the introduced IOX process
+and allows us to minimize the bend loss in the circuit while
+retaining low-loss fiber coupling at the facets of the chip.
+The bend performance of IOX waveguides for tight bends
+with 10 mm radius or below was studied by modeling and
+experiments of circular 90◦bends where the in and out cou-
+pling waveguides are optimized for fiber coupling and the bend
+has an increased 1n. We used Lumerical MODE software
+to simulate the properties of guided modes at 1310 nm for
+waveguide bends of varying 1n. The fabricated samples were
+evaluated at bend radii from 20 mm down to 5 mm. The study
+characterized 90◦bends by total insertion loss. From the exper-
+imental data, the bend radiation loss is calculated by removing
+the best estimate of principal loss components, including fiber
+coupling loss (∼0.3 dB), propagation loss (∼0.1 dB/cm), and
+any modal mismatch loss (e.g., ∼0.15 dB, dependent on bend
+radius). The radiation loss coefficient in dB/cm is calculated
+by dividing the bend radiation loss over the bend path length.
+The results of the simulated and measured bends are shown
+in Fig. 3. The results demonstrate substantial improvement
+over the standard bend design, for example, the estimated
+loss coefficient at a 10-mm bend radius was decreased from
+∼3.9 dB/cm down to ∼0.1 dB/cm. Significantly, the improved
+bends yield bend radiation loss coefficients equal and less than
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 4
+BRUSBERG et al.: OPTICAL DESIGN AND APPLICATIONS FOR IOX GLASS WAVEGUIDE CIRCUITS
+1617
+Fig. 3.
+Demonstration of low-loss IOX bends at 1310 nm. The bend radi-
+ation loss coefficients are both simulated and experimentally determined for
+different waveguide designs with a circular curvature. The results demonstrate
+the bend radiation loss coefficients equal and less than the propagation loss
+(≤0.1 dB/cm) at R ≤10 mm. The low-loss bend experiment is reported as
+average ± standard deviation. Distribution is attributed to sample variability.
+the propagation loss of the waveguides, i.e., ≤0.1 dB/cm at
+R ≤10 mm. Similarly, by dividing the bend loss over 90◦
+of the bend, our experiment shows the estimated values of
+0.02 dB/◦at 5 mm, 0.002 dB/◦at 10 mm, and 0.001 dB/◦at
+15 mm.
+Furthermore, the design of different curvatures for IOX
+waveguides was explored. Besides the circular bend, we eval-
+uated the Euler bend profile where the curvature changes
+adiabatically along the bend. This was implemented to mini-
+mize modal mismatch losses along the high-index bends. The
+total insertion losses of different bends are shown in Fig. 4.
+The data show that both the Euler profile and optimized
+circular profile with increased 1n enable compact 10-mm
+bends, unlike the standard bend that is limited to ∼20-mm
+bend radius. Moreover, at 10- and 15-mm bend radii, the Euler
+bend reduces ∼0.15 dB of modal mismatch losses; at 20 mm,
+the trend is inverted likely due to facet imperfections, yet the
+loss is still lower than the standard bend. Thus, we expect
+further improvements in our IOX platform toward ultralow-
+loss bends.
+C. Waveguide Crossing
+Due to the 2-D nature of the IOX process, all waveguides
+are fabricated in the same plane. For complex layouts such as
+waveguide shuffles, crossing can be required, and the mini-
+mum crossing angle needs to be known for low-loss circuit
+design. An experiment was conducted by crossing straight
+waveguides with an array of stub waveguides to evaluate the
+influence of crossing angle on the optical performance. Various
+angles from 10◦to 90◦were evaluated, while the number
+of crossings varied from 300 to 500 crossings. The straight
+waveguide length was 50 mm and the resulting pitch between
+crossings was 160, 120, and 96 µm for the respective crossing
+number. Each waveguide group contained a straight waveguide
+without crossings to serve as a baseline measurement. One
+restriction in the crossing design to maintain adequate waveg-
+uide separation was to limit the intersecting waveguide stubs
+Fig. 4.
+Measured minimum total insertion loss at 1310 nm comparing
+standard bends (1n = ∼0.005) versus low-loss bends (1n = ∼0.008) with
+different curvature: Euler and circular designs. The measured off-chip losses
+include fiber coupling losses, propagation loss, modal mismatch losses, and
+bend radiation loss.
+Fig. 5.
+(a) Top view of subset of a waveguide test layout with waveguide
+crossings with different angles. (b) Measurement data for waveguide crossing
+loss. Loss studied for 300, 400, and 500 crossings at angles of 10◦–90◦.
+to a limit perpendicular to the waveguide of ±50 µm, and as
+a result, the intersecting waveguides for smaller angles have
+longer lengths than those with large angles. The crossing loss
+dependence on the crossing angle and the number of crossings
+was calculated by subtracting the average insertion loss of
+reference waveguides without crossings from the measured
+insertion loss of angled waveguides. Measurement data results
+at 1310 nm are summarized in Fig. 5. The results show
+loss rising for a higher number of crossings from 300 to
+500 crossings. The loss values at 500 crossings are 2.51, 1.28,
+and 0.6 dB for 15◦, 30◦, and 45◦crossings, respectively. In
+the case of linear fitting, the loss per cross is 0.0007 dB for
+90◦and 0.0057 dB for 15◦. The 10◦and 15◦crossings have
+more variations compared to 20◦+ crossings where we see R2
+of 0.98.
+D. Density Limitations and Crosstalk
+A fundamental limitation to increasing waveguide density
+is the degree to which power is transferred between adja-
+cent waveguides. This typically occurs when the waveguides
+become close enough that their evanescent fields overlap.
+This coupled power leads to an increase in that channel’s
+noise floor, and thus, it must be controlled to keep the noise
+floor within acceptable limits.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 5
+1618
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+Fig. 6.
+Measurement of crosstalk between adjacent straight waveguides.
+Input coupling is optimized, and then, the output fiber is scanned between the
+two waveguides. Data shown are for 50-mm-long waveguides with 25-µm
+spacing.
+Power transfer between the waveguides can be estimated
+from the coupled mode theory as follows:
+P2(L) = P0 sin2
+π L1neff
+λ0
+
+where P0 is the power initially launched into the waveguide,
+P2 is power in the adjacent waveguide, L is the propagation
+length, λ0 is the free-space wavelength, and 1neff is the
+difference in index of the two coupled modes.
+To determine the crosstalk in our system, a measurement
+was performed as illustrated in the inset of Fig. 6. Input and
+output coupling was optimized for one waveguide, and then,
+the output fiber was scanned across the adjacent waveguide.
+The data collected for a sample with 50-mm-long waveguides
+separated by 25 µm is shown. The ratio of powers in the
+input and adjacent waveguides corresponds to P0 and P2,
+respectively. We assume that the waveguides are weakly cou-
+pled and the initial power build up in the adjacent waveguide
+is observed. This is validated by observing a slow build up
+in coupled power as the gap is reduced from 50 to 25 µm.
+Using the equation above, the ratio of power at the input
+and adjacent waveguides can be extrapolated for varying
+propagation lengths.
+A horizontal line is drawn at −40 dB in Fig. 7, to indicate
+a typical threshold for allowable crosstalk. As expected for
+evanescent coupling, the ratio of crosstalk scales exponentially
+with waveguide separation. In these waveguides, −40-dB
+power transfer occurs at 1.3 and 56.7 mm for separations of
+25 and 50 µm, respectively. This scaling can be used to create
+a local high density of waveguides, without creating significant
+crosstalk, by fanning the waveguides in and out around the
+high-density location. Some of these types of designs are
+described in Section V.
+E. Polarization Maintenance
+For certain inputs, it is critical that the polarization state
+is maintained at the output. One example is an external laser
+source that is coupled to an IOX waveguide with a PM fiber
+Fig. 7.
+Scaling of crosstalk with propagation length. Data are taken as shown
+in Fig. 6 for waveguides with separations of 25, 30, and 50 µm.
+and then evanescently coupled from an IOX waveguide to a
+surface-mounted photonic integrated circuit. For such appli-
+cations, a critical figure of merit, known as the polarization
+extinction ratio (PER), defines the ratio of powers in the launch
+polarization and orthogonal polarization at the output of a
+device such as a fiber or waveguide. This indicates the degree
+to which polarization purity is maintained. In birefringent
+systems, such as the IOX waveguides studied here, polarization
+is maintained by launching along either the fast or slow axes.
+Launching at an intermediate angle results in excitation of
+both polarization modes that travel with differing propagation
+constants. In this case, there is a phase delay between the
+modes that varies as they propagate and thus so does the total
+polarization state. In practice, this means that the PER depends
+both on the input polarization angle as well as the length of
+the waveguide.
+Experimental data for PER of the IOX waveguides studied
+in this work, taken at 1310 nm, are shown in Fig. 8. The
+measurement was carried out by coupling a high-purity linear
+polarization from the output of a calcite polarizing beam
+splitter into the IOX waveguides and then measuring the ratio
+of powers in orthogonal polarizations at the output using a
+rotating polarizer: PER = 10 log(Pmax/Pmin). This procedure
+was carried out as the input polarization was rotated in discrete
+steps.
+In Fig. 8, the peaks in PER correspond to angles that
+couple to the waveguide fast or slow axis. All waveguide
+lengths achieve approximately the same PER at these angles.
+However, at intermediate angles, where both axes are excited,
+PER shows a clear length dependence. This is a result of the
+phase accumulated, where a phase difference of Nπ results
+in a return to linear polarization and this is a high PER.
+A phase difference of (N +1/2)π, on the other hand, produces
+a circular polarization and thus low PER.
+Fig. 9 shows the PER dependence on angular misalignment
+from the fast axis. Since PM fibers coupled to such waveguides
+will have a variance in the output polarization angle that must
+be accommodated (e.g., a specification of ±3◦). Achievable
+PER within a given angular variance can be improved by
+judicious choice of the waveguide length. In fact, in this
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 6
+BRUSBERG et al.: OPTICAL DESIGN AND APPLICATIONS FOR IOX GLASS WAVEGUIDE CIRCUITS
+1619
+Fig. 8.
+PER measurement of three waveguides at 1310 nm, where the only
+difference between waveguides is their length (25, 50, and 75 mm).
+Fig. 9.
+PER dependence on angular misalignment from the fast axis for
+three waveguide lengths at 1310 nm (25, 50, and 75 mm).
+system, the degree of phase delay can be very precisely
+controlled due to low birefringence and lithographic control
+of waveguide dimensions.
+F. High-Power Testing
+In real-world environments, such as data centers, these
+waveguide systems are expected to operate continuously over
+long periods of time with high input power to the waveguides.
+Given this requirement, it is important to determine whether
+the waveguide will be degraded over a representative period.
+To check for potential degradation due to high-power oper-
+ation, a continuous-wave 1310-nm laser was coupled to a
+waveguide and operated for 35 days at 250-mW input power.
+A monitor was placed at the output of the waveguide to
+ensure that coupling was maintained. The waveguide exposed
+to high power and identical unexposed waveguides on the same
+chip was measured before and after exposure. The measured
+propagation loss data are shown in Fig. 10. The slightly higher
+loss in the collected data before the high-power experiment is
+caused by measurement variations. No statistically significant
+change to the insertion loss was observed for the exposed
+waveguide before and after or for the exposed waveguide
+relative to the other unexposed waveguides. This suggests
+Fig. 10.
+Insertion loss measured at 11 adjacent waveguides before and after
+waveguide 9 was exposed to 250 mW at 1310 nm for 35 days continuously.
+The loss was measured by fiber probing at wavelengths of 1310 and 1550 nm.
+Fig. 11.
+Layout of glass waveguide sample and picture of sample with up
+to 16 straight waveguides with an area of 10 mm × 6.4 mm.
+that no significant change to the ion diffusion profile or glass
+absorption occurred due to high-power operation.
+V. APPLICATIONS OF GLASS WAVEGUIDE CIRCUITS
+A. Glass Waveguide Bridge for Fiber-to-Chip Coupling
+Waveguides were made with different layouts for fiber-
+to-chip coupling. The waveguides are made with 12 or
+16 waveguides and 250-µm pitch for fiber coupling as shown
+in Fig. 11 with dimensions of 15 mm × 6.5 mm. The
+waveguide number and pitch can be customized, and fan-outs
+can be integrated for pitch conversion. For edge coupling, the
+pitch and optical mode need to match the PIC interface. For
+evanescent coupling, a straight waveguide with defined pitch
+is required to match the length of the PIC waveguide taper.
+Nine waveguide samples similar to the layout in Fig. 11,
+but with 12, waveguides were measured by single-mode fiber
+probing at wavelengths of 1310 and 1550 nm with a total
+insertion loss of 0.84 ± 0.03 and 1.21 ± 0.05 dB, respectively.
+The plotted insertion loss for each channel (CH) is shown
+in Fig. 12. The waveguides are designed for 1310-nm fiber
+mode matching, leading to lower insertion losses compared to
+1550 nm.
+For the glass waveguide bridge with 6.4 mm in width having
+16 CHs, the achievable density is 2.5 CH/mm. The density
+can be increased by using 1 × 4 multicore fibers (MCFs)
+with a core pitch of 26 µm to 10 CH/mm. For bi-directional
+data transmission of 200 Gb/s per CH, 6.4-Tb/s optical engine
+could be interconnected with a total bandwidth of 12.8-Tb/s
+bandwidth.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 7
+1620
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+Fig. 12.
+Measured insertion loss for a 15-mm-long waveguide sample
+measured at wavelengths of 1310 and 1550 nm.
+Fig. 13.
+Layout of glass waveguide sample with four-core MCF fan-out to
+50-µm pitch with waveguide length of 15 mm.
+Fig. 14.
+Insertion loss measured for 64 waveguides MCF fan-out to 50-µm
+pitch measured at a wavelength of 1310 nm for two samples. Insert shows
+the end face of four groups with a pitch of 26 µm.
+Fig. 13 shows the layout of the optical circuit for pitch
+conversion from four-core 16 fibers to 64 waveguides with
+uniform 50-µm pitch. The average insertion loss for all
+64 channels is 0.92 dB and plotted for all channels in
+Fig. 14. Considering two times end-face fiber coupling with
+0.3 dB/facet, the fan-out waveguide loss for 15 mm is ∼0.3 dB,
+including the waveguide propagation and fan-out bend loss.
+B. Waveguide Shuffle
+An optical shuffle rearranges optical signals from multi-
+ple sources and allows efficient routing of optical signals
+within a network facilitating high-capacity data transmission
+between various interfaces. An integrated waveguide shuffle
+is demonstrated in glass with seven ports each having up to
+16 waveguides with a pitch of 250 µm. Compared to fiber
+shuffles, the planar glass waveguides can be integrated in an
+organic printed circuit board [18] for fiber-to-fiber, chip-to-
+chip, or fiber-to-chip connectivity. Fig. 15 shows an exemplary
+layout with seven ports and a total of 48 waveguides on a glass
+with a total area of 50 mm × 100 mm. Due to the IOX process,
+Fig. 15.
+Layout of optical waveguide shuffle with seven optical ports,
+each with 16 waveguides and 250-µm pitch. The area total area is
+50 mm × 100 mm.
+TABLE I
+INSERTION LOSS FOR WAVEGUIDE SHUFFLE
+all waveguides are in the same plane. Waveguide crossings are
+defined with a minimum angle of 15◦.
+Waveguides of groups 1 and 2 interconnect ports of the
+opposite side. The 16 waveguides are split into two subsets
+of eight waveguides. Group 1 has four crossings and group
+2 has 12 crossings. Waveguides of group 3 have 90◦arced
+waveguides to interconnect the ports between the 50- and
+100-mm edges. The minimum and average insertion loss for
+each group measured at a wavelength of 1310 nm is sum-
+marized in Table I. If we exclude 0.3-dB fiber-to-waveguide
+coupling for each interface, the minimum waveguide loss is
+∼0.4 dB for groups 2 and 3, which includes propagation,
+S-bend radiation, and crossing losses.
+C. Large-Scale Waveguide Circuit Board
+For CPO, the optical interconnect between faceplate and
+optical engines has only been demonstrated by optical fibers so
+far. The fiber routing and connectivity are complex and require
+volume inside the enclosure that also needs to be managed
+and considered during installation and operation. A planar
+waveguide circuit would significantly reduce the complexity.
+An optical waveguide circuit for optical interconnection of
+1024 links between the face plate and the CPO area in the
+center having a CPO area of 75 mm × 75 mm was designed
+on a glass panel having width of 420 mm to fit into a 1-U
+rack enclosure and a depth of 255 mm to provide optical
+interconnects to all four sides of the CPO area. The layout
+is shown in Fig. 16.
+Sixteen groups, each with 64 waveguides and a minimum
+pitch of 50 µm, are routed from one edge (faceplate) to
+the CPO area, which is in the center with dimensions of
+75 mm × 75 mm. The layout includes additional waveguide
+test structures with different lengths that were measured at a
+wavelength of 1310 nm. The insertion losses are summarized
+in Table II for waveguides with 42 and 83 cm in length.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 8
+BRUSBERG et al.: OPTICAL DESIGN AND APPLICATIONS FOR IOX GLASS WAVEGUIDE CIRCUITS
+1621
+Fig. 16.
+Glass waveguide circuit on 420 mm × 255 mm with 1024 waveg-
+uides for faceplate to CPO area. Additional waveguides, groups A–C, are
+added for testing.
+TABLE II
+INSERTION LOSS FOR LARGE WAVEGUIDE CIRCUIT
+Fig. 17. (a) MPO adapter assembled to the edge of the glass with mated MPO
+fiber array connector. (b) Glass waveguide bridge with assembled connector
+guide pins. (c) Small-form factor mated with glass waveguide bridge.
+The calculated waveguide loss for the tested waveguides is
+in the range of 0.08–0.1 dB/cm.
+VI. INTERFACES
+A. End-Face Coupler
+The glass end face is laser processed without the need
+for polishing [19]. Two multifiber connector concepts were
+demonstrated for glass waveguide circuit end-face coupling,
+as shown in Fig. 17.
+One concept is compatible with multifiber array connectors
+like multifiber push-on (MPO). An adapter was made, and
+guide pins were assembled into the glass [20], as shown in
+Fig. 17(a). The second concept is a small-form-factor con-
+nector with a thickness of 4.4 mm and a width of 7.5 mm for
+high-density package connectivity required for CPO. Fig. 17(a)
+shows the glass waveguide bridge with assembled guide pins.
+Fig. 18.
+Zoom into the end face of MPO connector with assembled four-core
+fibers populated in the lower row of the two-row ferrule.
+The mated connector is shown in Fig. 17(c). The average
+coupling loss is 0.42 dB [21].
+So far, the presented work is based on single-core fibers. For
+increasing the edge density, MCF with four cores assembled to
+the MPO connector was completed, as shown in Fig. 18. The
+end-face view of the connector shows the illuminated cores
+with a fiber core pitch of 26 µm and a fiber pitch of 250 µm.
+The connector was mated to the glass waveguide sample and
+an average connector loss was measured to be 0.77 dB for ten
+fibers.
+B. Evanescent Coupler
+Coupling of the IOX waveguide to a photonic chip is
+implemented by flip-chip bonding of the PIC to the glass
+substrate using a submicrometer alignment bonder and an
+optical adhesive as a bonding material at the interface [22].
+As a proof of concept, we demonstrate the integration of
+the IOX waveguide platform with a SiN PIC via evanescent
+coupling.
+We simulate evanescent coupling between the IOX waveg-
+uide and SiN waveguide using a Lumerical eigenmode
+expansion (EME) solver. A cut of the TE mode electric field
+along the propagation direction is presented in Fig. 19. The
+waveguides are separated by an index-matching adhesive with
+1-µm bondline. Insets show cross sections of the IOX input
+mode and SiN output mode at 1550 nm.
+Evanescent coupling between IOX glass and tapered pho-
+tonic chip waveguides depends strongly on the separation
+between the two waveguides. Hence, the thickness of the
+optically transparent adhesive layer applied between the glass
+surface and the top oxide layer of the photonic chip is mini-
+mized to reduce the coupling loss. Fig. 20 shows the coupling
+loss at 1550 nm as a function of the taper length and lateral
+misalignment between glass and SiN waveguides, modeled
+for adhesive bondline thickness in the 0.5–1-µm range. For
+both polarizations, evanescent coupling loss below <1 dB can
+be achieved with 2–3-mm-long tapers and waveguide lateral
+misalignment tolerance of up to 3–4 µm.
+We use the experimental approach described in detail in [22]
+to characterize the coupling from the IOX waveguide to SiN
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 9
+1622
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+Fig. 19.
+EME simulation of the evanescent coupling between the IOX and
+SiN waveguides. The SiN is 400 nm thick and 800 nm wide, tapered to
+300 nm. The waveguides are separated by a 1-µm index-matching adhesive.
+The insets show the IOX waveguide input mode and SiN waveguide output
+mode for the TE polarization at 1550-nm wavelength.
+Fig. 20.
+IOX-to-SiN waveguide coupling loss (dB) computed at 1550 nm
+versus the lateral misalignment and taper length for adhesive bondline
+thickness of 0.5 µm (top row) and 1 µm (bottom row).
+PIC through a 3-mm adiabatic SiN taper. In summary, the
+measurements are done by recording a tunable-laser power
+transmission through a SiN PIC/IOX loopback circuit as a
+function of the wavelength in a photodetector for different
+polarization states. The losses due to the switches, cables, and
+connectors are calibrated in a separate measurement generating
+a baseline, from which the evanescent coupling losses can be
+extracted. Fig. 21(a) shows the measured coupling loss per
+facet for both TE (blue curve) and TM (red curve) polariza-
+tions as a function of the wavelength in the 1470–1630-nm
+band. The results include the edge coupling loss of fiber
+array unit (FAU) to IOX (∼0.2 dB) and the evanescent
+coupling loss of IOX to SiN PIC obtained from five different
+measurements. We measured the index-matching adhesive
+thickness of 1.0 µm. The minimum and maximum losses
+are −0.36 and −0.6 dB in an extremely broad wavelength
+range covering part of the S-band and the entire C- and
+L-bands.
+Fig. 21.
+Measured coupling loss per facet as a function of the wavelength,
+including the edge coupling loss of FAU to IOX and the evanescent coupling
+loss of IOX to SIN PIC. (a) S-, C-, and L-bands. (b) O-band. The TE and
+TM polarizations are represented, respectively, by the blue and red curves.
+The concept of adiabatic tapers for evanescent coupling
+can also be employed to cover the O-band (1260–1360 nm).
+Fig. 21(b) shows the coupling loss results for a SiN adiabatic
+taper (3 mm long, 400 nm thick, and 730 nm wide, tapered to
+200 nm) designed for the O-band. However, due to the shorter
+wavelength, the system performance becomes more sensitive
+to any process and assembly variations of the main parameters
+such as taper dimension, roughness, bond line thickness, lateral
+misalignment, and index variations. Evanescent coupling was
+achieved with a minimum loss of −1.32 dB at a wavelength
+of 1360 nm and a maximum loss of −1.97 dB at 1260 nm,
+showing a clear trend of improvement for longer wavelengths.
+Additional work is required to reduce the loss and overcome
+limitations also by implementing alternative robust designs.
+Furthermore, the same concept can be extended to silicon
+waveguides in silicon-on-insulator (SOI) platforms, with some
+considerations due to the much higher index contrast.
+VII. CONCLUSION
+Glass compositions were developed that demonstrated low-
+loss planar waveguides (0.034 dB/cm) and low Ag+ diffusivity
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 10
+BRUSBERG et al.: OPTICAL DESIGN AND APPLICATIONS FOR IOX GLASS WAVEGUIDE CIRCUITS
+1623
+below 1 × 10−21 m/s2, which enable these devices to last
+over five years at 85 ◦C without degradation of coupling or
+propagation losses, unlike currently available glasses. Adi-
+abatic bends with high 1n enable low-loss (<0.1 dB/cm)
+bends of radii down to 10 mm. These waveguides have low
+insertion loss, a high PER, and low crossing loss of 0.0009 dB
+per 90◦crossing and 0.0057 dB per 15◦crossing and are
+able to withstand 250-mW input power for a month without
+degradation. Less than 1 dB of coupling loss to SiN was
+demonstrated with 2–3-mm-long tapers and a robust 3–4-
+µm misalignment tolerance. All of these attributes make the
+platform well suited for many photonic applications, including
+fiber-to-chip couplers, fan-out arrays, waveguide shuffles, and
+waveguide circuit boards.
+ACKNOWLEDGMENT
+The authors would like to thank Barry J. Paddock, Chad C.
+Terwilliger, Jason R. Grenier, Katerina Rousseva, Douglas L.
+Butler, Jody L. Baxter, and Marc J. Lorenzo for their assis-
+tance and support on the fabrication of ion-exchange (IOX)
+waveguides and multicore fiber (MCF) cable assemblies.
+REFERENCES
+[1] B. G. Lee, N. Nedovic, T. H. Greer, and C. T. Gray, “Beyond CPO: A
+motivation and approach for bringing optics onto the silicon interposer,”
+J. Lightwave Technol., vol. 41, no. 4, pp. 1152–1162, Feb.15, 2023.
+[2] R. Stone et al., “Co-packaged optics for data center switching,” in
+Proc. Eur. Conf. Opt. Commun. (ECOC), Brussels, Belgium, Dec. 2020,
+pp. 1–3.
+[3] F. Cavaliere et al., “Co-packaged optics opportunities in radio-access
+networks,” Ericsson Technol. Rev., vol. 2023, no. 12, pp. 2–8, Nov. 2023.
+[4] P. Maniotis and D. M. Kuchta, “Exploring the benefits of using co-
+packaged optics in data center and AI supercomputer networks: A
+simulation-based analysis [Invited],” J. Opt. Commun. Netw., vol. 16,
+no. 2, pp. A143–A156, Feb. 2024.
+[5] K. Giewont et al., “300-mm monolithic silicon photonics foundry
+technology,” IEEE J. Sel. Topics Quantum Electron., vol. 25, no. 5,
+pp. 1–11, Sep. 2019.
+[6] X. Wu et al., “A single-chip high-speed silicon photonic transmitter
+with integrated laser and micro-ring modulator,” in Proc. IEEE Silicon
+Photon. Conf. (SiPhotonics), Washington, DC, USA, Apr. 2023, pp. 1–2.
+[7] D.
+Taillaert
+et
+al.,
+“Silicon-on-insulator
+platform
+for
+integrated
+wavelength-selective components,” in Proc. IEEE/LEOS Workshop
+Fibres Opt. Passive Compon., Jun. 2005, pp. 115–120.
+[8] W. Bogaerts et al., “Nanophotonic waveguides in silicon-on-insulator
+fabricated with CMOS technology,” J. Lightw. Technol., vol. 23, no. 1,
+pp. 401–412, Jan. 2005.
+[9] Y. Bian et al., “Monolithically integrated self-aligned SiN edge coupler
+with <0.6/0.8 dB TE/TM insertion loss, <-39 dB back reflection and
+>520 mW high-power handling capability,” in Proc. Opt. Fiber Commun.
+Conf. Exhib. (OFC), San Diego, CA, USA, Mar. 2023, pp. 1–3.
+[10] G. Roelkens, D. Van Thourhout, and R. Baets, “High efficiency silicon-
+on-insulator grating coupler based on a poly-Silicon overlay,” Opt. Exp.,
+vol. 17, no. 24, pp. 21678–21683, 2010.
+[11] J. Van Asch et al., “Sub-1 dB loss SiN-to-Polymer waveguide coupling:
+An enabler for co-packaged optics,” in Proc. Opt. Fiber Commun. Conf.
+(OFC), San Diego, CA, USA, 2024, pp. 1–3.
+[12] T. Barwicz et al., “Compliant polymer interface demonstration with
+standard plug-in connection to fiber cables,” in Proc. IEEE Photon. Conf.
+(IPC), Reston, VA, USA, Sep. 2018, pp. 1–2.
+[13] N. Golshani et al., “Low-loss, low-temperature PVD SiN waveguides,”
+in Proc. IEEE 17th Int. Conf. Group IV Photon. (GFP), Malaga, Spain,
+Dec. 2021, pp. 1–2.
+[14] S. Suda, T. Kurosu, H. Kuwatsuka, A. Noriki, F. Nakamura, and
+T. Amano, “Demonstration of high-power stability of polymer optical
+waveguides using external laser source (ELS) for co-packaged optics,”
+in Proc. IEEE CPMT Symp. Jpn. (ICSJ), Nov. 2023, pp. 164–167.
+[15] D. Hashimoto, T. Amano, T. Kubota, Y. Okano, and A. Noriki, “Low
+propagation loss of a single mode polymer optical waveguide on a glass
+epoxy substrate,” in Proc. IEEE CPMT Symp. Jpn. (ICSJ), Kyoto, Japan,
+Nov. 2018, pp. 131–132.
+[16] L.
+Brusberg,
+M.
+J.
+Dejneka,
+C.
+A.
+Okoro,
+D.
+J.
+McEnroe,
+A. R. Zakharian, and C. C. Terwilliger, “Ultra-low loss ion-exchange
+waveguides in optimized alkali glass for co-packaged optics,” in Proc.
+IEEE 74th Electron. Compon. Technol. Conf. (ECTC), Denver, CO,
+USA, May 2024, pp. 85–89.
+[17] R. C. A. Pitwon et al., “Pluggable electro-optical circuit board inter-
+connect based on embedded graded-index planar glass waveguides,”
+J. Lightw. Technol., vol. 33, no. 4, pp. 741–754, Feb. 15, 2015.
+[18] H. Schröder, M. Neitz, S. Whalley, C. Herbst, C. Frey, and K.-D. Lang,
+“Multi-layer electro-optical circuit board fabrication on large panel,” in
+Proc. IEEE 66th Electron. Compon. Technol. Conf. (ECTC), Las Vegas,
+NV, USA, May 2016, pp. 468–476.
+[19] J.
+R.
+Grenier,
+L.
+Brusberg,
+K.
+A.
+Wieland,
+J.
+Matthies,
+and
+C. C. Terwilliger, “Ultrafast laser processing of glass waveguide sub-
+strates for multi-fiber connectivity in co-packaged optics,” Adv. Opt.
+Technol., vol. 12, Aug. 2023, Art. no. 1244009.
+[20] L. Brusberg et al., “Passive aligned glass waveguide connector for co-
+packaged optics,” in Proc. Eur. Conf. Opt. Commun. (ECOC), Bordeaux,
+France, Sep. 2021, pp. 1–4.
+[21] L. Brusberg, J. Matthies, J. R. Grenier, J. S. Clark, B. J. Johnson,
+and C. C. Terwilliger, “Slim push-pull fiber array connector for optical
+chips,” in Proc. Opt. Fiber Commun. Conf. Exhib. (OFC), Mar. 2023,
+pp. 1–4.
+[22] L. Brusberg et al., “Glass platform for co-packaged optics,” IEEE J. Sel.
+Topics Quantum Electron., vol. 29, no. 3, pp. 1–10, May 2023.
+Lars Brusberg received the Ph.D. degree in electrical engineering from the
+Technical University of Berlin, Berlin, Germany, in 2012.
+He is currently a Senior Research Manager at Optical Waveguide Solutions,
+Corning Research and Development Corporation, Corning, NY, USA. His
+research interests include fiber, connectivity, integrated waveguides, and
+photonic packaging.
+Marissa Granados-Baez received the B.S. degree in physics from the
+National Autonomous University of Mexico (UNAM), Mexico City, Mexico,
+in 2016, and the Ph.D. degree in optics from the University of Rochester,
+Rochester, NY, USA, in 2022.
+She is a Research Scientist at Corning Research and Development Divi-
+sion, Corning, NY. Her research interests include integrated photonics, laser
+development, and photonics packaging.
+Ryan D. Schilling received the Ph.D. degree from the Swiss Federal Institute
+of Technology (EPFL), Lausanne, Switzerland, in 2018.
+In 2018, he took a position at IBM Thomas J Watson Research Center,
+Yorktown Heights, NY, USA, working on developing an optical-to-microwave
+photon translator for the purpose of coherently linking superconducting qubit
+circuits. In 2022, he took a research position at Corning Research and Devel-
+opment Corporation, Corning, NY, USA. He is currently focused on the
+development of new fibers and co-packaged optics solutions. His work focused
+development and experimentation with cavity optomechanical systems for the
+purpose of studying quantum phenomena, such as measurement back action.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 
+
+
+PAGE 11
+1624
+IEEE TRANSACTIONS ON COMPONENTS, PACKAGING AND MANUFACTURING TECHNOLOGY, VOL. 15, NO. 8, AUGUST 2025
+Jorge A. Holguin-Lerma (Member, IEEE) received the Ph.D. degree in
+electrical engineering from the King Abdullah University of Science and
+Technology (KAUST), Thuwal, Saudi Arabia, in 2020.
+He is a Research Engineer at Corning Research and Development Corpo-
+ration, Corning, NY, USA. His research interests include active materials and
+waveguide design for integrated photonics.
+Janderson R. Rodrigues received the B.S. degree in microelectronics engi-
+neering from Sao Paulo State Technological College (FATEC-SP), Sao Paulo,
+Brazil, in 2008, and the M.S. degree in mechanical engineering and the Ph.D.
+degree in nanophotonics from the Aeronautics Institute of Technology (ITA),
+Sao Jose dos Campos, Sao Paulo, in 2011 and 2018, respectively.
+He is a Research Scientist at Corning Research and Development Division,
+Corning, NY, USA. His research interests include integrated photonics, optical
+fibers, and nano-optomechanics.
+Lucas W. Yeary received the B.S. and M.S. degrees in mechanical engineer-
+ing from Tennessee Technological University, Cookeville, TN, USA, in 2004.
+He was a Research Assistant with Oak Ridge National Laboratory,
+Oak Ridge, TN, developing lab-on-a-chip devices based on magnetic nanopar-
+ticles, from 2004 to 2006. He has worked at Corning Inc. since 2006. He is a
+Senior Research Scientist with the Science and Technology Division, Corning,
+NY, USA. His research interests include optoelectronic packaging on glass
+substrates, thermal management of networking devices, and development of
+innovative optical connectivity components.
+Aramais R. Zakharian received the B.Sc. degree (Hons.) in physics from
+Yerevan State University, Yerevan, Armenia, in 1993, and the Ph.D. degree
+from the University of Arizona, Tucson, AZ, USA, in 2000.
+He is a Principal Research Scientist at Corning Research and Develop-
+ment Corporation, Corning, NY, USA. His research interests include the
+development of computational methods for high-performance computing and
+modeling of optical components.
+Dr. Zakharian is a Senior Member of Optica.
+Betsy J. Johnson received the B.Sc. degree in biology from Mansfield
+University of Pennsylvania, Mansfield, PA, USA, in 2018.
+She is a Scientist at Corning Research and Development Corporation,
+Corning, NY, USA.
+Matthew J. Dejneka received the Ph.D. degree in ceramic science and
+engineering from Rutgers University–New Brunswick, New Brunswick, NJ,
+USA, in 1995.
+He is a fellow at Corning Research and Development Corporation, Corning,
+NY, USA, working on chemically strengthened glasses, optically active
+materials, and glass ceramics.
+Authorized licensed use limited to: University of Electronic Science and Tech of China. Downloaded on October 06,2026 at 15:19:40 UTC from IEEE Xplore.  Restrictions apply. 

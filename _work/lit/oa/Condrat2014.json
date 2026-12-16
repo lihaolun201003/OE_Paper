@@ -1,0 +1,1144 @@
+{
+ "id": "https://openalex.org/W2076012678",
+ "doi": "https://doi.org/10.1109/tcad.2014.2317575",
+ "title": "Crossing-Aware Channel Routing for Integrated Optics",
+ "display_name": "Crossing-Aware Channel Routing for Integrated Optics",
+ "alternate_titles": [],
+ "publication_year": 2014,
+ "publication_date": "2014-05-16",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2076012678",
+  "doi": "https://doi.org/10.1109/tcad.2014.2317575",
+  "mag": "2076012678"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/tcad.2014.2317575",
+  "doi": "https://doi.org/10.1109/tcad.2014.2317575",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/tcad.2014.2317575",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S100835903",
+   "display_name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "issn_l": "0278-0070",
+   "issn": [
+    "0278-0070",
+    "1937-4151"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "ccf-a",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-2",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2076012678"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5045733760",
+    "display_name": "Christopher Condrat",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christopher Condrat",
+   "raw_affiliation_strings": [
+    "Calypto Design Systems, Inc., Wilsonville, OR, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Calypto Design Systems, Inc., Wilsonville, OR, USA",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5048751210",
+    "display_name": "Priyank Kalla",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7412-5138",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7412-5138"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I223532165",
+     "display_name": "University of Utah",
+     "ror": "https://ror.org/03r0ha626",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Priyank Kalla",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Utah, Salt Lake City, UT, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake City, UT, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5066970497",
+    "display_name": "Steve Blair",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5784-590X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5784-590X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I223532165",
+     "display_name": "University of Utah",
+     "ror": "https://ror.org/03r0ha626",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Steve Blair",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Utah, Salt Lake City, UT, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake City, UT, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": {
+  "value": 2645,
+  "currency": "USD",
+  "value_usd": 2645
+ },
+ "apc_paid": null,
+ "fwci": 1.8176,
+ "has_fulltext": false,
+ "cited_by_count": 25,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.85249608,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 89,
+  "max": 90
+ },
+ "biblio": {
+  "volume": "33",
+  "issue": "6",
+  "first_page": "814",
+  "last_page": "825"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11522",
+  "display_name": "VLSI and FPGA Design Techniques",
+  "score": 0.9657999873161316,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "score": 0.9657999873161316,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10829",
+   "display_name": "Interconnection Networks and Systems",
+   "score": 0.011300000362098217,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.010300000198185444,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/integrated-photonics",
+   "display_name": "integrated photonics",
+   "score": 0.9380000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/channel-routing",
+   "display_name": "channel routing",
+   "score": 0.8809999823570251
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-bends",
+   "display_name": "waveguide bends",
+   "score": 0.7599999904632568
+  },
+  {
+   "id": "https://openalex.org/keywords/track-assignment",
+   "display_name": "track assignment",
+   "score": 0.7850000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/physical-design-automation",
+   "display_name": "physical design automation",
+   "score": 0.5759999752044678
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2775896111",
+   "wikidata": "https://www.wikidata.org/wiki/Q642560",
+   "display_name": "Router",
+   "level": 2,
+   "score": 0.6718920469284058
+  },
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.632033109664917
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.601252019405365
+  },
+  {
+   "id": "https://openalex.org/C134786449",
+   "wikidata": "https://www.wikidata.org/wiki/Q3391255",
+   "display_name": "Planar",
+   "level": 2,
+   "score": 0.5050283074378967
+  },
+  {
+   "id": "https://openalex.org/C127162648",
+   "wikidata": "https://www.wikidata.org/wiki/Q16858953",
+   "display_name": "Channel (broadcasting)",
+   "level": 2,
+   "score": 0.46336811780929565
+  },
+  {
+   "id": "https://openalex.org/C115443555",
+   "wikidata": "https://www.wikidata.org/wiki/Q5367790",
+   "display_name": "Equal-cost multi-path routing",
+   "level": 5,
+   "score": 0.4539976716041565
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.436658650636673
+  },
+  {
+   "id": "https://openalex.org/C14580979",
+   "wikidata": "https://www.wikidata.org/wiki/Q876049",
+   "display_name": "Very-large-scale integration",
+   "level": 2,
+   "score": 0.43117713928222656
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.4225437343120575
+  },
+  {
+   "id": "https://openalex.org/C188817802",
+   "wikidata": "https://www.wikidata.org/wiki/Q13426855",
+   "display_name": "Physical design",
+   "level": 3,
+   "score": 0.410088449716568
+  },
+  {
+   "id": "https://openalex.org/C204948658",
+   "wikidata": "https://www.wikidata.org/wiki/Q1119410",
+   "display_name": "Static routing",
+   "level": 4,
+   "score": 0.38918307423591614
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.2730092406272888
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.2363385558128357
+  },
+  {
+   "id": "https://openalex.org/C31258907",
+   "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+   "display_name": "Computer network",
+   "level": 1,
+   "score": 0.22511139512062073
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.21923774480819702
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.1803625226020813
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.17242184281349182
+  },
+  {
+   "id": "https://openalex.org/C190560348",
+   "wikidata": "https://www.wikidata.org/wiki/Q3245116",
+   "display_name": "Circuit design",
+   "level": 2,
+   "score": 0.1444661021232605
+  },
+  {
+   "id": "https://openalex.org/C104954878",
+   "wikidata": "https://www.wikidata.org/wiki/Q1648707",
+   "display_name": "Routing protocol",
+   "level": 3,
+   "score": 0.12992212176322937
+  },
+  {
+   "id": "https://openalex.org/C121684516",
+   "wikidata": "https://www.wikidata.org/wiki/Q7600677",
+   "display_name": "Computer graphics (images)",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1109/tcad.2014.2317575",
+   "doi": "https://doi.org/10.1109/tcad.2014.2317575",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tcad.2014.2317575",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S100835903",
+    "display_name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "issn_l": "0278-0070",
+    "issn": [
+     "0278-0070",
+     "1937-4151"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-a",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:CiteSeerX.psu:10.1.1.639.2619",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.639.2619",
+   "pdf_url": null,
+   "source": null,
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "http://www.ece.utah.edu/~kalla/papers/TCAD2014-optical-interconnects-kalla.pdf",
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "score": 0.7207000255584717,
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 32,
+ "referenced_works": [
+  "https://openalex.org/W1969098816",
+  "https://openalex.org/W1987980734",
+  "https://openalex.org/W1989931041",
+  "https://openalex.org/W1994460359",
+  "https://openalex.org/W1999079174",
+  "https://openalex.org/W1999817575",
+  "https://openalex.org/W2029503934",
+  "https://openalex.org/W2044093491",
+  "https://openalex.org/W2044452639",
+  "https://openalex.org/W2050810792",
+  "https://openalex.org/W2068409038",
+  "https://openalex.org/W2072712462",
+  "https://openalex.org/W2080468121",
+  "https://openalex.org/W2092209525",
+  "https://openalex.org/W2096475412",
+  "https://openalex.org/W2097774291",
+  "https://openalex.org/W2106185584",
+  "https://openalex.org/W2108564112",
+  "https://openalex.org/W2112888151",
+  "https://openalex.org/W2113636689",
+  "https://openalex.org/W2122956918",
+  "https://openalex.org/W2125964296",
+  "https://openalex.org/W2127480844",
+  "https://openalex.org/W2129603736",
+  "https://openalex.org/W2131414950",
+  "https://openalex.org/W2139457216",
+  "https://openalex.org/W2156440735",
+  "https://openalex.org/W2157420334",
+  "https://openalex.org/W2158668899",
+  "https://openalex.org/W3140534972",
+  "https://openalex.org/W4245832977",
+  "https://openalex.org/W4247142537"
+ ],
+ "related_works": [
+  "https://openalex.org/W1985867675",
+  "https://openalex.org/W2017049305",
+  "https://openalex.org/W2762334242",
+  "https://openalex.org/W4367591554",
+  "https://openalex.org/W3158457559",
+  "https://openalex.org/W4311307603",
+  "https://openalex.org/W4243813573",
+  "https://openalex.org/W2084227800",
+  "https://openalex.org/W4205841751"
+ ],
+ "abstract_inverted_index": {
+  "Increasing": [
+   0
+  ],
+  "scope": [
+   1
+  ],
+  "and": [
+   2,
+   50,
+   58,
+   77,
+   100,
+   147,
+   172,
+   177,
+   200,
+   209,
+   213
+  ],
+  "applications": [
+   3
+  ],
+  "of": [
+   4,
+   10,
+   16,
+   22,
+   34,
+   65,
+   97,
+   107,
+   217,
+   224
+  ],
+  "integrated": [
+   5,
+   23,
+   52,
+   132,
+   154
+  ],
+  "optics": [
+   6,
+   53
+  ],
+  "necessitates": [
+   7
+  ],
+  "the": [
+   8,
+   32,
+   60,
+   215
+  ],
+  "development": [
+   9
+  ],
+  "automated": [
+   11
+  ],
+  "techniques": [
+   12,
+   143,
+   160,
+   197
+  ],
+  "for": [
+   13,
+   131,
+   151
+  ],
+  "physical": [
+   14
+  ],
+  "design": [
+   15,
+   25,
+   226
+  ],
+  "optical": [
+   17,
+   133,
+   225
+  ],
+  "systems.": [
+   18
+  ],
+  "A": [
+   19
+  ],
+  "key": [
+   20
+  ],
+  "area": [
+   21,
+   86,
+   148
+  ],
+  "optic": [
+   24
+  ],
+  "is": [
+   26,
+   54,
+   103
+  ],
+  "waveguide": [
+   27,
+   75,
+   98,
+   115,
+   190
+  ],
+  "routing,": [
+   28
+  ],
+  "which": [
+   29
+  ],
+  "currently": [
+   30
+  ],
+  "lacks": [
+   31,
+   59
+  ],
+  "level": [
+   33
+  ],
+  "automation": [
+   35
+  ],
+  "found": [
+   36
+  ],
+  "in": [
+   37,
+   83,
+   136,
+   152
+  ],
+  "VLSI": [
+   38
+  ],
+  "design.": [
+   39
+  ],
+  "Unlike": [
+   40
+  ],
+  "VLSI,": [
+   41
+  ],
+  "where": [
+   42,
+   144
+  ],
+  "signal": [
+   43,
+   62,
+   69,
+   90
+  ],
+  "nets": [
+   44
+  ],
+  "are": [
+   45,
+   149,
+   161,
+   198,
+   201
+  ],
+  "routed": [
+   46
+  ],
+  "with": [
+   47
+  ],
+  "metal": [
+   48
+  ],
+  "layers": [
+   49
+  ],
+  "vias,": [
+   51
+  ],
+  "a": [
+   55,
+   95,
+   104,
+   137,
+   164,
+   179,
+   222
+  ],
+  "planar": [
+   56,
+   73,
+   123,
+   138
+  ],
+  "technology": [
+   57
+  ],
+  "inherent": [
+   61
+  ],
+  "restoration": [
+   63
+  ],
+  "capabilities": [
+   64
+  ],
+  "static-CMOS.": [
+   66
+  ],
+  "Waveguides": [
+   67
+  ],
+  "suffer": [
+   68
+  ],
+  "loss": [
+   70,
+   91,
+   208
+  ],
+  "due": [
+   71
+  ],
+  "to": [
+   72,
+   85,
+   192,
+   205
+  ],
+  "(perpendicular)": [
+   74
+  ],
+  "crossings": [
+   76,
+   99
+  ],
+  "also": [
+   78,
+   188,
+   202
+  ],
+  "from": [
+   79
+  ],
+  "sharp": [
+   80
+  ],
+  "bends.": [
+   81
+  ],
+  "Therefore,": [
+   82
+  ],
+  "contrast": [
+   84
+  ],
+  "or": [
+   87
+  ],
+  "wire": [
+   88
+  ],
+  "length,": [
+   89
+  ],
+  "minimization": [
+   92
+  ],
+  "-": [
+   93,
+   102
+  ],
+  "as": [
+   94,
+   122
+  ],
+  "function": [
+   96
+  ],
+  "bends": [
+   101
+  ],
+  "primary": [
+   105
+  ],
+  "objective": [
+   106
+  ],
+  "any": [
+   108
+  ],
+  "routing": [
+   109,
+   116,
+   130,
+   142,
+   159,
+   175
+  ],
+  "solution.": [
+   110,
+   155
+  ],
+  "Our": [
+   111
+  ],
+  "studies": [
+   112
+  ],
+  "show": [
+   113
+  ],
+  "that": [
+   114,
+   187
+  ],
+  "problems": [
+   117
+  ],
+  "can": [
+   118
+  ],
+  "be": [
+   119
+  ],
+  "suitably": [
+   120,
+   204
+  ],
+  "formulated": [
+   121
+  ],
+  "channel": [
+   124,
+   129,
+   158,
+   166,
+   219
+  ],
+  "routing.": [
+   125
+  ],
+  "This": [
+   126
+  ],
+  "paper": [
+   127
+  ],
+  "investigates": [
+   128
+  ],
+  "waveguides": [
+   134
+  ],
+  "fabricated": [
+   135
+  ],
+  "substrate.": [
+   139
+  ],
+  "We": [
+   140,
+   211
+  ],
+  "present": [
+   141
+  ],
+  "crossings,": [
+   145
+  ],
+  "bends,": [
+   146
+  ],
+  "accounted": [
+   150
+  ],
+  "an": [
+   153
+  ],
+  "Two": [
+   156
+  ],
+  "distinct": [
+   157
+  ],
+  "presented:": [
+   162
+  ],
+  "1)": [
+   163
+  ],
+  "new": [
+   165
+  ],
+  "router": [
+   167,
+   180
+  ],
+  "based": [
+   168,
+   181
+  ],
+  "on": [
+   169,
+   182,
+   221
+  ],
+  "net": [
+   170
+  ],
+  "sorting": [
+   171
+  ],
+  "utilizing": [
+   173
+  ],
+  "non-Manhattan": [
+   174
+  ],
+  "grids": [
+   176
+  ],
+  "2)": [
+   178
+  ],
+  "crossing-aware": [
+   183
+  ],
+  "graph-constrained": [
+   184
+  ],
+  "track": [
+   185,
+   194
+  ],
+  "assignment": [
+   186
+  ],
+  "exploits": [
+   189
+  ],
+  "curves": [
+   191
+  ],
+  "improve": [
+   193
+  ],
+  "utilization.": [
+   195
+  ],
+  "Both": [
+   196
+  ],
+  "crossing-minimal,": [
+   199
+  ],
+  "constrained": [
+   203
+  ],
+  "reduce": [
+   206
+  ],
+  "bend": [
+   207
+  ],
+  "area.": [
+   210
+  ],
+  "compare": [
+   212
+  ],
+  "evaluate": [
+   214
+  ],
+  "performance": [
+   216
+  ],
+  "our": [
+   218
+  ],
+  "routers": [
+   220
+  ],
+  "number": [
+   223
+  ],
+  "benchmarks.": [
+   227
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2076012678",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-10T08:27:13.731797",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,6 @@
+PASS | 100-word standalone abstract, first-use sequence and 16 title/DOI matches.
+PASS | en 10 pages 4 figures 2 tables 24 equations 0 controls 16 references
+PASS | zh 10 pages 4 figures 2 tables 23 equations 0 controls 16 references
+PASS | sup 8 pages 5 figures 9 tables 61 equations 0 controls 0 references
+PASS | wb 5 pages 0 figures 1 tables 0 equations 12 controls 0 references
+PASS all 33 page snapshots. No change to template hash or five format definitions.

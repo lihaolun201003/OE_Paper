@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1109/MWSCAS.2012.6292091",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "http://ieeexplore.ieee.org/document/6292091/"
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-27T22:40:19Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "201209101426"
+   },
+   "ttl": 86400,
+   "timestamp": "2012-09-10T19:48:22Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1109",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-27T22:40:19Z"
+  }
+ ]
+}

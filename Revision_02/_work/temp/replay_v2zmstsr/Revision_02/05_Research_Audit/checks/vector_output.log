@@ -1,0 +1,38 @@
+OE_Internal_Research_Draft_EN 2 Fig1_space
+OE_Internal_Research_Draft_EN 4 Fig2_construction
+OE_Internal_Research_Draft_EN 7 Fig3_layouts
+OE_Internal_Research_Draft_EN 8 Fig4_loss
+PASS 10 pages, 4 vector forms, 18 link annotations, identical text/layout streams.
+en 1010615 2107160
+2 0.9532
+4 0.9338
+7 0.9172
+8 0.9567
+PASS all non-figure pixels identical
+OE_Chinese_Research_Draft 2 Fig1_space
+OE_Chinese_Research_Draft 4 Fig2_construction
+OE_Chinese_Research_Draft 7 Fig3_layouts
+OE_Chinese_Research_Draft 8 Fig4_loss
+PASS 10 pages, 4 vector forms, 18 link annotations, identical text/layout streams.
+zh 1185642 2307781
+2 0.9605
+4 0.9338
+7 0.9172
+8 0.9563
+PASS all non-figure pixels identical
+Supplement_1 2 FigS1_short_S
+Supplement_1 4 FigS2_corner
+Supplement_1 5 FigS3_components
+Supplement_1 6 FigS4_numerics
+Supplement_1 8 FigS5_write_order
+PASS 8 pages, 5 vector forms, 0 link annotations, identical text/layout streams.
+sup 992483 1052344
+2 0.9371
+4 0.9679
+5 0.9898
+6 0.9473
+8 0.9514
+PASS all non-figure pixels identical
+en 10
+zh 10
+sup 8

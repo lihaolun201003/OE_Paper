@@ -1,0 +1,3 @@
+baseline,alternative,n_changed,sum_delta_db,mean_delta_db,uniform_pair_residual_threshold_db,peak_delta_db,uniform_per_guide_abs_threshold_for_peak_sign_db,O2_gap_between_worst_and_second_db
+O1,O2,12,0.061929726429,0.000060478248,0.005160810536,-0.028381763049,0.014190881525,0.039594328724
+O0,O2,452,-8.797453457845,-0.008591263142,0.019463392606,-0.032785499704,0.016392749852,0.039594328724

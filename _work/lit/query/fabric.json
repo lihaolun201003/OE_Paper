@@ -1,0 +1,1330 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 3213791,
+  "items": [
+   {
+    "DOI": "10.1063/1.1655071",
+    "title": [
+     "Nd-glass laser with three-dimensional optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1974,
+       6,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Masatoshi",
+      "family": "Saruwatari",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Musashino Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Musashino-shi, Tokyo 180, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tatsuo",
+      "family": "Izawa",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Musashino Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Musashino-shi, Tokyo 180, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "24",
+    "issue": "12",
+    "page": "603-605"
+   },
+   {
+    "DOI": "10.3788/aos201333.0314002",
+    "title": [
+     "Femtosecond-Laser-Written Waveguide in Magneto-Optical Glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2013
+      ]
+     ]
+    },
+    "container-title": [
+     "Acta Optica Sinica"
+    ],
+    "author": [
+     {
+      "given": "侯方",
+      "family": "Hou Fang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "李玮楠",
+      "family": "Li Weinan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "白晶",
+      "family": "Bai Jing",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "周凯明",
+      "family": "Zhou Kaiming",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "龙学文",
+      "family": "Long Xuewen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "惠荣庆",
+      "family": "Hui Rongqing",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "张孝林",
+      "family": "Zhang Xiaolin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "程光华",
+      "family": "Cheng Guanghua",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "33",
+    "issue": "3",
+    "page": "0314002"
+   },
+   {
+    "DOI": "10.1109/lpt.2004.832587",
+    "title": [
+     "Laser-Written Optical-Path Redirected Waveguide Device for Optical Back-Plane Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Photonics Technology Letters"
+    ],
+    "author": [
+     {
+      "given": "S.",
+      "family": "Hiramatsu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "T.",
+      "family": "Mikawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "O.",
+      "family": "Ibaragi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Miura",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Hirao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "16",
+    "issue": "9",
+    "page": "2075-2077"
+   },
+   {
+    "DOI": "10.1063/1.1389516",
+    "title": [
+     "Light-induced self-written three-dimensional optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2001,
+       8,
+       20
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Manabu",
+      "family": "Kagami",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Incorporated, 41-1 Yokomichi, Nagakute, Aichi-gun, Japan 480-1192"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tatsuya",
+      "family": "Yamashita",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Incorporated, 41-1 Yokomichi, Nagakute, Aichi-gun, Japan 480-1192"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hiroshi",
+      "family": "Ito",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Incorporated, 41-1 Yokomichi, Nagakute, Aichi-gun, Japan 480-1192"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "79",
+    "issue": "8",
+    "page": "1079-1081"
+   },
+   {
+    "DOI": "10.1364/oe.18.020289",
+    "title": [
+     "Femtosecond laser written optical waveguide amplifier in phospho-tellurite glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2010,
+       9,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Express"
+    ],
+    "author": [
+     {
+      "given": "T. Toney",
+      "family": "Fernandez",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S. M.",
+      "family": "Eaton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Della Valle",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R. Martinez",
+      "family": "Vazquez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Irannejad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Jose",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Jha",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Cerullo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Osellame",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Laporta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "18",
+    "issue": "19",
+    "page": "20289"
+   },
+   {
+    "DOI": "10.1364/oe.16.014015",
+    "title": [
+     "Three-dimensional optical sensing network written in fused silica glass with femtosecond laser"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       8,
+       25
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Express"
+    ],
+    "author": [
+     {
+      "given": "Haibin",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stephen",
+      "family": "Ho",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shane M.",
+      "family": "Eaton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jianzhao",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Peter R.",
+      "family": "Herman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "16",
+    "issue": "18",
+    "page": "14015"
+   },
+   {
+    "DOI": "10.1063/1.2951598",
+    "title": [
+     "A three-dimensional polymeric optical circuit fabrication using a femtosecond laser-assisted self-written waveguide technique"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       6,
+       23
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Bin",
+      "family": "Cai",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Tohoku University 1 Institute of Multidisciplinary Research for Advanced Materials, , 2-1-1 Katahira, Aoba-ku, Sendai 980-8577, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kyoji",
+      "family": "Komatsu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Sendai National College of Technology 2 , 4-16-1 Ayashi Chuo, Sendai 989-3128, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Okihiro",
+      "family": "Sugihara",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Tohoku University 1 Institute of Multidisciplinary Research for Advanced Materials, , 2-1-1 Katahira, Aoba-ku, Sendai 980-8577, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Manabu",
+      "family": "Kagami",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Inc. 3 , 41-1 Yokomichi, Nagakute, Aichi-gun 480-1192, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Masaaki",
+      "family": "Tsuchimori",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Inc. 3 , 41-1 Yokomichi, Nagakute, Aichi-gun 480-1192, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Takayuki",
+      "family": "Matsui",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Toyota Central Research and Development Laboratories, Inc. 3 , 41-1 Yokomichi, Nagakute, Aichi-gun 480-1192, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Toshikuni",
+      "family": "Kaino",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Tohoku University 1 Institute of Multidisciplinary Research for Advanced Materials, , 2-1-1 Katahira, Aoba-ku, Sendai 980-8577, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "92",
+    "issue": "25"
+   },
+   {
+    "DOI": "10.1117/12.2208103",
+    "title": [
+     "Electro-optical circuit board with single-mode glass waveguide optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       3,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optical Interconnects XVI"
+    ],
+    "author": [
+     {
+      "given": "Lars",
+      "family": "Brusberg",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marcel",
+      "family": "Neitz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dominik",
+      "family": "Pernthaler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniel",
+      "family": "Weber",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bogdan",
+      "family": "Sirbu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christian",
+      "family": "Herbst",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christopher",
+      "family": "Frey",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marco",
+      "family": "Queisser",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Markus",
+      "family": "Wöhrmann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dionysios",
+      "family": "Manessis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Beatrice",
+      "family": "Schild",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hermann",
+      "family": "Oppermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yann",
+      "family": "Eichhammer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Henning",
+      "family": "Schröder",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andreas",
+      "family": "Håkansson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tolga",
+      "family": "Tekin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "9753",
+    "page": "97530J"
+   },
+   {
+    "DOI": "10.1063/1.4796335",
+    "title": [
+     "Three-dimensional waveguide junctions inside glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2010,
+       8,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Physics Today"
+    ],
+    "author": [
+     {
+      "given": "Stephen G.",
+      "family": "Benka",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "63",
+    "issue": "8",
+    "page": "19-19"
+   },
+   {
+    "DOI": "10.1109/cleo.2000.906817",
+    "title": [
+     "Optical waveguide amplifier in Nd-doped glass written with near-IR femtosecond laser pulses"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2000
+      ]
+     ]
+    },
+    "container-title": [
+     "Conference on Lasers and Electro-Optics (CLEO 2000). Technical Digest. Postconference Edition. TOPS Vol.39 (IEEE Cat. No.00CH37088)"
+    ],
+    "author": [
+     {
+      "given": "C.",
+      "family": "Florea",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.A.",
+      "family": "Winick",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Sikorski",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Said",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Bado",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "128-129"
+   },
+   {
+    "DOI": "10.1109/iqec-cleo.2011.6194013",
+    "title": [
+     "Laser written waveguides in magneto-optical glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "2011 International Quantum Electronics Conference (IQEC) and Conference on Lasers and Electro-Optics (CLEO) Pacific Rim incorporating the Australasian Conference on Optics, Lasers and Spectroscopy and the Australian Conference on Optical Fibre Technology"
+    ],
+    "author": [
+     {
+      "given": "Qiang",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Ams",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Dekker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "B. F.",
+      "family": "Johnston",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M. J.",
+      "family": "Withford",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M. J.",
+      "family": "Steel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1995-1997"
+   },
+   {
+    "DOI": "10.1016/j.ijleo.2021.168308",
+    "title": [
+     "Laser action from a femtosecond laser written Yb: phosphate glass waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Optik"
+    ],
+    "author": [
+     {
+      "given": "Xuewen",
+      "family": "Long",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jing",
+      "family": "Bai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "249",
+    "page": "168308"
+   },
+   {
+    "DOI": "10.1109/cleoe-eqec.2009.5191981",
+    "title": [
+     "Observation of three-dimensional discrete X-waves in femtosecond laser-written waveguide arrays"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       6
+      ]
+     ]
+    },
+    "container-title": [
+     "CLEO/Europe - EQEC 2009 - European Conference on Lasers and Electro-Optics and the European Quantum Electronics Conference"
+    ],
+    "author": [
+     {
+      "given": "M.",
+      "family": "Heinrich",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Szameit",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "F.",
+      "family": "Dreisow",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Keil",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Nolte",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Tunnermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-1"
+   },
+   {
+    "DOI": "10.1117/12.976270",
+    "title": [
+     "Three Dimensional Integrated Circuits Using Optical Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1986,
+       3,
+       23
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Real-Time Signal Processing IX"
+    ],
+    "author": [
+     {
+      "given": "Tracy D.",
+      "family": "McSheery",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Consultant (United States)"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "0698",
+    "page": "257"
+   },
+   {
+    "DOI": "10.1049/cp:20050636",
+    "title": [
+     "Surface mount connectors with three-dimensional waveguide arrays for board-to-board optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "container-title": [
+     "31st European Conference on Optical Communications (ECOC 2005)"
+    ],
+    "author": [
+     {
+      "given": "S.",
+      "family": "Hiramatsu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "2005",
+    "page": "v3-615-v3-615"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

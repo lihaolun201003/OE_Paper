@@ -1,0 +1,3 @@
+﻿board,routes,total_planar_uses,unique_planar_keys,unique_planar_absent,absent_planar_uses,routes_missing_planar,complete_noncrossing_routes,guarded_planar_uses,unique_vertical_keys,vertical_uses,absent_vertical_uses,physical_events,directed_events,routes_with_events,routes_without_events,frozen_crossing_board_registered,route_hash_as_VR,hash_match_different_neighbors,hash_match_different_neighbor_angles
+VR,1024,1479,73,0,0,0,1024,0,9,1950,0,1266,2532,647,377,1,1024,0,0
+LA,1024,1476,96,11,13,13,1011,0,9,1976,0,1296,2592,658,366,0,750,101,240

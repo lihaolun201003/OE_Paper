@@ -1,0 +1,879 @@
+{
+ "id": "https://openalex.org/W2074546866",
+ "doi": "https://doi.org/10.1109/mwscas.2012.6292091",
+ "title": "A methodology for physical design automation for integrated optics",
+ "display_name": "A methodology for physical design automation for integrated optics",
+ "alternate_titles": [],
+ "publication_year": 2012,
+ "publication_date": "2012-08-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W2074546866",
+  "doi": "https://doi.org/10.1109/mwscas.2012.6292091",
+  "mag": "2074546866"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/mwscas.2012.6292091",
+  "doi": "https://doi.org/10.1109/mwscas.2012.6292091",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/mwscas.2012.6292091",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210192229",
+   "display_name": "IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)",
+   "issn_l": "1548-3746",
+   "issn": [
+    "1548-3746",
+    "1558-3899"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "jufo-1",
+    "norway-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2012 IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4299612784",
+   "display_name": "2012 IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W2074546866",
+  "https://openalex.org/W4299612784"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5045733760",
+    "display_name": "Christopher Condrat",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I223532165",
+     "display_name": "University of Utah",
+     "ror": "https://ror.org/03r0ha626",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christopher Condrat",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+    "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5048751210",
+    "display_name": "Priyank Kalla",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7412-5138",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7412-5138"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I223532165",
+     "display_name": "University of Utah",
+     "ror": "https://ror.org/03r0ha626",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Priyank Kalla",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+    "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5066970497",
+    "display_name": "Steve Blair",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5784-590X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5784-590X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I223532165",
+     "display_name": "University of Utah",
+     "ror": "https://ror.org/03r0ha626",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Steve Blair",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+    "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Utah, Salt Lake, UT, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Electrical & Computer Engineering, University of Utah, Salt Lake City, USA",
+     "institution_ids": [
+      "https://openalex.org/I223532165"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I223532165"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 0.4168,
+ "has_fulltext": false,
+ "cited_by_count": 9,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.46282423,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 80,
+  "max": 81
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "598",
+  "last_page": "601"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11522",
+  "display_name": "VLSI and FPGA Design Techniques",
+  "score": 0.9634000062942505,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "score": 0.9634000062942505,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.024800000712275505,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10847",
+   "display_name": "Advanced Optical Network Technologies",
+   "score": 0.0026000000070780516,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/integrated-photonics",
+   "display_name": "integrated photonics",
+   "score": 0.8550000190734863
+  },
+  {
+   "id": "https://openalex.org/keywords/physical-design-automation",
+   "display_name": "physical design automation",
+   "score": 0.8700000047683716
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-photonics",
+   "display_name": "silicon photonics",
+   "score": 0.9399999976158142
+  },
+  {
+   "id": "https://openalex.org/keywords/cell-placement",
+   "display_name": "cell placement",
+   "score": 0.9309999942779541
+  },
+  {
+   "id": "https://openalex.org/keywords/global-routing",
+   "display_name": "global routing",
+   "score": 0.996999979019165
+  },
+  {
+   "id": "https://openalex.org/keywords/design-space-exploration",
+   "display_name": "design space exploration",
+   "score": 0.8399999737739563
+  },
+  {
+   "id": "https://openalex.org/keywords/design-rules",
+   "display_name": "design rules",
+   "score": 0.609000027179718
+  },
+  {
+   "id": "https://openalex.org/keywords/constraint-modeling",
+   "display_name": "constraint modeling",
+   "score": 0.48500001430511475
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C64260653",
+   "wikidata": "https://www.wikidata.org/wiki/Q1194864",
+   "display_name": "Electronic design automation",
+   "level": 2,
+   "score": 0.7010691165924072
+  },
+  {
+   "id": "https://openalex.org/C188817802",
+   "wikidata": "https://www.wikidata.org/wiki/Q13426855",
+   "display_name": "Physical design",
+   "level": 3,
+   "score": 0.6787654161453247
+  },
+  {
+   "id": "https://openalex.org/C115901376",
+   "wikidata": "https://www.wikidata.org/wiki/Q184199",
+   "display_name": "Automation",
+   "level": 2,
+   "score": 0.640423059463501
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6291984915733337
+  },
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.5949799418449402
+  },
+  {
+   "id": "https://openalex.org/C14580979",
+   "wikidata": "https://www.wikidata.org/wiki/Q876049",
+   "display_name": "Very-large-scale integration",
+   "level": 2,
+   "score": 0.5681970119476318
+  },
+  {
+   "id": "https://openalex.org/C165696696",
+   "wikidata": "https://www.wikidata.org/wiki/Q11287",
+   "display_name": "Exploit",
+   "level": 2,
+   "score": 0.5367072820663452
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.47277262806892395
+  },
+  {
+   "id": "https://openalex.org/C118524514",
+   "wikidata": "https://www.wikidata.org/wiki/Q173212",
+   "display_name": "Computer architecture",
+   "level": 1,
+   "score": 0.4287576973438263
+  },
+  {
+   "id": "https://openalex.org/C530198007",
+   "wikidata": "https://www.wikidata.org/wiki/Q80831",
+   "display_name": "Integrated circuit",
+   "level": 2,
+   "score": 0.415892630815506
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.40923163294792175
+  },
+  {
+   "id": "https://openalex.org/C201995342",
+   "wikidata": "https://www.wikidata.org/wiki/Q682496",
+   "display_name": "Systems engineering",
+   "level": 1,
+   "score": 0.3808992803096771
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.300226628780365
+  },
+  {
+   "id": "https://openalex.org/C190560348",
+   "wikidata": "https://www.wikidata.org/wiki/Q3245116",
+   "display_name": "Circuit design",
+   "level": 2,
+   "score": 0.2860783040523529
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.2815059423446655
+  },
+  {
+   "id": "https://openalex.org/C78519656",
+   "wikidata": "https://www.wikidata.org/wiki/Q101333",
+   "display_name": "Mechanical engineering",
+   "level": 1,
+   "score": 0.10959893465042114
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.08502992987632751
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C38652104",
+   "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+   "display_name": "Computer security",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/mwscas.2012.6292091",
+   "doi": "https://doi.org/10.1109/mwscas.2012.6292091",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/mwscas.2012.6292091",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210192229",
+    "display_name": "IEEE International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "issn_l": "1548-3746",
+    "issn": [
+     "1548-3746",
+     "1558-3899"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2012 IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 0.5378999710083008
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 20,
+ "referenced_works": [
+  "https://openalex.org/W1944814515",
+  "https://openalex.org/W1969098816",
+  "https://openalex.org/W1989931041",
+  "https://openalex.org/W1994460359",
+  "https://openalex.org/W1999817575",
+  "https://openalex.org/W2027217447",
+  "https://openalex.org/W2044041727",
+  "https://openalex.org/W2044452639",
+  "https://openalex.org/W2050810792",
+  "https://openalex.org/W2092209525",
+  "https://openalex.org/W2097774291",
+  "https://openalex.org/W2106185584",
+  "https://openalex.org/W2112888151",
+  "https://openalex.org/W2122956918",
+  "https://openalex.org/W2127480844",
+  "https://openalex.org/W2131414950",
+  "https://openalex.org/W2139457216",
+  "https://openalex.org/W2157420334",
+  "https://openalex.org/W2479575469",
+  "https://openalex.org/W3140534972"
+ ],
+ "related_works": [
+  "https://openalex.org/W314079882",
+  "https://openalex.org/W1999817575",
+  "https://openalex.org/W3091512128",
+  "https://openalex.org/W2029826558",
+  "https://openalex.org/W2229905086",
+  "https://openalex.org/W1986323868",
+  "https://openalex.org/W2076168534",
+  "https://openalex.org/W3212211620",
+  "https://openalex.org/W2017049305",
+  "https://openalex.org/W4410583470"
+ ],
+ "abstract_inverted_index": {
+  "Advancements": [
+   0
+  ],
+  "in": [
+   1,
+   89
+  ],
+  "silicon": [
+   2
+  ],
+  "photonics": [
+   3
+  ],
+  "technology": [
+   4
+  ],
+  "are": [
+   5
+  ],
+  "enabling": [
+   6
+  ],
+  "large": [
+   7
+  ],
+  "scale": [
+   8
+  ],
+  "integration": [
+   9
+  ],
+  "of": [
+   10,
+   67
+  ],
+  "electro-optical": [
+   11
+  ],
+  "circuits": [
+   12
+  ],
+  "and": [
+   13,
+   26,
+   61,
+   79
+  ],
+  "systems.": [
+   14
+  ],
+  "To": [
+   15
+  ],
+  "fully": [
+   16
+  ],
+  "exploit": [
+   17
+  ],
+  "this": [
+   18
+  ],
+  "potential,": [
+   19
+  ],
+  "automated": [
+   20
+  ],
+  "techniques": [
+   21,
+   44
+  ],
+  "for": [
+   22,
+   29,
+   48,
+   57,
+   64,
+   88
+  ],
+  "design": [
+   23,
+   42,
+   77,
+   91
+  ],
+  "space": [
+   24
+  ],
+  "exploration": [
+   25
+  ],
+  "physical": [
+   27,
+   41,
+   65,
+   90
+  ],
+  "synthesis": [
+   28,
+   66
+  ],
+  "integrated": [
+   30,
+   49
+  ],
+  "optics": [
+   31,
+   50
+  ],
+  "must": [
+   32
+  ],
+  "be": [
+   33,
+   46,
+   86
+  ],
+  "developed.": [
+   34
+  ],
+  "This": [
+   35
+  ],
+  "paper": [
+   36
+  ],
+  "investigates": [
+   37
+  ],
+  "how": [
+   38
+  ],
+  "conventional": [
+   39
+  ],
+  "VLSI": [
+   40
+  ],
+  "automation": [
+   43
+  ],
+  "can": [
+   45
+  ],
+  "adapted": [
+   47
+  ],
+  "applications.": [
+   51
+  ],
+  "We": [
+   52
+  ],
+  "present": [
+   53
+  ],
+  "an": [
+   54
+  ],
+  "overall": [
+   55
+  ],
+  "methodology": [
+   56
+  ],
+  "cell-placement,": [
+   58
+  ],
+  "global": [
+   59
+  ],
+  "routing,": [
+   60
+  ],
+  "detail": [
+   62
+  ],
+  "routing": [
+   63
+  ],
+  "optical": [
+   68
+  ],
+  "circuits.": [
+   69
+  ],
+  "In": [
+   70
+  ],
+  "addition,": [
+   71
+  ],
+  "we": [
+   72
+  ],
+  "highlight": [
+   73
+  ],
+  "optics-specific": [
+   74
+  ],
+  "constraint": [
+   75
+  ],
+  "models,": [
+   76
+  ],
+  "rules": [
+   78
+  ],
+  "optimization": [
+   80
+  ],
+  "criteria": [
+   81
+  ],
+  "that": [
+   82
+  ],
+  "will": [
+   83
+  ],
+  "have": [
+   84
+  ],
+  "to": [
+   85
+  ],
+  "accounted": [
+   87
+  ],
+  "automation.": [
+   92
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2074546866",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2016-06-24T00:00:00"
+}

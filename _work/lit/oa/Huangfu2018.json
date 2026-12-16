@@ -1,0 +1,1003 @@
+{
+ "id": "https://openalex.org/W2963956318",
+ "doi": "https://doi.org/10.1007/s12532-017-0130-5",
+ "title": "Parallelizing the dual revised simplex method",
+ "display_name": "Parallelizing the dual revised simplex method",
+ "alternate_titles": [],
+ "publication_year": 2017,
+ "publication_date": "2017-12-14",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2963956318",
+  "doi": "https://doi.org/10.1007/s12532-017-0130-5",
+  "mag": "2963956318",
+  "arxiv": "https://arxiv.org/abs/1503.01889"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1007/s12532-017-0130-5",
+  "doi": "https://doi.org/10.1007/s12532-017-0130-5",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1007/s12532-017-0130-5",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12532-017-0130-5.pdf",
+  "source": {
+   "id": "https://openalex.org/S173077093",
+   "display_name": "Mathematical Programming Computation",
+   "issn_l": "1867-2957",
+   "issn": [
+    "1867-2957",
+    "1867-2949"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Mathematical Programming Computation",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2963956318"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "crossref",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s12532-017-0130-5.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5076220947",
+    "display_name": "Q. Huangfu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0008-9049-2745",
+    "observed_orcids": [
+     "https://orcid.org/0009-0008-9049-2745"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Q. Huangfu",
+   "raw_affiliation_strings": [
+    "FICO House, International Square, Starley Way, Birmingham, B37 7GN, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "FICO House, International Square, Starley Way, Birmingham, B37 7GN, UK",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5050631636",
+    "display_name": "J. A. J. Hall",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0030-013X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0030-013X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117017",
+     "display_name": "Maxwell Institute for Mathematical Sciences",
+     "ror": "https://ror.org/02tsqtg57",
+     "country_code": "GB",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I32062511",
+      "https://openalex.org/I4210117017",
+      "https://openalex.org/I98677209"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I98677209",
+     "display_name": "University of Edinburgh",
+     "ror": "https://ror.org/01nrxwf90",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "J. A. J. Hall",
+   "raw_affiliation_strings": [
+    "School of Mathematics and Maxwell Institute for Mathematical Sciences, University of Edinburgh, James Clerk Maxwell Building, Peter Guthrie Tait Road, Edinburgh, EH9 3FD, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Mathematics and Maxwell Institute for Mathematical Sciences, University of Edinburgh, James Clerk Maxwell Building, Peter Guthrie Tait Road, Edinburgh, EH9 3FD, UK",
+     "institution_ids": [
+      "https://openalex.org/I4210117017",
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5050631636"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I4210117017",
+  "https://openalex.org/I98677209"
+ ],
+ "apc_list": {
+  "value": 3390,
+  "currency": "USD",
+  "value_usd": 3390
+ },
+ "apc_paid": {
+  "value": 3390,
+  "currency": "USD",
+  "value_usd": 3390
+ },
+ "fwci": 3.2519,
+ "has_fulltext": true,
+ "cited_by_count": 1144,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.93032297,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "10",
+  "issue": "1",
+  "first_page": "119",
+  "last_page": "142"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10963",
+  "display_name": "Advanced Optimization Algorithms Research",
+  "score": 0.9603999853134155,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2612",
+   "display_name": "Numerical Analysis"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/26",
+   "display_name": "Mathematics"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10963",
+   "display_name": "Advanced Optimization Algorithms Research",
+   "score": 0.9603999853134155,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2612",
+    "display_name": "Numerical Analysis"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/26",
+    "display_name": "Mathematics"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10792",
+   "display_name": "Matrix Theory and Algorithms",
+   "score": 0.01510000042617321,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1703",
+    "display_name": "Computational Theory and Mathematics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10054",
+   "display_name": "Parallel Computing and Optimization Techniques",
+   "score": 0.009499999694526196,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1708",
+    "display_name": "Hardware and Architecture"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/sparse-linear-programming",
+   "display_name": "sparse linear programming",
+   "score": 0.9570000171661377
+  },
+  {
+   "id": "https://openalex.org/keywords/pami",
+   "display_name": "PAMI",
+   "score": 0.7099999785423279
+  },
+  {
+   "id": "https://openalex.org/keywords/sip",
+   "display_name": "SIP",
+   "score": 0.7910000085830688
+  },
+  {
+   "id": "https://openalex.org/keywords/large-scale-optimization",
+   "display_name": "large-scale optimization",
+   "score": 0.6029999852180481
+  },
+  {
+   "id": "https://openalex.org/keywords/speedup",
+   "display_name": "speedup",
+   "score": 0.4659999907016754
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.8271963596343994
+  },
+  {
+   "id": "https://openalex.org/C2778770139",
+   "wikidata": "https://www.wikidata.org/wiki/Q1966904",
+   "display_name": "Solver",
+   "level": 2,
+   "score": 0.8251348733901978
+  },
+  {
+   "id": "https://openalex.org/C68339613",
+   "wikidata": "https://www.wikidata.org/wiki/Q1549489",
+   "display_name": "Speedup",
+   "level": 2,
+   "score": 0.711475133895874
+  },
+  {
+   "id": "https://openalex.org/C173608175",
+   "wikidata": "https://www.wikidata.org/wiki/Q232661",
+   "display_name": "Parallel computing",
+   "level": 1,
+   "score": 0.6879467964172363
+  },
+  {
+   "id": "https://openalex.org/C24858836",
+   "wikidata": "https://www.wikidata.org/wiki/Q844718",
+   "display_name": "Theory of computation",
+   "level": 2,
+   "score": 0.6503141522407532
+  },
+  {
+   "id": "https://openalex.org/C2781172179",
+   "wikidata": "https://www.wikidata.org/wiki/Q853109",
+   "display_name": "Parallelism (grammar)",
+   "level": 2,
+   "score": 0.6407179236412048
+  },
+  {
+   "id": "https://openalex.org/C62438384",
+   "wikidata": "https://www.wikidata.org/wiki/Q331350",
+   "display_name": "Simplex",
+   "level": 2,
+   "score": 0.6190260648727417
+  },
+  {
+   "id": "https://openalex.org/C165696696",
+   "wikidata": "https://www.wikidata.org/wiki/Q11287",
+   "display_name": "Exploit",
+   "level": 2,
+   "score": 0.5972518920898438
+  },
+  {
+   "id": "https://openalex.org/C144521790",
+   "wikidata": "https://www.wikidata.org/wiki/Q134164",
+   "display_name": "Simplex algorithm",
+   "level": 3,
+   "score": 0.44437381625175476
+  },
+  {
+   "id": "https://openalex.org/C126255220",
+   "wikidata": "https://www.wikidata.org/wiki/Q141495",
+   "display_name": "Mathematical optimization",
+   "level": 1,
+   "score": 0.32437750697135925
+  },
+  {
+   "id": "https://openalex.org/C11413529",
+   "wikidata": "https://www.wikidata.org/wiki/Q8366",
+   "display_name": "Algorithm",
+   "level": 1,
+   "score": 0.3222385048866272
+  },
+  {
+   "id": "https://openalex.org/C41045048",
+   "wikidata": "https://www.wikidata.org/wiki/Q202843",
+   "display_name": "Linear programming",
+   "level": 2,
+   "score": 0.2941666841506958
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.1417517066001892
+  },
+  {
+   "id": "https://openalex.org/C199360897",
+   "wikidata": "https://www.wikidata.org/wiki/Q9143",
+   "display_name": "Programming language",
+   "level": 1,
+   "score": 0.10057425498962402
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C38652104",
+   "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+   "display_name": "Computer security",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1007/s12532-017-0130-5",
+   "doi": "https://doi.org/10.1007/s12532-017-0130-5",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/s12532-017-0130-5",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12532-017-0130-5.pdf",
+   "source": {
+    "id": "https://openalex.org/S173077093",
+    "display_name": "Mathematical Programming Computation",
+    "issn_l": "1867-2957",
+    "issn": [
+     "1867-2957",
+     "1867-2949"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Mathematical Programming Computation",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pure.ed.ac.uk:openaire/131acaf0-a651-45be-bb1c-95e5e99c8012",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.research.ed.ac.uk/files/23636350/HuHa13_MPC.pdf",
+   "pdf_url": "https://www.research.ed.ac.uk/files/23636350/HuHa13_MPC.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306400321",
+    "display_name": "Edinburgh Research Explorer (University of Edinburgh)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I98677209",
+    "host_organization_name": "University of Edinburgh",
+    "host_organization_lineage": [
+     "https://openalex.org/I98677209"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Huangfu, Q & Hall, J 2018, 'Parallelizing the dual revised simplex method', Mathematical Programming Computation, vol. 10, no. 1, pp. 119-142. https://doi.org/10.1007/s12532-017-0130-5",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:arXiv.org:1503.01889",
+   "doi": "https://doi.org/10.48550/arxiv.1503.01889",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/1503.01889",
+   "pdf_url": "https://arxiv.org/pdf/1503.01889",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1007/s12532-017-0130-5",
+  "doi": "https://doi.org/10.1007/s12532-017-0130-5",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1007/s12532-017-0130-5",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12532-017-0130-5.pdf",
+  "source": {
+   "id": "https://openalex.org/S173077093",
+   "display_name": "Mathematical Programming Computation",
+   "issn_l": "1867-2957",
+   "issn": [
+    "1867-2957",
+    "1867-2949"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Mathematical Programming Computation",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320332",
+   "display_name": "University of Edinburgh",
+   "ror": "https://ror.org/01nrxwf90"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2963956318.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2963956318.grobid-xml"
+ },
+ "referenced_works_count": 16,
+ "referenced_works": [
+  "https://openalex.org/W145930839",
+  "https://openalex.org/W1607759612",
+  "https://openalex.org/W1648507431",
+  "https://openalex.org/W1970879754",
+  "https://openalex.org/W1978491979",
+  "https://openalex.org/W1979154120",
+  "https://openalex.org/W2001451355",
+  "https://openalex.org/W2004747092",
+  "https://openalex.org/W2013327579",
+  "https://openalex.org/W2066443208",
+  "https://openalex.org/W2082487954",
+  "https://openalex.org/W2102812372",
+  "https://openalex.org/W2126964526",
+  "https://openalex.org/W2157572235",
+  "https://openalex.org/W2223656307",
+  "https://openalex.org/W2495377230"
+ ],
+ "related_works": [
+  "https://openalex.org/W1648507431",
+  "https://openalex.org/W604027296",
+  "https://openalex.org/W1978491979",
+  "https://openalex.org/W2066443208",
+  "https://openalex.org/W2136241751",
+  "https://openalex.org/W1869720033",
+  "https://openalex.org/W2013340830",
+  "https://openalex.org/W1531700803",
+  "https://openalex.org/W7101151216",
+  "https://openalex.org/W2166547530"
+ ],
+ "abstract_inverted_index": {
+  "This": [
+   0
+  ],
+  "paper": [
+   1,
+   103
+  ],
+  "introduces": [
+   2
+  ],
+  "the": [
+   3,
+   58,
+   67,
+   87,
+   91,
+   96,
+   112
+  ],
+  "design": [
+   4
+  ],
+  "and": [
+   5,
+   33,
+   72,
+   101
+  ],
+  "implementation": [
+   6
+  ],
+  "of": [
+   7,
+   60,
+   66,
+   86,
+   118
+  ],
+  "two": [
+   8
+  ],
+  "parallel": [
+   9,
+   114
+  ],
+  "dual": [
+   10
+  ],
+  "simplex": [
+   11,
+   70,
+   99,
+   116
+  ],
+  "solvers": [
+   12
+  ],
+  "for": [
+   13
+  ],
+  "general": [
+   14,
+   119
+  ],
+  "large": [
+   15
+  ],
+  "scale": [
+   16
+  ],
+  "sparse": [
+   17
+  ],
+  "linear": [
+   18
+  ],
+  "programming": [
+   19
+  ],
+  "problems.": [
+   20
+  ],
+  "One": [
+   21,
+   85
+  ],
+  "approach,": [
+   22
+  ],
+  "called": [
+   23,
+   31,
+   41
+  ],
+  "PAMI,": [
+   24
+  ],
+  "extends": [
+   25
+  ],
+  "a": [
+   26,
+   124
+  ],
+  "relatively": [
+   27
+  ],
+  "unknown": [
+   28
+  ],
+  "pivoting": [
+   29
+  ],
+  "strategy": [
+   30
+  ],
+  "suboptimization": [
+   32
+  ],
+  "exploits": [
+   34,
+   43
+  ],
+  "parallelism": [
+   35,
+   47
+  ],
+  "across": [
+   36
+  ],
+  "multiple": [
+   37
+  ],
+  "iterations.": [
+   38
+  ],
+  "The": [
+   39
+  ],
+  "other,": [
+   40
+  ],
+  "SIP,": [
+   42
+  ],
+  "purely": [
+   44
+  ],
+  "single": [
+   45
+  ],
+  "iteration": [
+   46
+  ],
+  "by": [
+   48
+  ],
+  "overlapping": [
+   49
+  ],
+  "computational": [
+   50,
+   105,
+   128
+  ],
+  "components": [
+   51
+  ],
+  "when": [
+   52,
+   80
+  ],
+  "possible.": [
+   53
+  ],
+  "Computational": [
+   54
+  ],
+  "results": [
+   55,
+   82,
+   106
+  ],
+  "show": [
+   56
+  ],
+  "that": [
+   57,
+   65,
+   73
+  ],
+  "performance": [
+   59
+  ],
+  "PAMI": [
+   61,
+   76,
+   81,
+   94
+  ],
+  "is": [
+   62
+  ],
+  "superior": [
+   63
+  ],
+  "to": [
+   64
+  ],
+  "leading": [
+   68
+  ],
+  "open-source": [
+   69
+  ],
+  "solver,": [
+   71
+  ],
+  "SIP": [
+   74
+  ],
+  "complements": [
+   75
+  ],
+  "in": [
+   77,
+   83,
+   127
+  ],
+  "achieving": [
+   78
+  ],
+  "speedup": [
+   79
+  ],
+  "slowdown.": [
+   84
+  ],
+  "authors": [
+   88
+  ],
+  "has": [
+   89
+  ],
+  "implemented": [
+   90
+  ],
+  "techniques": [
+   92
+  ],
+  "underlying": [
+   93
+  ],
+  "within": [
+   95
+  ],
+  "FICO": [
+   97
+  ],
+  "Xpress": [
+   98
+  ],
+  "solver": [
+   100,
+   117
+  ],
+  "this": [
+   102,
+   121
+  ],
+  "presents": [
+   104
+  ],
+  "demonstrating": [
+   107
+  ],
+  "their": [
+   108
+  ],
+  "value.": [
+   109
+  ],
+  "In": [
+   110
+  ],
+  "developing": [
+   111
+  ],
+  "first": [
+   113
+  ],
+  "revised": [
+   115
+  ],
+  "utility,": [
+   120
+  ],
+  "work": [
+   122
+  ],
+  "represents": [
+   123
+  ],
+  "significant": [
+   125
+  ],
+  "achievement": [
+   126
+  ],
+  "optimization.": [
+   129
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2963956318",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 705
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 216
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 106
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 70
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 19
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-15T07:48:57.085620",
+ "created_date": "2019-07-30T00:00:00"
+}

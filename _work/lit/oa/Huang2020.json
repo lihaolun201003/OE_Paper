@@ -1,0 +1,814 @@
+{
+ "id": "https://openalex.org/W3111735018",
+ "doi": "https://doi.org/10.1109/oecc48412.2020.9273659",
+ "title": "Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect",
+ "display_name": "Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-10-04",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3111735018",
+  "doi": "https://doi.org/10.1109/oecc48412.2020.9273659",
+  "mag": "3111735018"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/oecc48412.2020.9273659",
+  "doi": "https://doi.org/10.1109/oecc48412.2020.9273659",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/oecc48412.2020.9273659",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4306497704",
+   "display_name": "Opto-Electronics and Communications Conference (OECC)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2020 Opto-Electronics and Communications Conference (OECC)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W3159975148",
+   "display_name": "2020 Opto-Electronics and Communications Conference (OECC)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W3111735018",
+  "https://openalex.org/W3159975148"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5090026096",
+    "display_name": "Zhijie Huang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2284-811X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2284-811X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392021209",
+     "display_name": "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+     "ror": "https://ror.org/03dz8mb53",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I4210155232",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhijie Huang",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5079954741",
+    "display_name": "Lin Ma",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8382-7940",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8382-7940",
+     "https://orcid.org/0000-0002-1619-6912"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392021209",
+     "display_name": "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+     "ror": "https://ror.org/03dz8mb53",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I4210155232",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lin Ma",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5036619148",
+    "display_name": "Wanjing Kuang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392021209",
+     "display_name": "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+     "ror": "https://ror.org/03dz8mb53",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I4210155232",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wanjing Kuang",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5035810530",
+    "display_name": "Ying Shi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3376-398X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3376-398X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392021209",
+     "display_name": "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+     "ror": "https://ror.org/03dz8mb53",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I4210155232",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ying Shi",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100698811",
+    "display_name": "Zuyuan He",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7499-834X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7499-834X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392021209",
+     "display_name": "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+     "ror": "https://ror.org/03dz8mb53",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I20231570",
+      "https://openalex.org/I4210155232",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zuyuan He",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Optical Communication Systems and Networks, Shanghai Jiao Tong University, Shanghai, China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4392021209"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I183067930"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 0.0,
+ "has_fulltext": false,
+ "cited_by_count": 2,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.0,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 60,
+  "max": 65
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "3"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11429",
+  "display_name": "Semiconductor Lasers and Optical Devices",
+  "score": 0.7900000214576721,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.7900000214576721,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.11129999905824661,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10829",
+   "display_name": "Interconnection Networks and Systems",
+   "score": 0.037700001150369644,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/polymer-waveguides",
+   "display_name": "polymer waveguides",
+   "score": 0.9070000052452087
+  },
+  {
+   "id": "https://openalex.org/keywords/high-speed-optical-interconnects",
+   "display_name": "high-speed optical links",
+   "score": 0.8569999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/multimode-waveguides",
+   "display_name": "multimode waveguides",
+   "score": 0.9760000109672546
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.6940001249313354
+  },
+  {
+   "id": "https://openalex.org/C123745756",
+   "wikidata": "https://www.wikidata.org/wiki/Q1665949",
+   "display_name": "Interconnection",
+   "level": 2,
+   "score": 0.6766511797904968
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.6440353393554688
+  },
+  {
+   "id": "https://openalex.org/C101645829",
+   "wikidata": "https://www.wikidata.org/wiki/Q1781857",
+   "display_name": "Multi-mode optical fiber",
+   "level": 3,
+   "score": 0.6407528519630432
+  },
+  {
+   "id": "https://openalex.org/C178635117",
+   "wikidata": "https://www.wikidata.org/wiki/Q747499",
+   "display_name": "RADIUS",
+   "level": 2,
+   "score": 0.6038745641708374
+  },
+  {
+   "id": "https://openalex.org/C521977710",
+   "wikidata": "https://www.wikidata.org/wiki/Q81163",
+   "display_name": "Polymer",
+   "level": 2,
+   "score": 0.5611079335212708
+  },
+  {
+   "id": "https://openalex.org/C161690185",
+   "wikidata": "https://www.wikidata.org/wiki/Q16984090",
+   "display_name": "Bend radius",
+   "level": 3,
+   "score": 0.5049629807472229
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.5036298632621765
+  },
+  {
+   "id": "https://openalex.org/C87210426",
+   "wikidata": "https://www.wikidata.org/wiki/Q1072476",
+   "display_name": "Bending",
+   "level": 2,
+   "score": 0.41569384932518005
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.39180129766464233
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.37600892782211304
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.33714449405670166
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.3234279155731201
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.3121293783187866
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.22790533304214478
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.22629016637802124
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.21831649541854858
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.16282373666763306
+  },
+  {
+   "id": "https://openalex.org/C31258907",
+   "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+   "display_name": "Computer network",
+   "level": 1,
+   "score": 0.08616495132446289
+  },
+  {
+   "id": "https://openalex.org/C46141821",
+   "wikidata": "https://www.wikidata.org/wiki/Q209402",
+   "display_name": "Nuclear magnetic resonance",
+   "level": 1,
+   "score": 0.08135780692100525
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/oecc48412.2020.9273659",
+   "doi": "https://doi.org/10.1109/oecc48412.2020.9273659",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/oecc48412.2020.9273659",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306497704",
+    "display_name": "Opto-Electronics and Communications Conference (OECC)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2020 Opto-Electronics and Communications Conference (OECC)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 10,
+ "referenced_works": [
+  "https://openalex.org/W159341465",
+  "https://openalex.org/W2090895753",
+  "https://openalex.org/W2147555712",
+  "https://openalex.org/W2152631538",
+  "https://openalex.org/W2729227641",
+  "https://openalex.org/W2807318789",
+  "https://openalex.org/W2808917257",
+  "https://openalex.org/W2932322554",
+  "https://openalex.org/W4230749111",
+  "https://openalex.org/W4245484162"
+ ],
+ "related_works": [
+  "https://openalex.org/W2277113546",
+  "https://openalex.org/W2994876712",
+  "https://openalex.org/W2907065334",
+  "https://openalex.org/W1633961595",
+  "https://openalex.org/W2992741387",
+  "https://openalex.org/W3151604793",
+  "https://openalex.org/W6903983937",
+  "https://openalex.org/W1985026674",
+  "https://openalex.org/W6922456277",
+  "https://openalex.org/W6885010072"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0,
+   10
+  ],
+  "demonstrate": [
+   1
+  ],
+  "automatic": [
+   2
+  ],
+  "polymer": [
+   3
+  ],
+  "waveguide": [
+   4
+  ],
+  "layout": [
+   5
+  ],
+  "for": [
+   6
+  ],
+  "the": [
+   7
+  ],
+  "first": [
+   8
+  ],
+  "time.": [
+   9
+  ],
+  "succeeded": [
+   11
+  ],
+  "in": [
+   12
+  ],
+  "512": [
+   13
+  ],
+  "multimode": [
+   14
+  ],
+  "waveguides": [
+   15
+  ],
+  "routing": [
+   16
+  ],
+  "with": [
+   17
+  ],
+  "balanced": [
+   18
+  ],
+  "performances": [
+   19
+  ],
+  "within": [
+   20
+  ],
+  "an": [
+   21
+  ],
+  "area": [
+   22
+  ],
+  "of": [
+   23
+  ],
+  "150×150": [
+   24
+  ],
+  "mm2by": [
+   25
+  ],
+  "optimization": [
+   26
+  ],
+  "on": [
+   27
+  ],
+  "algorithm": [
+   28
+  ],
+  "and": [
+   29
+  ],
+  "bending": [
+   30
+  ],
+  "radius.": [
+   31
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3111735018",
+ "counts_by_year": [
+  {
+   "year": 2024,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-07T08:38:52.554165",
+ "created_date": "2020-12-21T00:00:00"
+}

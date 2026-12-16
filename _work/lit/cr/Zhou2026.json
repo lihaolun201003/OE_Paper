@@ -1,0 +1,539 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     7
+    ]
+   ],
+   "date-time": "2026-11-07T21:11:13Z",
+   "timestamp": 1794085873780,
+   "version": "4.8.0"
+  },
+  "reference-count": 43,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "6",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1109/tcad.2025.3624197",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     22
+    ]
+   ],
+   "date-time": "2025-10-22T17:24:50Z",
+   "timestamp": 1761153890000
+  },
+  "page": "2664-2678",
+  "source": "Crossref",
+  "is-referenced-by-count": 5,
+  "title": [
+   "LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits"
+  ],
+  "prefix": "10.1109",
+  "volume": "45",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0005-6164-1607",
+    "authenticated-orcid": false,
+    "given": "Hongjian",
+    "family": "Zhou",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4709-0061",
+    "authenticated-orcid": false,
+    "given": "Haoyu",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NVIDIA, Austin, TX, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0009-5308-1100",
+    "authenticated-orcid": false,
+    "given": "Ziang",
+    "family": "Yin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicholas",
+    "family": "Gangi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical, Computer, and Systems Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0667-903X",
+    "authenticated-orcid": false,
+    "given": "Zhaoran",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical, Computer, and Systems Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Haoxing",
+    "family": "Ren",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NVIDIA, Austin, TX, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joaquin",
+    "family": "Matres",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "GDSFactory, Los Altos, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8535-7698",
+    "authenticated-orcid": false,
+    "given": "Jiaqi",
+    "family": "Gu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-025-08786-6"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-025-08854-x"
+   },
+   {
+    "key": "ref3",
+    "first-page": "1",
+    "article-title": "ReSiPI: A reconfigurable silicon-photonic 2.5D chiplet network with PCMs for energy-efficient interposer communication",
+    "volume-title": "Proc. IEEE/ACM Int. Conf. Comput. Aided Design (ICCAD)",
+    "author": "Taheri"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1631/jzus.2006.A1961"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD45719.2019.8942039"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/B978-0-323-91224-2.00008-4"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-020-03070-1"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nphoton.2017.93"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CICC53496.2022.9772845"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAPT.2007.906300"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1572471.1572475"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD.2013.6691109"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2872334.2872356"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/DAC.2018.8465775"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MWSCAS.2012.6292091"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/SLIP.2013.6681678"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3505170.3511477"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2021.3079268"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2228360.2228441"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD45719.2019.8942074"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3240765.3240777"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FPGA.1995.242049"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2023.3265481"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2014.2363394"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD.2010.5654190"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/DAC56929.2023.10247728"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/DAC18074.2021.9586143"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/DAC56929.2023.10247899"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD57390.2023.10323679"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1117/12.2220298"
+   },
+   {
+    "key": "ref31",
+    "volume-title": "Gdsfactory",
+    "author": "Matres et al",
+    "year": "2024"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2012.2235124"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OPTICA.3.001460"
+   },
+   {
+    "key": "ref34",
+    "first-page": "937",
+    "article-title": "ADEPT: Automatic differentiable DEsign of photonic tensor cores",
+    "volume-title": "Proc. 59th ACM/IEEE Design Autom. Conf.",
+    "author": "Gu"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1063/5.0203036"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD51958.2021.9643451"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/SOPO.2011.5780550"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/srep42306"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3698364.3705355"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JLT.2010.2044231"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPHOT.2021.3091539"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OE.20.002911"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OFC.2020.T3H.3"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/43/11527413/11214446.pdf?arnumber=11214446",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     21
+    ]
+   ],
+   "date-time": "2026-05-21T19:43:16Z",
+   "timestamp": 1779392596000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11214446/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  },
+  "references-count": 43,
+  "journal-issue": {
+   "issue": "6"
+  },
+  "URL": "https://doi.org/10.1109/tcad.2025.3624197",
+  "relation": {},
+  "ISSN": [
+   "0278-0070",
+   "1937-4151"
+  ],
+  "issn-type": [
+   {
+    "value": "0278-0070",
+    "type": "print"
+   },
+   {
+    "value": "1937-4151",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  }
+ }
+}

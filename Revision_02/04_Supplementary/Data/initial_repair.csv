@@ -1,0 +1,3 @@
+﻿iteration,budget,lead_repair,assembled,world_valid,violations,assembly_failures,failed_route_ids
+1,600,False,1021,1021,0,3,"[219, 220, 221]"
+2,1200,True,1024,1024,0,0,[]

@@ -1,0 +1,1404 @@
+{
+ "id": "https://openalex.org/W2770966813",
+ "doi": "https://doi.org/10.1364/oe.25.030862",
+ "title": "Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions",
+ "display_name": "Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions",
+ "alternate_titles": [],
+ "publication_year": 2017,
+ "publication_date": "2017-11-27",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2770966813",
+  "doi": "https://doi.org/10.1364/oe.25.030862",
+  "mag": "2770966813",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/29245766"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.25.030862",
+  "doi": "https://doi.org/10.1364/oe.25.030862",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.25.030862",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2770966813"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.25.030862",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5045380113",
+    "display_name": "Wesley D. Sacher",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3306-4556",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3306-4556"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I185261750",
+     "display_name": "University of Toronto",
+     "ror": "https://ror.org/03dbr7087",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wesley D. Sacher",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada",
+     "institution_ids": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5046022333",
+    "display_name": "Jared C. Mikkelsen",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I185261750",
+     "display_name": "University of Toronto",
+     "ror": "https://ror.org/03dbr7087",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jared C. Mikkelsen",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada",
+     "institution_ids": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5004565845",
+    "display_name": "Patrick Dumais",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8718-1075",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8718-1075"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210115038",
+     "display_name": "Huawei Technologies (Canada)",
+     "ror": "https://ror.org/026venb53",
+     "country_code": "CA",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2250955327",
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Patrick Dumais",
+   "raw_affiliation_strings": [
+    "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada",
+     "institution_ids": [
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101446711",
+    "display_name": "Jiang Jia",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5718-5040",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5718-5040"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210115038",
+     "display_name": "Huawei Technologies (Canada)",
+     "ror": "https://ror.org/026venb53",
+     "country_code": "CA",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2250955327",
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jia Jiang",
+   "raw_affiliation_strings": [
+    "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada",
+     "institution_ids": [
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5028222893",
+    "display_name": "Dominic J. Goodwill",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5985-7058",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5985-7058"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210115038",
+     "display_name": "Huawei Technologies (Canada)",
+     "ror": "https://ror.org/026venb53",
+     "country_code": "CA",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2250955327",
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dominic Goodwill",
+   "raw_affiliation_strings": [
+    "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada",
+     "institution_ids": [
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5090730117",
+    "display_name": "Xianshu Luo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5531-5689",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5531-5689"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I115228651",
+     "display_name": "Agency for Science, Technology and Research",
+     "ror": "https://ror.org/036wvzt09",
+     "country_code": "SG",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I115228651"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210090209",
+     "display_name": "Institute of Microelectronics",
+     "ror": "https://ror.org/009rw8n36",
+     "country_code": "SG",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209",
+      "https://openalex.org/I91275662"
+     ]
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xianshu Luo",
+   "raw_affiliation_strings": [
+    "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5084806807",
+    "display_name": "Ying Huang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8172-9906",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8172-9906"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I115228651",
+     "display_name": "Agency for Science, Technology and Research",
+     "ror": "https://ror.org/036wvzt09",
+     "country_code": "SG",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I115228651"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210090209",
+     "display_name": "Institute of Microelectronics",
+     "ror": "https://ror.org/009rw8n36",
+     "country_code": "SG",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209",
+      "https://openalex.org/I91275662"
+     ]
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ying Huang",
+   "raw_affiliation_strings": [
+    "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5043436473",
+    "display_name": "Yisu Yang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2450-1857",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2450-1857"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I185261750",
+     "display_name": "University of Toronto",
+     "ror": "https://ror.org/03dbr7087",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yisu Yang",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada",
+     "institution_ids": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5079424791",
+    "display_name": "Antoine Bois",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5115-8452",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5115-8452"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I185261750",
+     "display_name": "University of Toronto",
+     "ror": "https://ror.org/03dbr7087",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Antoine Bois",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada",
+     "institution_ids": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Patrick Guo-Qiang Lo",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I115228651",
+     "display_name": "Agency for Science, Technology and Research",
+     "ror": "https://ror.org/036wvzt09",
+     "country_code": "SG",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I115228651"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210090209",
+     "display_name": "Institute of Microelectronics",
+     "ror": "https://ror.org/009rw8n36",
+     "country_code": "SG",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209",
+      "https://openalex.org/I91275662"
+     ]
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Patrick Guo-Qiang Lo",
+   "raw_affiliation_strings": [
+    "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), 11 Science Park Road, Singapore Science Park II, 117685, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I115228651",
+      "https://openalex.org/I4210090209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5112558035",
+    "display_name": "Éric Bernier",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210115038",
+     "display_name": "Huawei Technologies (Canada)",
+     "ror": "https://ror.org/026venb53",
+     "country_code": "CA",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2250955327",
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Eric Bernier",
+   "raw_affiliation_strings": [
+    "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huawei Technologies Canada Co. Ltd., Suite 400, 303 Terry Fox Drive, Kanata, Ontario K2K 3J1, Canada",
+     "institution_ids": [
+      "https://openalex.org/I4210115038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5080623778",
+    "display_name": "Joyce K. S. Poon",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3691-4344",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3691-4344"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I185261750",
+     "display_name": "University of Toronto",
+     "ror": "https://ror.org/03dbr7087",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Joyce K. S. Poon",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Toronto, 10 King's College Road, Toronto, Ontario M5S 3G4 Canada",
+     "institution_ids": [
+      "https://openalex.org/I185261750"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "fwci": 4.3888,
+ "has_fulltext": false,
+ "cited_by_count": 125,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.95418758,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "25",
+  "issue": "25",
+  "first_page": "30862",
+  "last_page": "30862"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 1.0,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 1.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10666",
+   "display_name": "Photonic Crystals and Applications",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3107",
+    "display_name": "Atomic and Molecular Physics, and Optics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10369",
+   "display_name": "Advanced MEMS and NEMS Technologies",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/photonic-integrated-circuits",
+   "display_name": "photonic integrated circuits",
+   "score": 0.765999972820282
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-crossing",
+   "display_name": "waveguide crossing",
+   "score": 0.7649999856948853
+  },
+  {
+   "id": "https://openalex.org/keywords/insertion-loss",
+   "display_name": "insertion loss",
+   "score": 0.8069999814033508
+  },
+  {
+   "id": "https://openalex.org/keywords/crosstalk",
+   "display_name": "crosstalk",
+   "score": 0.9860000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-photonics",
+   "display_name": "silicon photonics",
+   "score": 0.49399998784065247
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.772243320941925
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.7090882062911987
+  },
+  {
+   "id": "https://openalex.org/C22799297",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Photonic integrated circuit",
+   "level": 3,
+   "score": 0.7037087678909302
+  },
+  {
+   "id": "https://openalex.org/C2777431650",
+   "wikidata": "https://www.wikidata.org/wiki/Q413828",
+   "display_name": "Silicon nitride",
+   "level": 3,
+   "score": 0.6547039747238159
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.636245846748352
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.6331841349601746
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.5636022090911865
+  },
+  {
+   "id": "https://openalex.org/C6260449",
+   "wikidata": "https://www.wikidata.org/wiki/Q41364",
+   "display_name": "Wavelength",
+   "level": 2,
+   "score": 0.5225217342376709
+  },
+  {
+   "id": "https://openalex.org/C119423029",
+   "wikidata": "https://www.wikidata.org/wiki/Q3749103",
+   "display_name": "Silicon photonics",
+   "level": 3,
+   "score": 0.5213690400123596
+  },
+  {
+   "id": "https://openalex.org/C134146338",
+   "wikidata": "https://www.wikidata.org/wiki/Q1815901",
+   "display_name": "Electronic circuit",
+   "level": 2,
+   "score": 0.5156077742576599
+  },
+  {
+   "id": "https://openalex.org/C169822122",
+   "wikidata": "https://www.wikidata.org/wiki/Q230187",
+   "display_name": "Crosstalk",
+   "level": 2,
+   "score": 0.4715925455093384
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.4308048188686371
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.42918357253074646
+  },
+  {
+   "id": "https://openalex.org/C75302062",
+   "wikidata": "https://www.wikidata.org/wiki/Q900150",
+   "display_name": "Photonic crystal",
+   "level": 2,
+   "score": 0.42561012506484985
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.18478646874427795
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.08594149351119995
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.08274969458580017
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.06335616111755371
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.25.030862",
+   "doi": "https://doi.org/10.1364/oe.25.030862",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.25.030862",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:29245766",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/29245766",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.25.030862",
+  "doi": "https://doi.org/10.1364/oe.25.030862",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.25.030862",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G8961867488",
+   "display_name": null,
+   "funder_award_id": "CRDPJ 451211-2013",
+   "funder_id": "https://openalex.org/F4320334593",
+   "funder_display_name": "Natural Sciences and Engineering Research Council of Canada"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320334593",
+   "display_name": "Natural Sciences and Engineering Research Council of Canada",
+   "ror": "https://ror.org/01h531d29"
+  }
+ ],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 18,
+ "referenced_works": [
+  "https://openalex.org/W2000798601",
+  "https://openalex.org/W2012976191",
+  "https://openalex.org/W2029405520",
+  "https://openalex.org/W2041561139",
+  "https://openalex.org/W2050810792",
+  "https://openalex.org/W2058203097",
+  "https://openalex.org/W2062294208",
+  "https://openalex.org/W2063697229",
+  "https://openalex.org/W2068102144",
+  "https://openalex.org/W2079519839",
+  "https://openalex.org/W2087679179",
+  "https://openalex.org/W2088619368",
+  "https://openalex.org/W2142488978",
+  "https://openalex.org/W2216365894",
+  "https://openalex.org/W2247991731",
+  "https://openalex.org/W2273038416",
+  "https://openalex.org/W2383868854",
+  "https://openalex.org/W2763680480"
+ ],
+ "related_works": [
+  "https://openalex.org/W2889384822",
+  "https://openalex.org/W2528013431",
+  "https://openalex.org/W2216365894",
+  "https://openalex.org/W1587165498",
+  "https://openalex.org/W2772954263",
+  "https://openalex.org/W1999318413",
+  "https://openalex.org/W2743321329",
+  "https://openalex.org/W7125950582",
+  "https://openalex.org/W2088619368",
+  "https://openalex.org/W2029405520"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0,
+   43
+  ],
+  "present": [
+   1
+  ],
+  "a": [
+   2
+  ],
+  "three-layer": [
+   3
+  ],
+  "silicon": [
+   4,
+   7
+  ],
+  "nitride": [
+   5
+  ],
+  "on": [
+   6
+  ],
+  "platform": [
+   8,
+   95
+  ],
+  "for": [
+   9,
+   53
+  ],
+  "constructing": [
+   10
+  ],
+  "very": [
+   11
+  ],
+  "large": [
+   12,
+   35
+  ],
+  "photonic": [
+   13,
+   105
+  ],
+  "integrated": [
+   14
+  ],
+  "circuits.": [
+   15
+  ],
+  "Efficient": [
+   16
+  ],
+  "interlayer": [
+   17,
+   45
+  ],
+  "transitions": [
+   18,
+   47
+  ],
+  "are": [
+   19,
+   31
+  ],
+  "enabled": [
+   20,
+   32
+  ],
+  "by": [
+   21,
+   33
+  ],
+  "the": [
+   22,
+   34,
+   38,
+   78,
+   101
+  ],
+  "close": [
+   23
+  ],
+  "spacing": [
+   24,
+   36
+  ],
+  "between": [
+   25,
+   37,
+   81
+  ],
+  "adjacent": [
+   26
+  ],
+  "layers,": [
+   27
+  ],
+  "while": [
+   28
+  ],
+  "ultra-low-loss": [
+   29
+  ],
+  "crossings": [
+   30,
+   65
+  ],
+  "topmost": [
+   39
+  ],
+  "and": [
+   40,
+   72,
+   84
+  ],
+  "bottommost": [
+   41
+  ],
+  "layers.": [
+   42
+  ],
+  "demonstrate": [
+   44
+  ],
+  "taper": [
+   46
+  ],
+  "with": [
+   48,
+   87
+  ],
+  "losses": [
+   49,
+   88
+  ],
+  "<": [
+   50,
+   69
+  ],
+  "0.15": [
+   51
+  ],
+  "dB": [
+   52,
+   76
+  ],
+  "wavelengths": [
+   54
+  ],
+  "spanning": [
+   55
+  ],
+  "from": [
+   56
+  ],
+  "1480": [
+   57,
+   82
+  ],
+  "nm": [
+   58,
+   83,
+   86
+  ],
+  "to": [
+   59,
+   99
+  ],
+  "1620": [
+   60,
+   85
+  ],
+  "nm.": [
+   61
+  ],
+  "Our": [
+   62,
+   94
+  ],
+  "overpass": [
+   63
+  ],
+  "waveguide": [
+   64
+  ],
+  "exhibit": [
+   66
+  ],
+  "insertion": [
+   67
+  ],
+  "loss": [
+   68
+  ],
+  "2.1": [
+   70
+  ],
+  "mdB": [
+   71
+  ],
+  "crosstalk": [
+   73
+  ],
+  "below": [
+   74
+  ],
+  "-56": [
+   75
+  ],
+  "in": [
+   77
+  ],
+  "wavelength": [
+   79
+  ],
+  "range": [
+   80
+  ],
+  "as": [
+   89,
+   91
+  ],
+  "low": [
+   90
+  ],
+  "0.28": [
+   92
+  ],
+  "mdB.": [
+   93
+  ],
+  "architecture": [
+   96
+  ],
+  "is": [
+   97
+  ],
+  "suited": [
+   98
+  ],
+  "meet": [
+   100
+  ],
+  "demands": [
+   102
+  ],
+  "of": [
+   103,
+   110
+  ],
+  "large-scale": [
+   104
+  ],
+  "circuits": [
+   106
+  ],
+  "which": [
+   107
+  ],
+  "contain": [
+   108
+  ],
+  "hundreds": [
+   109
+  ],
+  "crossings.": [
+   111
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2770966813",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 14
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 14
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 15
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2017-12-04T00:00:00"
+}

@@ -1,0 +1,770 @@
+ 
+ 
+General rights 
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright 
+owners and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights. 
+ 
+ Users may download and print one copy of any publication from the public portal for the purpose of private study or research. 
+ You may not further distribute the material or use it for any profit-making activity or commercial gain 
+ You may freely distribute the URL identifying the publication in the public portal 
+ 
+If you believe that this document breaches copyright please contact us providing details, and we will remove access to the work immediately 
+and investigate your claim. 
+  
+ 
+   
+ 
+ 
+Downloaded from orbit.dtu.dk on: Dec 16, 2026
+Exact equivalent straight waveguide model for bent and twisted waveguides
+Shyroki, Dzmitry
+Published in:
+IEEE Transactions on Microwave Theory and Techniques
+Link to article, DOI:
+10.1109/TMTT.2007.914637
+Publication date:
+2008
+Document Version
+Publisher's PDF, also known as Version of record
+Link back to DTU Orbit
+Citation (APA):
+Shyroki, D. (2008). Exact equivalent straight waveguide model for bent and twisted waveguides. IEEE
+Transactions on Microwave Theory and Techniques, 56(2), 414-419. https://doi.org/10.1109/TMTT.2007.914637
+
+414
+IEEE TRANSACTIONS ON MICROWAVE THEORY AND TECHNIQUES, VOL. 56, NO. 2, FEBRUARY 2008
+Exact Equivalent Straight Waveguide Model
+for Bent and Twisted Waveguides
+Dzmitry M. Shyroki
+Abstract—Exact equivalent straight waveguide representation
+is given for a waveguide of arbitrary curvature and torsion. No
+assumptions regarding refractive index contrast, isotropy of ma-
+terials, or particular morphology in the waveguide cross section
+are made. This enables rigorous full-vector modeling of in-plane
+curved or helically wound waveguides with use of available sim-
+ulators for straight waveguides without the restrictions of the
+known approximate equivalent-index formulas.
+Index Terms—Coordinate transformation, equivalent straight
+waveguide, helical coordinates.
+I. INTRODUCTION
+I
+N 3-D space, any curve can be deﬁned by its curvature
+and
+torsion
+, which both may vary along the curve. If
+and
+are constant, an ordinary helix is deﬁned. In this paper, we shall
+consider electromagnetic waveguides whose axes are helical.
+Instead of specifying
+and
+, it is convenient to parameterize
+such waveguides by the pitch
+and the radius, or axial shift
+(the latter introduced with some ambiguity), as in Fig. 1. By
+setting
+, one arrives at an in-plane bend; by taking
+, the waveguide gets straight.
+Many speciﬁc full-vector methods to treat in-plane wave-
+guide bends have been reported, most of them based on the
+separation of variables in cylindric coordinates and the subse-
+quent treatment of waveguide modes in the cross section—by
+the source-type integral-equation technique [1], [2], the ﬁnite-
+difference [3]–[5] or ﬁnite-element [6] methods, the method of
+lines [7]–[9], etc. While being very efﬁcient in terms of compu-
+tation workload, these methods require substantial effort at the
+algorithm implementation stage, and cannot be used for mod-
+eling waveguide twists. More general are 3-D time-domain ﬁ-
+nite-difference [10], [11] and ﬁnite-element [12], [13] methods.
+Their common drawback is high computation cost: in one recent
+example [12], a 64-processor cluster was used for ﬁber bend
+propagation modeling.
+A widely used approximate technique to treat waveguide
+bends is by introducing an equivalent straight waveguide with
+refractive index proﬁle modiﬁed as [4], [14]–[17]
+(1)
+Manuscript received August 2, 2007; revised November 18, 2007.
+The author was with the Department of Communications, Optics and Mate-
+rials, Technical University of Denmark, 2800 Kgs. Lyngby, Denmark. He re-
+sides in Minsk 220040, Belarus (e-mail: ds@com.dtu.dk).
+Digital Object Identiﬁer 10.1109/TMTT.2007.914637
+Fig. 1. Waveguide of arbitrary cross section wound in an helix. Two character-
+istic parameters are the pitch (or period) 2P and the radius R.
+where
+is the dielectric permittivity (assumed
+scalar, as measured in a Cartesian frame) in the cross section
+perpendicular to the waveguide curved axis,
+is the bend ra-
+dius, and
+is the distance from the -directed curvature
+axis. The equivalent-index approach is very appealing because
+there are many reliable tools for perfectly straight waveguides.
+Unfortunately, any of the equivalent-index formulas in (1) are
+only valid in the weak-guidance regime and for small curvature
+of an isotropic waveguide. Furthermore, none are useful in mod-
+eling twisted waveguides.
+An interesting approach to modeling an homogeneously
+twisted waveguide with rigorous equivalent permittivity and
+permeability was reported in [18]. It was made possible due to
+the generally covariant formulation of Maxwell’s equations, as
+sketched below in Section II. The drawback of the “rectangular
+helical” coordinate system used in [18] and [19] (in termi-
+nology of Waldron [20]) is that the waveguide is deﬁned by its
+cross section in the
+-plane (see Fig. 1), which is convenient
+when the waveguide is twisted along its axis, but this prevents
+in-plane waveguide bend (
+,
+) being obtained by
+. In contrast, the formulation in this paper is based on a
+“polar helical” system [20], or rather its modiﬁcation speciﬁed
+in Section III. In Section IV, exact equivalent
+and
+proﬁles
+are derived, reducing to (1) when
+and the curvature
+is small. In Section V, two other important special cases are
+considered: an in-plane waveguide bend of arbitrary curvature,
+and a weakly twisted waveguide.
+II. MAXWELL’S EQUATIONS
+Owing to the generally covariant nature of classical electro-
+dynamics [21], Maxwell’s equations in arbitrary curvilinear co-
+0018-9480/$25.00 © 2008 IEEE
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 
+
+SHYROKI: EXACT EQUIVALENT STRAIGHT WAVEGUIDE MODEL FOR BENT AND TWISTED WAVEGUIDES
+415
+ordinates can be written in a form identical to their Cartesian
+representation in a right-handed system as follows:
+(2)
+where
+is the permutation tensor density,
+, time
+derivatives are denoted with dots,
+, and the usual
+summation rule is assumed. The permittivity
+and perme-
+ability
+are tensor densities of weight
+1, which transform
+as
+(3)
+while
+and
+are covariant vectors
+(4)
+where
+is the Jacobian transformation matrix,
+. For isotropic media possessing scalar permittivity
+and permeability
+, measured in a Cartesian frame, trans-
+formation rules (3) reduce to
+(5)
+owing to the transformation behavior of the metric tensor
+and insofar as
+in a Cartesian frame.
+The determinant of covariant metric
+, to
+comply with standard notation. Note also that the “relative”
+and “free-space” permittivity and permeability are often used
+such that
+and
+, and the free-space speed of
+light
+.
+Since Maxwell’s equations (2) are indistinguishable from
+those for Cartesian components of three-vectors
+and
+,
+an ordinary mode solver based on a Cartesian grid can be
+employed for any coordinate system, given the permittivity
+and permeability proﬁles modiﬁed via (3) or (5). Cartesian
+components of “conventional” three-vectors
+and
+can then
+be restored from
+and
+via (4) if necessary. Furthermore, if
+the transformed
+and
+appear to be independent on one of the
+coordinates, standard separation of variables becomes possible.
+III. HELICAL COORDINATES
+Several coordinate systems were used with helical structures.
+In [18] and [19] and some earlier works on waveguides twisted
+along their axes, coordinates
+were used related
+to the Cartesian system
+by
+(6)
+The corresponding distance element is
+(7)
+Hence, the metric tensor does not depend on
+and, thus, the per-
+mittivity and permeability transformed according to (5) do not
+acquire dependence on
+for a waveguide deﬁned by its cross
+section in the
+-plane and by a constant rate of rotation around
+the -axis. As mentioned in Section I, however, this transforma-
+tion is not meaningful for
+.
+A different transformation from Cartesian to the “polar he-
+lical” system (we denote new coordinates by
+as before)
+was proposed in [20] as follows:
+(8)
+with
+. (We use the longitudinal helical coordinate
+instead of the conventional polar coordinate
+, and
+denote the radial coordinate by
+for coherent notation in this
+paper. The choice was made to ease use of the equivalent-index
+formulas below.) The corresponding distance element
+(9)
+shows that the metric tensor depends solely on
+now and para-
+metrically on
+and
+with components
+and
+, unlike in (7), and it reduces to the metric of
+cylindric system by setting
+. We may thus use transforma-
+tion (8) for our purposes. It is still not very practical, however, as
+far as the waveguide must be deﬁned by its
+cross section,
+which is not perpendicular to the waveguide axis once
+.
+We follow [22] to modify (8) as follows:
+(10)
+with
+and
+. The
+and
+coordinate lines are helices of opposite handedness. It
+is easy to see that with
+, the transformation (10) is
+reduced to (8). In the following, we ﬁnd it convenient to impose
+orthogonality between the two families of helices at
+by
+choosing
+such that
+; the values for
+and
+are obviously dictated by waveguide geometry. Subject
+to such constraint,
+in (10) can be called the transverse helical
+coordinate. The distance element
+(11)
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 
+
+416
+IEEE TRANSACTIONS ON MICROWAVE THEORY AND TECHNIQUES, VOL. 56, NO. 2, FEBRUARY 2008
+deﬁnes the components of covariant metric tensor in the
+coordinates given by (10) with
+. It is seen that
+and the contravariant tensor that occurs in (5) is
+(12)
+Another helical coordinate system proposed by Germano in
+[23] is strictly orthogonal (not merely at
+), but it does
+not retain invariance along the generating helix and, thus, makes
+separation of variables impossible.
+IV. EQUIVALENT PROFILES
+A. Isotropic Waveguides
+One may use (5) with the contravariant metric tensor given
+by (12) to obtain
+and
+in the new coordinates for a bent and
+twisted waveguide made of isotropic materials. The expressions
+for curvature and torsion of an ordinary helix
+(13)
+allow to write
+transformed via (5) as follows:
+(14a)
+(14b)
+(14c)
+(14d)
+and similarly for
+. Given the curvature and torsion, one has to
+modify
+according to (14) and
+analogously, and to employ
+any conventional algorithm to solve Maxwell’s equations (2)
+for a straight waveguide. We, therefore, call (14) and analogous
+expressions for the
+components the equivalent straight wave-
+guide proﬁles. In the new coordinates, the curved waveguide is
+-invariant (“straight”), deﬁned by its cross section in the
+coordinate surface. It should be noted that this is a helical sur-
+face deﬁned by
+in (10), not a plane. It is close to a
+plane perpendicular to the axis of a waveguide whose width is
+small enough compared to the torsion reciprocal
+, but
+care should be taken when deﬁning the
+cross section
+of a highly twisted waveguide. The condition
+does
+not limit the validity of (14); however, it is just a matter of con-
+venience in deﬁning waveguide geometry.
+An interesting observation follows from (14), or rather from
+(12) already: due to the independence of the metric tensor on
+the transverse helical coordinate
+, and its off-diagonal com-
+ponents—which reverse their sign under the
+-reﬂection—van-
+ishing at the radial coordinate
+being close to
+, separation of
+waveguide modes into TE and TM classes occurs in a narrow
+waveguide symmetric with respect to some
+surface. Such separation is not seen in the standard “polar
+helical” coordinates (8) or “rectangular helical” system (6) since
+and
+are essentially nonzero in those frames. A related
+observation regards waveguide reversibility: with nonzero
+and
+, even the waveguide perfectly homogeneous along
+is
+not invariant under
+-reﬂection in the
+coordinates. Yet,
+again, it is almost reciprocal if sufﬁciently narrow.
+B. Anisotropic Waveguides
+Formulas (14a)–(14d), derived via (5), are applicable only to
+a waveguide made of isotropic materials. Often, the effects of
+anisotropy should be taken into account. This can be achieved
+easily by using the general transformation rules (3) and noting
+that the transformation matrix for contravariant components, as
+obtained from (10), can be conveniently decomposed as follows:
+where
+Since we consider
+-invariant waveguides, such that the per-
+mittivity measured in a Cartesian frame along some
+surface is
+and similarly for
+, the
+matrices cancel out in
+and
+transformed according to (3) as
+follows:
+(15)
+and similarly for
+. Now, unlike in the case of isotropic waveg-
+uides (14), the equivalent proﬁles depend on the sine and cosine
+functions of
+in
+’s as far as
+.
+C. Numerical Implementation
+The continuous dependence in (14) on the radial coordinate
+or in (15) on both
+and
+prohibits use of integral-equation
+methods to solve the dimensionality reduced Maxwell’s equa-
+tions with (14) or (15). We are thus concerned with the imple-
+mentation of (14) and (15) in the ﬁnite-difference or ﬁnite-ele-
+ment simulations.
+The presence of nonzero off-diagonal components in (14)
+and (15) has several consequences. First, Yee’s scheme [24]—a
+popular ﬁeld staggering scheme in the ﬁnite-difference time-do-
+main and frequency-domain computations—becomes not very
+well suited. It should be augmented with some averaging of the
+off-diagonal components over neighboring grid nodes [25] or
+changed to the collocated scheme [26]. Second, nonreciprocity
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 
+
+SHYROKI: EXACT EQUIVALENT STRAIGHT WAVEGUIDE MODEL FOR BENT AND TWISTED WAVEGUIDES
+417
+in the
+-direction may complicate some algorithms: e.g., both
+odd and even terms in the propagation constant
+would appear
+in the frequency-domain Maxwell’s equations, thus prohibiting
+their formulation as an ordinary
+eigenproblem. Finally, the
+perfectly matched layers (PMLs) used commonly to represent
+open boundaries in the ﬁnite-difference or ﬁnite-element calcu-
+lations [27] should be constructed as shown below.
+The PML method is similar to the complex-coordinate
+transformation technique in the quantum theory of atomic
+resonances [28]. Within the electromagnetics modeling com-
+munity, the relation between the complex-valued coordinate
+and the real-valued bounded computational coordinate
+is
+commonly written as
+(16)
+where the “coordinate-stretching” function
+is the Jacobian
+matrix component,
+, and
+deﬁnes
+the PML conductivity proﬁle. Treating (16) as an ordinary trans-
+form of the “ﬁrst” coordinate of a given (not necessarily Carte-
+sian) coordinate system, one can modify
+and
+in the PML
+regions as [28]
+and similarly for
+. Constructing the PMLs in the transverse
+helical
+and radial
+directions of our
+coordinates leads to
+(17)
+In the following examples, we consider isotropic waveguides
+described by the equivalent proﬁles (14) so we rewrite (17) for
+such a case explicitly as follows:
+(18)
+while the
+coordinate in (14) is transformed via (16). It must be
+remembered that the magnetic permeability should be treated in
+the same way even when
+.
+V. SPECIAL CASES
+A.
+,
+An important special case, which we will explicitly consider
+ﬁrst, is an in-plane waveguide bend, i.e.,
+and, hence,
+. Formulas (14a)–(14d) are reduced to
+(19)
+Exactly the same formulas follow from [29, eq. (12)] speciﬁed
+for isotropic
+. These formulas were tested extensively, and
+no numerical problems in the vicinity of the
+axis were
+observed. To clearly see the relation of (19) with approximate
+equivalent index expressions (1), we shift the radial coordinate
+and designate
+and
+. We thus get
+xx
+yy
+zz
+(20)
+The expressions for
+xx and
+yy, multiplied by their
+-counter-
+parts, lead to refractive tensor components
+xx
+xx
+xx and
+yy
+yy
+yy, which are precisely in line with (1) in the case
+of nonmagnetic media. The
+zz and
+zz components manifestly
+differ from the rest, however. This difference is negligible for
+low-contrast slightly bent waveguides, but comes into play upon
+departing from the weakly guiding regime, when signiﬁcant
+-components of electric and magnetic ﬁelds start “probing” the
+zz
+and
+zz
+proﬁles.
+Our ﬁrst illustration to the validity of (19), or (20), is the
+problem of light propagation in a slab waveguide bend amenable
+to analytic treatment [30]. After substituting (19) and similar
+formulas for
+into the frequency-domain Maxwell’s curl equa-
+tions and setting
+and
+, one gets two pairs of
+ﬁrst-order scalar equations: one pair for the
+and
+compo-
+nents (TE mode, in the inﬁnite slab nomenclature) as follows:
+and another pair for
+and
+(TM mode). To derive a second-
+order equation for
+, for example, one combines the above two
+equations to get, in the regions of constant
+the following:
+where
+and
+. This is a well-known Bessel
+equation for TE modes in a bent slab waveguide [30], while an
+attempt to get the same equation with approximate equivalent-
+index formulas in (1) fails.
+The second example numerically demonstrates the failure of
+(1) at tight bends as those analyzed in [6] for a silicon waveguide
+of rectangular 0.445
+m
+0.220
+m cross section lying on a
+plane silica substrate. The waveguide bend radius is taken to be
+2
+m. In Fig. 2, we reproduced [6, Fig. 3(b)] with use of equiv-
+alent proﬁle methods, the here proposed exact and the standard
+approximate one. Unlike in [6], featuring special ﬁnite-element
+implementation for cylindric coordinates, here we used an usual
+compact 2-D full-vector ﬁnite-difference frequency-domain
+(FDFD) method: the frequency-domain Maxwell’s equations
+were discretized according to the staggered 2-D (projected)
+Yee scheme, and the resulting ordinary eigenproblem in the
+waveguide mode index
+solved iteratively in MATLAB with
+the eigs function. Noteworthy, calculations on a 80
+80 grid
+took a few seconds per wavelength point on a 1.6-GHz Intel
+Pentium M laptop computer—compare against 50 s reported
+in [6] for the ﬁnite-element modeling in cylindric coordinates.
+This difference in timing can be attributed partly to the FDFD
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 
+
+418
+IEEE TRANSACTIONS ON MICROWAVE THEORY AND TECHNIQUES, VOL. 56, NO. 2, FEBRUARY 2008
+Fig. 2. Bend losses per turn (90 ) for a quasi-TM mode in an R = 2 m
+bent, 0.445 m  0.22 m waveguide as modeled in [6]. The refractive indices
+are n
+= 3:5, n
+= 1:45, and n
+= 1:00. For the ﬁnite-difference
+modeling, an 80  80 grid was used. For each wavelength value, it took a few
+seconds on a 1.6-GHz Intel Pentium M laptop computer to ﬁnd the mode.
+method being faster than the ﬁnite-element method (FEM), as
+such, and partly by the simplicity and, hence, efﬁciency of the
+logically Cartesian algorithms.
+Generalization of (20) for an in-plane bend of an arbitrary
+anisotropic waveguide, if only invariant under rotations around
+the curvature axis,
+z
+z
+z , is easy
+to obtain from the general formula (15) as follows:
+z
+(21)
+and similarly for
+. As in the case of an isotropic waveguide
+bend, this allows mode separation in the TE and TM types for
+-symmetric
+and
+, and reversibility for -invariant
+and
+with no
+or
+components.
+B.
+We have two reasons in this case to omit off-diagonal com-
+ponents
+and
+. First, when the torsion and the curva-
+ture of a waveguide are comparable one to another by an order
+of magnitude while the waveguide is sufﬁciently narrow, i.e.,
+, one obtains from (14), or from (12) already
+(22)
+Second, in a weakly guiding dielectric waveguide, the electro-
+magnetic modes are predominantly transversal and, thus, are
+sensitive to the
+and
+components rather than to
+or
+. Hence, the
+components of equivalent permittivity and
+permeability can often be ignored.
+To compare rigorous calculations against those with the off-
+diagonal
+components in (14) omitted, we plotted in Fig. 3
+the dispersion curve for the fundamental mode in a helical ﬁber
+as in [31], with
+m and
+m, while the ﬁber
+core radius is 30
+m. Again, the FDFD method was used, but
+this time, when nonzero
+components were present in
+and
+Fig. 3. Dispersion of a fundamental quasi-EH
+mode in a helical ﬁber core
+similar to that in [31] (core radius 30 m, numerical aperture 0.1, n
+=
+1:45, twist parameters P = 300 m, R = 400 m) calculated rigorously;
+with the off-diagonal (uw) components in (14) omitted; and with  = 0, but
+ = R=(P
++ R ) in (14) or, equivalently, R = R + P =R and P = 0.
+, as an eigenproblem in the frequency. The propagation con-
+stant
+was an input parameter. This is not very convenient
+compared to solving an ordinary
+eigenproblem, especially
+when material dispersion should be taken into account. Compu-
+tation domain spanned 100
+m
+100
+m and was discretized
+into 80
+80 grid cells. Eight-cell-wide PMLs were constructed
+according to (18).
+We see from this ﬁgure that omitting
+components of
+and
+leads to nonnegligible deviation from rigorous results,
+but sometimes this can be an acceptable price for easier coding.
+One might further suggest that “the torsion effect
+can be
+neglected in helical ﬁbers” [31], and use (20) or even (1) with the
+curvature radius
+(note that in [31], the
+term is incorrectly dropped out from this formula, leading to
+some nonphysical results in Section III therein). This amounts
+to setting
+in (14) while calculating
+with nonzero
+.
+Fig. 3 shows that this is not a good strategy when
+,
+however, even for relatively large
+and
+; besides, it brings
+no simpliﬁcation to the structure of equivalent permittivity and
+permeability matrices.
+VI. CONCLUSION
+Expressions (14a)–(14d) for an isotropic waveguide and (15)
+for an anisotropic one have been derived, valid for arbitrary cur-
+vature and torsion. Together with the PMLs given by (17), this
+enables rigorous full-vector modeling of very tight and lossy
+waveguide bends and twists with the ﬁnite-difference or ﬁnite-
+element tools designed for straight waveguides; the only price is
+that even for waveguides consisting of physically isotropic ho-
+mogeneous materials, the equivalent
+and
+are not scalars, but
+3
+3 matrices with components continuously varying with
+(or with both
+and
+for twisted anisotropic waveguides).
+In the paper, we assumed the curvature and torsion of a wave-
+guide be constant. Their variation with the longitudinal coordi-
+nate
+,
+and
+prevents rigorous separation
+of variables in Maxwell’s equations, but still it can be speciﬁed
+through (14) or (15) for the beam propagation or time-domain
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 
+
+SHYROKI: EXACT EQUIVALENT STRAIGHT WAVEGUIDE MODEL FOR BENT AND TWISTED WAVEGUIDES
+419
+simulations of adiabatically slow transitions. To calculate abrupt
+bend transition losses, standard coupled-mode theory can be ap-
+plied once the mode spectra of the adjoint waveguide sections
+are found.
+Finally, a similar “equivalent straight wire” model can be de-
+veloped with the use of the helical coordinates (10) orthogonal-
+ized at
+for curved electronic wires.
+REFERENCES
+[1] H. J. M. Bastiaansen, J. M. van der Keur, and H. Blok, “Rigorous, full-
+vectorial source-type integral equation analysis of circularly curved
+channel waveguides,” IEEE Trans. Microw. Theory Tech., vol. 43, no.
+2, pp. 401–409, Feb. 1995.
+[2] H. J. M. Bastiaansen, H. E. Crayé, and H. Blok, “Source-type integral
+equation analysis of circularly curved channel waveguides in a multi-
+layered background,” IEEE Trans. Microw. Theory Tech., vol. 43, no.
+7, pp. 1597–1604, Jul. 1995.
+[3] S. Kim and A. Gopinath, “Vector analysis of optical dielectric wave-
+guide bends using ﬁnite-difference method,” J. Lightw. Techol., vol. 14,
+no. 9, pp. 2085–2092, Sep. 1996.
+[4] W. W. Lui, C.-L. Xu, T. Hirono, K. Yokoyama, and W.-P. Huang,
+“Full-vectorial wave propagation in semiconductor optical bending
+waveguides and equivalent straight waveguide approximations,” J.
+Lightw. Techol., vol. 16, no. 5, pp. 910–914, May 1998.
+[5] N.-N. Feng, G.-R. Zhou, C. Xu, and W.-P. Huang, “Computation of
+full-vector modes for bending waveguide using cylindrical perfectly
+matched layers,” J. Lightw. Techol., vol. 20, no. 11, pp. 1976–1980,
+Nov. 2002.
+[6] K. Kakihara, N. Kono, K. Saitoh, and M. Koshiba, “Full-vectorial ﬁnite
+element method in a cylindrical coordinate system for loss analysis of
+photonic wire bends,” Opt. Express, vol. 14, pp. 11128–11141, 2006.
+[7] R. Pregla, “The method of lines for the analysis of dielectric waveguide
+bends,” J. Lightw. Techol., vol. 14, no. 4, pp. 634–639, Apr. 1996.
+[8] W. Pascher, “Modelling of rib waveguide bends for sensor applica-
+tions,” Opt. Quantum Electron., vol. 33, pp. 433–449, 2001.
+[9] I. A. Goncharenko, S. F. Helfert, and R. Pregla, “Radiation loss
+and mode ﬁeld distribution in curved holey ﬁbers,” Int. J. Electron.
+Commun., vol. 59, pp. 185–191, 2005.
+[10] J. Ritter and F. Amdt, “Efﬁcient FDTD/matrix-pencil method for the
+full-wave scattering parameter analysis of waveguiding structures,”
+IEEE Trans. Microw. Theory Tech., vol. 44, no. 12, pp. 2450–2456,
+Dec. 1996.
+[11] D. I. Paul, I. J. Craddock, and C. J. Railton, “Simple and accurate hybrid
+FDTD model of uniform waveguide bends,” Electron. Lett., vol. 40, pp.
+247–248, 2004.
+[12] J. Koning, R. N. Rieben, and G. H. Rodrigue, “Vector ﬁnite-element
+modeling of the full-wave Maxwell equations to evaluate power loss in
+bent optical ﬁbers,” J. Lightw. Techol., vol. 23, no. 12, pp. 4147–4154,
+Dec. 2005.
+[13] J. Dacles-Mariani and G. H. Rodrigue, “Study of optically induced
+effects due to bending and twisting using the vector ﬁnite-element
+method,” J. Opt. Soc. Amer. B, Opt. Phys., vol. 23, pp. 1743–1751,
+2006.
+[14] D. Marcuse, “Field deformation and loss caused by curvature of optical
+ﬁbers,” J. Opt. Soc. Amer., vol. 66, pp. 311–320, 1976.
+[15] D. Marcuse, “Inﬂuence of curvature on the losses of doubly clad ﬁbers,”
+Appl. Opt., vol. 21, pp. 4208–4213, 1982.
+[16] M. Heiblum and J. H. Harris, “Analysis of curved optical waveguides
+by conformal transformation,” IEEE J. Quantum Electron., vol. QE-11,
+no. 2, pp. 75–83, Feb. 1975.
+[17] T. N. Trinh and R. Mittra, “Field proﬁle in a single-mode curved di-
+electric waveguide of rectangular cross section,” IEEE Trans. Microw.
+Theory Tech., vol. MTT-29, no. 12, pp. 1315–1318, Dec. 1981.
+[18] A. Nicolet, F. Zolla, and S. Guenneau, “Modelling of twisted optical
+waveguides with edge elements,” Eur. Phys. J. Appl. Phys., vol. 28, pp.
+153–157, 2004.
+[19] A. Nicolet, A. B. Movchan, S. Guenneau, and F. Zolla, “Asymptotic
+modelling of weakly twisted electrostatic problems,” C. R. Mecanique,
+vol. 334, pp. 91–97, 2006.
+[20] R. A. Waldron, “A helical coordinate system and its applications in
+electromagnetic theory,” Quart. J. Mech. Appl. Math., vol. 11, pp.
+438–461, 1958.
+[21] E. J. Post, Formal Structure of Electromagnetics.
+Amsterdam, The
+Netherlands: North-Holland, 1962, (reprinted by Dover, 1997).
+[22] S. S. Klyamkin, “Electromagnetic ﬁeld equations for the helically sym-
+metric systems,” (in Russian) Electrichestvo, pp. 74–77, 1988.
+[23] M. Germano, “On the effect of torsion on a helical pipe ﬂow,” J. Fluid
+Mech., vol. 125, pp. 1–8, 1982.
+[24] K. S. Yee, “Numerical solution of initial boundary value problems
+involving Maxwell’s equations in isotropic media,” IEEE Trans.
+Antennas Propag., vol. 14, no. 5, pp. 302–307, May 1966.
+[25] S. D. Gedney and J. A. Roden, “Numerical stability of nonorthogonal
+FDTD methods,” IEEE Trans. Antennas Propag., vol. 48, no. 2, pp.
+231–239, Feb. 2000.
+[26] Y. Liu, “Fourier analysis of numerical algorithms for the Maxwell
+equations,” J. Comput. Phys., vol. 124, pp. 396–416, 1996.
+[27] Advances in Computational Electrodynamics: The Finite-Difference
+Time-Domain MethodA. Taﬂove, Ed.
+Boston, MA: Artech House,
+1998, ch. 5.
+[28] D. M. Shyroki and A. V. Lavrinenko, “Perfectly matched layer method
+in the ﬁnite-difference time-domain and frequency-domain calcula-
+tions,” Phys. Stat. Sol. B, vol. 244, no. 10, pp. 3506–3514, 2007.
+[29] D. M. Shyroki, “Efﬁcient Cartesian-grid-based modeling of rotation-
+ally symmetric bodies,” IEEE Trans. Microw. Theory Tech., vol. 55,
+no. 6, pp. 1132–1138, Jun. 2007.
+[30] K. R. Hiremath, M. Hammer, R. Stoffer, L. Prkna, and J. ˇCtyroký, “An-
+alytic approach to dielectric optical bent slab,” Opt. Quantum Electron.,
+vol. 37, pp. 37–61, 2005.
+[31] Z. Jiang and J. R. Marciante, “Mode-area scaling of helical-core, dual-
+clad ﬁber lasers and ampliﬁers using an improved bend-loss model,” J.
+Opt. Soc. Amer. B, Opt. Phys., vol. 23, pp. 2051–2058, 2006.
+Dzmitry
+M.
+Shyroki
+was
+born
+in
+Minsk,
+Byelorussia, U.S.S.R., in 1981. He received the
+Specialist degree from Byelorussian State Univer-
+sity, Minsk, Byelorussia, in 2004, and the Ph.D.
+degree from the Technical University of Denmark,
+Lyngby, Denmark, in 2008.
+Authorized licensed use limited to: Danmarks Tekniske Informationscenter. Downloaded on November 6, 2009 at 06:56 from IEEE Xplore.  Restrictions apply. 

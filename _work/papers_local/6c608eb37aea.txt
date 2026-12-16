@@ -1,0 +1,4 @@
+[0001]
+HYPERLINK "https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202107fa8_s.html&utm_source=chatgpt.com" https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202107fa8_s.html&utm_source=chatgpt.com
+HYPERLINK "https://opg.optica.org/abstract.cfm?uri=OFC-2025-W2A.36&utm_source=chatgpt.com" https://opg.optica.org/abstract.cfm?uri=OFC-2025-W2A.36&utm_source=chatgpt.com
+HYPERLINK "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/castro_e4ai_02_260224.pdf?utm_source=chatgpt.com" https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/castro_e4ai_02_260224.pdf?utm_source=chatgpt.com

@@ -1,0 +1,932 @@
+{
+ "id": "https://openalex.org/W4406740971",
+ "doi": "https://doi.org/10.1364/ol.551272",
+ "title": "Low-loss and tight-bend waveguides via multiple scans of a femtosecond laser",
+ "display_name": "Low-loss and tight-bend waveguides via multiple scans of a femtosecond laser",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-02-18",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4406740971",
+  "doi": "https://doi.org/10.1364/ol.551272",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/40019953"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/ol.551272",
+  "doi": "https://doi.org/10.1364/ol.551272",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1364/ol.551272",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S134390580",
+   "display_name": "Optics Letters",
+   "issn_l": "0146-9592",
+   "issn": [
+    "0146-9592",
+    "1071-2763",
+    "1539-4794"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "ki-jl-2",
+    "medline",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Letters",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4406740971"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5016745021",
+    "display_name": "Kai-Heng Xiao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kai-Heng Xiao",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5115999267",
+    "display_name": "Yi-Hao Zan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yi-Hao Zan",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Yang Ouyang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang Ouyang",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5112910591",
+    "display_name": "Si-Xue Fei",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Si-Xue Fei",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100614887",
+    "display_name": "Zhi‐Yong Hu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0001-9238-0295",
+    "observed_orcids": [
+     "https://orcid.org/0009-0001-9238-0295"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhi-Yong Hu",
+   "raw_affiliation_strings": [],
+   "raw_orcid": "https://orcid.org/0009-0001-9238-0295",
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008699447",
+    "display_name": "Linan Fang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210125137",
+     "display_name": "First Hospital of Jilin University",
+     "ror": "https://ror.org/034haf133",
+     "country_code": "CN",
+     "type": "healthcare",
+     "lineage": [
+      "https://openalex.org/I4210125137"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Li-Nan Fang",
+   "raw_affiliation_strings": [
+    "The First Hospital of Jilin University"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The First Hospital of Jilin University",
+     "institution_ids": [
+      "https://openalex.org/I4210125137"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5028204942",
+    "display_name": "Zhen‐Nan Tian",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8675-7594",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8675-7594"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhen-Nan Tian",
+   "raw_affiliation_strings": [],
+   "raw_orcid": "https://orcid.org/0000-0002-8675-7594",
+   "affiliations": []
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5058110234",
+    "display_name": "Qi‐Dai Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0921-7973",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0921-7973"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qi-Dai Chen",
+   "raw_affiliation_strings": [],
+   "raw_orcid": "https://orcid.org/0000-0002-0921-7973",
+   "affiliations": []
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 1.837,
+ "has_fulltext": false,
+ "cited_by_count": 7,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.82960933,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 92,
+  "max": 93
+ },
+ "biblio": {
+  "volume": "50",
+  "issue": "5",
+  "first_page": "1449",
+  "last_page": "1452"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10732",
+  "display_name": "Laser Material Processing Techniques",
+  "score": 0.9951000213623047,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2209",
+   "display_name": "Industrial and Manufacturing Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.9951000213623047,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.0024999999441206455,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10846",
+   "display_name": "Photonic Crystal and Fiber Optics",
+   "score": 0.000699999975040555,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/refractive-index-distribution",
+   "display_name": "refractive index distribution",
+   "score": 0.7319999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/ring-defects",
+   "display_name": "ring defects",
+   "score": 0.37700000405311584
+  },
+  {
+   "id": "https://openalex.org/keywords/three-membered-rings",
+   "display_name": "three-membered rings",
+   "score": 0.593999981880188
+  },
+  {
+   "id": "https://openalex.org/keywords/four-membered-rings",
+   "display_name": "four-membered rings",
+   "score": 0.9229999780654907
+  },
+  {
+   "id": "https://openalex.org/keywords/90-bend",
+   "display_name": "90-degree bend",
+   "score": 0.7400000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/bending-loss",
+   "display_name": "bending loss",
+   "score": 0.9100000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/single-mode-waveguides",
+   "display_name": "single-mode waveguides",
+   "score": 0.7850000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/on-chip-photonic-integration",
+   "display_name": "on-chip photonic integration",
+   "score": 0.8820000290870667
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.8218733072280884
+  },
+  {
+   "id": "https://openalex.org/C167735695",
+   "wikidata": "https://www.wikidata.org/wiki/Q1777507",
+   "display_name": "Femtosecond",
+   "level": 3,
+   "score": 0.6659969687461853
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6209825873374939
+  },
+  {
+   "id": "https://openalex.org/C520434653",
+   "wikidata": "https://www.wikidata.org/wiki/Q38867",
+   "display_name": "Laser",
+   "level": 2,
+   "score": 0.584219753742218
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.4352499842643738
+  },
+  {
+   "id": "https://openalex.org/C2984025587",
+   "wikidata": "https://www.wikidata.org/wiki/Q38867",
+   "display_name": "Laser beams",
+   "level": 3,
+   "score": 0.43317389488220215
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.18933731317520142
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/ol.551272",
+   "doi": "https://doi.org/10.1364/ol.551272",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1364/ol.551272",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S134390580",
+    "display_name": "Optics Letters",
+    "issn_l": "0146-9592",
+    "issn": [
+     "0146-9592",
+     "1071-2763",
+     "1539-4794"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Letters",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:40019953",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40019953",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics letters",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G132807831",
+   "display_name": null,
+   "funder_award_id": "2024YFB4608100",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  },
+  {
+   "id": "https://openalex.org/G2644449045",
+   "display_name": null,
+   "funder_award_id": "62375103",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8376912198",
+   "display_name": null,
+   "funder_award_id": "2021YFF0502700",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  },
+  {
+   "id": "https://openalex.org/G992304326",
+   "display_name": null,
+   "funder_award_id": "#82003284",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320335777",
+   "display_name": "National Key Research and Development Program of China",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 31,
+ "referenced_works": [
+  "https://openalex.org/W1913648920",
+  "https://openalex.org/W1984145216",
+  "https://openalex.org/W2025201804",
+  "https://openalex.org/W2057032286",
+  "https://openalex.org/W2081353780",
+  "https://openalex.org/W2093348083",
+  "https://openalex.org/W2101737222",
+  "https://openalex.org/W2123422118",
+  "https://openalex.org/W2529986462",
+  "https://openalex.org/W2747305651",
+  "https://openalex.org/W2887892572",
+  "https://openalex.org/W2962707378",
+  "https://openalex.org/W2973286522",
+  "https://openalex.org/W3011253609",
+  "https://openalex.org/W3139434547",
+  "https://openalex.org/W3158127074",
+  "https://openalex.org/W4200330583",
+  "https://openalex.org/W4214811175",
+  "https://openalex.org/W4283273424",
+  "https://openalex.org/W4286885667",
+  "https://openalex.org/W4307393118",
+  "https://openalex.org/W4322418708",
+  "https://openalex.org/W4360870017",
+  "https://openalex.org/W4367676360",
+  "https://openalex.org/W4378905450",
+  "https://openalex.org/W4385253817",
+  "https://openalex.org/W4390510645",
+  "https://openalex.org/W4391965997",
+  "https://openalex.org/W4392269338",
+  "https://openalex.org/W4399240223",
+  "https://openalex.org/W4399334081"
+ ],
+ "related_works": [
+  "https://openalex.org/W4293484823",
+  "https://openalex.org/W2043355754",
+  "https://openalex.org/W2039230501",
+  "https://openalex.org/W4200330583",
+  "https://openalex.org/W2747305651",
+  "https://openalex.org/W1967081538",
+  "https://openalex.org/W2081353780",
+  "https://openalex.org/W2132072450",
+  "https://openalex.org/W2083350154",
+  "https://openalex.org/W7222719430"
+ ],
+ "abstract_inverted_index": {
+  "In": [
+   0
+  ],
+  "this": [
+   1
+  ],
+  "paper,": [
+   2
+  ],
+  "in": [
+   3,
+   19,
+   41,
+   54
+  ],
+  "situ": [
+   4
+  ],
+  "multiple": [
+   5
+  ],
+  "scans": [
+   6
+  ],
+  "of": [
+   7,
+   26,
+   36,
+   71,
+   91,
+   98,
+   107
+  ],
+  "a": [
+   8,
+   20,
+   50,
+   55,
+   87,
+   95
+  ],
+  "femtosecond": [
+   9
+  ],
+  "laser": [
+   10
+  ],
+  "are": [
+   11
+  ],
+  "employed": [
+   12
+  ],
+  "to": [
+   13,
+   49
+  ],
+  "optimize": [
+   14
+  ],
+  "the": [
+   15,
+   33,
+   60,
+   67,
+   105
+  ],
+  "refractive": [
+   16,
+   52
+  ],
+  "index": [
+   17,
+   53
+  ],
+  "distribution": [
+   18
+  ],
+  "glass": [
+   21
+  ],
+  "optical": [
+   22
+  ],
+  "waveguide.": [
+   23
+  ],
+  "The": [
+   24
+  ],
+  "emergence": [
+   25
+  ],
+  "second": [
+   27
+  ],
+  "bright": [
+   28
+  ],
+  "core": [
+   29,
+   57
+  ],
+  "boundary": [
+   30
+  ],
+  "(SBCB)": [
+   31
+  ],
+  "and": [
+   32,
+   38,
+   58
+  ],
+  "increasing": [
+   34
+  ],
+  "density": [
+   35,
+   70
+  ],
+  "three-": [
+   37
+  ],
+  "four-membered": [
+   39
+  ],
+  "rings": [
+   40
+  ],
+  "silica": [
+   42
+  ],
+  "were": [
+   43
+  ],
+  "thoroughly": [
+   44
+  ],
+  "investigated.": [
+   45
+  ],
+  "They": [
+   46
+  ],
+  "can": [
+   47,
+   65
+  ],
+  "lead": [
+   48
+  ],
+  "higher": [
+   51
+  ],
+  "waveguide": [
+   56,
+   73,
+   80
+  ],
+  "enhance": [
+   59
+  ],
+  "light": [
+   61
+  ],
+  "confinement": [
+   62
+  ],
+  "capability,": [
+   63
+  ],
+  "which": [
+   64
+  ],
+  "increase": [
+   66
+  ],
+  "spatial": [
+   68
+  ],
+  "integration": [
+   69
+  ],
+  "bent": [
+   72,
+   78
+  ],
+  "structures.": [
+   74
+  ],
+  "A": [
+   75
+  ],
+  "90°": [
+   76
+  ],
+  "tightly": [
+   77
+  ],
+  "single-mode": [
+   79
+  ],
+  "is": [
+   81
+  ],
+  "prepared": [
+   82
+  ],
+  "at": [
+   83,
+   94
+  ],
+  "808": [
+   84
+  ],
+  "nm,": [
+   85
+  ],
+  "achieving": [
+   86
+  ],
+  "minimum": [
+   88
+  ],
+  "bending": [
+   89,
+   96
+  ],
+  "loss": [
+   90
+  ],
+  "1.028": [
+   92
+  ],
+  "dB/cm": [
+   93
+  ],
+  "radius": [
+   97
+  ],
+  "10": [
+   99
+  ],
+  "mm.": [
+   100
+  ],
+  "This": [
+   101
+  ],
+  "study": [
+   102
+  ],
+  "will": [
+   103
+  ],
+  "facilitate": [
+   104
+  ],
+  "preparation": [
+   106
+  ],
+  "on-chip": [
+   108
+  ],
+  "large-scale,": [
+   109
+  ],
+  "highly": [
+   110
+  ],
+  "integrated": [
+   111
+  ],
+  "photonic": [
+   112
+  ],
+  "chips.": [
+   113
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4406740971",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2025-01-24T00:00:00"
+}

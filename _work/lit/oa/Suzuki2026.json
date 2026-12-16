@@ -1,0 +1,1140 @@
+{
+ "id": "https://openalex.org/W4417097786",
+ "doi": "https://doi.org/10.1587/transele.2025ecp5032",
+ "title": "Stacked Silica-Based Planar Lightwave Circuit",
+ "display_name": "Stacked Silica-Based Planar Lightwave Circuit",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-12-07",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4417097786",
+  "doi": "https://doi.org/10.1587/transele.2025ecp5032"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1587/transele.2025ecp5032",
+  "doi": "https://doi.org/10.1587/transele.2025ecp5032",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1587/transele.2025ecp5032",
+  "pdf_url": "https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2025ECP5032/_pdf",
+  "source": {
+   "id": "https://openalex.org/S2489501747",
+   "display_name": "IEICE Transactions on Electronics",
+   "issn_l": "0916-8524",
+   "issn": [
+    "0916-8524",
+    "1745-1353"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "poland-20",
+    "russia-white-list-3"
+   ],
+   "host_organization": "https://openalex.org/P4320800604",
+   "host_organization_name": "Institute of Electronics, Information and Communication Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4320800604"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electronics, Information and Communication Engineers"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "IEICE Transactions on Electronics",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4417097786"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2025ECP5032/_pdf",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5047302955",
+    "display_name": "Suzuki Kenya",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-9388-5909",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-9388-5909"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2251713219",
+     "display_name": "NTT (Japan)",
+     "ror": "https://ror.org/00berct97",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kenya SUZUKI",
+   "raw_affiliation_strings": [
+    "NTT Device Innovation Center, NTT Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "NTT Device Innovation Center, NTT Corporation",
+     "institution_ids": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080867571",
+    "display_name": "Takashi Saida",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2251713219",
+     "display_name": "NTT (Japan)",
+     "ror": "https://ror.org/00berct97",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Takashi SAIDA",
+   "raw_affiliation_strings": [
+    "NTT Device Innovation Center, NTT Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "NTT Device Innovation Center, NTT Corporation",
+     "institution_ids": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5110609246",
+    "display_name": "Shinsuke Matsui",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2251713219",
+     "display_name": "NTT (Japan)",
+     "ror": "https://ror.org/00berct97",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shinsuke MATSUI",
+   "raw_affiliation_strings": [
+    "NTT Micro Integration System Laboratories, NTT Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "NTT Micro Integration System Laboratories, NTT Corporation",
+     "institution_ids": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5110653329",
+    "display_name": "Yoshinori Hibino",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2251713219",
+     "display_name": "NTT (Japan)",
+     "ror": "https://ror.org/00berct97",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yoshinori HIBINO",
+   "raw_affiliation_strings": [
+    "NTT Photonics Laboratories, NTT Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "NTT Photonics Laboratories, NTT Corporation",
+     "institution_ids": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5108373436",
+    "display_name": "A. Sugita",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2251713219",
+     "display_name": "NTT (Japan)",
+     "ror": "https://ror.org/00berct97",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Akio SUGITA",
+   "raw_affiliation_strings": [
+    "NTT Photonics Laboratories, NTT Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "NTT Photonics Laboratories, NTT Corporation",
+     "institution_ids": [
+      "https://openalex.org/I2251713219"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I2251713219"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 0.0,
+ "has_fulltext": true,
+ "cited_by_count": 0,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.0,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": "E109.C",
+  "issue": "6",
+  "first_page": "215",
+  "last_page": "223"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.9990000128746033,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10544",
+   "display_name": "Glass properties and applications",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2503",
+    "display_name": "Ceramics and Composites"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/flame-hydrolysis-deposition",
+   "display_name": "flame hydrolysis deposition",
+   "score": 0.9829999804496765
+  },
+  {
+   "id": "https://openalex.org/keywords/heat-treatment-temperature",
+   "display_name": "heat treatment temperature",
+   "score": 0.7689999938011169
+  },
+  {
+   "id": "https://openalex.org/keywords/internal-stress",
+   "display_name": "internal stress",
+   "score": 0.652999997138977
+  },
+  {
+   "id": "https://openalex.org/keywords/stress-induced-birefringence",
+   "display_name": "stress-induced birefringence",
+   "score": 0.9300000071525574
+  },
+  {
+   "id": "https://openalex.org/keywords/polarization-dependence",
+   "display_name": "polarization dependence",
+   "score": 0.8029999732971191
+  },
+  {
+   "id": "https://openalex.org/keywords/photoelastic-effect",
+   "display_name": "photoelastic effect",
+   "score": 0.671999990940094
+  },
+  {
+   "id": "https://openalex.org/keywords/arrayed-waveguide-grating",
+   "display_name": "arrayed waveguide grating",
+   "score": 0.9940000176429749
+  },
+  {
+   "id": "https://openalex.org/keywords/integrated-photonics",
+   "display_name": "integrated photonics",
+   "score": 0.36899998784065247
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C134786449",
+   "wikidata": "https://www.wikidata.org/wiki/Q3391255",
+   "display_name": "Planar",
+   "level": 2,
+   "score": 0.8327000141143799
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7991999983787537
+  },
+  {
+   "id": "https://openalex.org/C125743686",
+   "wikidata": "https://www.wikidata.org/wiki/Q108779",
+   "display_name": "Birefringence",
+   "level": 2,
+   "score": 0.7056000232696533
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.6765999794006348
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.6236000061035156
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.6007000207901001
+  },
+  {
+   "id": "https://openalex.org/C33347731",
+   "wikidata": "https://www.wikidata.org/wiki/Q285210",
+   "display_name": "Stacking",
+   "level": 2,
+   "score": 0.5900999903678894
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.570900022983551
+  },
+  {
+   "id": "https://openalex.org/C205049153",
+   "wikidata": "https://www.wikidata.org/wiki/Q2698605",
+   "display_name": "Polarization (electrochemistry)",
+   "level": 2,
+   "score": 0.5303999781608582
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.5264000296592712
+  },
+  {
+   "id": "https://openalex.org/C134146338",
+   "wikidata": "https://www.wikidata.org/wiki/Q1815901",
+   "display_name": "Electronic circuit",
+   "level": 2,
+   "score": 0.5026999711990356
+  },
+  {
+   "id": "https://openalex.org/C530198007",
+   "wikidata": "https://www.wikidata.org/wiki/Q80831",
+   "display_name": "Integrated circuit",
+   "level": 2,
+   "score": 0.366100013256073
+  },
+  {
+   "id": "https://openalex.org/C191952053",
+   "wikidata": "https://www.wikidata.org/wiki/Q15119237",
+   "display_name": "Dopant",
+   "level": 3,
+   "score": 0.35899999737739563
+  },
+  {
+   "id": "https://openalex.org/C206369100",
+   "wikidata": "https://www.wikidata.org/wiki/Q7307566",
+   "display_name": "Refractive index profile",
+   "level": 3,
+   "score": 0.3357999920845032
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.3285999894142151
+  },
+  {
+   "id": "https://openalex.org/C202988678",
+   "wikidata": "https://www.wikidata.org/wiki/Q1417986",
+   "display_name": "Power dividers and directional couplers",
+   "level": 2,
+   "score": 0.3043999969959259
+  },
+  {
+   "id": "https://openalex.org/C116141437",
+   "wikidata": "https://www.wikidata.org/wiki/Q7541404",
+   "display_name": "Slot-waveguide",
+   "level": 4,
+   "score": 0.30250000953674316
+  },
+  {
+   "id": "https://openalex.org/C57410435",
+   "wikidata": "https://www.wikidata.org/wiki/Q505668",
+   "display_name": "Chemical vapor deposition",
+   "level": 2,
+   "score": 0.29429998993873596
+  },
+  {
+   "id": "https://openalex.org/C2984692560",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Integrated optics",
+   "level": 2,
+   "score": 0.2816999852657318
+  },
+  {
+   "id": "https://openalex.org/C64297162",
+   "wikidata": "https://www.wikidata.org/wiki/Q1987070",
+   "display_name": "Deposition (geology)",
+   "level": 3,
+   "score": 0.28119999170303345
+  },
+  {
+   "id": "https://openalex.org/C101336846",
+   "wikidata": "https://www.wikidata.org/wiki/Q17105111",
+   "display_name": "Optical switch",
+   "level": 2,
+   "score": 0.2632000148296356
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1587/transele.2025ecp5032",
+   "doi": "https://doi.org/10.1587/transele.2025ecp5032",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1587/transele.2025ecp5032",
+   "pdf_url": "https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2025ECP5032/_pdf",
+   "source": {
+    "id": "https://openalex.org/S2489501747",
+    "display_name": "IEICE Transactions on Electronics",
+    "issn_l": "0916-8524",
+    "issn": [
+     "0916-8524",
+     "1745-1353"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4320800604",
+    "host_organization_name": "Institute of Electronics, Information and Communication Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4320800604"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electronics, Information and Communication Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEICE Transactions on Electronics",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1587/transele.2025ecp5032",
+  "doi": "https://doi.org/10.1587/transele.2025ecp5032",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1587/transele.2025ecp5032",
+  "pdf_url": "https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2025ECP5032/_pdf",
+  "source": {
+   "id": "https://openalex.org/S2489501747",
+   "display_name": "IEICE Transactions on Electronics",
+   "issn_l": "0916-8524",
+   "issn": [
+    "0916-8524",
+    "1745-1353"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "poland-20",
+    "russia-white-list-3"
+   ],
+   "host_organization": "https://openalex.org/P4320800604",
+   "host_organization_name": "Institute of Electronics, Information and Communication Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4320800604"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electronics, Information and Communication Engineers"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "IEICE Transactions on Electronics",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4417097786.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4417097786.grobid-xml"
+ },
+ "referenced_works_count": 26,
+ "referenced_works": [
+  "https://openalex.org/W1510827872",
+  "https://openalex.org/W1588129752",
+  "https://openalex.org/W1798137363",
+  "https://openalex.org/W1982268178",
+  "https://openalex.org/W1989468206",
+  "https://openalex.org/W2019870993",
+  "https://openalex.org/W2027636610",
+  "https://openalex.org/W2062112278",
+  "https://openalex.org/W2089029310",
+  "https://openalex.org/W2110570553",
+  "https://openalex.org/W2110775635",
+  "https://openalex.org/W2114550721",
+  "https://openalex.org/W2119703411",
+  "https://openalex.org/W2120015255",
+  "https://openalex.org/W2120269391",
+  "https://openalex.org/W2139277214",
+  "https://openalex.org/W2143547653",
+  "https://openalex.org/W2151526265",
+  "https://openalex.org/W2170815792",
+  "https://openalex.org/W2547909704",
+  "https://openalex.org/W3012196025",
+  "https://openalex.org/W3034166158",
+  "https://openalex.org/W4206045538",
+  "https://openalex.org/W4226420721",
+  "https://openalex.org/W4320002890",
+  "https://openalex.org/W4388965797"
+ ],
+ "related_works": [
+  "https://openalex.org/W4321142031",
+  "https://openalex.org/W937925085",
+  "https://openalex.org/W2322270198",
+  "https://openalex.org/W1973495099",
+  "https://openalex.org/W2531490801",
+  "https://openalex.org/W2322227499",
+  "https://openalex.org/W1974650376",
+  "https://openalex.org/W2119230996",
+  "https://openalex.org/W2791913742",
+  "https://openalex.org/W4249448452"
+ ],
+ "abstract_inverted_index": {
+  "To": [
+   0,
+   57
+  ],
+  "increase": [
+   1
+  ],
+  "the": [
+   2,
+   16,
+   37,
+   66,
+   71,
+   79,
+   107,
+   115,
+   120,
+   128,
+   148,
+   169
+  ],
+  "degree": [
+   3
+  ],
+  "of": [
+   4,
+   6,
+   18,
+   39,
+   78,
+   93,
+   114
+  ],
+  "integration": [
+   5
+  ],
+  "silica-based": [
+   7,
+   40,
+   135
+  ],
+  "planar": [
+   8,
+   41,
+   136
+  ],
+  "lightwave": [
+   9,
+   42,
+   137
+  ],
+  "circuits": [
+   10,
+   138
+  ],
+  "for": [
+   11,
+   177
+  ],
+  "optical": [
+   12,
+   144,
+   150
+  ],
+  "communications,": [
+   13
+  ],
+  "we": [
+   14,
+   126
+  ],
+  "investigated": [
+   15
+  ],
+  "stacking": [
+   17
+  ],
+  "waveguides": [
+   19
+  ],
+  "in": [
+   20,
+   36,
+   95,
+   106,
+   133,
+   141,
+   164
+  ],
+  "layers": [
+   21,
+   74,
+   82
+  ],
+  "by": [
+   22
+  ],
+  "using": [
+   23,
+   86
+  ],
+  "flame": [
+   24
+  ],
+  "hydrolysis": [
+   25
+  ],
+  "deposition": [
+   26,
+   33
+  ],
+  "(FHD).": [
+   27
+  ],
+  "Here,": [
+   28
+  ],
+  "although": [
+   29
+  ],
+  "FHD,": [
+   30
+  ],
+  "a": [
+   31,
+   49
+  ],
+  "glass": [
+   32,
+   55,
+   97
+  ],
+  "method": [
+   34
+  ],
+  "used": [
+   35
+  ],
+  "manufacture": [
+   38
+  ],
+  "circuits,": [
+   43
+  ],
+  "has": [
+   44
+  ],
+  "high": [
+   45
+  ],
+  "manufacturability,": [
+   46
+  ],
+  "it": [
+   47,
+   61
+  ],
+  "requires": [
+   48,
+   90
+  ],
+  "high-temperature": [
+   50
+  ],
+  "heat": [
+   51
+  ],
+  "treatment": [
+   52
+  ],
+  "to": [
+   53,
+   64,
+   75,
+   101,
+   171
+  ],
+  "consolidate": [
+   54
+  ],
+  "materials.": [
+   56
+  ],
+  "fabricate": [
+   58
+  ],
+  "stacked": [
+   59,
+   134
+  ],
+  "waveguides,": [
+   60
+  ],
+  "is": [
+   62
+  ],
+  "necessary": [
+   63
+  ],
+  "lower": [
+   65,
+   80
+  ],
+  "heat-treatment": [
+   67,
+   88
+  ],
+  "temperature": [
+   68
+  ],
+  "when": [
+   69
+  ],
+  "forming": [
+   70
+  ],
+  "upper": [
+   72
+  ],
+  "waveguide": [
+   73,
+   81,
+   109,
+   158
+  ],
+  "prevent": [
+   76
+  ],
+  "deformation": [
+   77
+  ],
+  "formed": [
+   83,
+   163
+  ],
+  "earlier.": [
+   84
+  ],
+  "However,": [
+   85
+  ],
+  "different": [
+   87,
+   91,
+   102
+  ],
+  "temperatures": [
+   89
+  ],
+  "amounts": [
+   92
+  ],
+  "dopants": [
+   94
+  ],
+  "each": [
+   96,
+   178
+  ],
+  "layer.": [
+   98
+  ],
+  "This": [
+   99
+  ],
+  "leads": [
+   100
+  ],
+  "internal": [
+   103
+  ],
+  "stresses": [
+   104
+  ],
+  "induced": [
+   105
+  ],
+  "various": [
+   108
+  ],
+  "layers,": [
+   110
+  ],
+  "leading": [
+   111
+  ],
+  "polarization": [
+   112,
+   173
+  ],
+  "dependence": [
+   113,
+   174
+  ],
+  "equivalent": [
+   116
+  ],
+  "refractive": [
+   117
+  ],
+  "index": [
+   118
+  ],
+  "via": [
+   119
+  ],
+  "photo-elastic": [
+   121
+  ],
+  "effect.": [
+   122
+  ],
+  "In": [
+   123,
+   167
+  ],
+  "this": [
+   124
+  ],
+  "paper,": [
+   125
+  ],
+  "describe": [
+   127
+  ],
+  "fabrication": [
+   129
+  ],
+  "and": [
+   130,
+   139,
+   156
+  ],
+  "stress-induced": [
+   131
+  ],
+  "birefringence": [
+   132
+  ],
+  "discuss": [
+   140
+  ],
+  "detail": [
+   142
+  ],
+  "fundamental": [
+   143
+  ],
+  "circuit": [
+   145
+  ],
+  "elements": [
+   146
+  ],
+  "including": [
+   147
+  ],
+  "interlayer": [
+   149,
+   153
+  ],
+  "directional": [
+   151
+  ],
+  "couplers,": [
+   152
+  ],
+  "Mach-Zenhder": [
+   154
+  ],
+  "interferometers,": [
+   155
+  ],
+  "array": [
+   157
+  ],
+  "gratings": [
+   159
+  ],
+  "that": [
+   160
+  ],
+  "can": [
+   161
+  ],
+  "be": [
+   162
+  ],
+  "such": [
+   165
+  ],
+  "layers.": [
+   166
+  ],
+  "addition,": [
+   168
+  ],
+  "methods": [
+   170
+  ],
+  "eliminate": [
+   172
+  ],
+  "are": [
+   175
+  ],
+  "proposed": [
+   176
+  ],
+  "element.": [
+   179
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417097786",
+ "counts_by_year": [],
+ "updated_date": "2026-11-26T09:34:50.682384",
+ "created_date": "2025-12-07T00:00:00"
+}

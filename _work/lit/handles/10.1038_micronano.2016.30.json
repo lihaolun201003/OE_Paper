@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1038/micronano.2016.30",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://www.nature.com/articles/micronano201630"
+   },
+   "ttl": 86400,
+   "timestamp": "2023-01-04T08:36:49Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20230104091800978"
+   },
+   "ttl": 86400,
+   "timestamp": "2023-01-04T08:36:49Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1038",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2021-12-02T05:08:48Z"
+  }
+ ]
+}

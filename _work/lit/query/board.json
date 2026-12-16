@@ -1,0 +1,1504 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 6312737,
+  "items": [
+   {
+    "DOI": "10.1109/oecc48412.2020.9273659",
+    "title": [
+     "Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10,
+       4
+      ]
+     ]
+    },
+    "container-title": [
+     "2020 Opto-Electronics and Communications Conference (OECC)"
+    ],
+    "author": [
+     {
+      "given": "Zhijie",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Lin",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Wanjing",
+      "family": "Kuang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Ying",
+      "family": "Shi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Zuyuan",
+      "family": "He",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-3"
+   },
+   {
+    "DOI": "10.1109/ectc.2008.4549979",
+    "title": [
+     "High-density optical interconnect exploiting build-up waveguide-on-SLC board"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "2008 58th Electronic Components and Technology Conference"
+    ],
+    "author": [
+     {
+      "family": "Shigeru Nakagawa",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Yoichi Taira",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Hidetoshi Numata",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Kaoru Kobayashi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Kenji Terada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Yutaka Tsukada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "256-260"
+   },
+   {
+    "DOI": "10.1117/12.644382",
+    "title": [
+     "Integrated waveguide micro-optic elements for 3D routing in board-level optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2006,
+       2,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Photonics Packaging and Integration VI"
+    ],
+    "author": [
+     {
+      "given": "Alexei L.",
+      "family": "Glebov",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Michael G.",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shigenori",
+      "family": "Aoki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David",
+      "family": "Kudzuma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "James",
+      "family": "Roman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Michael",
+      "family": "Peters",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lidu",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "D. Steve",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kishio",
+      "family": "Yokouchi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "6126",
+    "page": "61260N"
+   },
+   {
+    "DOI": "10.1109/tadvp.2008.2005996",
+    "title": [
+     "Polymer-Waveguide-Based Board-Level Optical Interconnect Technology for Datacom Applications"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Transactions on Advanced Packaging"
+    ],
+    "author": [
+     {
+      "given": "Roger",
+      "family": "Dangel",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christoph",
+      "family": "Berger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "RenÉ",
+      "family": "Beyeler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Laurent",
+      "family": "Dellmann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Max",
+      "family": "Gmur",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "RÉgis",
+      "family": "Hamelin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Folkert",
+      "family": "Horst",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tobias",
+      "family": "Lamprecht",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Thomas",
+      "family": "Morf",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stefano",
+      "family": "Oggioni",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mauro",
+      "family": "Spreafico",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bert Jan",
+      "family": "Offrein",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "31",
+    "issue": "4",
+    "page": "759-767"
+   },
+   {
+    "DOI": "10.1109/spi.2007.4512230",
+    "title": [
+     "Prospects of a polymer-waveguide-based board-level optical interconnect technology"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2007,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "2007 IEEE Workshop on Signal Propagation on Interconnects"
+    ],
+    "author": [
+     {
+      "given": "R.",
+      "family": "Dangel",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Berger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Beyeler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "L.",
+      "family": "Dellmann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "F.",
+      "family": "Horst",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "T.",
+      "family": "Lamprecht",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "N.",
+      "family": "Meier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "B. J.",
+      "family": "Offrein",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "131-134"
+   },
+   {
+    "DOI": "10.1109/lpt.2018.2825643",
+    "title": [
+     "3-D Multilayer S-Bend Silicon Waveguide Optical Interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       6,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Photonics Technology Letters"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-3251-8264",
+      "authenticated-orcid": false,
+      "given": "Vikash",
+      "family": "Kumar",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Vishnu",
+      "family": "Priye",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "30",
+    "issue": "11",
+    "page": "1040-1043"
+   },
+   {
+    "DOI": "10.1364/cleo_si.2015.sw1k.5",
+    "title": [
+     "Board-Level Optical Interconnect Using Glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015
+      ]
+     ]
+    },
+    "container-title": [
+     "CLEO: 2015"
+    ],
+    "author": [
+     {
+      "given": "Sheng",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ming-Jun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kevin P.",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "SW1K.5"
+   },
+   {
+    "DOI": "10.1364/aoe.2008.sul3",
+    "title": [
+     "High-Density Optical Interconnect Based on Precisely Fabricated Mirror Attached Waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008
+      ]
+     ]
+    },
+    "container-title": [
+     "Asia Optical Fiber Communication and Optoelectronic Exposition and Conference"
+    ],
+    "author": [
+     {
+      "given": "Hidetoshi",
+      "family": "Numata",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Shigeru",
+      "family": "Nakagawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yoichi",
+      "family": "Taira",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "SuL3"
+   },
+   {
+    "DOI": "10.1109/lpt.2006.879533",
+    "title": [
+     "Chip-level waveguide-mirror-pillar optical interconnect structure"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2006,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Photonics Technology Letters"
+    ],
+    "author": [
+     {
+      "given": "O.O.",
+      "family": "Ogunsola",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "H.D.",
+      "family": "Thacker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "B.L.",
+      "family": "Bachim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M.S.",
+      "family": "Bakir",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Pikarsky",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "T.K.",
+      "family": "Gaylord",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.D.",
+      "family": "Meindl",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "18",
+    "issue": "15",
+    "page": "1672-1674"
+   },
+   {
+    "DOI": "10.1117/12.594675",
+    "title": [
+     "Progress toward board-level optical interconnect technology"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       3,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Photonics Packaging and Integration V"
+    ],
+    "author": [
+     {
+      "given": "Matthew L.",
+      "family": "Moynihan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Bruno",
+      "family": "Sicard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tuan",
+      "family": "Ho",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Luke",
+      "family": "Little",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nick",
+      "family": "Pugliano",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "James G.",
+      "family": "Shelnut",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Hai Bin",
+      "family": "Zheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Phil",
+      "family": "Knudsen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Dan",
+      "family": "Lundy",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nancy",
+      "family": "Chiarotto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Curtis",
+      "family": "Lustig",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Craig",
+      "family": "Allen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "5731",
+    "page": "50"
+   },
+   {
+    "DOI": "10.1109/isapm.2006.1666012",
+    "title": [
+     "Scaleable Board-Level High Performance Optical Polymer Waveguide Technologies"
+    ],
+    "container-title": [
+     "2006 11th International Symposium on Advanced Packaging Materials: Processes, Properties and Interface"
+    ],
+    "author": [
+     {
+      "family": "Fuhan Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Fengtao Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Jianjun Yu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Guidotti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Adibi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Gee-Kung Chang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Rao Tummala",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Moynihan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "B.",
+      "family": "Sicard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "109-114"
+   },
+   {
+    "DOI": "10.1109/oic.2019.8714560",
+    "title": [
+     "Board-Level Transceiver and Routing Technologies for Chip-to-Chip Optical Interconnect Architectures"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       4
+      ]
+     ]
+    },
+    "container-title": [
+     "2019 IEEE Optical Interconnects Conference (OI)"
+    ],
+    "author": [
+     {
+      "given": "Theoni",
+      "family": "Alexoudi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Miltiadis",
+      "family": "Moralis-Pegios",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Stelios",
+      "family": "Pitris",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nikos",
+      "family": "Terzenidis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Charoula",
+      "family": "Mitsolidou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nikos",
+      "family": "Pleros",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-2"
+   },
+   {
+    "DOI": "10.1364/oe.20.012035",
+    "title": [
+     "Ultralow-loss, high-density SOI optical waveguide routing for macrochip interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       5,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Express"
+    ],
+    "author": [
+     {
+      "given": "Guoliang",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jin",
+      "family": "Yao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hiren",
+      "family": "Thacker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Attila",
+      "family": "Mekis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xuezhe",
+      "family": "Zheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ivan",
+      "family": "Shubin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ying",
+      "family": "Luo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jin-hyoung",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kannan",
+      "family": "Raj",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "John E.",
+      "family": "Cunningham",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ashok V.",
+      "family": "Krishnamoorthy",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "20",
+    "issue": "11",
+    "page": "12035"
+   },
+   {
+    "DOI": "10.1364/networks.2016.nem2b.2",
+    "title": [
+     "2D/3D Optical Wiring Realized with GI-core Polymer Optical Waveguide for High Bandwidth Density on-board Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016
+      ]
+     ]
+    },
+    "container-title": [
+     "Advanced Photonics 2016 (IPR, NOMA, Sensors, Networks, SPPCom, SOF)"
+    ],
+    "author": [
+     {
+      "given": "Takaaki",
+      "family": "Ishigure",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "NeM2B.2"
+   },
+   {
+    "DOI": "10.4302/plp.v10i1.786",
+    "title": [
+     "A V-Shape Optical Pin Interface for Board Level Optical Interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       3,
+       31
+      ]
+     ]
+    },
+    "container-title": [
+     "Photonics Letters of Poland"
+    ],
+    "author": [
+     {
+      "given": "Nur Najahatul Huda",
+      "family": "Saris",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Osamu",
+      "family": "Mikami",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Azura",
+      "family": "Hamzah",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sumiaty",
+      "family": "Ambran",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Chiemi",
+      "family": "Fujikawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "10",
+    "issue": "1",
+    "page": "20"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "input": "C:\\Users\\lihao\\Downloads\\universal-template.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 1315,
+    "Cambria": 259
+  },
+  "direct_run_formatting_runs": 109,
+  "direct_paragraph_formatting_paragraphs": 13,
+  "heading_like_paragraphs_not_heading_style": [],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 7,
+        "run_text": "Abstract:",
+        "style": "09. Body First Paragraph"
+      },
+      {
+        "para_index": 11,
+        "run_text": " ",
+        "style": "09. Body First Paragraph"
+      },
+      {
+        "para_index": 24,
+        "run_text": "Option 1 for ",
+        "style": "09. Body First Paragraph"
+      },
+      {
+        "para_index": 24,
+        "run_text": "an ",
+        "style": "09. Body First Paragraph"
+      },
+      {
+        "para_index": 24,
+        "run_text": "affiliation line with two email addresses (only one for the corresponding author",
+        "style": "09. Body First Paragraph"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 55,
+        "text": "",
+        "style": "14. Table Caption"
+      },
+      {
+        "para_index": 57,
+        "text": "Please refer to the Author Guidelines for Supplementary Materials for more detailed instructions on labeling supplementa",
+        "style": "10. Body Subsequent Paragraph"
+      },
+      {
+        "para_index": 73,
+        "text": "",
+        "style": "10. Body Subsequent Paragraph"
+      },
+      {
+        "para_index": 78,
+        "text": "Data availability. Data underlying the results presented in this paper are available in Dataset 1, Ref. [3].",
+        "style": "Normal (Web)"
+      },
+      {
+        "para_index": 80,
+        "text": "Data availability. Data underlying the results presented in this paper are available in Ref. [3].",
+        "style": "Normal (Web)"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

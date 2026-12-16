@@ -1,0 +1,41 @@
+Timestamp	Process	TID	Area	Category	EventID	Level	Message	Correlation
+12/16/2026 04:44:03.203	WINWORD (0x97B8)	0x8060	Microsoft Word	WebServiceApi	4qhrm	Medium	[ServiceRequest] Cache Data Found | [FileRequest] Succeed {"CacheKey":"https://officeclient.microsoft.com/config16/?rs=zh-CN&build=16.0.20625&telemetryRegion=GLOBAL&crev=3"}	829D70AF-20AA-4124-AC6E-C9A456FB2EA3
+12/16/2026 04:44:03.302	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":""}	
+12/16/2026 04:44:04.976	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 04:44:05.478	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjsw	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.478	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjsr	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.478	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjsl	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.478	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjrt	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.478	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.482	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.482	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.485	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjr1	Medium	CreateDCPrinter {"prDriver":"null","prName":"???WPS PDF","Port":"null"}	
+12/16/2026 04:44:05.492	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.493	WINWORD (0x97B8)	0x689C	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.493	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.493	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.526	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:05.527	WINWORD (0x97B8)	0x94E4	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:17.982	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{1}"}	
+12/16/2026 04:44:17.982	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{2}"}	
+12/16/2026 04:44:17.983	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{3}"}	
+12/16/2026 04:44:17.983	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{4}"}	
+12/16/2026 04:44:17.984	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{5}"}	
+12/16/2026 04:44:17.986	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{6}"}	
+12/16/2026 04:44:17.987	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{7}"}	
+12/16/2026 04:44:17.987	WINWORD (0x97B8)	0x97A0	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{8}"}	
+12/16/2026 04:44:18.002	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{9}"}	
+12/16/2026 04:44:18.002	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{10}"}	
+12/16/2026 04:44:18.003	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{11}"}	
+12/16/2026 04:44:18.009	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{12}"}	
+12/16/2026 04:44:18.009	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{13}"}	
+12/16/2026 04:44:18.009	WINWORD (0x97B8)	0x97A0	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{14}"}	
+12/16/2026 04:44:18.013	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{15}"}	
+12/16/2026 04:44:18.013	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{16}"}	
+12/16/2026 04:44:18.014	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{17}"}	
+12/16/2026 04:44:18.014	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{18}"}	
+12/16/2026 04:44:18.014	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{19}"}	
+12/16/2026 04:44:18.015	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{20}"}	
+12/16/2026 04:44:18.015	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{21}"}	
+12/16/2026 04:44:18.015	WINWORD (0x97B8)	0x97A0	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{22}"}	
+12/16/2026 04:44:18.016	WINWORD (0x97B8)	0x97A0	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{23}"}	

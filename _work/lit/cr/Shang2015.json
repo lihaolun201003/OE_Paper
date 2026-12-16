@@ -1,0 +1,417 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     6
+    ]
+   ],
+   "date-time": "2026-10-06T17:06:21Z",
+   "timestamp": 1791306381490,
+   "version": "4.3.1"
+  },
+  "reference-count": 8,
+  "publisher": "Optica Publishing Group",
+  "issue": "16",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       6
+      ]
+     ],
+     "date-time": "2015-08-06T00:00:00Z",
+     "timestamp": 1438819200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       6
+      ]
+     ],
+     "date-time": "2015-08-06T00:00:00Z",
+     "timestamp": 1438819200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100000185",
+    "name": "Defense Advanced Research Projects Agency (DARPA)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "HR0011-11-1-0005"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "HR0011-11-1-0005"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000185",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000185",
+    "name": "Defense Advanced Research Projects Agency (DARPA)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "W31P4Q-13-1-006"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "W31P4Q-13-1-006"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000185",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000185",
+    "name": "Defense Advanced Research Projects Agency (DARPA)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "W911NF-12-1-0311"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "W911NF-12-1-0311"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000185",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000001",
+    "name": "National Science Foundation (NSF)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "ECCS-1028729"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "ECCS-1028729"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000001",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Opt. Express"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1364/oe.23.021334",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     6
+    ]
+   ],
+   "date-time": "2015-08-06T17:12:32Z",
+   "timestamp": 1438881152000
+  },
+  "page": "21334",
+  "source": "Crossref",
+  "is-referenced-by-count": 134,
+  "title": [
+   "Low-loss compact multilayer silicon nitride platform for 3D photonic integrated circuits"
+  ],
+  "prefix": "10.1364",
+  "volume": "23",
+  "author": [
+   {
+    "given": "Kuanping",
+    "family": "Shang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shibnath",
+    "family": "Pathak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Binbin",
+    "family": "Guan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guangyao",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "S. J. B.",
+    "family": "Yoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     6
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "oe-23-16-21334-R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "641",
+    "DOI": "10.1109/3.81373",
+    "volume": "27",
+    "author": "Koch",
+    "year": "1991",
+    "journal-title": "IEEE J. Quantum Electron."
+   },
+   {
+    "key": "oe-23-16-21334-R2",
+    "doi-asserted-by": "crossref",
+    "first-page": "24090",
+    "DOI": "10.1364/OE.19.024090",
+    "volume": "19",
+    "author": "Bauters",
+    "year": "2011",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-16-21334-R3",
+    "doi-asserted-by": "crossref",
+    "first-page": "876",
+    "DOI": "10.1109/LPT.2012.2189762",
+    "volume": "24",
+    "author": "John",
+    "year": "2012",
+    "journal-title": "IEEE Photonics Technol. Lett."
+   },
+   {
+    "key": "oe-23-16-21334-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "2391",
+    "DOI": "10.1109/LPT.2014.2358216",
+    "volume": "26",
+    "author": "Feng",
+    "year": "2014",
+    "journal-title": "IEEE Photonics Technol. Lett."
+   },
+   {
+    "key": "oe-23-16-21334-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "16767",
+    "DOI": "10.1364/OE.22.016767",
+    "volume": "22",
+    "author": "Sodagar",
+    "year": "2014",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-16-21334-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "15052",
+    "DOI": "10.1364/OE.16.015052",
+    "volume": "16",
+    "author": "Zheng",
+    "year": "2008",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-16-21334-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "14130",
+    "DOI": "10.1364/OE.19.014130",
+    "volume": "19",
+    "author": "Dai",
+    "year": "2011",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-16-21334-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "3878",
+    "DOI": "10.1364/OL.38.003878",
+    "volume": "38",
+    "author": "Arbabi",
+    "year": "2013",
+    "journal-title": "Opt. Lett."
+   }
+  ],
+  "container-title": [
+   "Optics Express"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=oe-23-16-21334&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     2
+    ]
+   ],
+   "date-time": "2024-08-02T20:10:30Z",
+   "timestamp": 1722629430000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=oe-23-16-21334"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     6
+    ]
+   ]
+  },
+  "references-count": 8,
+  "journal-issue": {
+   "issue": "16",
+   "published-online": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/oe.23.021334",
+  "relation": {},
+  "ISSN": [
+   "1094-4087"
+  ],
+  "issn-type": [
+   {
+    "value": "1094-4087",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     6
+    ]
+   ]
+  }
+ }
+}

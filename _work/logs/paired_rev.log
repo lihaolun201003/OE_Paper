@@ -1,0 +1,4 @@
+{'receivers': 'fund', 'links': 'all', 'n': 1024, 'nominal': 698, 'above_50_mdB_each': 600, 'all_registered_prices': 531, 'all_prices_and_alpha_004_to_006': 492}
+{'receivers': 'guided', 'links': 'all', 'n': 1024, 'nominal': 794, 'above_50_mdB_each': 655, 'all_registered_prices': 571, 'all_prices_and_alpha_004_to_006': 563}
+{'receivers': 'both', 'links': 'all', 'n': 1024, 'nominal': 690, 'above_50_mdB_each': 587, 'all_registered_prices': 467, 'all_prices_and_alpha_004_to_006': 434}
+PASS 6,144 per-route evaluations, all four board intervals and all paired signs.

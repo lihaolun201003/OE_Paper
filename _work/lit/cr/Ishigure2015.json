@@ -1,0 +1,367 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     21
+    ]
+   ],
+   "date-time": "2025-02-21T12:07:01Z",
+   "timestamp": 1740139621472,
+   "version": "3.37.3"
+  },
+  "reference-count": 12,
+  "publisher": "Optica Publishing Group",
+  "issue": "17",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       14
+      ]
+     ],
+     "date-time": "2015-08-14T00:00:00Z",
+     "timestamp": 1439510400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       14
+      ]
+     ],
+     "date-time": "2015-08-14T00:00:00Z",
+     "timestamp": 1439510400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001863",
+    "name": "New Energy and Industrial Technology Development Organisation (NEDO)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "P12004"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "P12004"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001863",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Opt. Express"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     24
+    ]
+   ]
+  },
+  "DOI": "10.1364/oe.23.022262",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     14
+    ]
+   ],
+   "date-time": "2015-08-14T21:49:37Z",
+   "timestamp": 1439588977000
+  },
+  "page": "22262",
+  "source": "Crossref",
+  "is-referenced-by-count": 14,
+  "title": [
+   "Index-profile design for low-loss crossed multimode waveguide for optical printed circuit board"
+  ],
+  "prefix": "10.1364",
+  "volume": "23",
+  "author": [
+   {
+    "given": "Takaaki",
+    "family": "Ishigure",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Keishiro",
+    "family": "Shitanda",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yutaro",
+    "family": "Oizmi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     14
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "oe-23-17-22262-R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "560",
+    "DOI": "10.1109/JLT.2011.2177244",
+    "volume": "30",
+    "author": "Doany",
+    "year": "2012",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-17-22262-R2",
+    "doi-asserted-by": "crossref",
+    "first-page": "3316",
+    "DOI": "10.1109/JLT.2012.2214764",
+    "volume": "30",
+    "author": "Pitwon",
+    "year": "2012",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-17-22262-R3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1526",
+    "DOI": "10.1109/JLT.2014.2306983",
+    "volume": "32",
+    "author": "Bamiedakis",
+    "year": "2014",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-17-22262-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "415",
+    "DOI": "10.1109/JQE.2009.2013111",
+    "volume": "45",
+    "author": "Bamiedakis",
+    "year": "2009",
+    "journal-title": "J. Quantum Electron."
+   },
+   {
+    "key": "oe-23-17-22262-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "76070M",
+    "DOI": "10.1117/12.841581",
+    "volume": "7607",
+    "author": "Betschon",
+    "year": "2010",
+    "journal-title": "Proc. SPIE"
+   },
+   {
+    "key": "oe-23-17-22262-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "5843",
+    "DOI": "10.1364/OE.15.005843",
+    "volume": "15",
+    "author": "Ishigure",
+    "year": "2007",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-17-22262-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "2852",
+    "DOI": "10.1109/JLT.2009.2017385",
+    "volume": "27",
+    "author": "Takeyoshi",
+    "year": "2009",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-17-22262-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "3600310",
+    "DOI": "10.1109/JSTQE.2012.2227688",
+    "volume": "19",
+    "author": "Soma",
+    "year": "2013",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "oe-23-17-22262-R9",
+    "doi-asserted-by": "crossref",
+    "first-page": "76070S",
+    "DOI": "10.1117/12.843626",
+    "volume": "7607",
+    "author": "Mori",
+    "year": "2010",
+    "journal-title": "Proc. SPIE"
+   },
+   {
+    "key": "oe-23-17-22262-R10",
+    "doi-asserted-by": "crossref",
+    "first-page": "483",
+    "DOI": "10.1364/AO.15.000483",
+    "volume": "15",
+    "author": "Olshansky",
+    "year": "1976",
+    "journal-title": "Appl. Opt."
+   },
+   {
+    "key": "oe-23-17-22262-R11",
+    "doi-asserted-by": "crossref",
+    "first-page": "14191",
+    "DOI": "10.1364/OE.18.014191",
+    "volume": "18",
+    "author": "Ishigure",
+    "year": "2010",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-17-22262-R12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1242",
+    "DOI": "10.1109/JLT.2003.811320",
+    "volume": "21",
+    "author": "Pepeljugoski",
+    "year": "2003",
+    "journal-title": "J. Lightwave Technol."
+   }
+  ],
+  "container-title": [
+   "Optics Express"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=oe-23-17-22262&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     2
+    ]
+   ],
+   "date-time": "2024-08-02T20:04:35Z",
+   "timestamp": 1722629075000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=oe-23-17-22262"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     14
+    ]
+   ]
+  },
+  "references-count": 12,
+  "journal-issue": {
+   "issue": "17",
+   "published-online": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/oe.23.022262",
+  "relation": {},
+  "ISSN": [
+   "1094-4087"
+  ],
+  "issn-type": [
+   {
+    "type": "electronic",
+    "value": "1094-4087"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     14
+    ]
+   ]
+  }
+ }
+}

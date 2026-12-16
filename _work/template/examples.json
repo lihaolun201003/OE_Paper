@@ -1,0 +1,86 @@
+{
+ "01Title": [
+  0,
+  "<p w14:paraId=\"44386C5C\" w14:textId=\"59DFBA13\"><pPr><pStyle val=\"01Title\"/></pPr><r><t xml:space=\"preserve\">Universal </t></r><r><t xml:space=\"preserve\">manuscript </t></r><r><t xml:space=\"preserve\">template </t></r><r><t xml:space=\"preserve\">for </t></r><r><t>Optica Publishing</t></r><r><t xml:space=\"preserve\"> </t></r><r><t>Group</t></r><r><t xml:space=\"preserve\"> journals</t></r></p>"
+ ],
+ "02Author": [
+  1,
+  "<p w14:paraId=\"43A1E2EF\" w14:textId=\"117F2A56\"><pPr><pStyle val=\"02Author\"/><rPr><vertAlign val=\"superscript\"/></rPr></pPr><r><t>Author One,</t></r><r><rPr><vertAlign val=\"superscript\"/></rPr><t>1</t></r><r><rPr><vertAlign val=\"superscript\"/></rPr><t>,</t></r><r><rPr><rFonts cs=\"Arial\"/><vertAlign val=\"superscript\"/></rPr><t>†</t></r><r><t xml:space=\"preserve\"> </t></r><r><t>Author</t></r><r><t xml:space=\"preserve\"> Two,</t></r><r><rPr><vertAlign val=\"superscript\"/></rPr><t>2,*</t></r><r><t xml:space=\"preserve\"> and Author Three</t></r><r><rPr><vertAlign val=\"superscript\"/></rPr><t>2</t></r><bookmarkStart id=\"0\" name=\"_Hlk173847223\"/><r><rPr><vertAlign val=\"superscript\"/></rPr><t>,</t></r><r><rPr><rFonts cs=\"Arial\"/><vertAlign val=\"superscript\"/></rPr><t>†</t></r><bookmarkEnd id=\"0\"/></p>"
+ ],
+ "03AuthorAffiliation": [
+  2,
+  "<p w14:paraId=\"348BB8AD\" w14:textId=\"276AE7B3\"><pPr><pStyle val=\"03AuthorAffiliation\"/></pPr><r><rPr><vertAlign val=\"superscript\"/></rPr><t>1</t></r><r><t xml:space=\"preserve\">Peer Review, Publications Department, </t></r><r><t>Optica</t></r><r><t>, 2010 Massachusetts Avenue NW, Washington, DC 20036, USA</t></r></p>"
+ ],
+ "04Email": [
+  5,
+  "<p w14:paraId=\"0EF8C28E\" w14:textId=\"22003174\"><pPr><pStyle val=\"04Email\"/></pPr><r><t>*</t></r><r><t>xyz</t></r><r><t>@</t></r><r><t>optica</t></r><r><t>.org</t></r></p>"
+ ],
+ "09BodyFirstParagraph": [
+  6,
+  "<p w14:paraId=\"784C8851\" w14:textId=\"45D53F88\"><pPr><pStyle val=\"09BodyFirstParagraph\"/></pPr><r><rPr><rFonts cs=\"Times New Roman\"/><b/></rPr><t>Abstract:</t></r><r><t xml:space=\"preserve\"> </t></r><r><t xml:space=\"preserve\">This template contains important information </t></r><r><t>on</t></r><r><t xml:space=\"preserve\"> </t></r><r><t xml:space=\"preserve\">submissions </t></r><r><t xml:space=\"preserve\">to Optica Publishing Group </t></r><r><t>journals</t></r><r><t>.</t></r><r><t xml:space=\"preserve\"> </t></r><bookmarkStart id=\"2\" name=\"_Hlk173847402\"/><r><t xml:space=\"preserve\">We encourage authors to focus foremost on their content and not on formatting. The template is provided as a guide, but following the visual styling is optional. Each manuscript will be formatted in a consistent way during production. </t></r><r><t xml:space=\"preserve\">Authors also </t></r><r><t xml:space=\"preserve\">have the option to </t></r><hyperlink r:id=\"rId6\" history=\"1\"><r><rPr><rStyle val=\"Hyperlink\"/></rPr><t>submit articles</t></r></hyperlink><r><t xml:space=\"preserve\"> to the Optica Publishing Group preprint server, </t></r><hyperlink r:id=\"rId7\" history=\"1\"><r><rPr><rStyle val=\"Hyperlink\"/></rPr><t>Optica Open</t></r></hyperlink><r><t xml:space=\"preserve\">. </t></r><bookmarkEnd id=\"2\"/><r><t xml:space=\"preserve\">You may find it helpful to use our optional </t></r><hyperlink r:id=\"rId8\" history=\"1\"><r><rPr><rStyle val=\"Hyperlink\"/></rPr><t>Paperpal manuscript readiness check</t></r></hyperlink><r><t xml:space=\"preserve\"> and </t></r><hyperlink r:id=\"rId9\" history=\"1\"><r><rPr><rStyle val=\"Hyperlink\"/></rPr><t>language polishing service</t></r></hyperlink><r><t xml:space=\"preserve\">. </t></r><r><t xml:space=\"preserve\">Note that copyright and licensing information should </t></r><r><t>not</t></r><r><t xml:space=\"preserve\"> be added to your </t></r><r><t>j</t></r><r><t>ournal or Optica Open manuscript.</t></r><r><t xml:space=\"preserve\"> </t></r></p>"
+ ],
+ "08SectionHeader10": [
+  7,
+  "<p w14:paraId=\"17E9946A\" w14:textId=\"77777777\"><pPr><pStyle val=\"08SectionHeader10\"/><numPr><ilvl val=\"0\"/><numId val=\"5\"/></numPr></pPr><r><t>Introduction</t></r></p>"
+ ],
+ "08SectionHeader1": [
+  9,
+  "<p w14:paraId=\"5997F07B\" w14:textId=\"77777777\"><pPr><pStyle val=\"08SectionHeader1\"/></pPr><r><t>Page layout and length</t></r></p>"
+ ],
+ "08SectionHeader2": [
+  12,
+  "<p w14:paraId=\"05FDC81D\" w14:textId=\"77777777\"><pPr><pStyle val=\"08SectionHeader2\"/></pPr><r><t>3.1 Title</t></r></p>"
+ ],
+ "10BodySubsequentParagraph": [
+  18,
+  "<p w14:paraId=\"4A837B16\" w14:textId=\"78E8E630\"><pPr><pStyle val=\"10BodySubsequentParagraph\"/></pPr><r><lastRenderedPageBreak/><t>If all authors</t></r><r><t xml:space=\"preserve\"> share one affiliation, </t></r><r><t xml:space=\"preserve\">that affiliation should not have a </t></r><r><t xml:space=\"preserve\">superscript number </t></r><r><t>attached</t></r><r><t xml:space=\"preserve\">. </t></r><r><t xml:space=\"preserve\">For </t></r><r><t>multiple</t></r><r><t xml:space=\"preserve\"> affiliations</t></r><r><t>, each affiliation must have a</t></r><r><t xml:space=\"preserve\"> </t></r><r><t>different s</t></r><r><t>uperscript</t></r><r><t xml:space=\"preserve\"> </t></r><r><t xml:space=\"preserve\">number </t></r><r><t>in numerical order, and those superscript numbers must be attached to the surname of the authors associated with those affiliations. Each institution must be a separate individual affiliation</t></r><r><t xml:space=\"preserve\"> on a separate line.</t></r><r><t xml:space=\"preserve\"> </t></r><r><t>Do not use a</t></r><r><t>bbreviations. Please include the country at the end of the affiliation.</t></r></p>"
+ ],
+ "02Author-OME": [
+  19,
+  "<p w14:paraId=\"3115E83D\" w14:textId=\"77777777\"><pPr><pStyle val=\"02Author-OME\"/><rPr><color val=\"auto\"/></rPr></pPr><r><rPr><color val=\"auto\"/></rPr><t>Author One</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>1</t></r><r><rPr><color val=\"auto\"/></rPr><t xml:space=\"preserve\"> and Author Two</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>2,*</t></r></p>"
+ ],
+ "02Author-OE": [
+  24,
+  "<p w14:paraId=\"251176B6\" w14:textId=\"77777777\"><pPr><pStyle val=\"02Author-OE\"/><rPr><color val=\"auto\"/></rPr></pPr><r><rPr><color val=\"auto\"/></rPr><t>Author One</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>1,3</t></r><r><rPr><color val=\"auto\"/></rPr><t xml:space=\"preserve\"> and Author Two</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>2,*</t></r></p>"
+ ],
+ "02Author-JOSAA": [
+  30,
+  "<p w14:paraId=\"0FD78A0F\" w14:textId=\"3EE62920\"><pPr><pStyle val=\"02Author-JOSAA\"/><rPr><color val=\"auto\"/></rPr></pPr><r><rPr><color val=\"auto\"/></rPr><t>Author One</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>1,</t></r><r><rPr><rFonts cs=\"Arial\"/><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>†</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>,</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>*</t></r><r><rPr><color val=\"auto\"/></rPr><t xml:space=\"preserve\"> and Author Two</t></r><r><rPr><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>2,</t></r><r><rPr><rFonts cs=\"Arial\"/><color val=\"auto\"/><vertAlign val=\"superscript\"/></rPr><t>†</t></r></p>"
+ ],
+ "11Figure": [
+  48,
+  "<p w14:paraId=\"64AD3134\" w14:textId=\"77777777\"><pPr><pStyle val=\"11Figure\"/></pPr><r><rPr><noProof/></rPr><drawing><wp:inline distT=\"0\" distB=\"0\" distL=\"0\" distR=\"0\" wp14:anchorId=\"4FA5B0E1\" wp14:editId=\"227F9642\"><wp:extent cx=\"1550670\" cy=\"1550670\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"0\" b=\"0\"/><wp:docPr id=\"3\" name=\"Picture 3\" descr=\"opexfig1\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic><pic:nvPicPr><pic:cNvPr id=\"0\" name=\"Picture 3\" descr=\"opexfig1\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\" noChangeArrowheads=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId17\" cstate=\"print\"><a:extLst><a:ext uri=\"{28A0092B-C50C-407E-A947-70E740481C1C}\"><a14:useLocalDpi val=\"0\"/></a:ext></a:extLst></a:blip><a:srcRect/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr bwMode=\"auto\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"1550670\" cy=\"1550670\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></drawing></r></p>"
+ ],
+ "12FigureCaptionShort": [
+  49,
+  "<p w14:paraId=\"63459266\" w14:textId=\"23A53EA4\"><pPr><pStyle val=\"12FigureCaptionShort\"/></pPr><r><t>Fig. 1. Sample caption (Ref. [4], Fig. 2).</t></r><r><t xml:space=\"preserve\"> Reprinted with permission from Smith </t></r><r><rPr><i/></rPr><t>et al</t></r><r><t xml:space=\"preserve\">, Phys. Rev. Appl. </t></r><r><rPr><b/></rPr><t>17</t></r><r><t>(2)</t></r><r><t>, 015510 (2024) [</t></r><r><rPr><color val=\"1F497D\" themeColor=\"text2\"/></rPr><t>46</t></r><r><t>], Copyright 2024 by the American Physical Society.</t></r></p>"
+ ],
+ "Normal": [
+  51,
+  "<p w14:paraId=\"7CDE2709\" w14:textId=\"431C64E8\"><pPr><rPr><rFonts ascii=\"Times New Roman\" hAnsi=\"Times New Roman\"/><color val=\"000000\" themeColor=\"text1\"/><sz val=\"20\"/><lang val=\"en\"/></rPr></pPr><r><rPr><rFonts ascii=\"Times New Roman\" hAnsi=\"Times New Roman\"/><color val=\"000000\" themeColor=\"text1\"/><sz val=\"20\"/><lang val=\"en\"/></rPr><t xml:space=\"preserve\">To meet accessibility requirements, do not rely solely on color to identify elements in figures (such as blue and red curves). Instead, use shapes or other features along with color. For </t></r><bookmarkStart id=\"5\" name=\"_GoBack\"/><bookmarkEnd id=\"5\"/><r><rPr><rFonts ascii=\"Times New Roman\" hAnsi=\"Times New Roman\"/><color val=\"000000\" themeColor=\"text1\"/><sz val=\"20\"/><lang val=\"en\"/></rPr><t xml:space=\"preserve\">example, you can use dashed and dotted lines, different shapes for data points, text labels pointing to the color features, numbering, etc. </t></r></p>"
+ ],
+ "14TableCaption": [
+  54,
+  "<p w14:paraId=\"48B5F039\" w14:textId=\"66199429\"><pPr><pStyle val=\"14TableCaption\"/><spacing before=\"0\"/></pPr></p>"
+ ],
+ "16TableFootnote": [
+  60,
+  "<p w14:paraId=\"422F867D\" w14:textId=\"77777777\"><pPr><pStyle val=\"16TableFootnote\"/><jc val=\"center\"/></pPr><r><rPr><i/><iCs/><vertAlign val=\"superscript\"/></rPr><t>a</t></r><r><t xml:space=\"preserve\">From Appl. </t></r><r><t>Opt</t></r><r><t xml:space=\"preserve\">. </t></r><r><rPr><b/></rPr><t>40</t></r><r><t>, 1128 (2001).</t></r></p>"
+ ],
+ "19ListNumber1": [
+  75,
+  "<p w14:paraId=\"2ABD5B0F\" w14:textId=\"77777777\"><pPr><pStyle val=\"19ListNumber1\"/><numPr><ilvl val=\"0\"/><numId val=\"0\"/></numPr></pPr><bookmarkStart id=\"13\" name=\"_Hlk173850339\"/><r><t xml:space=\"preserve\">Below we provide minimal models of </t></r><r><t>four common (sometimes overlapping) situations that authors should use as guidance</t></r><r><t xml:space=\"preserve\"> and add</t></r><r><t xml:space=\"preserve\"> </t></r><r><t>any</t></r><r><t xml:space=\"preserve\"> additional </t></r><r><t xml:space=\"preserve\">relevant </t></r><r><t>detail</t></r><r><t>s</t></r><r><t>.</t></r><r><t xml:space=\"preserve\"> You many paste the example that fits your submission and edit the details as needed. </t></r></p>"
+ ],
+ "NormalWeb": [
+  77,
+  "<p w14:paraId=\"5A39AC71\" w14:textId=\"77777777\"><pPr><pStyle val=\"NormalWeb\"/><ind left=\"720\"/></pPr><r><rPr><rStyle val=\"Strong\"/><sz val=\"18\"/><szCs val=\"18\"/></rPr><t>Data availability.</t></r><r><t xml:space=\"preserve\"> </t></r><r><rPr><sz val=\"16\"/><szCs val=\"16\"/></rPr><t>Data underlying the results presented in this paper are available in Dataset 1, Ref. [3].</t></r></p>"
+ ],
+ "25ReferenceSectionHeader": [
+  92,
+  "<p w14:paraId=\"37D6E1E9\" w14:textId=\"77777777\"><pPr><pStyle val=\"25ReferenceSectionHeader\"/></pPr><r><t>References</t></r></p>"
+ ],
+ "26References": [
+  93,
+  "<p w14:paraId=\"54CCE7D1\" w14:textId=\"77777777\"><pPr><pStyle val=\"26References\"/></pPr><r><t xml:space=\"preserve\">P. J. Harshman, T. K. Gustafson, and P. Kelley, “Title of paper,” J. Chem. Phys. </t></r><r><rPr><b/></rPr><t>161</t></r><r><t>(10) (to be published).</t></r></p>"
+ ]
+}

@@ -1,0 +1,520 @@
+1217-report-materials/experiments/variable_bend_radius_1024/02_engine/vbr/experiment.py | esult = plane_router.run_from_scratch(             seed=seed, polish_r
+1217-report-materials/experiments/variable_bend_radius_1024/02_engine/vbr/router.py | lf.result()      def run_from_scratch(self, seed=0, polish_rounds=2, t
+1217-report-materials/experiments/variable_bend_radius_1024/03_experiments/run_e4_joint.py | ble layout instead of an empty board. """ from __future__ import annot
+1217-report-materials/experiments/variable_bend_radius_1024/06_reports/build_report.py | '### 6.2 强制结构布线（等预算，从空板布起）',             '',             '说明：从空板布起
+1217-report-materials/experiments/variable_bend_radius_1024/report.md | 5 |  ### 6.2 强制结构布线（等预算，从空板布起）  说明：从空板布起时所有臂的布通率都低于"从冻结基线出发"的 E1/E2 协议
+1217-report-materials/experiments/variable_bend_radius_1024/SPEC.md | 结构路由）**：`mode='router'`（从空板 greedy + polish），`policy='fixed'`，`structu
+1217-report-materials/REAL512_TOPOLOGY_MIGRATION_20H_R15/REPRODUCTION.md | 三轮逐段修复。E2 记录 51201–51205 五个种子的原始分配和几何约束重分配。E3 的第一轮和追加热点搜索按墙钟截止，因此不同机器上
+1217-report-materials/REAL512_TOPOLOGY_MIGRATION_20H_R15/SPEC.md | 应256条连接； - N/S侧使用数量为0； - 原始端口配对关系完全不变； - 拓扑映射可逆； - 新端点坐标完全符合原150 mm板面M
+90_历史与临时/上传与打包/_repo_stage/release/docs/migration_report.md | stalls on Python 3.10.11 from scratch |  ### 3.1 gdspy and its C++ ext
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/cases/core_case_finite_native3d_2d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/cases/core_case_finite_native3d_native3d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/cases/v013_acceptance_summary.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/cases/v013_graph_reuse_mismatch.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/cases/v013_zero_length_solution.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/probe/v013_final_review.py | a value can be computed from scratch (the point-to-arc distance, the
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/artifacts/v013/probe/v013_finite_router_probe.py | + b["edge_upper_bound_from_port_attachments"])     print("bounds: %
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/docs/design/technical_overview_v020.md | e involved; the module imports only the standard library).  A zero-len
+90_历史与临时/发布验证/20261007_native3d/checkout_verified/src/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+90_历史与临时/发布验证/20261007_native3d/uv_cache/archive-v0/0J5EtvO3G0IdoR_Z/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+90_历史与临时/发布验证/20261007_native3d/uv_cache/archive-v0/lTlnrhcFFEXla1YC/setuptools/__init__.py | n creating a new command from scratch, custom defined classes **SHOULD
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/_pytest_artifacts/core_case_finite_native3d_2d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/_pytest_artifacts/core_case_finite_native3d_native3d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/cases/core_case_finite_native3d_2d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/cases/core_case_finite_native3d_native3d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/cases/v013_acceptance_summary.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/cases/v013_graph_reuse_mismatch.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/cases/v013_zero_length_solution.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/probe/v013_final_review.py | a value can be computed from scratch (the point-to-arc distance, the
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/artifacts/v013/probe/v013_finite_router_probe.py | + b["edge_upper_bound_from_port_attachments"])     print("bounds: %
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/build/lib/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/docs/design/technical_overview_v020.md | e involved; the module imports only the standard library).  A zero-len
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/docs/prompts/deepseek_native3d_v04_real_reroute_recovery_prompt.md | ，其余输入与搜索配置保持一致。这能区分占用致失败与原始端口/图不可行。  至少区分：  - 原始端口/静态场景不合法。 - 已发布占用导致端
+90_历史与临时/发布验证/native3d_frozen_scaling_20261007_223359/src/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+docs/presentations/1024_progress_20261023/sources/git_history.json | e2: 2D strict C4 routing from scratch, 1024/1024 routed, 256/256 quart
+docs/reports/3d_waveguide_literature_reproduction_audit.md | 审计者几何核对，**不是作者公开的公式**。在拿到原始端口坐标前，不能同时将 40 μm 写成圆半径及相邻芯距，也不能自行生成所谓准确复现坐
+docs/research/32x32_1024_justification/references.md | 检查项目根目录、Native3D、既有调研和保存的原始端口清单。外部参考文献以作者公开稿、期刊、厂家、专利及标准组织的一手材料为主。正文定位
+experiments/fanout_first_21_height_rebalanced_1024/code/assemble.py | terface         # plane, from port to port, without any S transition.
+experiments/fanout_first_21_height_rebalanced_1024/code/reheight21/SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+experiments/non_c4_crossing_opt_1024/code/reheight21_SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/1109_README.md | 在完整 2D 布局中未布通：隔离测试显示 8 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/1217_document_index.json | "### 6.2 强制结构布线（等预算，从空板布起）",    "## 7. 实验四：层分配 × 弯曲半径联合优化（J0–J4）",
+LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/original_contract/report.md | 5 |  ### 6.2 强制结构布线（等预算，从空板布起）  说明：从空板布起时所有臂的布通率都低于"从冻结基线出发"的 E1/E2 协议
+LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/original_contract/SPEC.md | 结构路由）**：`mode='router'`（从空板 greedy + polish），`policy='fixed'`，`structu
+LOSS_AWARE_NATIVE_3D_ROUTING_1024/replay_best.py | eometry.py')         # Import only the archived geometry functions, av
+malin docs/research/11.9-second-report-all-work-main/chatgpt/docs/research/sources/eda/femto_compiler.py | rpolating all the points from scratch.          Notes         -----
+malin docs/research/11.9-second-report-all-work-main/deepseek/.work/ch2_oa.json | operly, the guide can support only the fundamental modes of each famil
+malin docs/research/11.9-second-report-all-work-main/deepseek/.work/oa_relwork.json | r all network components from scratch. Due to the large design complex
+malin docs/research/11.9-second-report-all-work-main/deepseek/.work/rw_oa.json | r all network components from scratch. Due to the large design complex
+OpticalWaveguideRouter2D/docs/migration_report.md | stalls on Python 3.10.11 from scratch |  ### 3.1 gdspy and its C++ ext
+OpticalWaveguideRouter2D/docs/reports/BUNDLE_AWARE_NATIVE_3D.md | 模板族 + 布局下的冲突受限**，不是几何不可能（空板均可布通）。 - 试验记录：`02_ripup/*.json` 与 checkpoin
+OpticalWaveguideRouter2D/docs/reports/four_side_1024_v2_candidate_rr_v01.md | primitive 集）下    86/128 在空板能生成合法候选（仅来自 Z5/DOWN_LOOP），但冻结布局下 0/128 可插入；
+OpticalWaveguideRouter2D/docs/reports/four_side_1024_v2_ortho90_v01.md | 条、16 mm：128 条、24 mm：64 条；空板下纯 90° 候选库即生成 0 条（见 §4） | | z2 | 378 | `no_
+OpticalWaveguideRouter2D/docs/reports/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN.md | :|---:|---|  - 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：测试 8 组，其中 **8
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/00_audit/g123.md | their start   directory from scratch (`experiment.load_state` `experi
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/00_audit/native3d_def.md | yout. It never re-routes from scratch; it only: 1. moves a short sub-p
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/00_audit/nonc4.md | nts.py` (its `main()` supports only `e0,e1,e2,run,validate`, `experime
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/06_native3d_def/run_native3d_phase2/archive/code/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/07_g123/run_xyz_joint_1024_20h/archive/code/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/12_reports/EXPERIMENT_REPORT.md | ransitions) was annealed from scratch with `nonc4.assign_opt`: simulat
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/12_reports/REPRODUCTION.md | 05d\`); rerunning an arm from scratch is also safe (it rewrites only i
+OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/_source_backup/g4_pre_patch_20261117_2257/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+OpticalWaveguideRouter2D/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/analyze_stage0.py | ommit`` re-executed here from scratch, in the   recorded order, with t
+OpticalWaveguideRouter2D/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/audit_state.py | trict-D56 crossing count from scratch with the frozen engine (``world_
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/00_baseline_audit/independent_angle_validator/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/CROSSING_RULE_AUDIT.md | _partners`) | **yes** (report only, but would contradict the G5 number
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/04_validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/ctp2_g5/audit/scripts/run_anomaly_b.py | modes" are not stored; report only the fundamental term     T_leg = fl
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/ctp2_g5/src/fullwave/fwlib.py | s.  Deliberately written from scratch (no reuse of any FDFD code).  Ph
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/BASELINE_RERUN.md | ripts\run_e2.py:13-17` imports only `CONFIG, EXPERIMENT_ROOT, paramete
+OpticalWaveguideRouter2D/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/PIPELINE_PARAMETERISATION.md | b90753"` | G4 hash | **report only** — `geometry.py:78` sets `routes_s
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g4/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g5_v5/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_stage03/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early2/early_on/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early_SA_B/best_validation/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/03_best_feasible/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_D_sa_zero/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_E_sa_zero_seed4001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/alternate_zero_seed1001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/03_best_valid/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/04_validation/pipeline_test/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+OpticalWaveguideRouter2D/experiments/native_3d_joint_opt_1024/code/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+OpticalWaveguideRouter2D/experiments/non_c4_crossing_opt_1024/code/reheight21_SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+OpticalWaveguideRouter2D/experiments/xyz_joint_g123_1024/code/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+OpticalWaveguideRouter2D/experiments/xyz_joint_g4_1024/code/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+OpticalWaveguideRouter2D/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+OpticalWaveguideRouter2D/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+OpticalWaveguideRouter2D/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/reheight21/SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+OpticalWaveguideRouter2D/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+OpticalWaveguideRouter2D/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+OpticalWaveguideRouter2D/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+OpticalWaveguideRouter2D/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+OpticalWaveguideRouter2D/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+OpticalWaveguideRouter2D/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+OpticalWaveguideRouter2D/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+OpticalWaveguideRouter2D/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+OpticalWaveguideRouter2D/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+OpticalWaveguideRouter2D/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+OpticalWaveguideRouter2D/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+OpticalWaveguideRouter2D/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+OpticalWaveguideRouter2D/manual_z1_router/README.md | L 形、同边 U 形、对边直角），CSV 仍只导出原始端口编号与端点坐标，不代表满足 R15 的物理波导。  测试：`python -m u
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/comparison/experiment_comparison.json | ding_route_ids": [],    "empty_board_geometry_found_count": 86,    "em
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/corner_routes_coverage.json | cess_attempt": null,    "empty_board_geometry_found": true,    "found_
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/README.md | **当前扩展候选库（candext 全候选队列，空板 oracle）0 候选的路线：42 条。** - **独立确定性/随机探针（每路线
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/summary.json | nding_route_ids": [],   "empty_board_geometry_found_count": 86,   "emp
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/report_four_side_1024_v2_candidate_rr_v01.md | primitive 集）下    86/128 在空板能生成合法候选（仅来自 Z5/DOWN_LOOP），但冻结布局下 0/128 可插入；
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/experiments/ORTHO90_combined_summary.json | },  "candidate_coverage_empty_board": {   "z1": {    "zero_candidate"
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/experiments/z1_pure90_lp_feasibility.json | andidates for them on an empty board. This is reachability evidence fo
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/report_four_side_1024_v2_ortho90_v01.md | 条、16 mm：128 条、24 mm：64 条；空板下纯 90° 候选库即生成 0 条（见 §4） | | z2 | 378 | `no_
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/REPRODUCE.md | 与 z1 几何可达性证据  ```bat rem 空板候选覆盖（每路线是否有合法纯 90° 候选，layout-independent） .
+OpticalWaveguideRouter2D/outputs/four_side_1024_v2_r15_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/BUNDLE_AWARE_NATIVE_3D/experiment_report.md | 模板族 + 布局下的冲突受限**，不是几何不可能（空板均可布通）。 - 试验记录：`02_ripup/*.json` 与 checkpoin
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/BUNDLE_AWARE_NATIVE_3D/make_bwn3d_report.py | 突受限**，'         '不是几何不可能（空板均可布通）。')     add('- 试验记录：`02_ripup/*.json`
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NATIVE_3D_CROSSING_OPT_1024/scratch/native_viz/REPORT.md | s with explicit paths; imports only the frozen `fsd25d.path3d`, `rehei
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/analyze_u_bundle.py | e still-unrouted groups (empty board, extended     U bulge family) ->
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/experiment_report.md | :|---:|---|  - 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：测试 8 组，其中 **8
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/make_github_section.py | d_in_isolation', '-')} 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/make_report.py | ')     add(f'- 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：'         f'测试
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/phase2_2d_hardfirst/z1/routes.json | oups routed first on the empty board, then the standard easy order wit
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/run_phase2_hardfirst.py | oups routed first on the empty board, '                  'then the sta
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NON_C4_CROSSING_OPT_1024/E5_joint_repair_final/scratch/cross_router/REPORT.md | untouched; the module imports only stable packages (`..layer2d`, `...
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NON_C4_CROSSING_OPT_1024/scratch/cross_router/REPORT.md | untouched; the module imports only stable packages (`..layer2d`, `...
+OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/structured_layer_routing/verification/verify_structured_layer_routing.py | layering / metric checks from scratch, and uses exactly two frozen acc
+OpticalWaveguideRouter2D/scratch/patch_runner_fresh.py | } non-manual connections from scratch')     routed = {}     failures =
+OpticalWaveguideRouter2D/scratch/proto_l1_peru.py | # arm length = straight from port to first arc     return abs(first['
+OpticalWaveguideRouter2D/scratch/viz/report_only_20L/comparison.md | path
+OpticalWaveguideRouter2D/scratch/viz/report_only_20L/report.md | path
+OpticalWaveguideRouter2D/scratch_25d/_upload_stage/docs/reports/four_side_1024_v2_candidate_rr_v01.md | primitive 集）下    86/128 在空板能生成合法候选（仅来自 Z5/DOWN_LOOP），但冻结布局下 0/128 可插入；
+OpticalWaveguideRouter2D/scratch_25d/_upload_stage/docs/reports/four_side_1024_v2_ortho90_v01.md | 条、16 mm：128 条、24 mm：64 条；空板下纯 90° 候选库即生成 0 条（见 §4） | | z2 | 378 | `no_
+OpticalWaveguideRouter2D/scratch_25d/_upload_stage/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/UPLOAD_README.md | 、 `experiments/`（8 种顺序对照、空板候选覆盖、z1 精确 LP 可达性证据、汇总 JSON）、 `comparison/`
+OpticalWaveguideRouter2D/scratch_25d/prepare_upload.py | 、 `experiments/`（8 种顺序对照、空板候选覆盖、z1 精确 LP 可达性证据、汇总 JSON）、 `comparison/`
+OpticalWaveguideRouter2D/scratch_new_run/bwn3d_readme_section.md | ，局部重布无法同时满足全部 C4 组的净空；   空板均可布通，属当前模板族+布局的冲突受限，不是几何不可能。全部试验记录保留。  ###
+OpticalWaveguideRouter2D/scratch_new_run/github_section.md | 在完整 2D 布局中未布通：隔离测试显示 8 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+OpticalWaveguideRouter2D/scratch_new_run/make_bwn3d_readme.py | ，局部重布无法同时满足全部 C4 组的净空；   空板均可布通，属当前模板族+布局的冲突受限，不是几何不可能。全部试验记录保留。  ###
+OpticalWaveguideRouter2D/scratch_new_run/README_fixed.md | 在完整 2D 布局中未布通：隔离测试显示 8 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+OpticalWaveguideRouter2D/scratch_new_run/README_with_z2rev.md | 在完整 2D 布局中未布通：隔离测试显示 8 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+OpticalWaveguideRouter2D/scratch_ortho90/recon2b.py | any actually validate on empty board print('\n==== z2 pure-90 BUILD sa
+OpticalWaveguideRouter2D/scratch_r15/_upload_stage/UPLOAD_MANIFEST_20261020_v2_r15.json | re re-derived and re-run from scratch on the unchanged V2 dual-height
+OpticalWaveguideRouter2D/scratch_r15/prepare_upload.py | 're-derived and re-run from scratch on the unchanged V2 dual-height
+OpticalWaveguideRouter3D/docs/2d_routing/parameters_and_ports.md | 25 mm。`j` 是从快照坐标推得的顺序，不等于原始端口槽位 ID；快照里的 `index1/index2` 也不是端口槽位。原连接方向须
+OpticalWaveguideRouter3D/publication/report/2d_overall/_work/facts_repro.json | 、上侧 4–146.125；j 由坐标推得，不等于原始端口槽位 ID，index1/index2 也不是槽位",       "value"
+OpticalWaveguideRouter3D/publication/report/2d_overall/_work/part1_conditions.md | 限制：几何序位 `j` 由快照坐标推得，**不等于原始端口槽位 ID**，快照中的 `index1/index2` 也不是槽位；原布局生成程
+OpticalWaveguideRouter3D/publication/report/2d_overall/二维光波导自动布线总体实验报告.docx | word/document.xml | 保留两条限制：几何序位 j 由快照坐标推得，不等于原始端口槽位 ID，快照中的 index1/index2 也不是槽位；原布局生成程序与完整
+OpticalWaveguideRouter3D/publication/report/2d_overall/二维光波导自动布线总体实验报告.md | 限制：几何序位 `j` 由快照坐标推得，**不等于原始端口槽位 ID**，快照中的 `index1/index2` 也不是槽位；原布局生成程
+OpticalWaveguideRouterNative3D/artifacts/v013/cases/core_case_finite_native3d_2d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v013/cases/core_case_finite_native3d_native3d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v013/cases/v013_acceptance_summary.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v013/cases/v013_graph_reuse_mismatch.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v013/cases/v013_zero_length_solution.json | "edge_upper_bound_from_port_attachments": 0,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v013/probe/v013_final_review.py | a value can be computed from scratch (the point-to-arc distance, the
+OpticalWaveguideRouterNative3D/artifacts/v013/probe/v013_finite_router_probe.py | + b["edge_upper_bound_from_port_attachments"])     print("bounds: %
+OpticalWaveguideRouterNative3D/artifacts/v100/probe/pytest_artifacts/core_case_finite_native3d_2d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+OpticalWaveguideRouterNative3D/artifacts/v100/probe/pytest_artifacts/core_case_finite_native3d_native3d.json | "edge_upper_bound_from_port_attachments": 1,         "edge_uppe
+OpticalWaveguideRouterNative3D/build/lib/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+OpticalWaveguideRouterNative3D/docs/design/technical_overview_v020.md | e involved; the module imports only the standard library).  A zero-len
+OpticalWaveguideRouterNative3D/docs/prompts/deepseek_native3d_v04_real_reroute_recovery_prompt.md | ，其余输入与搜索配置保持一致。这能区分占用致失败与原始端口/图不可行。  至少区分：  - 原始端口/静态场景不合法。 - 已发布占用导致端
+OpticalWaveguideRouterNative3D/src/native3d/search/finite_graph.py | "edge_upper_bound_from_port_attachments": n_edges_ports,
+OpticalWaveguideRouterNative3D/src/native3d/v1/_validate_runner.py | runner <payload.json>  Imports ONLY the untouched independent validato
+work/11.9-second-report-all-work/chatgpt/docs/research/sources/eda/femto_compiler.py | rpolating all the points from scratch.          Notes         -----
+work/11.9-second-report-all-work/deepseek/.work/ch2_oa.json | operly, the guide can support only the fundamental modes of each famil
+work/11.9-second-report-all-work/deepseek/.work/oa_relwork.json | r all network components from scratch. Due to the large design complex
+work/11.9-second-report-all-work/deepseek/.work/rw_oa.json | r all network components from scratch. Due to the large design complex
+work/11.9-second-report-all-work/docs/reports/BUNDLE_AWARE_NATIVE_3D.md | 模板族 + 布局下的冲突受限**，不是几何不可能（空板均可布通）。 - 试验记录：`02_ripup/*.json` 与 checkpoin
+work/11.9-second-report-all-work/docs/reports/EXPERIMENT_COVERAGE_AUDIT.md | ry_executed=false；8个失败Z2组空板可布通，属于当前布局冲突受限；层扫不补回无二维几何线路。报告中的0违规不能替代已执行验
+work/11.9-second-report-all-work/docs/reports/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN.md | :|---:|---|  - 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：测试 8 组，其中 **8
+work/11.9-second-report-all-work/docs/reports/pdf_source/report_content.json | 512条，Z2只完成480条。剩余8个Z2四元组在空板上均能生成路径，说明当前布局中的障碍或模板容量限制了搜索，而不是端点本身违反R15。之
+work/11.9-second-report-all-work/experiments/BUNDLE_AWARE_NATIVE_3D/experiment_report.md | 模板族 + 布局下的冲突受限**，不是几何不可能（空板均可布通）。 - 试验记录：`02_ripup/*.json` 与 checkpoin
+work/11.9-second-report-all-work/experiments/code_bundle_aware_native3d/make_bwn3d_report.py | 突受限**，'         '不是几何不可能（空板均可布通）。')     add('- 试验记录：`02_ripup/*.json`
+work/11.9-second-report-all-work/experiments/code_e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/11.9-second-report-all-work/experiments/code_e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/11.9-second-report-all-work/experiments/code_manual_first_full/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/11.9-second-report-all-work/experiments/code_new_manual_campaign/analyze_u_bundle.py | e still-unrouted groups (empty board, extended     U bulge family) ->
+work/11.9-second-report-all-work/experiments/code_new_manual_campaign/make_github_section.py | d_in_isolation', '-')} 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+work/11.9-second-report-all-work/experiments/code_new_manual_campaign/make_report.py | ')     add(f'- 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：'         f'测试
+work/11.9-second-report-all-work/experiments/fanout_first_21_height_rebalanced_1024/code/assemble.py | terface         # plane, from port to port, without any S transition.
+work/11.9-second-report-all-work/experiments/fanout_first_21_height_rebalanced_1024/code/reheight21/SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+work/11.9-second-report-all-work/experiments/native_3d_joint_opt_1024/code/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/11.9-second-report-all-work/experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/experiment_report.md | :|---:|---|  - 未布通组的隔离测试（空板、扩展 U bulge 档位、budget 20000）：测试 8 组，其中 **8
+work/11.9-second-report-all-work/experiments/non_c4_crossing_opt_1024/code/reheight21_SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+work/11.9-second-report-all-work/g4_xyz_joint_1024/08_code/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/11.9-second-report-all-work/README.md | 在完整 2D 布局中未布通：隔离测试显示 8 组在空板可布通（冲突受限），不是几何上不可能。  ### 5L–15L 三维层扫（相同 2D
+work/1130-report-materials/docs/research/32x32_1024_justification/references.md | 检查项目根目录、Native3D、既有调研和保存的原始端口清单。外部参考文献以作者公开稿、期刊、厂家、专利及标准组织的一手材料为主。正文定位
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/00_audit/g123.md | their start   directory from scratch (`experiment.load_state` `experi
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/00_audit/native3d_def.md | yout. It never re-routes from scratch; it only: 1. moves a short sub-p
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/00_audit/nonc4.md | nts.py` (its `main()` supports only `e0,e1,e2,run,validate`, `experime
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/12_reports/EXPERIMENT_REPORT.md | ransitions) was annealed from scratch with `nonc4.assign_opt`: simulat
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/12_reports/REPRODUCTION.md | 05d\`); rerunning an arm from scratch is also safe (it rewrites only i
+work/1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/README.md | hysical model, generated from scratch (no 21-height assignment, geomet
+work/1130-report-materials/experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/scripts/run_anomaly_b.py | modes" are not stored; report only the fundamental term     T_leg = fl
+work/1130-report-materials/experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/src/fullwave/fwlib.py | s.  Deliberately written from scratch (no reuse of any FDFD code).  Ph
+work/1130-report-materials/experiments/G4_CODE_RECOVERY_AUDIT/trusted_08_code/g4_xyz_joint_1024/08_code/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/1130-report-materials/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/analyze_stage0.py | ommit`` re-executed here from scratch, in the   recorded order, with t
+work/1130-report-materials/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/audit_state.py | trict-D56 crossing count from scratch with the frozen engine (``world_
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/00_baseline_audit/independent_angle_validator/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/CROSSING_RULE_AUDIT.md | _partners`) | **yes** (report only, but would contradict the G5 number
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/04_validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/BASELINE_RERUN.md | ripts\run_e2.py:13-17` imports only `CONFIG, EXPERIMENT_ROOT, paramete
+work/1130-report-materials/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/PIPELINE_PARAMETERISATION.md | b90753"` | G4 hash | **report only** — `geometry.py:78` sets `routes_s
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g4/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g5_v5/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_stage03/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early2/early_on/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early_SA_B/best_validation/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/03_best_feasible/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_D_sa_zero/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_E_sa_zero_seed4001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/alternate_zero_seed1001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/03_best_valid/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1130-report-materials/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/04_validation/pipeline_test/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/1217-real-engineering-512/experiments/REAL512_TOPOLOGY_MIGRATION_20H_R15/REPRODUCTION.md | 三轮逐段修复。E2 记录 51201–51205 五个种子的原始分配和几何约束重分配。E3 的第一轮和追加热点搜索按墙钟截止，因此不同机器上
+work/1217-real-engineering-512/experiments/REAL512_TOPOLOGY_MIGRATION_20H_R15/SPEC.md | 应256条连接； - N/S侧使用数量为0； - 原始端口配对关系完全不变； - 拓扑映射可逆； - 新端点坐标完全符合原150 mm板面M
+work/1217-real-engineering-512/experiments/real_engineering_512_import/router_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/02_engine/vbr/experiment.py | esult = plane_router.run_from_scratch(             seed=seed, polish_r
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/02_engine/vbr/router.py | lf.result()      def run_from_scratch(self, seed=0, polish_rounds=2, t
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/03_experiments/run_e4_joint.py | ble layout instead of an empty board. """ from __future__ import annot
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/06_reports/build_report.py | '### 6.2 强制结构布线（等预算，从空板布起）',             '',             '说明：从空板布起
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/report.md | 5 |  ### 6.2 强制结构布线（等预算，从空板布起）  说明：从空板布起时所有臂的布通率都低于"从冻结基线出发"的 E1/E2 协议
+work/1217-real-engineering-512/experiments/variable_bend_radius_1024/SPEC.md | 结构路由）**：`mode='router'`（从空板 greedy + polish），`policy='fixed'`，`structu
+work/_backups/OpticalWaveguideRouter2D_20261117_1118/scratch/viz/report_only_20L/comparison.md | path
+work/_backups/OpticalWaveguideRouter2D_20261117_1118/scratch/viz/report_only_20L/report.md | path
+work/autorouter-upload-20261019/docs/reports/four_side_1024_v2_candidate_rr_v01.md | primitive 集）下    86/128 在空板能生成合法候选（仅来自 Z5/DOWN_LOOP），但冻结布局下 0/128 可插入；
+work/autorouter-upload-20261019/docs/reports/four_side_1024_v2_ortho90_v01.md | 条、16 mm：128 条、24 mm：64 条；空板下纯 90° 候选库即生成 0 条（见 §4） | | z2 | 378 | `no_
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/docs/migration_report.md | stalls on Python 3.10.11 from scratch |  ### 3.1 gdspy and its C++ ext
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/comparison/experiment_comparison.json | ding_route_ids": [],    "empty_board_geometry_found_count": 86,    "em
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/corner_routes_coverage.json | cess_attempt": null,    "empty_board_geometry_found": true,    "found_
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/README.md | **当前扩展候选库（candext 全候选队列，空板 oracle）0 候选的路线：42 条。** - **独立确定性/随机探针（每路线
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/reachability/summary.json | nding_route_ids": [],   "empty_board_geometry_found_count": 86,   "emp
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_candidate_rr_v01/report_four_side_1024_v2_candidate_rr_v01.md | primitive 集）下    86/128 在空板能生成合法候选（仅来自 Z5/DOWN_LOOP），但冻结布局下 0/128 可插入；
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/experiments/ORTHO90_combined_summary.json | },  "candidate_coverage_empty_board": {   "z1": {    "zero_candidate"
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/experiments/z1_pure90_lp_feasibility.json | andidates for them on an empty board. This is reachability evidence fo
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/report_four_side_1024_v2_ortho90_v01.md | 条、16 mm：128 条、24 mm：64 条；空板下纯 90° 候选库即生成 0 条（见 §4） | | z2 | 378 | `no_
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/REPRODUCE.md | 与 z1 几何可达性证据  ```bat rem 空板候选覆盖（每路线是否有合法纯 90° 候选，layout-independent） .
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_ortho90_v01/UPLOAD_README.md | 、 `experiments/`（8 种顺序对照、空板候选覆盖、z1 精确 LP 可达性证据、汇总 JSON）、 `comparison/`
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/four_side_1024_v2_r15_v01/final_validation.json | he combined statistics report only propagation loss"  ] }
+work/autorouter-upload-20261019/OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/structured_layer_routing/verification/verify_structured_layer_routing.py | layering / metric checks from scratch, and uses exactly two frozen acc
+work/COLD_START_20H_upload/stage_upload.py | hysical model, generated from scratch (no 21-height assignment, geomet
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fanout1024/reheight21/SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/G4_CODE_RECOVERY_AUDIT/probe_current_code/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fanout1024/reheight21/SPEC.md | e B)  A direct route is `原始端口 -> 同接口二维主体路径 -> 原始目标端口`:  * `needs_trans
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/G4_CODE_RECOVERY_AUDIT/recovered_G4_1185/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/G4_CODE_RECOVERY_AUDIT/trusted_08_code/g4_xyz_joint_1024/08_code/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/G6_recon/independent_check/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/G6_recon/R1_g5_core.md | the route are re-audited from scratch. Region limitation is partial (s
+work/G6_recon/R4_data_validators.md | both accepted validators from scratch on the byte-identical G5 `best_p
+work/G6_recon/val_v5/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/idea_document/analysis_1006_1022/router2d_report.json | +54）",         "128 角部路线：空板可生成 86/128、冻结布局可插入 0/128、42/128 无任何合法几何（约 5
+work/idea_document/analysis_1006_1022/router2d_report.md | | 同上 :29 | | 128 条角部路线 | 空板可生成候选 86/128，但冻结布局下 **0/128 可插入**；**42/128*
+work/lidar_baseline/repo/src/picroute/utils/route_bundle_sbend.py | """Places sbend routes from ports1 to ports2.      Args:         com
+work/lidar_baseline/tools/uvcache/.tmp3rLSNc/numpy/ma/core.py | reate a new masked array from scratch.          Notes         -----
+work/lidar_baseline/tools/uvcache/.tmphvGMmQ/pandas/tests/io/parser/common/test_read_errors.py | 10. """     # Parsers support only length-1 decimals     msg = "Only l
+work/lidar_baseline/tools/uvcache/archive-v0/-zKvrWTAT9S5tTk4/pyparsing/core.py | esults names as modal (report only last) or cumulative (list all)
+work/lidar_baseline/tools/uvcache/archive-v0/7o73mJEQu0Z8YQ6X/IPython/core/tests/test_completerlib.py | hon.testing.decorators import onlyif_unicode_paths   class MockEvent(o
+work/lidar_baseline/tools/uvcache/archive-v0/7o73mJEQu0Z8YQ6X/IPython/core/tests/test_ultratb.py | hon.testing.decorators import onlyif_unicode_paths, skip_without from
+work/lidar_baseline/tools/uvcache/archive-v0/7o73mJEQu0Z8YQ6X/IPython/terminal/interactiveshell.py | ebuild the bindings list from scratch         key_bindings = create_ip
+work/lidar_baseline/tools/uvcache/archive-v0/7o73mJEQu0Z8YQ6X/IPython/testing/plugin/pytest_ipdoctest.py | FIRST_FAILURE: doctest.REPORT_ONLY_FIRST_FAILURE,         DOCTEST_REPO
+work/lidar_baseline/tools/uvcache/archive-v0/9hX116qkIBJ8wO22/pyglet/font/__init__.py | # Not in cache, create from scratch     font = _font_class(name, siz
+work/lidar_baseline/tools/uvcache/archive-v0/bnkqTQO6LIxaGOBA/gitdb/util.py | object which supports only reading or writing         :return
+work/lidar_baseline/tools/uvcache/archive-v0/BpYdPFbNDRxc4qGG/_pytest/doctest.py | FIRST_FAILURE: doctest.REPORT_ONLY_FIRST_FAILURE,         DOCTEST_REPO
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/components/containers/add_fiber_array_optical_south_electrical_north.py | _port_list_ids: names of ports only for type 0 optical routing.
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/read/from_yaml.py | ports1 += _get_ports_from_portnames(refs, i1, p1s)             por
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/routing/add_fiber_single.py | _port_list_ids: names of ports only for type 0 optical routing.
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/routing/add_pads.py | _port_list_ids: names of ports only for type 0 optical routing.
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/routing/route_bundle_sbend.py | """Places sbend routes from ports1 to ports2.      Args:         com
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/routing/route_sharp.py | length1 * e1  # outward from port1 by length1     pt5 = port2.dcenter
+work/lidar_baseline/tools/uvcache/archive-v0/eDdKB_2z_UDiNMsr/gdsfactory/routing/route_south.py | gmin()      def gen_port_from_port(         x: float, y: float, p: typ
+work/lidar_baseline/tools/uvcache/archive-v0/i0KYLw4Qs5TNZcyV/fontTools/colorLib/builder.py | : Build COLR/CPAL tables from scratch  """  import collections import
+work/lidar_baseline/tools/uvcache/archive-v0/i0KYLw4Qs5TNZcyV/fontTools/fontBuilder.py | working TTF or OTF fonts from scratch.  Note that the various setup me
+work/lidar_baseline/tools/uvcache/archive-v0/i0KYLw4Qs5TNZcyV/fontTools/ttLib/ttFont.py | nstructing a font object from scratch, sets the four-byte
+work/lidar_baseline/tools/uvcache/archive-v0/i0KYLw4Qs5TNZcyV/fontTools/varLib/featureVars.py | """Build a GSUB table from scratch."""     fontTable = newTable("GS
+work/lidar_baseline/tools/uvcache/archive-v0/Ie4GHO7C0TfOyrMV/numpy/ma/core.py | reate a new masked array from scratch.          Notes         -----
+work/lidar_baseline/tools/uvcache/archive-v0/K0aP4zQpjoQekROz/pydantic/v1/dataclasses.py | taclass can be generated from scratch or from a stdlib one.  Behind th
+work/lidar_baseline/tools/uvcache/archive-v0/lEvgogn2y9MHAXk8/numba/cloudpickle/cloudpickle.py | oved when cloudpickle supports only PyPy             3.6 and later.
+work/lidar_baseline/tools/uvcache/archive-v0/lEvgogn2y9MHAXk8/numba/cpython/charseq.py | )  # Currently, NumPy supports only UTF-32 arrays but this may change
+work/lidar_baseline/tools/uvcache/archive-v0/LURDL6Z4cLjjvCuY/setuptools/__init__.py | n creating a new command from scratch, custom defined classes **SHOULD
+work/lidar_baseline/tools/uvcache/archive-v0/lV5-A4nCjqKvPBqg/stack_data/core.py | t Token from executing import only from pure_eval import Evaluator, is
+work/lidar_baseline/tools/uvcache/archive-v0/NuuC3HZi3Ovq0_av/pandas/core/arrays/arrow/array.py | class explode method supports only list types; return         # defau
+work/lidar_baseline/tools/uvcache/archive-v0/NuuC3HZi3Ovq0_av/pandas/core/generic.py | Create a table from scratch with 3 rows.          >>> df = p
+work/lidar_baseline/tools/uvcache/archive-v0/NuuC3HZi3Ovq0_av/pandas/tests/io/parser/common/test_read_errors.py | 10. """     # Parsers support only length-1 decimals     msg = "Only l
+work/lidar_baseline/tools/uvcache/archive-v0/PcQYk9hF5t7s0led/PIL/EpsImagePlugin.py | stScript. This plugin supports only # a few variants of this format.
+work/lidar_baseline/tools/uvcache/archive-v0/PcQYk9hF5t7s0led/PIL/Image.py | bytes) -> bool:     """Import only the plugin needed for a specific fi
+work/lidar_baseline/tools/uvcache/archive-v0/q8nsyzUOcppMVMYl/aenum/test.py | 1)      def test_intenum_from_scratch(self):         class phy(int, En
+work/lidar_baseline/tools/uvcache/archive-v0/QEHWk-jWQ463dQJi/imageio/core/v3_plugin_api.py | If the backend supports only a single format then it must check
+work/lidar_baseline/tools/uvcache/archive-v0/rMqKyhPP9p2izdb-/matplotlib/axes/_axes.py | ns:              - It supports only flat shading (no outlines)
+work/lidar_baseline/tools/uvcache/archive-v0/rMqKyhPP9p2izdb-/matplotlib/legend.py | """         # local import only to avoid circularity         from m
+work/lidar_baseline/tools/uvcache/archive-v0/rMqKyhPP9p2izdb-/matplotlib/table.py | ot create an empty table from scratch. Instead use     `~matplotlib.ta
+work/lidar_baseline/tools/uvcache/archive-v0/rMqKyhPP9p2izdb-/matplotlib/tests/test_axes.py | n     # re-creating them from scratch. This *should* appear the same a
+work/lidar_baseline/tools/uvcache/archive-v0/rMqKyhPP9p2izdb-/matplotlib/tests/test_backend_pgf.py | = plt.figure()  # start from scratch     fig.suptitle(r"this is ok")
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/interpolate/_fitpack_repro.py | t results     # starting from scratch, that would have probably been t
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/interpolate/_polyint.py | econstruct interpolation from scratch instead.         """         if
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/optimize/_linprog_doc.py | ix is factorized         from scratch.     mast : bool (default: False
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/optimize/_linprog_rs.py | ix is factorized         from scratch.     mast : bool         Minimiz
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/optimize/_lsq/least_squares.py | ivatives. Method 'lm' supports only 'linear' loss.     f_scale : float
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/sparse/linalg/_eigen/_svds.py | e ``solver="arpack"`` supports only     'np.float32', 'np.float64', an
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/sparse/linalg/_eigen/tests/test_svds.py | SHAPES)     # ARPACK supports only dtype float, complex, or np.float3
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/stats/_distribution_infrastructure.py | finding             # it from scratch. However, we might want other pa
+work/lidar_baseline/tools/uvcache/archive-v0/v2MVD7UuuTzqllni/scipy/stats/_kde.py | f):         # Re-compute from scratch each time because I'm not sure h
+work/lidar_baseline/tools/uvcache/archive-v0/vBB-kJNTlcUH73WN/pygments/lexers/_lasso_builtins.py | 'wsdl_getmessagetriofromporttype',         'wsdl_getopbodystyle',
+work/lidar_baseline/tools/uvcache/archive-v0/VRXn3tjtzWQ5bNVu/tornado/util.py | KING:     # Additional imports only used in type comments.     # This
+work/lidar_baseline/tools/uvcache/archive-v0/WtHB7OZLP41kghGI/skimage/data/_fetchers.py | Learning to align from scratch. In Advances in Neural Informati
+work/lidar_baseline/tools/uvcache/archive-v0/ZhjOeL89b4MaebBF/trimesh/viewer/__init__.py | if windowed failed to import only raise     # the exception if someon
+work/lidar_baseline/tools/uvcache/archive-v0/Zqd81O4DFIXGy01C/Cython/Compiler/ExprNodes.py | for creating new tuples from scratch).             else:
+work/lidar_baseline/tools/uvcache/archive-v0/Zqd81O4DFIXGy01C/Cython/Compiler/Nodes.py | error(self.pos, "cimport only allowed at module level")
+work/lidar_baseline/tools/uvcache/archive-v0/Zqd81O4DFIXGy01C/pyximport/pyximport.py | py (which you can create from scratch in site-packages if it doesn't e
+work/real-engineering-512-local/docs/research/32x32_1024_justification/references.md | 检查项目根目录、Native3D、既有调研和保存的原始端口清单。外部参考文献以作者公开稿、期刊、厂家、专利及标准组织的一手材料为主。正文定位
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/00_audit/g123.md | their start   directory from scratch (`experiment.load_state` `experi
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/00_audit/native3d_def.md | yout. It never re-routes from scratch; it only: 1. moves a short sub-p
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/00_audit/nonc4.md | nts.py` (its `main()` supports only `e0,e1,e2,run,validate`, `experime
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/12_reports/EXPERIMENT_REPORT.md | ransitions) was annealed from scratch with `nonc4.assign_opt`: simulat
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/12_reports/REPRODUCTION.md | 05d\`); rerunning an arm from scratch is also safe (it rewrites only i
+work/real-engineering-512-local/experiments/COLD_START_20_HEIGHT_1024/README.md | hysical model, generated from scratch (no 21-height assignment, geomet
+work/real-engineering-512-local/experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/audit/scripts/run_anomaly_b.py | modes" are not stored; report only the fundamental term     T_leg = fl
+work/real-engineering-512-local/experiments/CROSSTALK_PREDICTION_CTP2_20H_1283_1024/src/fullwave/fwlib.py | s.  Deliberately written from scratch (no reuse of any FDFD code).  Ph
+work/real-engineering-512-local/experiments/G4_CODE_RECOVERY_AUDIT/trusted_08_code/g4_xyz_joint_1024/08_code/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/real-engineering-512-local/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/analyze_stage0.py | ommit`` re-executed here from scratch, in the   recorded order, with t
+work/real-engineering-512-local/experiments/G4_MULTI_ARC_ABLATION_FINAL_1024/tools/audit_state.py | trict-D56 crossing count from scratch with the frozen engine (``world_
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/00_baseline_audit/independent_angle_validator/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/code_snapshot/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/constraint_audit/CROSSING_RULE_AUDIT.md | _partners`) | **yes** (report only, but would contradict the G5 number
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/01_algorithm/make_figures.py | """Spring layout written from scratch (no networkx on this machine).""
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/04_validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/BASELINE_RERUN.md | ripts\run_e2.py:13-17` imports only `CONFIG, EXPERIMENT_ROOT, paramete
+work/real-engineering-512-local/experiments/G5_ANGLE45_NATIVE3D_20H_1024/05_ctp2_comparison/investigation/PIPELINE_PARAMETERISATION.md | b90753"` | G4 hash | **report only** — `geometry.py:78` sets `routes_s
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g4/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_g5_v5/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/00_baseline/validation_stage03/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early2/early_on/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/02_sa_runs/early_SA_B/best_validation/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/03_best_feasible/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_D_sa_zero/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/ablation_E_sa_zero_seed4001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/04_validation/alternate_zero_seed1001/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py | """Rebuild the index from scratch and drop any route that fails.
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/run_e1a.py | xlabel('a_in = a_out (mm from port), 0.5 mm scan step')     ax.set_tit
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/e1/search.py | fine symmetric grid (mm from port); dense where the Z2 corridor gaps
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py | terface         # plane, from port to port, without any S transition.
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/native3d/joint_reroute.py | n (the clearance world reports only a few    violations per pass, so t
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g4/independent_metrics.py | sical height, recomputed from scratch."""     # group flat curves by p
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/g5/validate_g5_angle.py | y algebra re-implemented from scratch; no project "
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/xyzrouter/run_router_validation.py | 'phase'}))     if args.reports_only:         ctx['P0'] = load_case_jso
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py | ored; draw from stored report only         ax.set_xlim(-2, 152)
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/run2d.py | Run one plane (z1 / z2) from scratch with the frozen R15 D56 candidat
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4/structured_layer_routing.py | n re-routed / re-layered from scratch.  Structured target layering ---
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_campaign.py | nt pairs and are rebuilt from scratch with the unchanged strict-C4 gro
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_c4_adapt/run_full_manual_first.py | } non-manual connections from scratch')     routed = {}     failures =
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/run.py | on (verification/plots/export only)     .\\.venv\\Scripts\\python.exe
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/manual_u640/verify.py | a: no cover - constant import only     from four_side_1024.l3d import
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/coverage_ortho90.py | alidated candidate on an EMPTY board?  Used for the report question "w
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/finalize.py | 'combined statistics report only propagation loss',         ],     }
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/reachability_probe.py | th for that route *on an empty board*. B. **Deterministic topology enu
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/z1_pure90_infeasibility.py | andidates for them on an empty board. This is '         'reachability
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/03_best_valid/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+work/real-engineering-512-local/experiments/G7_FIXED_LAYER_MULTIARC_CROSSING_OPT_1024/04_validation/pipeline_test/validation/independent/g5_angle_validation.json | y algebra re-implemented from scratch; no project module is imported"
+专利/1024三维布线技术交底/04_单段与多段圆弧对照实验方案.md | 证。 - 冻结 1024 个 route_id 与原始端口身份、切向、接口、368 条已存在人工 U 几何。每个病例重置为同一快照，仅移除待
+毕业设计/论文/DATA_AUDIT.md | 316次，同高事件的统计方法不变。多高度初始布局的五个种子交叉为977、958、982、998、967次，三维违规为0、6、0、2、4项，最
+毕业设计/论文/第五章完整稿/图表与证据/实验审计/02_几何与路径对照.md | 分别投影两端，得到2532次。  固定结构族E3是空板构造；R15时双90°、单弧、双弧和混合族分别完成415、394、523和1093个主
+毕业设计/论文/第五章完整稿/图表与证据/实验审计/02_台账.csv | 3,B E3_structures G0_R15,空板强制结构族,G0 R15,1217-report-materials/experime
+毕业设计/论文/第五章完整稿/图表与证据/实验审计/第五章_统一实验数据证据台账.csv | 径优化,E3_structures G0_R15,空板结构族探索,负结果或部分布通,C,C,空板强制结构族,G0 R15,1217-repo
+毕业设计/论文/第五章审阅与规划_20261203/work/geometry_audit.py | 失败统计','半径策略与固定半径继续搜索对照','空板强制结构族','高度分配与路径半径联合','固定高度下的角度门槛扫描'][i]  co
+毕业设计/论文/第五章审阅与规划_20261203/work/merge_ledger.py | 策略对照"),("E3_structures","空板结构族探索"),("E4_joint","高度与半径联合探索"),("E5_angle
+毕业设计/论文/第五章审阅与规划_20261203/核验依据/02_几何与路径对照.md | 分别投影两端，得到2532次。  固定结构族E3是空板构造；R15时双90°、单弧、双弧和混合族分别完成415、394、523和1093个主
+毕业设计/论文/第五章审阅与规划_20261203/核验依据/02_台账.csv | 3,B E3_structures G0_R15,空板强制结构族,G0 R15,1217-report-materials/experime
+毕业设计/论文/第五章审阅与规划_20261203/第五章_统一实验数据证据台账.csv | 径优化,E3_structures G0_R15,空板结构族探索,负结果或部分布通,C,C,空板强制结构族,G0 R15,1217-repo
+
+Errors:
+('01_汇报与展示/汇报/阶段版本/~$二维光波导自动布线_阶段汇报_新增损耗计算页_LaTeX公式版_最终.pptx', 'File is not a zip file')
+('tmp/1130-report-materials-rsoft/docs/research/OPCB的最新研究进展_上海交通大学_马麟_20200622.pptx', 'File is not a zip file')
+('tmp/1217-rsoft-release-assets/rsoft-03_bending_loss.zip', 'File is not a zip file')

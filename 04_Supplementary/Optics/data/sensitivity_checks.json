@@ -1,0 +1,76 @@
+{
+  "result": "PASS",
+  "audit": "sensitivity",
+  "checks": {
+    "historical_v2": {
+      "symmetric_count_db": 0.002846219897549318,
+      "symmetric_mean_charge_db": -0.023118346567225976,
+      "net_crossing_db": -0.020272126669676663
+    },
+    "bottleneck": {
+      "unchanged_lift_counts": 1002,
+      "O2_add_or_remove": {
+        "1": 11,
+        "-1": 11
+      },
+      "O2_peak_minus_O0_db": -0.0327854997037933,
+      "vertical_difference_db": -0.02253985013409182
+    },
+    "R4_upper_replay": {
+      "R3": {
+        "least_favorable": "h24w_contrast_minus",
+        "worst_mean_delta_db": -7.43892333984375e-05
+      },
+      "R4": {
+        "least_favorable": "contrast_minus",
+        "worst_mean_delta_db": -0.0025542773623046873
+      }
+    },
+    "registration": [
+      {
+        "board": "O0",
+        "archived_contacts_verified": 12809,
+        "exposed_route_pairs": 12809,
+        "routes": 955,
+        "disjoint_pairs": 428,
+        "disturbed_routes": 856,
+        "support_mm": 2.0,
+        "peak_um": 0.25,
+        "nominal_um": 50,
+        "disturbed_um": 49.5,
+        "local_min_radius_mm": 405.2847345693511,
+        "max_added_slope": 0.0005101310711908738
+      },
+      {
+        "board": "O2",
+        "archived_contacts_verified": 12472,
+        "exposed_route_pairs": 12471,
+        "routes": 953,
+        "disjoint_pairs": 424,
+        "disturbed_routes": 848,
+        "support_mm": 2.0,
+        "peak_um": 0.25,
+        "nominal_um": 50,
+        "disturbed_um": 49.5,
+        "local_min_radius_mm": 405.2847345693511,
+        "max_added_slope": 0.0005101310711908738
+      }
+    ]
+  },
+  "maximum_absolute_residual": {
+    "adjacent levels um": 6.394884621840902e-14,
+    "angular decomposition": 3.469446951953614e-18,
+    "available support": 1.3589129821411916e-13,
+    "individual penalties": 0.0,
+    "offset radius": 0.0,
+    "offset slope": 0.0,
+    "position along segment mm": 7.105427357601002e-14,
+    "route 610 budget": 4.440892098500626e-16,
+    "route 610 length": 0.0,
+    "scenario mean objective": 0.0,
+    "scenario peak objective": 0.0,
+    "segment containment mm": 5.684341886080802e-14,
+    "segment height": 0.0,
+    "transverse angle": 1.4210854715202004e-14
+  }
+}

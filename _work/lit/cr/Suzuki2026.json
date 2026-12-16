@@ -1,0 +1,391 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     6
+    ]
+   ],
+   "date-time": "2026-06-06T04:01:20Z",
+   "timestamp": 1780718480242,
+   "version": "3.54.1"
+  },
+  "reference-count": 30,
+  "publisher": "Institute of Electronics, Information and Communications Engineers (IEICE)",
+  "issue": "6",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEICE Trans. Electron."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1587/transele.2025ecp5032",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     7
+    ]
+   ],
+   "date-time": "2025-12-07T22:07:39Z",
+   "timestamp": 1765145259000
+  },
+  "page": "215-223",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Stacked Silica-Based Planar Lightwave Circuit"
+  ],
+  "prefix": "10.1587",
+  "volume": "E109.C",
+  "author": [
+   {
+    "given": "Kenya",
+    "family": "SUZUKI",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "NTT Device Innovation Center, NTT Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Takashi",
+    "family": "SAIDA",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NTT Device Innovation Center, NTT Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shinsuke",
+    "family": "MATSUI",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NTT Micro Integration System Laboratories, NTT Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yoshinori",
+    "family": "HIBINO",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NTT Photonics Laboratories, NTT Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Akio",
+    "family": "SUGITA",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NTT Photonics Laboratories, NTT Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "532",
+  "reference": [
+   {
+    "key": "1",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[1] C.R. Doerr and K. Okamoto, “Advances in Silica Planar Lightwave Circuits,” J. Lightwave Technol., vol.24, no.12, pp.4763-4789, Dec. 2006, doi: 10.1109/JLT.2006.885255. 10.1109/jlt.2006.885255",
+    "DOI": "10.1109/JLT.2006.885255"
+   },
+   {
+    "key": "2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[2] H. Takahashi, “Planar lightwave circuit devices for optical communication: present and future,” presented at the Proc. SPIE, Aug. 2003, pp.520-531. doi: 10.1117/12.512904. 10.1117/12.512904",
+    "DOI": "10.1117/12.512904"
+   },
+   {
+    "key": "3",
+    "unstructured": "[3] Y. Inoue, M. Ishii, Y. Hida, M. Yanagisawa, and Y. Enomoto, “PLC Components Used in FTTH Access Networks,” NTT Technical Review, vol.3, no.7, pp.22-26, 2005."
+   },
+   {
+    "key": "4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[4] Y. Hibino, “Recent advances in high-density and large-scale AWG multi/demultiplexers with higher index-contrast silica-based PLCs,” Selected Topics in Quantum Electronics, IEEE Journal of, vol.8, pp.1090-1101, 2002.",
+    "DOI": "10.1109/JSTQE.2002.805965"
+   },
+   {
+    "key": "5",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[5] S. Kamei, T. Shibata, and Y. Inoue, “Compensation for Second-Order Temperature Dependence in Athermal Arrayed-Waveguide Grating Realizing Wide Temperature Range Operation,” IEEE Photonics Technology Letters, vol.21, no.22, pp.1695-1697, Nov. 2009, doi: 10.1109/LPT.2009.2031819. 10.1109/lpt.2009.2031819",
+    "DOI": "10.1109/LPT.2009.2031819"
+   },
+   {
+    "key": "6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[6] T. Goh, K. Yamaguchi, and A. Yanagihara, “Multiband Optical Switch Technology,” 2022 Optical Fiber Communications Conference and Exhibition (OFC), 2022, pp.1-3. doi: 10.1364/OFC.2022.W4B.1. 10.1364/ofc.2022.w4b.1",
+    "DOI": "10.1364/OFC.2022.W4B.1"
+   },
+   {
+    "key": "7",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[7] K. Suzuki, O. Moriwaki, K. Hadama, K. Yamaguchi, H. Taniguchi, Y. Kisaka, D. Ogawa, M. Takeshita, S. Camatel, Y. Ma, and M. Fukutoku, “A Transponder Aggregator With Efficient Use of Filtering Function for Transponder Noise Suppression,” Journal of Lightwave Technology, vol.41, no.10, pp.3074-3083, 2023, doi: 10.1109/jlt.2023.3240252. 10.1109/jlt.2023.3240252",
+    "DOI": "10.1109/JLT.2023.3240252"
+   },
+   {
+    "key": "8",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[8] K. Suzuki, T. Kitoh, S. Suzuki, Y. Inoue, Y. Hibino, T. Shibata, A. Mori, and M. Shimizu, “PLC-based dynamic gain equaliser consisting of integrated Mach-Zehnder interferometers with C- and L-band equalising range,” Electronics Letters, vol.38, no.18, pp.1030-1031, 2002, doi: 10.1049/el:20020709. 10.1049/el:20020709",
+    "DOI": "10.1049/el:20020709"
+   },
+   {
+    "key": "9",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[9] K. Takiguchi, H. Takahashi, and T. Shibata, “Tunable chromatic dispersion and dispersion slope compensator using a planar lightwave circuit lattice-form filter,” Opt. Lett., vol.33, no.11, pp.1243-1245, June 2008, doi: 10.1364/OL.33.001243. 10.1364/OL.33.001243",
+    "DOI": "10.1364/OL.33.001243"
+   },
+   {
+    "key": "10",
+    "unstructured": "[10] K. Suzuki et al., “Wavelength selective switch for multi-core fiber based space division multiplexed network with core-by-core switching capability,” 2016 21st OptoElectronics and Communications Conference (OECC) held jointly with 2016 International Conference on Photonics in Switching (PS), 2016, pp.1-3."
+   },
+   {
+    "key": "11",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[11] K. Seno, N. Nemoto, K. Yamaguchi, M. Nakajima, K. Suzuki, and Y. Miyamoto, “Wavelength Selective Devices for SDM Applications Based on SPOC Platform,” Journal of Lightwave Technology, vol.40, no.6, pp.1764-1775, 2022, doi: 10.1109/jlt.2021.3133317. 10.1109/jlt.2021.3133317",
+    "DOI": "10.1109/JLT.2021.3133317"
+   },
+   {
+    "key": "12",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[12] K. Watanabe, Y. Kurata, T. Hiraki, and H. Nishi, “Recent Progress in Optical Waveguide Technologies Enabling Integration of High-density Compact Photonics,” NTT Technical Review, vol.15, no.1, pp.11-16, 2017, doi: 10.53829/ntr201701fa2. 10.53829/ntr201701fa2",
+    "DOI": "10.53829/ntr201701fa2"
+   },
+   {
+    "key": "13",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[13] A. Yanagihara, K. Yamaguchi, T. Goh, and K. Suzuki, “Surface Mount Technology for Silica based Planar Lightwave Circuit and Its Application to Compact 16×16 Multicast Switch,” IEICE Transactions on Electronics, vol.E103-C, no.11, pp.679-684, 2020, doi: 10.1587/transele.2019OCP0008. 10.1587/transele.2019OCP0008",
+    "DOI": "10.1587/transele.2019OCP0008"
+   },
+   {
+    "key": "14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[14] D.M. Marom, C.R. Doerr, M. Cappuzzo, E. Chen, A. Wong-Foy, and L. Gomez, “Hybrid free-space and planar lightwave circuit wavelength-selective 1/spl times/3 switch with integrated drop-side demultiplexer,” 2005 31st European Conference on Optical Communication, ECOC 2005, Sept. 2005, pp.993-994 vol.4.",
+    "DOI": "10.1049/cp:20050816"
+   },
+   {
+    "key": "15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[15] K. Sorimoto, H. Tsuda, H. Ishikawa, T. Hasama, H. Kawashima, K. Kintaka, M. Mori, and H. Uetsuka, “A compact high-port-count wavelength selective switch using LCOSs and a multi-stacked AWG,” in LEOS 2008 - 21st Annual Meeting of the IEEE Lasers and Electro-Optics Society, Nov. 2008, pp.376-377. doi: 10.1109/LEOS.2008.4688647. 10.1109/LEOS.2008.4688647",
+    "DOI": "10.1109/LEOS.2008.4688647"
+   },
+   {
+    "key": "16",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[16] B.E. Little, S.T. Chu, W. Pan, D. Ripin, T. Kaneko, Y. Kokubun, and E. Ippen, “Vertically coupled glass microring resonator channel dropping filters,” IEEE Photonics Technology Letters, vol.11, no.2, pp.215-217, 1999, doi: 10.1109/68.740708. 10.1109/68.740708",
+    "DOI": "10.1109/68.740708"
+   },
+   {
+    "key": "17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[17] S.T. Chu, Wugan Pan, S. Suzuki, B.E. Little, S. Sato, and Y. Kokubun, “Temperature insensitive vertically coupled microring resonator add/drop filters by means of a polymer overlay,” IEEE Photonics Technology Letters, vol.11, no.9, pp.1138-1140, Sept. 1999, doi: 10.1109/68.784226. 10.1109/68.784226",
+    "DOI": "10.1109/68.784226"
+   },
+   {
+    "key": "18",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[18] Y. Hatakeyama, T. Hanai, S. Suzuki, and Y. Kokubun, “Loss-less multilevel crossing of busline waveguide in vertically coupled microring resonator filter,” IEEE Photonics Technology Letters, vol.16, no.2, pp.473-475, 2004, doi: 10.1109/LPT.2003.822229. 10.1109/LPT.2003.822229",
+    "DOI": "10.1109/LPT.2003.822229"
+   },
+   {
+    "key": "19",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[19] K. Suzuki, M. Itoh, T. Saida, S. Matsui, and A. Sugita, “Characterization of interlayer directional coupler in layered silica-based planar lightwave circuit,” in 12th Optoelectronics and Communications Conference/16th International Conference on Integrated Optics and Optical Fiber Communication (OECC/IOOC2007) Technical Digest, Yokohama, July 2007. doi: 10.34385/proc.49.13E1-5. 10.34385/proc.49.13E1-5",
+    "DOI": "10.34385/proc.49.13E1-5"
+   },
+   {
+    "key": "20",
+    "unstructured": "[20] K. Sorimoto et al., “Polarization insensitive wavelength selective switch using LCOSs and monolithically integrated multi-layered AWG,” in OECC 2010 Technical Digest, July 2010, pp.82-83."
+   },
+   {
+    "key": "21",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[21] P. Dumais, “Modal birefringence analysis of strained buried-core waveguides,” Journal of Lightwave Technology, vol.30, no.6, pp.906-912, March 2012, doi: 10.1109/JLT.2012.2183854. 10.1109/jlt.2012.2183854",
+    "DOI": "10.1109/JLT.2012.2183854"
+   },
+   {
+    "key": "22",
+    "unstructured": "[22] K. Okamoto, “Fundamentals of optical waveguide,” Elsevier, 2010."
+   },
+   {
+    "key": "23",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[23] Y. Sakamaki, S. Sohma, T. Saida, T. Hashimoto, H. Takahashi, and T. Shibata, “Loss reduction of silica-based 8×8 optical matrix switch by optimizing waveguide crossings using WFM method,” IEICE Electronics Express, vol.4, no.23, pp.712-716, 2007, doi: 10.1587/elex.4.712. 10.1587/elex.4.712",
+    "DOI": "10.1587/elex.4.712"
+   },
+   {
+    "key": "24",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[24] S. Wu, X. Mu, L. Cheng, S. Mao, and H.Y. Fu, “State-of-the-Art and Perspectives on Silicon Waveguide Crossings: A Review,” Micromachines, vol.11, no.3, 2020, doi: 10.3390/mi11030326. 10.3390/mi11030326",
+    "DOI": "10.3390/mi11030326"
+   },
+   {
+    "key": "25",
+    "unstructured": "[25] T. Watanabe, Y. Hashizume, and H. Takahashi, “Double-branched 1×29 silica-based PLC switch with low loss and low power consumption,” in 17th Microopics Conference (MOC), Nov. 2011, pp.1-2."
+   },
+   {
+    "key": "26",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[26] K. Takiguchi, S. Kawanishi, H. Takara, A. Himeno, and K. Hattori, “Dispersion Slope Equalizer for Dispersion Shifted Fiber Using a Lattice-Form Programmable Optical Filter on a Planar Lightwave Circuit,” J. Lightwave Technol., vol.16, no.9, p. 1647, Sept. 1998, doi: 10.1109/50.712248. 10.1109/50.712248",
+    "DOI": "10.1109/50.712248"
+   },
+   {
+    "key": "27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[27] M. Oguma, T. Kitoh, Y. Inoue, T. Mizuno, T. Shibata, M. Kohtoku, Y. Hibino, “Compact and low-loss interleave filter employing lattice-form structure and silica-based waveguide,” IEEE J. Lightwave Technol., vol.22, no.3, pp.895-902, 2004.",
+    "DOI": "10.1109/JLT.2004.824544"
+   },
+   {
+    "key": "28",
+    "unstructured": "[28] Y. Morimoto et al., “Lattice-type Reconfigurable Spectral Filter for S/C/L Multiband WDM Signal Equalization,” in ECOC 2024 - 50th European Conference and Exhibition on Optical Communication, Frankfurt, Germany, 2024, p. M2G.2."
+   },
+   {
+    "key": "29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "[29] S. Sohma, H. Takahashi, M. Itoh, T. Shibata, and M. Okuno, “Compact and low driving power silica-based 1/spl times/N planar lightwave circuit switches with super high delta waveguides and heat insulating grooves,” in The 15th Annual Meeting of the IEEE Lasers and Electro-Optics Society, Nov. 2002, pp.732-733 vol.2. doi: 10.1109/LEOS.2002.1159515. 10.1109/leos.2002.1159515",
+    "DOI": "10.1109/LEOS.2002.1159515"
+   },
+   {
+    "key": "30",
+    "doi-asserted-by": "publisher",
+    "unstructured": "[30] Y. Inoue, H. Takahashi, S. Ando, T. Sawada, A. Himeno, and M. Kawachi, “Elimination of polarization sensitivity in silica-based wavelength division multiplexer using a polyimide half waveplate,” Journal of Lightwave Technology, vol.15, no.10, pp.1947-1957, Oct. 1997, doi: 10.1109/50.633599. 10.1109/50.633599",
+    "DOI": "10.1109/50.633599"
+   }
+  ],
+  "container-title": [
+   "IEICE Transactions on Electronics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.jstage.jst.go.jp/article/transele/E109.C/6/E109.C_2025ECP5032/_pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     6
+    ]
+   ],
+   "date-time": "2026-06-06T03:19:21Z",
+   "timestamp": 1780715961000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jstage.jst.go.jp/article/transele/E109.C/6/E109.C_2025ECP5032/_article"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     1
+    ]
+   ]
+  },
+  "references-count": 30,
+  "journal-issue": {
+   "issue": "6",
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1587/transele.2025ecp5032",
+  "relation": {},
+  "ISSN": [
+   "0916-8524",
+   "1745-1353"
+  ],
+  "issn-type": [
+   {
+    "value": "0916-8524",
+    "type": "print"
+   },
+   {
+    "value": "1745-1353",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     1
+    ]
+   ]
+  },
+  "article-number": "2025ECP5032"
+ }
+}

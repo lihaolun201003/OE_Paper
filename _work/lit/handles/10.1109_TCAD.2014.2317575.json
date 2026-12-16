@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1109/TCAD.2014.2317575",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "http://ieeexplore.ieee.org/document/6816121/"
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-29T12:58:43Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20160811142505818"
+   },
+   "ttl": 86400,
+   "timestamp": "2016-08-11T22:19:38Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1109",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-29T12:58:43Z"
+  }
+ ]
+}

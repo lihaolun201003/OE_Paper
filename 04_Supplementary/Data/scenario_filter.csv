@@ -1,0 +1,6 @@
+﻿step,remaining_candidates,removed_at_step,represented_connections
+all,9427,0,1024
+all_32_present,8395,1032,1024
+exclude_guarded,8364,31,1024
+ten_local_caps,8332,32,1024
+other_22_caps,8318,14,1024

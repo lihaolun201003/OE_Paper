@@ -1,0 +1,1115 @@
+{
+ "id": "https://openalex.org/W4416429549",
+ "doi": "https://doi.org/10.1109/iccad66269.2025.11240866",
+ "title": "Constraints-aware Adaptive Routing with Hybrid Waveguides for Photonic Integrated Circuits",
+ "display_name": "Constraints-aware Adaptive Routing with Hybrid Waveguides for Photonic Integrated Circuits",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-10-26",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4416429549",
+  "doi": "https://doi.org/10.1109/iccad66269.2025.11240866"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/iccad66269.2025.11240866",
+  "doi": "https://doi.org/10.1109/iccad66269.2025.11240866",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/iccad66269.2025.11240866",
+  "pdf_url": null,
+  "source": null,
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W7106162986",
+   "display_name": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4416429549",
+  "https://openalex.org/W7106162986"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5109444801",
+    "display_name": "Yuchao Wu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0007-5923-3780",
+    "observed_orcids": [
+     "https://orcid.org/0009-0007-5923-3780"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405261251",
+     "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+     "ror": "https://ror.org/050h0vm43",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuchao Wu",
+   "raw_affiliation_strings": [
+    "Guangdong-Macao Joint Laboratory for Modular Chip Design and Testing, HKUST(GZ)",
+    "HKUST(GZ),Microelectronics Thrust"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Guangdong-Macao Joint Laboratory for Modular Chip Design and Testing, HKUST(GZ)",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    },
+    {
+     "raw_affiliation_string": "HKUST(GZ),Microelectronics Thrust",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Xiaofei Yu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405261251",
+     "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+     "ror": "https://ror.org/050h0vm43",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiaofei Yu",
+   "raw_affiliation_strings": [
+    "HKUST(GZ),Microelectronics Thrust"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "HKUST(GZ),Microelectronics Thrust",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5136721748",
+    "display_name": "Xianyi Feng",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405261251",
+     "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+     "ror": "https://ror.org/050h0vm43",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xianyi Feng",
+   "raw_affiliation_strings": [
+    "HKUST(GZ),Microelectronics Thrust"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "HKUST(GZ),Microelectronics Thrust",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5001030570",
+    "display_name": "Yeyu Tong",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7867-1918",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7867-1918"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405261251",
+     "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+     "ror": "https://ror.org/050h0vm43",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yeyu Tong",
+   "raw_affiliation_strings": [
+    "Guangdong-Macao Joint Laboratory for Modular Chip Design and Testing, HKUST(GZ)",
+    "HKUST(GZ),Microelectronics Thrust"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Guangdong-Macao Joint Laboratory for Modular Chip Design and Testing, HKUST(GZ)",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    },
+    {
+     "raw_affiliation_string": "HKUST(GZ),Microelectronics Thrust",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5071995111",
+    "display_name": "Yuzhe Ma",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3612-4182",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3612-4182"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405261251",
+     "display_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+     "ror": "https://ror.org/050h0vm43",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuzhe Ma",
+   "raw_affiliation_strings": [
+    "HKUST(GZ),Microelectronics Thrust"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "HKUST(GZ),Microelectronics Thrust",
+     "institution_ids": [
+      "https://openalex.org/I4405261251"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I4405261251"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 3.4145,
+ "has_fulltext": false,
+ "cited_by_count": 3,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.91056096,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 83,
+  "max": 87
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "8"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.5663999915122986,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.5663999915122986,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "score": 0.25459998846054077,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10829",
+   "display_name": "Interconnection Networks and Systems",
+   "score": 0.11789999902248383,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/photonic-integrated-circuits",
+   "display_name": "photonic integrated circuits",
+   "score": 0.9409999847412109
+  },
+  {
+   "id": "https://openalex.org/keywords/insertion-loss-reduction",
+   "display_name": "insertion loss reduction",
+   "score": 0.6830000281333923
+  },
+  {
+   "id": "https://openalex.org/keywords/mixed-integer-linear-programming",
+   "display_name": "mixed-integer linear programming",
+   "score": 0.8090000152587891
+  },
+  {
+   "id": "https://openalex.org/keywords/bend-minimization",
+   "display_name": "bend minimization",
+   "score": 0.7289999723434448
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.5924999713897705
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.5694000124931335
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.5557000041007996
+  },
+  {
+   "id": "https://openalex.org/C90327742",
+   "wikidata": "https://www.wikidata.org/wiki/Q947396",
+   "display_name": "Insertion loss",
+   "level": 2,
+   "score": 0.5076000094413757
+  },
+  {
+   "id": "https://openalex.org/C2779753020",
+   "wikidata": "https://www.wikidata.org/wiki/Q19929660",
+   "display_name": "Transmission loss",
+   "level": 2,
+   "score": 0.48669999837875366
+  },
+  {
+   "id": "https://openalex.org/C2776257435",
+   "wikidata": "https://www.wikidata.org/wiki/Q1576430",
+   "display_name": "Bandwidth (computing)",
+   "level": 2,
+   "score": 0.4560999870300293
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.4503999948501587
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.4426000118255615
+  },
+  {
+   "id": "https://openalex.org/C530198007",
+   "wikidata": "https://www.wikidata.org/wiki/Q80831",
+   "display_name": "Integrated circuit",
+   "level": 2,
+   "score": 0.4171999990940094
+  },
+  {
+   "id": "https://openalex.org/C134146338",
+   "wikidata": "https://www.wikidata.org/wiki/Q1815901",
+   "display_name": "Electronic circuit",
+   "level": 2,
+   "score": 0.40720000863075256
+  },
+  {
+   "id": "https://openalex.org/C165064840",
+   "wikidata": "https://www.wikidata.org/wiki/Q1321061",
+   "display_name": "Matching (statistics)",
+   "level": 2,
+   "score": 0.385699987411499
+  },
+  {
+   "id": "https://openalex.org/C22799297",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Photonic integrated circuit",
+   "level": 3,
+   "score": 0.37540000677108765
+  },
+  {
+   "id": "https://openalex.org/C56086750",
+   "wikidata": "https://www.wikidata.org/wiki/Q6042592",
+   "display_name": "Integer programming",
+   "level": 2,
+   "score": 0.362199991941452
+  },
+  {
+   "id": "https://openalex.org/C111335779",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454686",
+   "display_name": "Reduction (mathematics)",
+   "level": 2,
+   "score": 0.35120001435279846
+  },
+  {
+   "id": "https://openalex.org/C761482",
+   "wikidata": "https://www.wikidata.org/wiki/Q118093",
+   "display_name": "Transmission (telecommunications)",
+   "level": 2,
+   "score": 0.33480000495910645
+  },
+  {
+   "id": "https://openalex.org/C62469222",
+   "wikidata": "https://www.wikidata.org/wiki/Q17092103",
+   "display_name": "Hybrid algorithm (constraint satisfaction)",
+   "level": 5,
+   "score": 0.30880001187324524
+  },
+  {
+   "id": "https://openalex.org/C204948658",
+   "wikidata": "https://www.wikidata.org/wiki/Q1119410",
+   "display_name": "Static routing",
+   "level": 4,
+   "score": 0.29829999804496765
+  },
+  {
+   "id": "https://openalex.org/C41045048",
+   "wikidata": "https://www.wikidata.org/wiki/Q202843",
+   "display_name": "Linear programming",
+   "level": 2,
+   "score": 0.2833999991416931
+  },
+  {
+   "id": "https://openalex.org/C160724564",
+   "wikidata": "https://www.wikidata.org/wiki/Q1620670",
+   "display_name": "Wavelength-division multiplexing",
+   "level": 3,
+   "score": 0.27390000224113464
+  },
+  {
+   "id": "https://openalex.org/C76522221",
+   "wikidata": "https://www.wikidata.org/wiki/Q5035396",
+   "display_name": "Multipath routing",
+   "level": 5,
+   "score": 0.27090001106262207
+  },
+  {
+   "id": "https://openalex.org/C2765594",
+   "wikidata": "https://www.wikidata.org/wiki/Q2624187",
+   "display_name": "Integrated circuit layout",
+   "level": 3,
+   "score": 0.2689000070095062
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.2676999866962433
+  },
+  {
+   "id": "https://openalex.org/C186370098",
+   "wikidata": "https://www.wikidata.org/wiki/Q442787",
+   "display_name": "Energy (signal processing)",
+   "level": 2,
+   "score": 0.26489999890327454
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/iccad66269.2025.11240866",
+   "doi": "https://doi.org/10.1109/iccad66269.2025.11240866",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/iccad66269.2025.11240866",
+   "pdf_url": null,
+   "source": null,
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.8970999717712402,
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320324202",
+   "display_name": "Guangdong Science and Technology Department",
+   "ror": "https://ror.org/00tjzgn92"
+  }
+ ],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 20,
+ "referenced_works": [
+  "https://openalex.org/W592715486",
+  "https://openalex.org/W2007745306",
+  "https://openalex.org/W2042211879",
+  "https://openalex.org/W2106657926",
+  "https://openalex.org/W2112888151",
+  "https://openalex.org/W2127741191",
+  "https://openalex.org/W2153580689",
+  "https://openalex.org/W2789555118",
+  "https://openalex.org/W2885377007",
+  "https://openalex.org/W3123334511",
+  "https://openalex.org/W3143637851",
+  "https://openalex.org/W4243813573",
+  "https://openalex.org/W4386763911",
+  "https://openalex.org/W4387451994",
+  "https://openalex.org/W4392563343",
+  "https://openalex.org/W4394727812",
+  "https://openalex.org/W4395467444",
+  "https://openalex.org/W4407956947",
+  "https://openalex.org/W4410552918",
+  "https://openalex.org/W4410583470"
+ ],
+ "related_works": [
+  "https://openalex.org/W4410027581",
+  "https://openalex.org/W4243813573",
+  "https://openalex.org/W4410583470",
+  "https://openalex.org/W4408395328",
+  "https://openalex.org/W4390046445",
+  "https://openalex.org/W7172276678",
+  "https://openalex.org/W4415444095",
+  "https://openalex.org/W7141347440",
+  "https://openalex.org/W4412990677",
+  "https://openalex.org/W4311307603"
+ ],
+ "abstract_inverted_index": {
+  "Photonic": [
+   0
+  ],
+  "integrated": [
+   1
+  ],
+  "circuits": [
+   2
+  ],
+  "(PICs)": [
+   3
+  ],
+  "have": [
+   4,
+   33
+  ],
+  "emerged": [
+   5
+  ],
+  "as": [
+   6
+  ],
+  "a": [
+   7,
+   78,
+   112
+  ],
+  "promising": [
+   8
+  ],
+  "solution": [
+   9
+  ],
+  "for": [
+   10,
+   43,
+   66
+  ],
+  "next-generation": [
+   11
+  ],
+  "computing": [
+   12
+  ],
+  "and": [
+   13,
+   20,
+   50,
+   99,
+   132,
+   163,
+   174
+  ],
+  "interconnects,": [
+   14
+  ],
+  "delivering": [
+   15
+  ],
+  "enhanced": [
+   16
+  ],
+  "performance": [
+   17,
+   49
+  ],
+  "in": [
+   18,
+   159,
+   170,
+   176,
+   179
+  ],
+  "bandwidth": [
+   19
+  ],
+  "energy": [
+   21
+  ],
+  "efficiency": [
+   22
+  ],
+  "compared": [
+   23,
+   143
+  ],
+  "to": [
+   24,
+   47,
+   127,
+   144,
+   155
+  ],
+  "conventional": [
+   25
+  ],
+  "electronics.": [
+   26
+  ],
+  "Previous": [
+   27
+  ],
+  "studies": [
+   28
+  ],
+  "on": [
+   29,
+   157
+  ],
+  "automatic": [
+   30,
+   118
+  ],
+  "optical": [
+   31
+  ],
+  "routing": [
+   32,
+   62,
+   81,
+   109,
+   161
+  ],
+  "typically": [
+   34
+  ],
+  "assumed": [
+   35
+  ],
+  "uniform": [
+   36
+  ],
+  "waveguide": [
+   37,
+   45,
+   61,
+   72,
+   85,
+   104,
+   125
+  ],
+  "classes,": [
+   38
+  ],
+  "neglecting": [
+   39
+  ],
+  "the": [
+   40
+  ],
+  "real-world": [
+   41
+  ],
+  "requirement": [
+   42
+  ],
+  "multiple": [
+   44
+  ],
+  "types": [
+   46,
+   126
+  ],
+  "enhance": [
+   48,
+   108
+  ],
+  "integration": [
+   51
+  ],
+  "density.": [
+   52
+  ],
+  "To": [
+   53
+  ],
+  "address": [
+   54
+  ],
+  "this": [
+   55
+  ],
+  "gap,": [
+   56
+  ],
+  "we": [
+   57
+  ],
+  "propose": [
+   58
+  ],
+  "an": [
+   59,
+   165
+  ],
+  "adaptive": [
+   60
+  ],
+  "framework": [
+   63
+  ],
+  "explicitly": [
+   64
+  ],
+  "tailored": [
+   65
+  ],
+  "PICs": [
+   67
+  ],
+  "that": [
+   68,
+   83
+  ],
+  "effectively": [
+   69
+  ],
+  "handles": [
+   70
+  ],
+  "hybrid": [
+   71,
+   103
+  ],
+  "classes.": [
+   73
+  ],
+  "Our": [
+   74
+  ],
+  "method": [
+   75
+  ],
+  "starts": [
+   76
+  ],
+  "with": [
+   77,
+   102,
+   135
+  ],
+  "fast": [
+   79
+  ],
+  "initial": [
+   80
+  ],
+  "algorithm": [
+   82,
+   148
+  ],
+  "optimizes": [
+   84
+  ],
+  "paths,": [
+   86
+  ],
+  "considering": [
+   87
+  ],
+  "target": [
+   88
+  ],
+  "net": [
+   89
+  ],
+  "lengths": [
+   90
+  ],
+  "or": [
+   91
+  ],
+  "length": [
+   92
+  ],
+  "matching": [
+   93,
+   137
+  ],
+  "constraints": [
+   94
+  ],
+  "among": [
+   95
+  ],
+  "nets,": [
+   96
+  ],
+  "minimizing": [
+   97
+  ],
+  "bends,": [
+   98
+  ],
+  "ensuring": [
+   100
+  ],
+  "compatibility": [
+   101
+  ],
+  "usage.": [
+   105
+  ],
+  "We": [
+   106
+  ],
+  "further": [
+   107
+  ],
+  "quality": [
+   110
+  ],
+  "using": [
+   111
+  ],
+  "mixed": [
+   113
+  ],
+  "integer": [
+   114
+  ],
+  "linear": [
+   115
+  ],
+  "programming": [
+   116
+  ],
+  "(MILP)-based": [
+   117
+  ],
+  "transition": [
+   119
+  ],
+  "insertion": [
+   120,
+   151,
+   172
+  ],
+  "technique,": [
+   121
+  ],
+  "strategically": [
+   122
+  ],
+  "employing": [
+   123
+  ],
+  "different": [
+   124
+  ],
+  "significantly": [
+   128
+  ],
+  "reduce": [
+   129
+  ],
+  "transmission": [
+   130
+  ],
+  "loss": [
+   131,
+   152,
+   173,
+   178
+  ],
+  "ensure": [
+   133
+  ],
+  "compliance": [
+   134
+  ],
+  "stringent": [
+   136
+  ],
+  "constraints.": [
+   138,
+   185
+  ],
+  "Experimental": [
+   139
+  ],
+  "results": [
+   140
+  ],
+  "show": [
+   141
+  ],
+  "that,": [
+   142
+  ],
+  "prior": [
+   145
+  ],
+  "approaches,": [
+   146
+  ],
+  "our": [
+   147
+  ],
+  "reduces": [
+   149
+  ],
+  "total": [
+   150,
+   171
+  ],
+  "by": [
+   153
+  ],
+  "up": [
+   154
+  ],
+  "37%": [
+   156
+  ],
+  "average": [
+   158,
+   166
+  ],
+  "target-length": [
+   160
+  ],
+  "scenarios,": [
+   162
+  ],
+  "achieves": [
+   164
+  ],
+  "reduction": [
+   167
+  ],
+  "of": [
+   168
+  ],
+  "5%": [
+   169
+  ],
+  "14%": [
+   175
+  ],
+  "maximum": [
+   177
+  ],
+  "multi-net": [
+   180
+  ],
+  "cases": [
+   181
+  ],
+  "while": [
+   182
+  ],
+  "satisfying": [
+   183
+  ],
+  "all": [
+   184
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416429549",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-12-15T07:48:57.085620",
+ "created_date": "2025-11-20T00:00:00"
+}

@@ -1,0 +1,6 @@
+Checking E1_family_pure
+[validate] validation_pass=True geometry_pass=True contract_pass=True violations=0 crossings=6803
+E1_family_pure d60bcd0a9a2f9926876c65989f63c00123b55f3cf57e17fcafc87257e3feea66 True []
+Checking E3_family_pure_sa_seed51
+[validate] validation_pass=True geometry_pass=True contract_pass=True violations=0 crossings=3500
+E3_family_pure_sa_seed51 aba83566d7dcad5596db6df8df2f9e2c91157fb9bf81226ef00bd31bd3830b6d True []

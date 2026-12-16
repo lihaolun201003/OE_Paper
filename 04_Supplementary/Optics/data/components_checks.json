@@ -1,0 +1,111 @@
+{
+  "result": "PASS",
+  "audit": "components",
+  "checks": {
+    "n_component_grades": 398,
+    "matched_turns": {
+      "fund_all": {
+        "n": 11,
+        "improved": 8,
+        "worse_ids": [
+          697,
+          873,
+          897
+        ],
+        "traditional_db": 0.17457055763046878,
+        "installed_db": 0.11013109999916147,
+        "delta_db": -0.0644394576313073,
+        "sum_including_length_over_1024_db": -0.000697407254268179
+      },
+      "fund_both_pass_screen": {
+        "n": 8,
+        "improved": 6,
+        "worse_ids": [
+          697,
+          873
+        ],
+        "traditional_db": 0.17646230874435156,
+        "installed_db": 0.11129237221809986,
+        "delta_db": -0.0651699365262517,
+        "sum_including_length_over_1024_db": -0.0005141352553953347
+      },
+      "guided_all": {
+        "n": 11,
+        "improved": 9,
+        "worse_ids": [
+          697,
+          897
+        ],
+        "traditional_db": 0.15027814413511972,
+        "installed_db": 0.07635946714646172,
+        "delta_db": -0.073918676988658,
+        "sum_including_length_over_1024_db": -0.0007992348059584698
+      },
+      "guided_both_pass_screen": {
+        "n": 8,
+        "improved": 7,
+        "worse_ids": [
+          697
+        ],
+        "traditional_db": 0.1496032961361624,
+        "installed_db": 0.0807554677127223,
+        "delta_db": -0.06884782842344012,
+        "sum_including_length_over_1024_db": -0.0005428687858421191
+      }
+    },
+    "angular_diagnostics": {
+      "fund": {
+        "clusters": 181,
+        "above_005": 10,
+        "below_minus_005": 13,
+        "channel_699": {
+          "G4": -0.06338217706752272,
+          "variable_radius": 0.03490661005110419
+        }
+      },
+      "guided": {
+        "clusters": 181,
+        "above_005": 11,
+        "below_minus_005": 9,
+        "channel_699": {
+          "G4": -0.004353444569313738,
+          "variable_radius": 0.009733322160008516
+        }
+      },
+      "shape_example": {
+        "incident": 108.0,
+        "angle_deg": 9.086389407432714,
+        "fund_arc_db": 0.40119931341465603,
+        "fund_tangent_db": 0.33512538955291443,
+        "fund_delta_db": 0.0660739238617416
+      }
+    },
+    "default_launch_overlap": 0.9963838
+  },
+  "maximum_absolute_residual": {
+    "Cartesian charge dB": 0.0,
+    "Cartesian monitor dB": 0.0,
+    "FullWAVE file injection diagnostic dB": 0.0,
+    "adopted mesh dB": 0.0,
+    "archived raw endpoint dB": 0.0,
+    "cluster reported tier dB": 0.0,
+    "crossing charge dB": 0.0,
+    "crossing held-out dB": 0.0,
+    "crossing hold-out RMSE dB": 1.0842021724855044e-18,
+    "crossing max MF dB": 0.0,
+    "curvature example dB": 0.0,
+    "grid control dB": 0.0,
+    "independent scalar disagreement dB": 0.0,
+    "moving-frame vertical dB": 0.0,
+    "native grid level dB": 0.0,
+    "nominal crossing F dB": 0.0,
+    "paired delta dB": 0.0,
+    "paired spatial dB": 0.0,
+    "paired traditional dB": 0.0,
+    "planar pricing dB": 0.0,
+    "power excess": 0.0,
+    "scalar F minus M dB": 0.0,
+    "spatial charge dB": 0.0,
+    "successive grid step dB": 0.0
+  }
+}

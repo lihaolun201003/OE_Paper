@@ -1,0 +1,1059 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 3082711,
+  "items": [
+   {
+    "DOI": "10.1109/iccad66269.2025.11240866",
+    "title": [
+     "Constraints-aware Adaptive Routing with Hybrid Waveguides for Photonic Integrated Circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       26
+      ]
+     ]
+    },
+    "container-title": [
+     "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+    ],
+    "author": [
+     {
+      "given": "Yuchao",
+      "family": "Wu",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "HKUST(GZ),Microelectronics Thrust"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaofei",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "HKUST(GZ),Microelectronics Thrust"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xianyi",
+      "family": "Feng",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "HKUST(GZ),Microelectronics Thrust"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yeyu",
+      "family": "Tong",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "HKUST(GZ),Microelectronics Thrust"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuzhe",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "HKUST(GZ),Microelectronics Thrust"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1-8"
+   },
+   {
+    "DOI": "10.1201/b14722-5",
+    "title": [
+     "Three-Dimensional Optical Waveguides"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       7,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "Wireless And Guided Wave Electromagnetics"
+    ],
+    "page": "153-202"
+   },
+   {
+    "DOI": "10.1117/12.572408",
+    "title": [
+     "Tunable hollow optical waveguides for photonic integrated circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       10,
+       25
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optomechatronic Micro/Nano Components, Devices, and Systems"
+    ],
+    "author": [
+     {
+      "given": "Fumio",
+      "family": "Koyama",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "5604",
+    "page": "146"
+   },
+   {
+    "DOI": "10.62660/bcstu/2.2024.24",
+    "title": [
+     "Characterisation of optical waveguides for photonic integrated circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       21
+      ]
+     ]
+    },
+    "container-title": [
+     "Вісник Черкаського державного технологічного університету"
+    ],
+    "author": [
+     {
+      "given": "Iryna",
+      "family": "Avdieionok",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Volodymyr",
+      "family": "Borovytskyi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "29",
+    "issue": "2",
+    "page": "24-31"
+   },
+   {
+    "DOI": "10.1038/srep00094",
+    "title": [
+     "All-optical routing and switching for three-dimensional photonic circuitry"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       9,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Scientific Reports"
+    ],
+    "author": [
+     {
+      "given": "Robert",
+      "family": "Keil",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Matthias",
+      "family": "Heinrich",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Felix",
+      "family": "Dreisow",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Thomas",
+      "family": "Pertsch",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andreas",
+      "family": "Tünnermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stefan",
+      "family": "Nolte",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Demetrios N.",
+      "family": "Christodoulides",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alexander",
+      "family": "Szameit",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "1",
+    "issue": "1"
+   },
+   {
+    "DOI": "10.1063/1.2197942",
+    "title": [
+     "Development of three-dimensional photonic-crystal waveguides at optical-communication wavelengths"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2006,
+       4,
+       24
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Masahiro",
+      "family": "Imada",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Kyoto University Department of Electronic Science and Engineering, , Kyoto 615-8510, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Lye Hoe",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Kyoto University Department of Electronic Science and Engineering, , Kyoto 615-8510, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Makoto",
+      "family": "Okano",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Kyoto University Department of Electronic Science and Engineering, , Kyoto 615-8510, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Shoichi",
+      "family": "Kawashima",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Kyoto University Department of Electronic Science and Engineering, , Kyoto 615-8510, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Susumu",
+      "family": "Noda",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Kyoto University Department of Electronic Science and Engineering, , Kyoto 615-8510, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "88",
+    "issue": "17"
+   },
+   {
+    "DOI": "10.1070/qe1988v018n07abeh012307",
+    "title": [
+     "Waveguide channel components for optical integrated circuits based on three-dimensional optical waveguides"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1988,
+       7,
+       31
+      ]
+     ]
+    },
+    "container-title": [
+     "Soviet Journal of Quantum Electronics"
+    ],
+    "author": [
+     {
+      "given": "A S",
+      "family": "Semenov",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "V L",
+      "family": "Smirnov",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A V",
+      "family": "Shmal'ko",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "18",
+    "issue": "7",
+    "page": "835-853"
+   },
+   {
+    "DOI": "10.31274/rtd-180813-10968",
+    "title": [
+     "Waveguides in three-dimensional photonic bandgap structures"
+    ],
+    "author": [
+     {
+      "given": "Curtis Friedrich",
+      "family": "Sell",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Iowa State University"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.1364/ao.51.006489",
+    "title": [
+     "Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       9,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Optics"
+    ],
+    "author": [
+     {
+      "given": "Ned",
+      "family": "Charles",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nemanja",
+      "family": "Jovanovic",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Simon",
+      "family": "Gross",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Paul",
+      "family": "Stewart",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Barnaby",
+      "family": "Norris",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "John",
+      "family": "O’Byrne",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jon S.",
+      "family": "Lawrence",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Michael J.",
+      "family": "Withford",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Peter G.",
+      "family": "Tuthill",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "51",
+    "issue": "27",
+    "page": "6489"
+   },
+   {
+    "DOI": "10.1063/1.1564282",
+    "title": [
+     "Comparison of three-dimensional photonic crystal slab waveguides with two-dimensional photonic crystal waveguides: Efficient butt coupling into these photonic crystal waveguides"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       5,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Applied Physics"
+    ],
+    "author": [
+     {
+      "given": "N.",
+      "family": "Moll",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "IBM Research, Zurich Research Laboratory, Säumerstrasse 4, 8803 Rüschlikon, Switzerland"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.-L.",
+      "family": "Bona",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "IBM Research, Zurich Research Laboratory, Säumerstrasse 4, 8803 Rüschlikon, Switzerland"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "93",
+    "issue": "9",
+    "page": "4986-4991"
+   },
+   {
+    "DOI": "10.1088/978-0-7503-6428-7ch3",
+    "title": [
+     "Three-dimensional printing of optical waveguides"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Additive Manufacturing in Optics and Photonics"
+    ],
+    "author": [
+     {
+      "given": "Ricardo",
+      "family": "Oliveira",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Instituto de Telecomunicações and University of Aveiro, Campus Universitário de Santiago",
+        "place": [
+         "Portugal"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Nuno",
+      "family": "Valente",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Instituto de Telecomunicações and University of Aveiro, Campus Universitário de Santiago",
+        "place": [
+         "Portugal"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "3-1-3-49"
+   },
+   {
+    "DOI": "10.1109/leos.1999.811813",
+    "title": [
+     "Highly-confined waveguides in three-dimensional photonic crystal"
+    ],
+    "container-title": [
+     "1999 IEEE LEOS Annual Meeting Conference Proceedings. LEOS'99. 12th Annual Meeting. IEEE Lasers and Electro-Optics Society 1999 Annual Meeting (Cat. No.99CH37009)"
+    ],
+    "author": [
+     {
+      "given": "A.",
+      "family": "Chutinan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Noda",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "2",
+    "page": "491-492"
+   },
+   {
+    "DOI": "10.1016/j.photonics.2008.03.002",
+    "title": [
+     "Waveguide circuits in three-dimensional photonic crystals"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "Photonics and Nanostructures - Fundamentals and Applications"
+    ],
+    "author": [
+     {
+      "given": "Rana",
+      "family": "Biswas",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Christensen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Muehlmeier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Tuttle",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.-M.",
+      "family": "Ho",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6",
+    "issue": "2",
+    "page": "134-141"
+   },
+   {
+    "DOI": "10.1143/jjap.39.2353",
+    "title": [
+     "Design for Waveguides in Three-Dimensional Photonic Crystals"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2000,
+       4,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Japanese Journal of Applied Physics"
+    ],
+    "author": [
+     {
+      "given": "Alongkarn Chutinan",
+      "family": "Alongkarn Chutinan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Susumu Noda",
+      "family": "Susumu Noda",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "39",
+    "issue": "4S",
+    "page": "2353"
+   },
+   {
+    "DOI": "10.1364/ofc.2011.othy1",
+    "title": [
+     "Photonic Integrated Circuits for Optical Routing and Switching Applications"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "container-title": [
+     "Optical Fiber Communication Conference/National Fiber Optic Engineers Conference 2011"
+    ],
+    "author": [
+     {
+      "given": "Milan L.",
+      "family": "Mašanović",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jonathon S.",
+      "family": "Barton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "John",
+      "family": "Parker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Steven",
+      "family": "Nicholes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Emily F.",
+      "family": "Burmeister",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Biljana",
+      "family": "Jevremović",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "John E.",
+      "family": "Bowers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Larry A.",
+      "family": "Coldren",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Daniel J.",
+      "family": "Blumenthal",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "OThY1"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

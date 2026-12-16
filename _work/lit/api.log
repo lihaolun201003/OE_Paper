@@ -1,0 +1,62 @@
+ok cr/Huang2020.json
+ok cr/Brusberg2025.json
+ok oa/Brusberg2025.json
+ok oa/Huang2020.json
+ok oa/Weigel2024.json
+ok cr/Weigel2024.json
+ok query/condrat.json
+ok query/minz.json
+ok query/hybrid.json
+ok query/thomson.json
+ok query/fabric.json
+ok query/autoglass.json
+ok query/crossings.json
+ok query/board.json
+ok query/bpm.json
+FAIL query/xia.json 429
+ok oa/Xia2026.json
+ok cr/Ling2021.json
+ok oa/Ling2021.json
+ok cr/Yu2026.json
+ok oa/Yu2026.json
+ok cr/Charles2012.json
+ok oa/Charles2012.json
+ok oa/Deng2025.json
+ok cr/Deng2025.json
+ok cr/Zhou2026.json
+ok oa/Zhou2026.json
+ok cr/Yoo2016.json
+ok oa/Yoo2016.json
+ok cr/Castro2025.json
+ok oa/Castro2025.json
+ok cr/Suzuki2026.json
+ok oa/Suzuki2026.json
+ok cr/Sacher2017.json
+ok oa/Sacher2017.json
+ok cr/Arriola2013.json
+ok oa/Arriola2013.json
+ok cr/Thomson2007.json
+ok oa/Thomson2007.json
+ok cr/Xiao2025.json
+ok oa/Xiao2025.json
+ok cr/Dangel2015.json
+ok oa/Dangel2015.json
+ok cr/Vogelbacher2019.json
+ok cr/Ishigure2015.json
+ok oa/Vogelbacher2019.json
+ok cr/Kirkpatrick1983.json
+ok oa/Ishigure2015.json
+ok cr/Minz2006.json
+ok oa/Kirkpatrick1983.json
+ok cr/ICCAD2025.json
+ok oa/Minz2006.json
+ok cr/Shang2015.json
+ok oa/ICCAD2025.json
+ok cr/Baghsiahi2014.json
+ok oa/Shang2015.json
+ok oa/Baghsiahi2014.json
+ok oa/Kassis2026.json
+FAIL datacite/Xia2026.json HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /do
+FAIL oa/PHORGE2026.json 404
+FAIL datacite/Kassis2026.json HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /do
+FAIL datacite/PHORGE2026.json HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /do

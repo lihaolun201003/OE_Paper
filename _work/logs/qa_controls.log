@@ -1,0 +1,3 @@
+16.0 16.0.20625
+PASS OE_Author_Workbook 21 rich text fields can be replaced, saved and read back in Word.
+PASS OE_Author_Starter 25 rich text fields can be replaced, saved and read back in Word.

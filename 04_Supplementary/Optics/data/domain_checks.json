@@ -1,0 +1,61 @@
+{
+  "result": "PASS",
+  "audit": "domain",
+  "checks": {
+    "frozen_crossing_names": [
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "variable_radius"
+    ],
+    "VR": {
+      "board": "VR",
+      "routes": 1024,
+      "total_planar_uses": 1479,
+      "unique_planar_keys": 73,
+      "unique_planar_absent": 0,
+      "absent_planar_uses": 0,
+      "routes_missing_planar": 0,
+      "complete_noncrossing_routes": 1024,
+      "guarded_planar_uses": 0,
+      "unique_vertical_keys": 9,
+      "vertical_uses": 1950,
+      "absent_vertical_uses": 0,
+      "physical_events": 1266,
+      "directed_events": 2532,
+      "routes_with_events": 647,
+      "routes_without_events": 377,
+      "frozen_crossing_board_registered": 1,
+      "route_hash_as_VR": 1024,
+      "hash_match_different_neighbors": 0,
+      "hash_match_different_neighbor_angles": 0
+    },
+    "LA": {
+      "board": "LA",
+      "routes": 1024,
+      "total_planar_uses": 1476,
+      "unique_planar_keys": 96,
+      "unique_planar_absent": 11,
+      "absent_planar_uses": 13,
+      "routes_missing_planar": 13,
+      "complete_noncrossing_routes": 1011,
+      "guarded_planar_uses": 0,
+      "unique_vertical_keys": 9,
+      "vertical_uses": 1976,
+      "absent_vertical_uses": 0,
+      "physical_events": 1296,
+      "directed_events": 2592,
+      "routes_with_events": 658,
+      "routes_without_events": 366,
+      "frozen_crossing_board_registered": 0,
+      "route_hash_as_VR": 750,
+      "hash_match_different_neighbors": 101,
+      "hash_match_different_neighbor_angles": 240
+    },
+    "LA_full_v3_rescore": false
+  },
+  "maximum_absolute_residual": {
+    "height integer um": 6.394884621840902e-14
+  }
+}

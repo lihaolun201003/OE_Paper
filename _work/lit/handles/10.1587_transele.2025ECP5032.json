@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1587/transele.2025ECP5032",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://www.jstage.jst.go.jp/article/transele/E109.C/6/E109.C_2025ECP5032/_article"
+   },
+   "ttl": 86400,
+   "timestamp": "2026-05-31T22:09:56Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20260601070954"
+   },
+   "ttl": 86400,
+   "timestamp": "2026-05-31T22:09:56Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1587",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2025-12-07T22:07:39Z"
+  }
+ ]
+}

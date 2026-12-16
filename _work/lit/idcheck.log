@@ -1,0 +1,18 @@
+2 https://doi.org/10.48550/arXiv.2604.12566 302 https://arxiv.org/abs/2604.12566 <html><head><title>Handle Redirect</title></head>
+<body><a href="https://arxiv.org/abs/260
+0 https://doi.org/api/handles/10.48550/arXiv.2604.12566 200  {"responseCode":1,"handle":"10.48550/arXiv.2604.12566","values":[{"index":100,"type":"HS_A
+1 https://hdl.handle.net/api/handles/10.48550/arXiv.2604.12566 200  {"responseCode":1,"handle":"10.48550/arXiv.2604.12566","values":[{"index":100,"type":"HS_A
+4 https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2604.12566 200  {"id":"https://openalex.org/W7154504890","doi":"https://doi.org/10.48550/arxiv.2604.12566"
+5 https://doi.org/api/handles/10.48550/arXiv.2612.19748 200  {"responseCode":1,"handle":"10.48550/arXiv.2612.19748","values":[{"index":100,"type":"HS_A
+7 https://doi.org/10.48550/arXiv.2612.19748 302 https://arxiv.org/abs/2612.19748 <html><head><title>Handle Redirect</title></head>
+<body><a href="https://arxiv.org/abs/261
+6 https://hdl.handle.net/api/handles/10.48550/arXiv.2612.19748 200  {"responseCode":1,"handle":"10.48550/arXiv.2612.19748","values":[{"index":100,"type":"HS_A
+9 https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2612.19748 404  {"error": "Not Found", "message": "Work https://doi.org/10.48550/arXiv.2612.19748 not foun
+3 SSLError HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /dois/10.4855
+10 https://doi.org/api/handles/10.48550/arXiv.2609.00065 200  {"responseCode":1,"handle":"10.48550/arXiv.2609.00065","values":[{"index":100,"type":"HS_A
+11 https://hdl.handle.net/api/handles/10.48550/arXiv.2609.00065 200  {"responseCode":1,"handle":"10.48550/arXiv.2609.00065","values":[{"index":100,"type":"HS_A
+12 https://doi.org/10.48550/arXiv.2609.00065 302 https://arxiv.org/abs/2609.00065 <html><head><title>Handle Redirect</title></head>
+<body><a href="https://arxiv.org/abs/260
+8 SSLError HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /dois/10.4855
+14 https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2609.00065 200  {"id":"https://openalex.org/W7206215664","doi":"https://doi.org/10.48550/arxiv.2609.00065"
+13 SSLError HTTPSConnectionPool(host='api.datacite.org', port=443): Max retries exceeded with url: /dois/10.4855

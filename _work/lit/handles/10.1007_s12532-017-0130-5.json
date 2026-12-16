@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1007/s12532-017-0130-5",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "http://link.springer.com/10.1007/s12532-017-0130-5"
+   },
+   "ttl": 86400,
+   "timestamp": "2017-12-14T04:46:19Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20180310162229872"
+   },
+   "ttl": 86400,
+   "timestamp": "2018-03-10T15:24:01Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1007",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2017-12-14T04:46:19Z"
+  }
+ ]
+}

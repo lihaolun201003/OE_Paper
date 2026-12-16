@@ -1,0 +1,8 @@
+# Tested on Windows with 64-bit Python 3.10.11 and the Arial typeface.
+# These are the direct imports for --full, preflight, and optional PDF restoration.
+# The default offline replay only needs Python 3.10+ and its standard library.
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+Pillow==12.3.0
+PyMuPDF==1.28.2

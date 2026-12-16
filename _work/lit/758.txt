@@ -1,0 +1,938 @@
+
+PAGE 1
+Design of optically path-length-matched,
+three-dimensional photonic circuits
+comprising uniquely
+routed waveguides
+Ned Charles,1,* Nemanja Jovanovic,2,3,4 Simon Gross,2,5 Paul Stewart,1
+Barnaby Norris,1 John O’Byrne,1 Jon S. Lawrence,2,3,4
+Michael J. Withford,2,3,5 and Peter G. Tuthill1,5
+1Sydney Institute for Astronomy (SIFA), School of Physics, University of Sydney, Sydney 2006, Australia
+2MQ Photonics Research Centre, Department of Physics and Astronomy, Macquarie University, NSW 2109, Australia
+3Macquarie University Research Centre for Astronomy, Astrophysics and Astrophotonics,
+Macquarie University, NSW 2109, Australia
+4Australian Astronomical Observatory (AAO), North Ryde, NSW 2113, Australia
+5Centre for Ultrahigh-bandwidth Devices for Optical Systems (CUDOS), Macquarie University, NSW 2109, Australia
+*Corresponding author: ccharles@physics.usyd.edu.au
+Received 5 June 2012; revised 5 August 2012; accepted 13 August 2012;
+posted 14 August 2012 (Doc. ID 170002); published 12 September 2012
+A method for designing physically path-length-matched, three-dimensional photonic circuits is de-
+scribed. We focus specifically on the case in which all the waveguides are uniquely routed from the input
+to output—a problem that has not been addressed to date and that allows for the waveguides to be used
+in interferometric measurements. Circuit elements were fabricated via the femtosecond laser direct-
+write technique. We demonstrate via interferometric methods that the fabricated circuits were indeed
+optically path-length matched to within 45 μm, which is within the coherence length required for many
+applications.
+© 2012 Optical Society of America
+OCIS codes:
+110.3175, 130.3120, 220.2740, 230.7370, 320.7160.
+1.
+Introduction
+Integrated photonic circuits stand poised to make a
+major contribution to a multitude of areas of funda-
+mental science. A recent illustration of their poten-
+tial comes from the field of quantum optics over
+the past four years [1]. This technology has been used
+to realize compact beam combiners (several square
+millimeters in size) that offer unprecedented levels
+of stability as compared with their bulk optics coun-
+terparts, which will enable large-scale quantum
+computing in the future.
+The inherent advantages offered by integrated
+photonic technologies have also attracted intense
+interest within the field of optical stellar interfero-
+metry. Indeed, it was almost 20 years ago that star-
+light
+from
+two
+telescopes
+was
+first
+combined
+interferometrically with the use of a photonic beam
+combiner [2]. In this case, the astronomers were ex-
+ploiting an additional advantage of single-mode
+guided optics commonly referred to as spatial filter-
+ing [3]. This property refers to atmospherically per-
+turbed wavefronts from the stellar target being
+flattened when the light is injected into the funda-
+mental mode of the waveguide. Although this “mode
+cleaning” is inevitably accompanied by coupling loss,
+1559-128X/12/276489-09$15.00/0
+© 2012 Optical Society of America
+20 September 2012 / Vol. 51, No. 27 / APPLIED OPTICS
+6489
+
+
+PAGE 2
+the fact that the two beams have flat wavefronts that
+are spatially constant results in high signal-to-noise
+ratio measurements of the fringe visibilities [3]. It is
+this additional spatial filtering property that has mo-
+tivated advanced developments of beam combining
+technologies over the past 20 years in this field [4,5].
+The key requirement for any type of interfero-
+metric beam combiner is that the paths that the light
+takes through the interferometer must be matched
+in length to be within the coherence length of the
+light. So far, this has been achieved in both two-
+dimensional
+(2D)
+and
+three-dimensional
+(3D)
+integrated platforms through waveguide route sym-
+metry (i.e., the waveguides are simply mirror images
+of one another), with fine-tuning enabled by means of
+an optical delay line [6,7]. Emerging applications,
+however, place specific constraints on the location
+of the input-output positions of the waveguides on
+the end facets of the chip such that each waveguide
+must take a unique route through the device. One
+such application is pupil remapping, which, in some
+cases, requires the waveguides to be remapped in
+three dimensions from a 2D array at the input to
+a linear array at the output [8,9].
+Although complex 3D circuit designs with unique
+start and end points have been proposed in the past
+[10], they have not incorporated path-length match-
+ing. To match the optical paths through all arms of
+the device, an iterative mathematical routine, based
+on adjusting the curvature and direction of each route
+individually, has been developed. To date, few such al-
+gorithms have been described in the literature, with
+some of the most developed work appearing in the
+field of machine vision for which they were used in a
+completely different context for image and shape
+recognition [11–13]. Nevertheless, these concepts
+spring from the same foundation as the path-length-
+matching algorithm for photonic devices presented in
+this paper.
+We present the first, to the best of our knowledge,
+experimental campaign aimed at designing optically
+path-length-matched
+photonic
+circuitry,
+which
+consists of uniquely routed waveguides in three di-
+mensions. Considerable interplay among design,
+fabrication, and testing was required over several
+generations of devices to understand the key limita-
+tions to performance and develop strategies to miti-
+gate losses. In Section 2, we discuss the techniques
+and constraints for designing path-length-matched
+waveguides. This section demonstrates that when
+all the constraints are considered in unison, the de-
+sign process becomes complex in nature. In Section 3,
+we consider the bend and transition losses and devel-
+op techniques for predicting the throughputs of the
+waveguides. In Section 4, we look at optimizing
+the throughput of the guides. Section 5 describes the
+design and predicted performance of an optimized
+pupil-remapping device, which consists of eight
+waveguides. Section 6 summarizes the laboratory
+results for the performance of an eight waveguide
+pupil-remapper fabricated by ultrafast laser inscrip-
+tion (ULI).
+2.
+Waveguide Curve Design and Path-Length
+Matching
+To design efficient, path-length-matched circuits,
+it is important to first determine the constraints
+of the system. As our goal was to design pupil-
+remapping devices, we were constrained by the
+requirements for this specific science application.
+First, in our application, a pupil-remapping device
+requires that the waveguides are located along the
+nodal points of a hexagonal lattice at the input of
+the chip so that a microlens array can be used to in-
+ject starlight into each waveguide. The waveguides
+are remapped into a linear array with an equidistant
+spacing across the output of the device. It is impor-
+tant that the waveguides intersect the output facet at
+right angles to ensure maximum coupling. Finally, to
+maximize the throughputs, the guides must be con-
+tinuous with minimal curvature along their entire
+lengths. Our first-pass solution to generate the wave-
+guide trajectories relied on cubic splines, as illu-
+strated by the solid curve in Fig. 1.
+The spline curve was created by initially defining
+three points along the device, such as those indicated
+by the dots on the solid line in Fig. 1.
+First, the end points were fixed to the required
+input-output coordinates and then the route could
+be adjusted by moving the central point within a mid-
+plane that was halfway between the two ends. This is
+a relatively easy concept to extrapolate to three
+dimensions. An interpolating cubic-spline algorithm
+[14,15] was used to generate the curves between the
+user-defined points. In the devices illustrated here,
+1 mm long straight sections of waveguide were used
+at either end of the device to ensure orthogonality of
+the guides to the end facets. A second curve (dotted
+line) is shown in Fig. 1 with an offset in width, be-
+tween the input and output, half of that of Waveguide
+1. Because Waveguide 2 shares the same start
+point but has half the width offset of Waveguide 1,
+Waveguide 2 is shorter and hence the path lengths
+are not matched.
+Fig. 1.
+(Color online) Original cubic-spline-based waveguide (so-
+lid line), a second waveguide with a different output coordinate
+(dotted line), and its path-length-matched equivalent (dashed line).
+6490
+APPLIED OPTICS / Vol. 51, No. 27 / 20 September 2012
+
+
+PAGE 3
+To match the path lengths of the waveguides, the
+midpoint of the second curve was shifted up in small
+increments, as shown by the dashed line in Fig. 1. At
+each increment, the path length was recalculated.
+The
+procedure
+was
+repeated
+until
+path-length
+matching to within 0.1 μm was achieved between
+the waveguides. In the case in which there are many
+waveguides to be path-length matched (our first-
+generation pupil-remapping device employed eight
+guides), then the waveguide with the largest lateral
+offset between input and output should be used to set
+the path length for all of the other guides to match.
+Matching waveguide routes physically compensates
+for the majority of the path-length mismatch as op-
+tical effects, such as inhomogeneities in waveguides,
+are minor in comparison.
+Using a 2D path-length-matched spline curve,
+such as those in Fig. 1, it is relatively simple to create
+a 3D route for the waveguide. First, we take the co-
+ordinate of the end point within the output plane and
+project it back onto the input plane, as shown in
+Fig. 2, to determine the lateral offset of the spline
+curve, which is given by the length of r. This offset
+is equivalent to the lateral distance between the dots
+at the input and output of the waveguide routes
+shown in Fig. 1. Therefore, by designing a 2D route
+with a lateral offset that matches the length of r, and
+simply rotating it about the z axis, it is possible to
+realize a curve in 3D cylindrical coordinates, which
+can then be translated into Cartesian coordinates.
+When fabricating the waveguides in 3D space, ad-
+ditional design constraints must be considered. For
+example, the waveguides must be spatially sepa-
+rated sufficiently to minimize evanescent cross cou-
+pling, which is achieved by maintaining a minimum
+proximity of 30 μm between any two guides. In addi-
+tion, several constraints are brought about by the
+fabrication technique itself. For the case of the pupil
+remappers, ULI was the fabrication technique of
+choice because of its applicability to 3D architectures
+[16]. One distinct consideration of this fabrication
+technique, in the absence of an adaptive optics sys-
+tem [17], is the limited depth range over which the
+device can be fabricated because of distortions of the
+focal spot size induced by the air-glass interface [18].
+An oil immersion objective lens can be used to miti-
+gate the influence of spherical aberration. The phys-
+ical working distance of such objectives is typically
+limited to a few hundred microns (450 μm for the ob-
+jective used in this work). The second consideration
+imposed by ULI is that the laser cannot be focused
+through a previously modified region of substrate
+without aberration. Doing so would cause the focal
+volume to be modified and hence the waveguide
+properties to be altered locally, reducing waveguide
+performance. This translates into a requirement that
+all waveguide crossings, viewed from above, could
+not be so entangled as to pass both over and under
+at separate places for any pair of guides. This
+also meant that the waveguides were fabricated in
+sequence from the deepest to the shallowest.
+To satisfy these additional constraints, a new de-
+sign variable had to be introduced. This new variable
+allowed for an extra component of rotation in three
+dimensions about an axis formed by the two end
+points. By adjusting the rotation angle of the center
+point in space, and then path-length matching the
+waveguide at that position, it was possible to satisfy
+all of the criteria. The effect of performing this extra
+rotation can be illustrated by inspecting the 3D path
+of a waveguide as a series of 2D projections onto the
+x −z and y −z planes as depicted in Fig. 3.
+By employing the outlined techniques, it was found
+to be possible, with some care and effort, to position
+multiple waveguides in 3D space within the limited
+depth
+range,
+while
+maintaining
+the
+minimum
+proximity between waveguides. One such pupil-
+remapping device that
+consists of
+eight
+wave-
+guides is shown in Fig. 4. These waveguides were
+Fig. 2.
+3D plot showing start and end points, along with end-
+point projection and values needed for conversion from cylindrical
+to Cartesian coordinates.
+Fig. 3.
+(Color online) 3D waveguide before and after rotation
+about the axis formed by the end points. (a) and (b) show the
+2D projections in the x −z and y −z planes, respectively. (c) shows
+the effect of the rotation in three dimensions from a viewpoint like
+that depicted in Fig. 2.
+20 September 2012 / Vol. 51, No. 27 / APPLIED OPTICS
+6491
+
+
+PAGE 4
+designed to be physically path-length matched to
+within 0.1 μm.
+3.
+Curvature and Power Loss
+The curvature of a waveguide at any point can be
+characterized by an osculating circle that best fits
+the curve locally. The radius of this osculating circle
+is known as the radius of curvature. This radius can
+be used to calculate the bend loss in a waveguide by
+calculating the difference between input power and
+output power using the following equation [19]:
+Pz  P0 exp−γz;
+(1)
+where z is the position along the waveguide from the
+input and γ is the bend loss coefficient. The bend loss
+coefficient for a step-index profile is given by the fol-
+lowing equation:
+γ 
+π
+p
+2ρ
+ ρ
+Rc
+1∕2
+U2
+V2W1.5
+1
+K2
+1Wexp
+−4
+3
+Rc
+ρ
+W3D
+V2
+
+; (2)
+where ρ is the radius of the core of the waveguide, Rc
+the radius of curvature, V is the normalized fre-
+quency, and U and W are the bulk refractive index
+parameters given by
+U  ρk2n2co −β21∕2;
+(3)
+W  ρβ2 −k2n2
+cl1∕2;
+(4)
+where β is the waveguide propagation constant, and
+nco and ncl are the indices of refraction for the core
+and bulk refractive index of the waveguide, respec-
+tively. D is based on these indices of refraction and
+given by
+D  n2co −n2
+cl
+2n2co
+:
+(5)
+A combination of Eqs. (1) and (2) reveals that the
+transmitted power through a curved waveguide is re-
+lated to the radius of curvature by a double exponen-
+tial function. This is critical as small changes in
+radius of curvature can cause very large changes
+in bend loss. Furthermore, bend loss is also influ-
+enced by the index contrast (Δn) between the core
+and bulk refractive index. The normalized through-
+puts as computed from Eqs. (1) and (2), for a 30 mm
+long waveguide of constant radius of curvature, as a
+function of the radius of curvature for three values of
+Δn and the results are shown in Fig. 5. For compar-
+ison, these waveguides were also modeled in the com-
+mercial beam propagation software, BeamPROP
+(RSoft) [20]. Using its simulated bend transforma-
+tion that simplifies the calculations, the waveguides
+were tested over the same radii of curvature for
+the same three values of Δn. For these simulations,
+the waveguide core radius was set to 4.85 μm, bulk
+refractive
+index
+to
+1.4877,
+and
+wavelength
+to
+1550 nm. The results are also shown in Fig. 5.
+There is a strong correlation between the through-
+put predictions using the beam propagation method
+and the analytical expressions for a 30 mm long
+bend. This demonstrates that either technique could
+be used to predict device performance. In addition,
+the figure illustrates that for each Δn, there is a nar-
+row range of radii of curvature over which the
+throughput changes suddenly with decreasing bend
+radius (from ∼100% down to 0).
+Because the index profile of the waveguides fabri-
+cated using ULI is not a simple step-index profile as
+modeled in both of the techniques described, it was
+important to ascertain the performance of such a
+waveguide before use. The refractive index profile
+of a typical waveguide fabricated in Eagle2000 glass
+in the cumulative heating regime [21] is shown in
+Fig. 6(a). The refractive index profile was measured
+at 633 nm with a refracted, near-field profilometer
+(Rinck Elektronik), and the data inserted into Beam-
+PROP. The index profile was rescaled to compensate
+for material dispersion between 633 nm (where the
+index profile was measured) and 1550 nm (where
+the guides operate) by using the Sellmeier equation
+[22] for Eagle2000. Finally, the index profile was
+rescaled by a constant factor as the profilometer
+overestimates the absolute index. The scaling factor
+Fig. 4.
+(Color online) 3D image of eight path-length-matched
+waveguides.
+Fig. 5.
+(Color online) Normalized throughput as a function of
+radius of curvature for a 30 mm long waveguide. Solid lines are
+theoretical computations from the equations given, and dashed
+lines are simulations using the BeamPROP package. A step-index
+profile has been assumed for all guides, except for the direct-write
+waveguide, the curve labeled BeamPROP ULI, as described in
+the text.
+6492
+APPLIED OPTICS / Vol. 51, No. 27 / 20 September 2012
+
+
+PAGE 5
+was adjusted until the mode field diameter at
+1550 nm matched that which was measured in the
+laboratory. The throughput of 30 mm long bends with
+the measured laser written index profile is shown in
+Fig. 5 as a function of the radius of curvature. It is
+clear that the modeled throughput as a function of
+radius of curvature is not as steep for the ULI wave-
+guide as it is for the step-index profile, which results
+in waveguides that have nonzero bend losses even
+when the radii of curvature are large.
+To confirm the behavior predicted in the simula-
+tions, a prototype chip consisting of a series of con-
+centric 90 deg circular arc waveguides of varying
+radii of curvature was created, and the throughputs
+were measured at 1550 nm by butt-coupling a single-
+mode fiber to the input and output of each wave-
+guide.
+The
+transmitted
+power
+was
+normalized
+against the fiber-to-fiber throughput by directly butt-
+coupling the two fibers against each other. The bend
+losses were isolated by removing the effects of
+coupling and bulk material absorption losses. Loss
+due to the coupling of light into and out of the chip
+was determined to be 9  2%, with absorption loss in
+the Eagle2000 glass at 1550 nm also accounted for
+(α  0.0075  0.0003 mm−1) [23]. Although the ser-
+ies of guides had varying lengths, the bend losses
+were rescaled to a waveguide length of 30 mm for
+comparative purposes. These waveguides were also
+modeled in RSoft, producing the graph shown
+in Fig. 7.
+The measured and simulated results agree to with-
+in the experimental uncertainty for radii above
+23 mm, below which the measured throughput
+drops off more rapidly. This excessive loss for high-
+curvature guides is currently unexplained. It is clear,
+however, that for high-efficiency devices, the radii of
+curvature should be as large as possible and cer-
+tainly larger than 23 mm, the region where the
+model agrees with the empirical data.
+The final loss mechanism to be considered is the
+transition loss. A transition loss occurs when light
+propagates between any two waveguide sections
+where the radii of curvature differ in magnitude or
+direction. The equation that describes the transition
+loss is given as follows [19]:
+Pout  Pin
+
+1 −
+R1  R2
+R1R2
+2 ρ2V4
+8Δ2
+r0
+ρ
+6
+:
+(6)
+It can be calculated from the radii of the two sec-
+tions (R1 and R2). If the bends are in the same direc-
+tion, the  becomes a −. If they are in opposite
+directions, it becomes a . If the transition is be-
+tween a straight section and curved section of radius
+RC, the R1  R2 ∕R1R2 term is replaced by 1 ∕RC.
+All values for the equation have been given pre-
+viously, except for r0, which can be calculated as
+follows:
+r0 
+ρ
+
+V −1
+p
+:
+(7)
+Fig. 6.
+(Color online) (a) Refractive index profile of an ultrafast
+laser inscribed waveguide at 1550 nm. (b) Intensity distribution
+of the mode guided by the waveguide as modeled by BeamPROP.
+Inset shows a cross-sectional micrograph of the waveguide at the
+same scale.
+Fig. 7.
+(Color online) Measured and simulated throughputs for
+ULI waveguides as a function of radius of curvature.
+20 September 2012 / Vol. 51, No. 27 / APPLIED OPTICS
+6493
+
+
+PAGE 6
+4.
+Optimizing Waveguide Throughput
+Although cubic-spline curves can be easily imple-
+mented in the design methodology outlined in this
+paper, they are not an ideal choice when it comes
+to minimizing bend losses, which can become cata-
+strophic in cases in which bends become very tight.
+A more appropriate choice is the use of sections of
+circular arcs. These curves evenly distribute the cur-
+vature over the entire length of the guide instead of
+producing regions of greater bending to a few key
+points, as is the case for the cubic-spline functions.
+To design an arc-based waveguide that fits the same
+end points as the solid curve in Fig. 1, two circular
+arc sections were created from two tangential circles
+with straight end sections as shown in Fig. 8.
+Although the creation of a simple waveguide from
+two circles is relatively straightforward, path-length
+matching is more difficult, as the total path length
+cannot be increased by using two circular arcs of con-
+stant radius alone. Indeed, even if the point of tran-
+sition between the two arcs was shifted, it can be
+shown that this does not alter the path length.
+The addition of a third circle is required, as shown
+in Fig. 9.
+To increase the path length, the radii of all circles
+must be decreased, with circles 1 and 3 positioned
+such that the bottom of each circle is at an end point
+of the waveguide. The middle circle is then posi-
+tioned at single points of contact with the other
+two, and the waveguide constructed from arc sections
+from all three circles, transitioning at the contact
+points. If we allow the radii of all three circles to de-
+crease equally, the circle labeled 2 will move up and
+to the left in Fig. 9 to stay in contact with the other
+circles, increasing the path length of the waveguide
+until it matches the requirement. To meet proximity
+requirements, the position of the waveguides can
+also be adjusted in 3D space using two individual
+arc-based curves in the x −z and y −z planes, respec-
+tively, similar to the process in Fig. 3.
+For comparison, two waveguides with common
+start and end points were designed using the
+cubic-spline-based curves as well as the arc-based
+curves. The radius of curvature as a function of posi-
+tion along the waveguide is shown in Fig. 10 for both
+the cubic-spline-based and arc-based designs.
+It is clear that the arc-based design has a constant
+radius of curvature of 23 mm along the entire length,
+except for a few points where the waveguide changes
+direction and where there is a tiny connecting
+straight section. Conversely, the cubic-spline-based
+waveguide has a more complicated radius of curva-
+ture profile: The majority of the waveguide length
+has a much larger radius of curvature than the
+arc-based design but with two small regions that pos-
+sess lower radii of curvature, one of which is indi-
+cated by the circle, where the radius of curvature
+drops as low as 11 mm in this region. This low radius
+of curvature is in the region below 23 mm in Fig. 7
+that is to be avoided because of the substantial in-
+crease in measured bend loss over simulation.
+Therefore, a waveguide with a more evenly distrib-
+uted radius of curvature along the entire length will
+help to minimize bend losses by avoiding the low
+radius of curvature region. Indeed, the predicted
+throughputs for the two curves in Fig. 10 are 37%
+and 54% for the cubic-spline and arc designs respec-
+tively, based on a lookup table created from the mea-
+sured power curve in Fig. 7. This highlights the fact
+that even small regions with very low radii of curva-
+ture can contribute significantly to the overall power
+throughput as illustrated earlier both analytically
+and via simulation. Thus, an outcome of this study
+is that all devices attempting to minimize bend
+losses should be designed with circular arcs. The cir-
+cular arc design does have an increased transition
+Fig. 8.
+Curve created by two circular arcs.
+Fig. 9.
+Addition of a third circular arc with reduced radii of all
+circles, allows for a mechanism to increase path length.
+Fig. 10.
+(Color online) Radius of curvature as a function of posi-
+tion along the waveguide routes for the cubic-spline-based and
+arc-based waveguide designs. The arc-based waveguide curve
+has a flat radius of curvature across the waveguide, while the
+spline-based guide changes over its length with its region of small
+radii of curvature indicated (circle).
+6494
+APPLIED OPTICS / Vol. 51, No. 27 / 20 September 2012
+
+
+PAGE 7
+loss over the cubic-spline design, but it is small com-
+pared with the beneficial decrease in bend loss. To
+mitigate the arc-to-arc transition, a bridging straight
+section could be used, but as we are in the low-index
+contrast regime, the benefit of doing so would be
+minimal.
+5.
+Designing an Optimized, Path-Length-Matched
+Circuit
+A
+new
+eight-waveguide
+pupil-remapping
+device
+designed with arc-based curves was created and is
+depicted in Fig. 11. The new device has an additional
+feature: a lateral side step. In brief, this was neces-
+sary to avoid uncoupled light at the input of the
+waveguides spatially overlapping with the wave-
+guides at the output and causing interference [24].
+The predicted throughput for the circuit in Fig. 11
+was calculated and incorporates the bend losses from
+measured power in Fig. 7, the transition loss from
+Eq. (6), and the coupling and absorption losses pre-
+viously mentioned. The predicted results for these
+eight waveguides are plotted in Fig. 12 along with
+the radius of curvature used in the design of each
+arc-based waveguide.
+The radii of curvature are above 23 mm for all
+waveguides, which was the lower limit for the range
+over which the model could be trusted. The corre-
+sponding predicted throughputs were 37 −59  5%,
+which is sufficient for preliminary astronomical
+observations.
+6.
+Device Fabrication and Characterization
+The pupil remapper was inscribed using an ultrafast
+titanium sapphire oscillator (Femtolasers GmbH,
+FEMTOSOURCE XL 500, 800 nm center wave-
+length,<50 fs pulse duration) with 5.1 MHz rep-
+etition rate. The laser was focused into a 30 mm long
+boroaluminosilicate (Corning Eagle2000) glass sam-
+ple using a 100× oil immersion objective lens (Zeiss
+N-Achroplan, numerical aperture NA  1.25, work-
+ing distance  450 μm). Pulse energies of 35 nJ
+were used in conjunction with translation velocities
+of 250 mm ∕min to create single-mode waveguides at
+1550 nm [see mode field and cross-sectional micro-
+graph in Fig. 6(b)]. A set of Aerotech, air-bearing
+translation stages was used to smoothly translate
+the sample during writing. The chip was ground
+and polished to reveal the waveguide ends.
+To measure the accuracy with which the path
+lengths were matched in the pupil remapper, it
+was placed within a larger interferometric testbed
+(known as Dragonfly) [25]. A schematic diagram of
+the instrument is shown in Fig. 13. The testbed con-
+sisted
+of
+a
+segmented
+microelectromechanical
+systems(MEMs) mirror that was reimaged down-
+stream onto a microlens array, which was used to
+couple light into the eight waveguides simulta-
+neously. By using this arrangement, it was possible
+to fine-tune the coupling into each of the eight guides
+by steering the segments of the MEMs array. Indeed,
+by tilting the segments of the MEMs by a large
+amount, the light could be completely decoupled from
+the guides. At the output, the emerging beams were
+recollimated and then dispersed by a transmission
+grating onto an InGaAs sCMOS detector array.
+To measure the path-length difference among all
+eight waveguides, one waveguide was selected as a
+reference and left on, and the other seven wave-
+guides were switched on and off one at a time. This
+created two-beam interference patterns across all
+seven possible baselines, two of which are shown
+in Fig. 14.
+By using the interferograms, it was possible to
+measure the phase delay between the wavefronts
+from the two waveguides generating the fringes.
+The vertical wavelength scale was first calibrated
+using measurements of narrowband laser sources
+at wavelengths within the fringe spectral range,
+which allowed the phase delay to be translated
+into a physical delay length. With the delay length
+Fig. 11.
+(Color online) Arc-based waveguide design of a pupil
+remapper with outputs shifted laterally by 5 mm at the output.
+Fig. 12.
+(Color online) Predicted throughput (top curve) and
+corresponding radius of curvature (bottom curve) for each of the
+eight waveguides in Fig. 11.
+Fig. 13.
+(Color online) Test setup for measuring the accuracy of
+path- length matching in the pupil-remapping device.
+20 September 2012 / Vol. 51, No. 27 / APPLIED OPTICS
+6495
+
+
+PAGE 8
+measured for all seven waveguide pairs, the common
+reference waveguide’s path length was set to zero. A
+graph of the relative path lengths of the seven
+waveguides is shown in Fig. 15.
+From the set of eight fabricated waveguides, the
+average path-length difference of all possible wave-
+guide pair combinations is 19.9  5.8 μm, with the
+longest path-length difference between waveguide
+2 (−19.5 μm) and 5 (25.5 μm) of 45 μm. As the coher-
+ence length of the light is given by λ2∕Δλ, where λ is
+the wavelength of light and Δλ is the bandwidth,
+then the maximum bandwidth that can be used while
+still maintaining high fringe visibilities is 54 nm (a
+3.4% fractional bandwidth). This fractional band-
+width falls within the range typically used for astro-
+nomical observations, and hence the presented
+device is satisfactory for use in many observational
+contexts.
+Although the performance reported in this paper is
+within our design tolerance, there is a significant de-
+viation between the ideal mathematical trajectories
+(which are designed for physical path-length match-
+ing within 0.1 μm) and the measured path-length
+matching of the fabricated component. First, it is im-
+portant to note that the reported path-length differ-
+ences are not just for the chip in isolation but in fact
+are measurements of the entire interferometric
+testbed (from MEMs array to detector). This means
+that some of the path-length mismatch may be due to
+the bulk optics and hence the reported values are an
+upper limit for the chip in isolation. Second, the
+waveguides were designed to take into account phys-
+ical path lengths by using mathematical trajectories
+and did not include any optical effects that could
+have caused the path-length matching to deviate
+from the design. These include variations in the re-
+fractive index contrast between different guides
+(written at different depths with different curva-
+tures), inhomogeneities in the index contrast along
+the guides due to laser power fluctuations or index-
+matching oil management issues, mode displace-
+ment around bends that affects the propagation
+velocity of the mode, polarization mode dispersion,
+and nonideal performance of the stages causing
+errors in the guides. These errors are all difficult
+to quantify. Although the design process does not
+take into account these optical effects, it is clear that
+the circuits are sufficiently well path-length matched
+by just setting a condition for physical (rather than
+optical) path-length matching. It would be possible to
+extend the design process to take into account some
+of these optical effects by way of simulations.
+Finally, the transmission of all eight waveguides
+from the device fabricated based on the design of
+Fig. 11 were measured using the same probe techni-
+que, with resulting throughputs found to be between
+5% and 47%. Although, these values did not match
+those predicted in Fig. 12, they were sufficient for in-
+itial testing. We have determined that the larger
+than expected losses are due to mechanical difficul-
+ties with our translation stages when moving at the
+high velocities used in our designs. We hope to over-
+come these fabrication issues in the near future
+and produce precisely path-length-matched, high-
+throughput, complex 3D photonic circuits.
+7.
+Conclusion
+We have outlined a method to design 3D path-length-
+matched
+waveguides
+that
+take
+unique
+routes
+through a photonic device while simultaneously
+satisfying the numerous constraints of the device
+design and fabrication process. Examination of the
+radius of curvature and resulting bend loss illu-
+strated the importance of minimizing curvature in
+waveguide design and found that arc-based guides
+are superior to splines in low-loss performance. We
+showed that beam propagation simulations were
+useful in predicting the performance of ULI wave-
+guides. Finally, we fabricated and tested an eight
+waveguide
+path-length-matched
+pupil-remapping
+device and subsequently determined that all paths
+were matched to within 45 μm. Such performance
+is satisfactory for astronomical applications [26].
+References
+1. A. Politi, M. J. Cryan, J. G. Rarity, S. Yu, and J. L. O’Brien,
+“Silica-on-silicon waveguide quantum circuits,” Science 320,
+646–649 (2008).
+Fig. 14.
+(Color online) Images of two sets of spectrally dispersed
+interference fringes for two pairs of waveguides with smaller (left)
+and greater (right) separations. Wavelength runs in the vertical
+direction, and the spatial fringe pixels are horizontal. Top dia-
+grams illustrate which two waveguides (solid circles) are used
+to make the particular fringe image.
+Fig. 15.
+(Color online) Relative path-length difference between
+each waveguide and the reference waveguide, which is normalized
+to zero.
+6496
+APPLIED OPTICS / Vol. 51, No. 27 / 20 September 2012
+
+
+PAGE 9
+2. V. Coudé du Foresto and S. Ridgway, “FLUOR: a stellar inter-
+ferometer using single-mode infrared fibers,” in ESO Confer-
+ence on High-Resolution Imaging by Interferometry II, J.
+Beckers and F. Merkle, eds. (1991), pp. 731–740.
+3. V. Coudé du Foresto, “Fringe benefits: the spatial filtering
+advantages of single-mode fibers,” in Integrated Optics for
+Astronomical Interferometry, P. Kern and F. Malbet, eds.
+(Bastianelli-Guirimand, 1997), pp. 27–30.
+4. M. Benisty, J.-P. Berger, L. Jocou, P. Labeye, F. Malbet, K.
+Perraut, and P. Kernet, “An integrated optics beam combiner
+for the second generation VLTI instruments,” Astron. Astro-
+phys. 498, 601–613 (2009).
+5. L. Labadie, G. Martín, N. C. Anheier, B. Arezki, H. A. Qiao, B.
+Bernacki, and P. Kern, “First fringes with an integrated-optics
+beam combiner at 10 μm. A new step towards instrument min-
+iaturization for mid-infrared interferometry,” Astron. Astro-
+phys. 531, A48 (2011).
+6. A. Ródenas, G. Martin, B. Arezki, N. Psaila, G. Jose, A. Jha,
+L. Labadie, P. Kern, A. Kar, and R. Thomson, “Three-
+dimensional mid-infrared photonic circuits in chalcogenide
+glass,” Opt. Lett. 37, 392–394 (2012).
+7. J. P. Berger, P. Haguenauer, P. Kern, K. Perraut, F. Malbet, I.
+Schanen, M. Severi, R. Millan-Gabet, and W. Traub, “Inte-
+grated
+optics
+for
+astronomical
+interferometry
+IV:
+first
+measurements of stars,” Astron. Astrophys. 376, L31–L34
+(2001).
+8. G. Perrin, S. Lacour, J. Woillez, and E. J. Thiebaut, “High
+dynamic range imaging by pupil single-mode filtering and re-
+mapping,” Mon. Not. R. Astron. Soc. 373, 747–751 (2006).
+9. P. Tuthill, N. Jovanovic, S. Lacour, A. Lehmann, M. Ams, G.
+Marshall, J. Lawrence, M. Withford, G. Robertson, M. Ireland,
+B. Pope, and P. Stewart, “Photonic technologies for a pupil
+remapping interferometer,” Proc. SPIE 7734, 77341P (2010).
+10. H. Gu and J. Xu, “Design of 3D optical network on chip,” in
+Proceedings of International Symposium on Photonics and
+Optoelectronics (SOPO, 2009), pp. 771–774.
+11. A. Gruen and D. Akca, “Least squares 3D surface and curve
+matching,” ISPRS J. Photogramm. Remote Sens. 59, 151–174
+(2005).
+12. M. Cui, J. Femiani, J. Hu, P. Wonka, and A. Razdan, “Curve
+matching for open 2D curves,” Pattern Recogn. Lett. 30, 1–10
+(2009).
+13. Y. Zhao and Y. Q. Chen, “Connected equi-length line segments
+for curve and structure matching,” in Proceedings of IJPRAI
+(World Scientific, 2004), pp. 1019–1037.
+14. J. Kiusalaas, Numerical Methods in Engineering with Python
+(Cambridge University, 2005).
+15. J. H. Mathews and K. D. Fink, Numerical Methods Using
+MATLAB, 4th ed. (Prentice Hall, 2003).
+16. S. Nolte, M. Will, J. Burghoff, and A. Tünnermann, “Femtose-
+cond waveguide writing: a new avenue to three-dimensional
+integrated optics,” Appl. Phys. A 77, 109–111 (2003).
+17. A. Jesacher, G. D. Marshall, T. Wilson, and M. J. Booth,
+“Adaptive optics for direct laser writing with plasma emission
+aberration sensing,” Opt. Express 18, 656–661 (2010).
+18. C. Hnatovsky, R. S. Taylor, E. Simova, V. R. Bhardwaj, D. M.
+Rayner, and P. B. Corkum, “High-resolution study of photoin-
+duced modification in fused silica produced by a tightly
+focused femtosecond laser beam in the presence of aberra-
+tions,” J. Appl. Phys. 98, 013517 (2005).
+19. A. W. Snyder and J. D. Love, Optical Waveguide Theory
+(Chapman and Hall, 1983).
+20. “RSoft, BeamPROP, & FemSIM,” http://www.rsoftdesign.com.
+21. S. M. Eaton, H. Zhang, M. L. Ng, J. Li, W.-J. Chen, S. Ho, and
+P. R. Herman, “Transition from thermal diffusion to heat ac-
+cumulation in high repetition rate femtosecond laser writing
+of buried optical waveguides,” Opt. Express 16, 9443–9458
+(2008).
+22. B. E. A. Saleh and M. C. Teich, “Absorption and dispersion,”
+in
+Fundamentals
+of
+Photonics,
+2nd
+ed.
+(Wiley,
+2007),
+pp. 170–183.
+23. N. Jovanovic, I. Spaleniak, S. Gross, M. Ireland, J. Lawrence,
+C. Miese, A. Fuerbach, and M. Withford, “Integrated photonic
+building blocks for next-generation astronomical instru-
+mentation: the multimode waveguide,” Opt. Express 20,
+17029–17043 (2012).
+24. B. Norris, N. Jovanovic, P. G. Tuthill, S. Lacour, S. Gross, M.
+Ams, P. Stewart, J. Lawrence, N. Charles, G. Marshall,
+G. Robertson, M. Ireland, and M. Withford, “Challenges in
+photonic pupil remapping for optical stellar interferometry,”
+in Proceedings of the International Quantum Electronics Con-
+ference and Conference on Lasers and Electro-Optics Pacific
+Rim 2011 (Optical Society of America, 2011), paper C1114.
+25. N. Jovanovic, P. G. Tuthill, B. Norris, S. Gross, P. Stewart, N.
+Charles, S. Lacour, M. Ams, J. Lawrence, A. Lehmann, C. Niel,
+G. D. Marshall, G. Robertson, M. Ireland, A. Fuerbach, and
+M. J. Withford, “Starlight demonstration of an integrated
+pupil remapping interferometer: a new technology for high
+contrast exoplanetary imaging,” Mon. Not. R. Astron. Soc.
+(to be published).
+26. N. Jovanovic, B. Norris, S. Gross, P. Stewart, N. Charles, M.
+Ams, J. Lawrence, S. Lacour, G. Marshall, G. Robertson, M.
+Ireland, M. Withford, and P. G. Tuthill, “First stellar photons
+through an integrated photonic pupil remapping interferom-
+eter,” in Proceedings of the International Quantum Electronics
+Conference and Conference on Lasers and Electro-Optics
+Pacific
+Rim
+2011
+(Optical
+Society
+of
+America,
+2011),
+paper C1212.
+20 September 2012 / Vol. 51, No. 27 / APPLIED OPTICS
+6497

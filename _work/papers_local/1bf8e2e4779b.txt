@@ -1,0 +1,240 @@
+[0001]
+% ==================== 2.1 光波导基本理论 ====================
+% 2.1.1 光波导传输原理
+% (2-1)
+\theta_c=\arcsin\left(\frac{n_2}{n_1}\right)
+% (2-2)
+\Delta n=n_1-n_2
+% (2-3)
+\mathbf{E}_m(u,v,s,t)=\mathbf{e}_m(u,v)\exp[\mathrm{j}(\beta_m s-\omega t)]
+% (2-4)
+n_{\mathrm{eff},m}=\frac{\beta_m}{k_0}=\frac{\beta_m\lambda_0}{2\pi}
+% (2-5)
+n_2<n_{\mathrm{eff},m}<n_1
+% 2.1.2 光波导损耗与串扰
+% (2-6)
+P(s)=P_0\exp(-\alpha s)
+% (2-7)
+L_{\mathrm{p}}=10\lg\frac{P_0}{P(l)}=\alpha_{\mathrm{p}}l
+% (2-8)
+IL=-10\lg\left(\frac{P_{\mathrm{through}}}{P_{\mathrm{in}}}\right)
+% (2-9)
+XT=10\lg\left(\frac{P_{\mathrm{cross}}}{P_{\mathrm{in}}}\right)
+% (2-10)
+\begin{cases}P_1(l)=P_0\cos^2(K_{\mathrm{c}}l)\\P_2(l)=P_0\sin^2(K_{\mathrm{c}}l)\end{cases}
+% ==================== 2.2 三维布线空间模型 ====================
+% 2.2.1 布线空间与端口结构
+% (2-11)
+\Omega=[0,W]\times[0,H]\times[z_{\min},z_{\max}]
+% (2-12)
+T=z_{\max}-z_{\min}
+% (2-13)
+N_p=4\times16\times2\times16=2048
+% (2-14)
+N_w=\frac{N_p}{2}=1024
+% (2-15)
+a_j=a_1+(j-1)p_c
+% (2-16)
+q_{j,k}=a_j+\left(k-\frac{M+1}{2}\right)p_f
+% (2-17)
+\begin{cases}\mathbf{p}_N=(q_{j,k},H,z_r)\\\mathbf{p}_S=(q_{j,k},0,z_r)\\\mathbf{p}_E=(W,q_{j,k},z_r)\\\mathbf{p}_W=(0,q_{j,k},z_r)\end{cases}
+% (2-18)
+\begin{cases}\mathbf{t}_N=(0,-1,0)\\\mathbf{t}_S=(0,1,0)\\\mathbf{t}_E=(-1,0,0)\\\mathbf{t}_W=(1,0,0)\end{cases}
+% 2.2.2 光波导连接拓扑
+% (2-19)
+G=(V,E)
+% (2-20)
+\begin{cases}V=\{v_1,v_2,\ldots,v_{N_p}\}\\E=\{e_1,e_2,\ldots,e_{N_w}\}\end{cases}
+% (2-21)
+e_i=\{v_{si},v_{ti}\}
+% (2-22)
+\deg(v_j)=1,\quad j=1,2,\ldots,N_p
+% (2-23)
+\sum_{j=1}^{N_p}\deg(v_j)=2|E|=N_p
+% (2-24)
+\varphi_i=\arccos(\mathbf{t}_{si}\cdot\mathbf{t}_{ti})
+% 2.2.3 多高度布线空间设计
+% (2-25)
+N_z=\left\lfloor\frac{T-m_b-m_t}{d_z}\right\rfloor+1
+% (2-26)
+z_k=z_{\min}+m_b+kd_z,\quad k=0,1,\ldots,N_z-1
+% (2-25) 对应的数值计算（原文未单独编号）
+N_z=\left\lfloor\frac{1-0.025-0.025}{0.05}\right\rfloor+1=20
+% (2-27)
+z_k=-0.325+0.05k,\quad k=0,1,\ldots,19
+% (2-28)
+\boldsymbol{\gamma}_i(s)=[x_i(s),y_i(s),z_i(s)]^{\mathrm{T}},\quad 0\leq s\leq l_i
+% (2-29)
+\begin{cases}\boldsymbol{\gamma}_i(0)=\mathbf{p}_{si},\quad\boldsymbol{\gamma}_i(l_i)=\mathbf{p}_{ti}\\\boldsymbol{\gamma}_i'(0)=\mathbf{t}_{si},\quad\boldsymbol{\gamma}_i'(l_i)=\mathbf{t}_{ti}\end{cases}
+% ==================== 2.3 光波导几何模型 ====================
+% 2.3.1 直波导与圆弧波导
+% (2-30)
+l_s=\|\mathbf{p}_B-\mathbf{p}_A\|_2
+% (2-31)
+l_s=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}
+% (2-32)
+\mathbf{t}_s=\frac{\mathbf{p}_B-\mathbf{p}_A}{l_s}
+% (2-33)
+\boldsymbol{\gamma}_s(s)=\mathbf{p}_A+s\mathbf{t}_s,\quad 0\leq s\leq l_s
+% (2-34)
+\boldsymbol{\gamma}_b(\theta)=(x_c+R\cos\theta,y_c+R\sin\theta,z_k)
+% (2-35)
+\begin{cases}\mathbf{p}_A=\boldsymbol{\gamma}_b(\theta_0)\\\mathbf{p}_B=\boldsymbol{\gamma}_b(\theta_0+\Delta\theta)\end{cases}
+% (2-36)
+l_b=R|\Delta\theta|
+% (2-37)
+\mathbf{t}_b(\theta)=\sigma(-\sin\theta,\cos\theta,0)
+% (2-38)
+\kappa_b=\frac{1}{R}
+% (2-39)
+R\geq R_{\min}
+% (2-40)
+\boldsymbol{\gamma}_a(l_a)=\boldsymbol{\gamma}_b(0)
+% (2-41)
+\boldsymbol{\gamma}_a'(l_a)=\boldsymbol{\gamma}_b'(0)
+% (2-42)
+l=\sum_{i=1}^{n_s}l_{s,i}+\sum_{j=1}^{n_b}R_j|\Delta\theta_j|
+% 2.3.2 平面光波导连接结构
+% U型连接结构
+% (2-43)
+d=2R+w
+% (2-44)
+d\geq2R
+% (2-45)
+l_U=l_1+l_2+w+\pi R
+% Z型连接结构
+% (2-46)
+d=2R+w
+% (2-47)
+F_Z=2R
+% (2-48)
+l_Z=\pi R+w
+% S型组合圆弧连接结构
+% (2-49)
+\begin{cases}u_1=R\sin\theta\\v_1=R(1-\cos\theta)\end{cases}
+% (2-50)
+\begin{cases}F_S=2R\sin\theta\\d=2R(1-\cos\theta)\end{cases}
+% (2-51)
+\theta=\arccos\left(1-\frac{d}{2R}\right)
+% (2-52)
+F_S=\sqrt{4Rd-d^2}
+% (2-53)
+l_S=2R\theta=2R\arccos\left(1-\frac{d}{2R}\right)
+% (2-54)
+0<d<2R
+% 相邻侧转向结构
+% (2-55)
+l_L=l_1+l_2+\frac{\pi R}{2}
+% 多圆弧组合连接结构
+% (2-56)
+d=d_1+d_2
+% (2-57)
+F=\sqrt{4R|d_1|-d_1^2}+\sqrt{4R|d_2|-d_2^2}
+% (2-58)
+\sum_j\Delta\theta_j\equiv\psi_t-\psi_s\pmod{2\pi}
+% (2-59)
+\Delta\mathbf{p}_{b,j}=R_j\sin|\Delta\theta_j|\mathbf{u}_j+\sigma_jR_j(1-\cos\Delta\theta_j)\mathbf{n}_j
+% (2-60)
+\mathbf{p}_t-\mathbf{p}_s=\sum_i l_i\mathbf{u}_i+\sum_j\Delta\mathbf{p}_{b,j}
+% 2.3.3 三维光波导升降结构
+% (2-61)
+\Delta z=z_b-z_a
+% (2-62)
+h=|\Delta z|
+% (2-63)
+h=2R(1-\cos\theta)
+% (2-64)
+\theta=\arccos\left(1-\frac{h}{2R}\right)
+% (2-65)
+F_h=2R\sin\theta=\sqrt{4Rh-h^2}
+% (2-66)
+l_h=2R\theta=2R\arccos\left(1-\frac{h}{2R}\right)
+% (2-67)
+0<h\leq2R
+% (2-68)
+\sigma_z=\operatorname{sgn}(\Delta z)
+% (2-69)
+\boldsymbol{\gamma}_{h,1}(\alpha)=\mathbf{p}_0+R\sin\alpha\,\mathbf{t}_h+\sigma_zR(1-\cos\alpha)\mathbf{e}_z,\quad 0\leq\alpha\leq\theta
+% (2-70)
+\mathbf{p}_m=\mathbf{p}_0+R\sin\theta\,\mathbf{t}_h+\sigma_zR(1-\cos\theta)\mathbf{e}_z
+% (2-71)
+\boldsymbol{\gamma}_{h,2}(\beta)=\mathbf{p}_m+R[\sin\theta-\sin(\theta-\beta)]\mathbf{t}_h+\sigma_zR[\cos(\theta-\beta)-\cos\theta]\mathbf{e}_z,\quad 0\leq\beta\leq\theta
+% (2-72)
+\mathbf{p}_{\mathrm{end}}=\mathbf{p}_0+2R\sin\theta\,\mathbf{t}_h+2\sigma_zR(1-\cos\theta)\mathbf{e}_z=\mathbf{p}_0+F_h\mathbf{t}_h+\Delta z\,\mathbf{e}_z
+% (2-73)
+F_h\approx2\sqrt{Rh}
+% ==================== 2.4 布线约束与评价指标 ====================
+% 2.4.1 几何约束条件
+% 连接完整性约束
+% (2-74)
+E_r=E
+% 空间边界约束
+% (2-75)
+\boldsymbol{\gamma}_i(s)\in\Omega,\quad 0\leq s\leq l_i
+% (2-76)
+\begin{cases}0\leq x_i(s)\leq W\\0\leq y_i(s)\leq H\\z_{\min}\leq z_i(s)\leq z_{\max}\end{cases}
+% 最小弯曲半径约束
+% (2-77)
+\kappa_i(s)=\|\boldsymbol{\gamma}_i''(s)\|_2
+% (2-78)
+\kappa_i(s)\leq\frac{1}{R_{\min}}
+% (2-79)
+R_j\geq R_{\min}
+% 同高度波导间距约束
+% (2-80)
+D_{\mathrm{2D}}=w_g+g_{\min}
+% (2-81)
+d_{ij}^{(\mathrm{2D})}=\min_{s,t}\|\boldsymbol{\gamma}_i(s)-\boldsymbol{\gamma}_j(t)\|_2
+% (2-82)
+d_{ij}^{(\mathrm{2D})}\geq D_{\mathrm{2D}}
+% 三维空间间距约束
+% (2-83)
+d_{ij}(s,t)=\sqrt{[x_i(s)-x_j(t)]^2+[y_i(s)-y_j(t)]^2+[z_i(s)-z_j(t)]^2}
+% (2-84)
+d_{ij}^{(\mathrm{3D})}=\min_{s,t}d_{ij}(s,t)
+% (2-85)
+d_{ij}^{(\mathrm{3D})}\geq D_{\mathrm{3D}}
+% 交叉角度约束
+% (2-86)
+\theta_{ij}=\arccos(|\mathbf{t}_i\cdot\mathbf{t}_j|)
+% (2-87)
+\theta_{ij}\geq\theta_{\min}
+% 2.4.2 布线质量评价指标
+% 布线完成率
+% (2-88)
+\eta=\frac{N_r}{N_w}\times100\%
+% 波导交叉数量
+% (2-89)
+C=\sum_{i<j}c_{ij}
+% (2-90)
+C_{\mathrm{pair}}=\sum_{i<j}\mathbb{I}(c_{ij}>0)
+% 单通道交叉数量
+% (2-91)
+C_i=\sum_{j\neq i}c_{ij}
+% (2-92)
+C_{\mathrm{mean}}=\frac{1}{N_r}\sum_{i=1}^{N_r}C_i=\frac{2C}{N_r}
+% (2-93)
+C_{\max}=\max_i C_i
+% 交叉角度分布
+% (2-94)
+\begin{cases}\theta_{\mathrm{cross,min}}=\min_k\theta_k\\\theta_{\mathrm{cross,mean}}=\frac{1}{C}\sum_{k=1}^{C}\theta_k\end{cases}
+% (2-95)
+C_{<\theta_0}=\sum_{k=1}^{C}\mathbb{I}(\theta_k<\theta_0)
+% 光波导路径长度
+% (2-96)
+L_{\mathrm{total}}=\sum_{i=1}^{N_r}l_i
+% (2-97)
+L_{\mathrm{mean}}=\frac{L_{\mathrm{total}}}{N_r}
+% (2-98)
+t_{\mathrm{write}}=\frac{L_{\mathrm{total}}}{v_{\mathrm{write}}}
+% 升降结构数量
+% (2-99)
+N_h=\sum_{i=1}^{N_r}n_{h,i}
+% 物理高度利用情况
+% (2-100)
+C=\sum_{k=1}^{N_z}C_k
+% 几何曲率评价指标
+% (2-101)
+J_\kappa=\sum_{i=1}^{N_r}\int_0^{l_i}\kappa_i^2(s)\,\mathrm{d}s
+% (2-102)
+J_\kappa=\sum_j\frac{|\Delta\theta_j|}{R_j}

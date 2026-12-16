@@ -1,0 +1,131 @@
+﻿检索日期,来源,组别,检索式,保留候选行数,范围说明
+2026-12-16,Crossref REST /works?query.title,condrat,A Methodology for Physical Design Automation for Integrated Optics,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,xia,Scalable 3D silicon nitride photonic interposer for high-density optical interconnects,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,minz,Optical routing for 3-D system-on-package,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,hybrid,Optical Routing for Three-dimensional Photonic Circuits with hybrid waveguides,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,thomson,Femtosecond waveguide array glass routing 121 three-dimensional,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,fabric,three dimensional laser-written optical interconnects glass waveguide 1024 routing,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,autoglass,Automatic 3D waveguide routing glass optical interconnect,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,crossings,glass waveguide crossing loss angle dependence 1310 glass optical interposer,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,board,3D board-level optical interconnect waveguide automatic optical routing high density multilayer,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,Crossref REST /works?query.title,bpm,A comparison of finite-difference and Fourier-transform solutions of the paraxial wave equation,15,rows=15，按接口返回顺序。逐条见 Crossref检索候选.csv
+2026-12-16,公开网页检索,key,"""Automatic high-density polymer waveguide layout"" Huang OECC 2020 DOI",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,key,"""Design and Fabrication of Crossing-Free"" ""polymer"" Journal of lightwave technology DOI 2024 pdf",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,key,"""Scalable 3D silicon nitride photonic interposer"" journal DOI",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel,"""crossing-free waveguide routing networks"" ""Weigel"" pdf 10284924 1511",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel,"""Crossing-Free Waveguide Routing Networks"" Weigel 1511 optical losses 1515 3D MMIs PDF full-text ""layer""",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,closest,"""1024"" ""glass waveguides"" optical interposer routing femtosecond laser chip 3D interconnection high density",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,closest,"""1024"" channel ""3D"" waveguide routing optical interconnects layout auto-routing ""glass"" polymer",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,closest,"""1024"" ""optical interconnect"" ""waveguide routing"" board-level automated optical circuits polymer",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,closest,high channel count glass optical interposer 3D routing femtosecond waveguide sorting scalable design 2026,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,closest,"""automated"" ""glass"" 3D optical waveguide routing interposer direct laser writing algorithms optical interconnect",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,routing,"""3D waveguide routing"" interconnect ""algorithm"" loss optimization multilayer glass design EDA",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,routing,"""3D photonic routing"" multilayer waveguide placement complex large scale automated photonic routing algorithm routing waveguides crossings",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,routing,"""multilayer"" ""waveguide routing"" photonics automatic crossing minimization layer assignment photonic optical interconnect routers",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,routing,"""photonic routing"" ""loss-aware"" multilayer integrated circuits 2026",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,routing,3D routing femtosecond laser automatic waveguide interconnection optimizing three dimensional waveguide paths minimum bend radius collision,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,auto3d,"""3D waveguide routing"" ""UC Davis"" automated waveguides optical design fan-out routing algorithms",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,auto3d,"""three-dimensional"" ""waveguide routing algorithm"" optical routing 3D photonic circuit laser written simulation 2026",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,auto3d,"""automatic"" ""3D waveguides"" ""waveguide routing"" design systems photonic routing interposer 2026 optical ""1024""",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,auto3d,"""3D photonic"" waveguide routing interposer layer assignment loss ""algorithm"" optical routing optimization 2026",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,auto3d,"""waveguide"" ""PHORGE"" multilayer optical layout routing",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ica,"""multilayer"" ""photonic"" automated routing algorithm layer assignment SiN crossing loss waveguide design automatic 2026 electronic photonic design automation DAC",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ica,"""crossing-free"" ""routing"" automated SiN Si waveguides multilayer crossing loss EDA design automated layout",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ica,"site:arxiv.org ""bilayer"" ""routing"" waveguide photonics design automation loss optimization 2026",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ica,"""layer assignment"" ""photonic"" waveguide routing optical interconnect ECCAD interposer crossing loss IEEE multilayer",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,glass,"site:opg.optica.org/oe/ ""glass"" ""femtosecond"" ""waveguide"" ""bend"" writing S-bends three dimensional dense interconnects waveguide routing low loss optical circuits",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,glass,"site:opg.optica.org/oe/ 3D interconnect ""waveguide"" ""density"" fanout laser written glass optical circuit board waveguide loss routing",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,glass,"site:opg.optica.org/oe/ Femtosecond glass bend loss waveguides three dimensional ""loss"" angle",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,glass,"site:opg.optica.org/ol/ ""waveguide"" 3D glass array ""low-loss"" fanout bend direct laser writing opt interconnects",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,crossing,"""crossing loss"" ""angle"" glass waveguide interconnects single mode crossing angle waveguides measurements femtosecond laser written substrate glass",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,crossing,"""crossing angle"" waveguide ""crossing loss"" 1310 nm glass waveguides single-mode glass interposer ion exchanged",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,crossing,"""crossing loss"" ""glass waveguides"" ions 1310 nm waveguide crossing loss angles interposer",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,crossing,"glass ""crossing"" ""laser-written"" waveguides loss crossing angles femtosecond optical interconnect crossing crosstalk mode",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,crossing,"""crossing loss"" waveguide polymer crossing angle ""Optics Express"" single-mode waveguide loss angle",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ling,"""automatic"" ""3D waveguide routing algorithm"" fan-in ultrafast laser inscription glass interconnect optical fiber Ling UC Davis",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ling,"""3D waveguide routing"" three-dimensional waveguide automatic design ultrafast inscription Ben Yoo optimization routing algorithm UC Davis fanout",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ling,"""automated"" ""three-dimensional waveguides"" routing 3D optical fan-in fanout algorithm waveguide arrays crossing free optical shuffle glass PLC photonic",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,ling,"""automatic waveguide routing"" glass laser inscription angular optical ""interconnect"" waveguide algorithm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,old,"""Optical routing for 3-D system-on-package"" loss minz algorithm PDF multilayer crossings bend layer assignment",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,old,"""optical routing"" ""system-on-package"" oblique lowest loss waveguide placement routing multilayer algorithm 3D optical routing optical vias layer assignment",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,old,"""waveguide routing"" ""MILP"" crossings photonic IC waveguide bend radius global routing photonic interconnect crossings routing candidate library algorithm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,old,"""crossing graph"" photonic routing optical network multilayer graph partitioning waveguides crossing loss layers algorithm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,old,"""interposer"" ""1024 waveguides"" glass optical circuit routing 3D laser interconnects glass redistribution shuffle Corning",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,large,"""1024"" ""glass"" ""waveguides"" co-packaged optical circuit shuffle 2026 ""glass"" 2048 4096 Corning glass large-scale panel",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,large,"""optical shuffle"" ""3D"" ""glass"" 2025 2026 optical waveguide interconnects 1024 photonic shuffling matrix interposer 32×32 waveguides",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,large,"""1024"" ""3-D waveguide"" interconnect ""laser"" three-dimensional waveguide fan-out 3D optical shuffle interconnection matrix",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,large,"""1024"" ""glass waveguide"" ""routing"" photonic shuffles automatic high density glass backplane 3D",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shuffle,"""3D"" ""optical shuffle"" directly written glass waveguides OFC 2025 Castro 2026 NTT Prysmian",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shuffle,"""shuffle"" ""glass"" femtosecond optical waveguides three-dimensional 64x64 32x32 waveguide shuffle interconnection chip OFC ECOC",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shuffle,"""optical shuffle"" ""waveguides"" femtosecond 3D laser written glass interconnect DOI array matrix waveguide 3D shuffling fiber laser board optical backplane",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shuffle,"""glass"" ""3D waveguide"" ""shuffle"" optical chip in glass 2026 ""optical shuffle"" Corning laser singlemode mesh",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,castrolit,"""Photonic Chip with Embedded Data Center Fabric"" Castro OFC 2025 PDF waveguide count",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,castrolit,"""glass"" ""Castro"" laser 3D waveguides ""embedded"" 2026 shuffle optical interconnection data center photonic chip ""fabric"" JLT",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,castrolit,"""3D"" ""shuffle"" laser written optical interconnects ""waveguides"" fabric ""data center"" 2026 OSA",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,castrolit,"""1024"" ""photonic chip"" optical fiber shuffling passive shuffle 3D optical links ""Castro"" laser",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_updated,"""3D Silicon Nitride Waveguide Interposers for High-Density"" photonic interconnects Xia Optics Letters",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_updated,"""Yu Xia"" ""interposer"" ""3D"" photonic high-density optical interconnects 2026 Optics Letters ""crossings"" journal",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_updated,"""silicon nitride photonic interposer"" ""Xia"" 12-node optical network 2026 dual layer published doi optics express",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_updated,"""A methodology for physical design automation for integrated optics"" DOI Condrat",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_updated,"""Constraints-aware adaptive routing with hybrid waveguides"" doi",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,oe,"""Low bend loss waveguides enable compact"" pdf Arriola loss data 3D chip",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,oe,"""Ultrafast-laser inscription of a three dimensional fan-out"" pdf Thomson multicore glass algorithm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,oe,"""Tri-layer silicon nitride-on-silicon photonic platform"" PDF crossings loss Sacher coupling data",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,oe,"""Analysis of silicon nitride partial Euler waveguide bends"" pdf full mode loss Euler transitions analytical",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,oe,"""Polymer waveguides for electro-optical integration"" full text pdf Dangel 2015 OE",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,solver,site:highs.dev citation HiGHS mixed integer programming solver MIP Huangfu Hall citation 2026 highs paper,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,solver,site:highs.dev HiGHS solver citations MIP linear optimization software bibliographic reference DOI Zenodo,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,solver,site:docs.scipy.org scipy.optimize.milp HiGHS 1.9.0 minimization wrapper,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,solver,site:scipy.org citing scipy software Virtanen DOI,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,solver,site:github.com ERGO-Code HiGHS citation mixed integer solver HiGHS DOI how to cite 2026,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,corrections,"""SciPy 1.0: fundamental algorithms"" ""Author Correction"" nature methods name 2020 contributors SciPy corrections",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,corrections,"""Low-loss and tight-bend waveguides"" Xiao 2025 551272 abstract multiple scans femtosecond",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,corrections,"""LiDAR 2.0"" 2026 2664 2678 Ziang Yin journal IEEE TCAD authors",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,corrections,"""Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits"" 2025 1024 doi",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,corrections,"""Optimization by Simulated Annealing"" Kirkpatrick Gelatt Jr 1983 PubMed",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,extra,"""Silicon nitride photonic platform on glass for scalable"" 576420 routing panel 2026 DOI",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,extra,"""3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects"" 12 nodes HKU ECOC 2025 ""Xia"" 3D",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,extra,"""Low-Loss"" ""glass interposer for short reach optical connectivity"" 2016 waveguides full pdf",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,extra,"""Tri-layer silicon nitride-on-silicon photonic platform"" 2017 PDF Sacher crossings interlayer transitions",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,extra,"""Low-loss and tight-bend"" waveguide femtosecond 2025 pdf site:pubmed.ncbi.nlm.nih.gov",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,method_abstracts,Kirkpatrick Optimization by Simulated Annealing Science 1983 Metropolis probability temperature pdf,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,method_abstracts,Wu Adaptive Routing Hybrid Waveguides ICCAD 2025 transitions MILP abstract,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d,三维 玻璃 光波导 自动布线 波导 光互连 高密度 飞秒激光 三维波导 自动布线 交叉,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d,板级光互连 波导 自动布线 路径 优化 光电共封装 三维 多层 交叉 光波导,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d,光波导 自动布线 互联算法 高密度 三维玻璃光互联 三维布线 1024 交叉 光波导 光路设计,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d2,"""光波导排布"" ""三维"" 高密度 交叉 自动 布线 优化 多层 交叉 三维光波导 玻璃",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d2,"""光波导"" ""自动布线"" ""上海交通大学"" 玻璃光波导 交叉 多层",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d2,"""三维光波导"" ""自动布线"" 布线算法 连接 交叉 玻璃",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cn_3d2,"""光波导排布"" 多层 自动 损耗 最小化 光互联 拓扑 光波导布线",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel_full_alt,"""Design and Fabrication of Crossing-Free"" Weigel filetype:pdf multi layer polymer Fraunhofer HHI",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel_full_alt,"""Design and fabrication of crossing-free"" polyboard portal Weigel HHI site:publica.fraunhofer.de",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel_full_alt,"""Design and Fabrication of Crossing-Free"" 2024 10.1109/JLT.2023.3320908 filetype:pdf -researchgate -opg.optica.org",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,weigel_full_alt,"""16×4"" ""MWRN"" Weigel 1511 16 4 routing networks PolyBoard Table I outputs",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cross_aware_advanced,"""Ultralow-loss, high-density SOI optical waveguide routing for macrochip interconnects"" routing 3D interconnects crossings abstract",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cross_aware_advanced,"""Crossing-aware channel routing"" photonic waveguide algorithms integrated photonic circuits waveguide routing C. Condrat",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cross_aware_advanced,"""Three dimensional routing"" ""photonic"" waveguide crossings place-and-route simulations integrated photonics fanout 2026",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,cross_aware_advanced,"""three-dimensional"" ""waveguide routing"" optical circuit ""bend radius"" femtosecond path trajectories software optimization automatic routes",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,condrat_doi,"""Crossing-Aware Channel Routing for"" Condrat 2014 DOI Optical photonic PWG",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,condrat_doi,"""PROPEL"" photonic router process-aware waveguide generation 2026 doi crossing loss interconnects",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,condrat_doi,"""3D photonic routing fabrics"" waveguides 2026 crossing loss routing DOI substrate",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,condrat_doi,"""optical routing for 3D system"" Minz layer channel waveguide optical paths crossing algorithm attenuation",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_ecoc,"""3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects"" ECOC 11263305 Xiang abstract Hong Kong",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,xia_ecoc,"""10.1109/ECOC66593.2025.11263305"" silicon nitride Xia 2025 interposer",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shyroki_hadley,"""Exact equivalent straight waveguide model for bent and twisted waveguides"" Shyroki PDF DOI anisotropic transformation curvature torsion",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shyroki_hadley,"Hadley 1992 ""Wide-angle beam propagation using Padé approximant operators"" DOI pdf waveguide crossing scalar diffraction wide angle limitation",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,shyroki_hadley,"""Wide-angle beam propagation"" Hadley Padé approximant operators limitations one-way beam propagation method 1992 angles",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,hadley_oa,"site:pubmed.ncbi.nlm.nih.gov ""Wide-angle beam propagation using Padé approximant operators"" R Hadley",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,hadley_oa,Wide angle beam propagation using pade operators Hadley Optics Letters 1992 1426 Sandia original report pdf 1992 Ronald Hadley site:osti.gov,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,hadley_oa,"""Wide-angle beam propagation using Padé approximant operators"" filetype:pdf 1426 Hadley 1992 1428 scalar helmholtz",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,bishop_frame,"""There Is More than One Way to Frame a Curve"" Bishop 1975 doi parallel transport frame publisher",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,bishop_frame,bishop 1975 parallel transport frame curve pdf american mathematical monthly planar curve 82 246 251,,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,bishop_frame_full,"""There Is More Than One Way"" ""relatively parallel"" Bishop frame curves 1975 Bishop pdf ""246""",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,bishop_frame_full,"""There is More than One Way to Frame a Curve"" ""relatively"" tangent derivative Bishop relatively parallel natural curvature",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,propagation_05,"""0.05 dB/cm"" ""1310 nm"" ""glass"" femtosecond direct writing monomode waveguides glass cutback propagation losses 1310 nm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,propagation_05,"""0.05 dB/cm"" Lapointe smartphones ion exchange writing waveguides 2014 1310 nm optical loss 1550 nm",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,propagation_05,"""0.05 dB/cm"" ""1310"" ultrafast laser-written optical routing CPO glass waveguide loss silica 2026 cutoff",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,fernandez,"""High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices"" DOI 2025 1310 cutback 0.020 Fernandez",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,fernandez,"""High Fidelity Waveguides Through Vitreous"" 1310 ""cutback"" optical ±0.003 experimental method sample length 1310",,多词分组、动态排序，无法按单条检索式还原全量命中数
+2026-12-16,公开网页检索,Weigel publication and accepted versions,"""Design and Fabrication of Crossing-Free Waveguide Routing Networks"" filetype:pdf ""Weigel"" FHI",,期刊版与接收稿的范围、表 I 及相邻正文。见 Weigel2024 核验条目。
+2026-12-16,公开网页检索,Weigel publication and accepted versions,"""10284924"" ""Crossing"" Weigel JLT 1511 pdf optical link Fraunhofer TUB Berlin author Manuscript",,期刊版与接收稿的范围、表 I 及相邻正文。见 Weigel2024 核验条目。
+2026-12-16,公开网页检索,Weigel publication and accepted versions,"""Design and Fabrication of Crossing-free Waveguide Routing"" author site:researchgate.net table I passive routing",,期刊版与接收稿的范围、表 I 及相邻正文。见 Weigel2024 核验条目。

@@ -1,0 +1,45 @@
+{
+  "board": "O2",
+  "release": "e9629879503dfdd9ee49d91f2e7c95dfa7af3d15cdacd8f13f3315b8c0c18379",
+  "baseline_sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+  "lifts": 1778,
+  "geometry_sha256": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+  "per_route_sha256": "0c15870f5c72cbc5db72062d848b4d96e62a883fac4ab21a1b6c464e63d023d7",
+  "solution_sha256": "8ac26a2a348ac8ec6159423809f4104892b0c5935b5aac378d690e353617cf24",
+  "statistics": {
+    "fund": {
+      "mean_db": 0.7955218278285335,
+      "max_db": 1.3944207920416587,
+      "worst_id": 610
+    },
+    "guided": {
+      "mean_db": 0.7396900428239638,
+      "max_db": 1.3020033502253847,
+      "worst_id": 610
+    }
+  },
+  "finite_objective": {
+    "board": "O2",
+    "objective": "max_at_1778_then_mean",
+    "unit": "dB",
+    "lower": 1.394420792,
+    "upper": 1.394420792,
+    "gap": 0,
+    "integer_lower": 1394420792,
+    "integer_upper": 1394420792,
+    "integer_denominator": 1000000000,
+    "catalogue_size": 9427,
+    "lift_cap": 1778,
+    "guarded_routes": 41,
+    "threshold_constrained": true,
+    "arithmetic_replay": true,
+    "geometry_pass": true,
+    "board_sha256": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "solver_nodes": 1,
+    "solver_relative_gap_shifted": 0.0,
+    "tiebreak_mean_lower_db": 0.7955218278613281,
+    "tiebreak_mean_upper_db": 0.7955218278613281
+  },
+  "note": "Engineering budget. End-to-end crosstalk and fabrication are not certified."
+}

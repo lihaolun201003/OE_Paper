@@ -1,0 +1,13 @@
+PASS | 98-word standalone abstract, first-use sequence and 25 title/DOI matches.
+PASS | en 12 pages 6 figures 3 tables 43 equations 0 controls 25 references
+PASS | zh 12 pages 6 figures 3 tables 43 equations 0 controls 25 references
+PASS | sup 9 pages 5 figures 6 tables 75 equations 0 controls 0 references
+PASS | wb 6 pages 0 figures 4 tables 0 equations 21 controls 0 references
+PASS | blank 2 pages 0 figures 0 tables 0 equations 25 controls 0 references
+PASS | one-page brief variable_radius
+PASS | one-page brief Z8204
+PASS | one-page brief O0
+PASS | one-page brief O1
+PASS | one-page brief O2
+PASS | brief 1 pages 0 figures 1 tables 0 equations 0 controls 0 references
+PASS all 42 page snapshots. No change to template hash or five format definitions.

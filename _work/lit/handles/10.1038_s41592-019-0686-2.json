@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1038/s41592-019-0686-2",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://www.nature.com/articles/s41592-019-0686-2"
+   },
+   "ttl": 86400,
+   "timestamp": "2023-05-20T22:11:07Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20210730170256324"
+   },
+   "ttl": 86400,
+   "timestamp": "2021-07-30T15:33:10Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1038",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2023-05-20T22:11:07Z"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+﻿证据路径,首次匹配数字,判定
+experiments/optimize_1024.zip!experiments/optimize_1024/runs/s1/run.log,2040,既有路径优化的中间迭代，重复归档
+experiments/optimize_1024.zip!experiments/optimize_1024/runs/s2/run.log,2040,既有路径优化的中间迭代，重复归档
+experiments/optimize_1024/runs/s1/run.log,2040,既有路径优化的中间迭代
+experiments/optimize_1024/runs/s2/run.log,2040,既有路径优化的中间迭代
+experiments/optimize_1024/runs/s3/run.log,1995,既有路径优化的中间迭代
+tmp/1130-report-materials-rsoft/experiments/R15_BENDING_MODE_MISMATCH_AUDIT/report.md,2040,相邻升降的间隔个数，两方案合并，排除
+work/1130-report-materials/experiments/R15_BENDING_MODE_MISMATCH_AUDIT/report.md,2040,相邻升降的间隔个数，两方案合并，排除
+work/real-engineering-512-local/experiments/R15_BENDING_MODE_MISMATCH_AUDIT/report.md,2040,相邻升降的间隔个数，两方案合并，排除
+SP3D_EX/ZERO_CROSSING_1024/runs/s1/run.log,2040,既有路径优化的中间迭代，重复归档
+SP3D_EX/ZERO_CROSSING_1024/runs/s2/run.log,2040,既有路径优化的中间迭代，重复归档

@@ -1,0 +1,1023 @@
+
+PAGE 1
+Ultra-Compact Low-Loss 3D Glass Waveguide Chip Using
+Femtosecond Laser Writing Technique
+Fengrui Yu1
+| Lin Ma1
+| Mingjing Xu1 | Xiaoke Chen1
+| Jinhua Wu2 | Zuyuan He1
+1State Key Laboratory of Photonics and Communications, Shanghai Jiao Tong University, Shanghai, China | 2Shanghai Optoweave Technology Co. Ltd.,
+Shanghai, China
+Correspondence: Lin Ma (ma.lin@sjtu.edu.cn)
+Received: 11 May 2026 | Revised: 3 June 2026 | Accepted: 11 June 2026
+Keywords: bending loss | fan-in/fan-out device | femtosecond laser direct writing | optical transceiver
+ABSTRACT
+Interfacing multicore fiber (MCF) with high-speed optical transceivers serves as a promising solution for large-scale artificial
+intelligence (AI) data centers. Fan-in/fan-out (FI/FO) devices are critical components for interconnection. However, the stringent
+space and loss budgets in optical transceivers make the realization of integrable FI/FO devices a significant challenge. In this
+work, we demonstrate an ultra-compact low-loss FI/FO device for 4-core fiber using femtosecond laser direct writing (FLDW).
+The device features a footprint as small as 2.5 × 2.0 mm2 and an insertion loss of 0.54 dB at the wavelength of 1310 nm, serving
+as a critical interface between MCFs and high-speed optical transceivers. Through multi-scan and overwriting methods, we
+achieve low-loss waveguides with a propagation loss of 0.13 dB/cm and a coupling loss of 0.06 dB/facet. To mitigate bending
+loss, we propose a trench-assisted and offset-assisted cosine-shaped waveguide (TOA-cos). In this architecture, auxiliary trenches
+effectively suppress radiation loss, while offset-assisted cosine curves minimize mode-mismatch loss. Moreover, the TOA-cos
+model exhibits compatibility with existing FLDW bending-loss reduction methods, such as integrated microcracks and composite
+waveguides, making it a practical solution for chip-level three-dimensional optical interconnects.
+1 | Introduction
+The rapid expansion of data centers, cloud computing, and artifi-
+cial intelligence (AI) is driving the demand for optical transceivers
+with higher transmission capacity [1–3]. For next-generation 1.6T
+optical transceivers, conventional scaling methods face fundamen-
+tal limitations: increasing fiber count elevates system complexity
+and reduces reliability [4], while coarse wavelength division multi-
+plexing (CWDM) suffers from the restricted transmission distance
+due to severe chromatic dispersion at 400 Gbit/s per fiber [5].
+These challenges render existing solutions impractical for modern
+large-scale AI data centers. Multicore fibers (MCFs), with their
+superior spatial multiplexing capability, have emerged as a prom-
+ising alternative [6]. By integrating multiple channels within the
+same cladding diameter as single-mode fibers (SMFs), MCFs
+reduce the overall system footprint and support extended
+transmission distance at high baud rates via single-wavelength
+operation [5]. To interface MCFs with photonic integrated
+circuits inside optical transceivers, fan-in/fan-out (FI/FO) devices
+are
+indispensable.
+A
+critical
+design
+challenge
+for
+FI/FO
+devices, similar to the thin-film-filter-based WDM blocks or glass
+interposers [7, 8], is the stringent space budget inside optical
+transceivers, which confines their length to only a few millimeters.
+Consequently, realizing ultra-compact, low-loss, and integrable
+FI/FO devices has emerged as a critical challenge. Given the
+intrinsic three-dimensional geometry of FI/FO devices, femtosec-
+ond laser direct writing (FLDW) has therefore become a pivotal
+enabling technique for fabricating the required compact three-
+dimensional photonic interconnect chip (3D-PIC) [9].
+Femtosecond lasers, characterized by their ultrashort pulse
+duration and high peak energy density, have been widely utilized
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided
+the original work is properly cited.
+© 2026 The Author(s). Advanced Photonics Research published by Wiley-VCH GmbH.
+Advanced Photonics Research, 2026; 7:e70241
+1 of 10
+https://doi.org/10.1002/adpr.70241
+Advanced Photonics Research
+www.adpr-journal.com
+RESEARCH ARTICLE
+
+
+PAGE 2
+in waveguide inscription. In contrast to conventional photoli-
+thography technique, FLDW is a rapid prototyping technique,
+enabling maskless fabrication in transparent bulk glasses, such
+as fused silica, boro-aluminosilicate glass, chalcogenide glass,
+and phosphate glass [10–13]. FLDW utilizes a precise and flexible
+focal point positioning mechanism to alter the refractive index of
+glasses, enabling the fabrication of 3D waveguides for integrated
+photonic devices [14–16]. Since these structures are embedded
+within the bulk glass substrates, the resulting waveguides exhibit
+high physicochemical stability and reliability, rendering them
+highly suitable for more complex optical communication envi-
+ronments [17]. Benefiting from simple fabrication procedures,
+truly 3D processing capability, and ultra-high stability, FLDW
+has facilitated significant advancements in various applications,
+including optical interconnects [18, 19], topological photonics
+[20, 21], quantum optics [22, 23], and astrophotonics [24, 25].
+The push for ultra-compact, low-loss, and integrable FI/FO
+devices demands superior bending performance from FLDW
+waveguides [26]. The bending loss in curved waveguides includes
+scattering loss, radiation loss, and mode mismatch loss [27].
+Scattering
+loss
+arises
+from
+the
+sidewall
+roughness
+[28].
+Radiation loss is dependent on the bending radius of curved
+waveguides. Mode mismatch loss occurs at the interfaces
+between two waveguides with different curvature. Abrupt curva-
+ture changes are the primary cause of bending loss at relatively
+small radii, where radiation loss remains tolerable, as they induce
+significant mode mismatch [27, 29]. To date, extensive researches
+have been conducted to reduce the bending loss in FLDW
+waveguides, such as bend-loss-suppression walls, integrated
+microcracks, composite waveguides and multiple scanning
+[30–36]. Although Ross-Adams et al. recently demonstrated a
+record bend radius (1.0 dB/cm at 4.0 mm, 1550 nm) using a
+hybrid thermal-athermal waveguide design [33], this approach
+is hindered by the high insertion losses at the thermal-athermal
+interfaces. Additionally, these prior approaches primarily focus
+on increasing the refractive index contrast between FLDW wave-
+guides and substrates to mitigate radiation loss. Mode mismatch
+loss has not been systematically minimized, which offers a prom-
+ising alternative pathway for further reducing bending loss in
+FLDW waveguides.
+We demonstrated an ultra-compact low-loss FI/FO device using
+FLDW, serving as a key interface interconnecting MCFs with
+high-speed optical transceivers. Key fabrication parameters, such
+as repetition rate, laser power, scanning speed, and processing
+method, were optimized through parameter scanning. Using
+multi-scan and overwriting methods, we achieved low-loss
+waveguides with a propagation loss of 0.13 dB/cm and a coupling
+loss of 0.06 dB/facet at the wavelength of 1310 nm. To simulta-
+neously suppress radiation loss and mode mismatch loss, we
+proposed a trench-assisted and offset-assisted cosine-shaped
+waveguide (TOA-cos) design. Simulations indicated that the
+TOA-cos design achieved a 1.0 dB/cm radiation-loss bending
+radius of only 2.5 mm at 1310 nm. Experimentally, the TOA-
+cos design achieved a low TE-mode insertion loss of 0.50 dB
+for compact S-bends (1400 × 190.5 μm2), compared to 3.0 dB
+for
+conventional
+arcs.
+Utilizing
+the
+TOA-cos
+design,
+a
+state-of-the-art FI/FO device was realized, featuring an insertion
+loss as low as 0.54 dB and a compact footprint as small as
+2.5 × 2.0 mm2.
+Additionally,
+the
+proposed
+design
+is
+fully
+compatible with existing FLDW bending-loss reduction methods,
+significantly enhancing its practical applicability for chip-level
+3D optical interconnects in optical transceivers.
+2 | Experimental Methods
+The ultra-compact low-loss FI/FO device is fabricated using
+the FLDW system demonstrated in our previous work [9].
+Linearly
+polarized
+femtosecond
+laser
+pulses
+(wavelength:
+1030 nm, pulse duration: 370 fs, repetition rate: 300 kHz) are
+focused approximately 100 μm beneath the surface of boro-
+aluminosilicate glass substrates (50 × 10 × 1.1 mm3) using a
+20× dry objective (NA = 0.40). The power of the femtosecond
+laser is controlled by two linear polarizers and a half-waveplate.
+A three-axis precision stage with a positioning accuracy of 0.1 μm
+provides precise control of the focal point. The fabrication
+process is monitored using a charge-coupled device (CCD).
+Unless otherwise specified, all waveguides, including both
+straight and curved sections, have a total length of 10 mm.
+Optical characterization of the insertion loss is performed at
+1310 nm wavelength using a distributed feedback (DFB) laser
+source. The input light is coupled into the waveguide using a
+standard SMF (G.657.A1). The polarization of input light is
+controlled by a mechanical three-ring polarization controller.
+The output light is collected using an identical SMF and quanti-
+fied with an optical power meter. To minimize Fresnel reflections
+at the interfaces, index-matching oil is applied to the waveguide
+end-facets. A back-to-back (B2B) power measurement is then
+performed by directly connecting the input and output fibers
+to assess losses induced by connectors. The final insertion loss
+values are determined by subtracting this B2B reference power
+from the measured output power through the waveguides.
+3 | Principle of Reducing Bending Loss
+The total insertion loss IL of bent waveguides comprises
+propagation loss Lp, coupling loss Lc, and bending loss Lb, which
+can be expressed as:
+IL = Lp × ðls + lbÞ + 2Lc + Lb
+(1)
+where ls and lb represent the length of straight waveguide and
+bent waveguide, respectively. Bending loss Lb can be further cat-
+egorized into scattering loss Ls arising from sidewall roughness,
+radiation loss Lr along the curved segments, and mode mismatch
+loss Lmismatch occurring at the junctions. The scattering loss Ls
+refers to the excess loss of the bent waveguide over a straight
+one. This slight increase occurs because the mode field shifts
+closer to the sidewalls, causing stronger scattering. The bending
+loss of curved waveguides is expressed as follows:
+Lb = Lr × lb + Lmismatch + Ls × lb  Lr × lb + Lmismatch
+(2)
+In simulations, scattering loss Ls is neglected. Radiation loss Lr
+and mode mismatch loss Lmismatch are governed by the geometric
+parameters of the waveguide curves. Radiation loss Lr scales with
+the curvature of bent waveguides. In S-bends, mode mismatch
+loss Lmismatch arises primarily at the interfaces between straight
+2 of 10
+Advanced Photonics Research, 2026
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 3
+and curved sections, as well as between adjacent curved
+segments, due to abrupt changes in the local curvature. While
+bending loss Lb differs for transverse electric (TE) and transverse
+magnetic (TM) polarizations, the numerical analysis is confined
+to the TE mode. Experimentally, however, both TE and TM
+modes are characterized to provide a comprehensive loss
+assessment.
+Common methods for reducing bending loss in waveguides
+include increasing the refractive index contrast between the core
+and cladding [37–39], employing bends with adiabatically vary-
+ing curvature [40–42], and introducing lateral offset at waveguide
+junctions [43–45]. Enhancing the refractive index difference
+improves mode confinement and reduces radiation loss Lr.
+Curves with adiabatic curvature can mitigate mode mismatch
+loss Lmismatch. The offset at the junction can improve mode field
+matching between adjacent waveguides with different curvature.
+Based on these three bending-loss-reduction methods, we
+propose a trench-assisted and offset-assisted cosine-shaped struc-
+ture (TOA-cos), capable of simultaneously suppressing mode
+mismatch loss Lmismatch and reducing radiation loss Lr, as shown
+in Figure 1.
+The geometric shape and curvature profile of several curves are
+illustrated in Figure 2. Taking the arc-shaped bend (the green
+dotted curve) as an example, abrupt changes in curvature occur
+at points a and c between the straight waveguide (zero curvature)
+and the curved arc (constant non-zero curvature), as well as at
+point b between two opposing arcs (positive and negative
+curvature). These discontinuities result in mode mismatch,
+contributing to the overall bending loss. Furthermore, mode
+mismatch loss Lmismatch is also influenced by the rate of curvature
+change. Cosine and raised-sine [46] curves are commonly
+employed in the design of S-bends, as illustrated by the blue
+and orange solid lines in Figure 2. Although complex Euler
+[47] and Bézier [48] curves have also been demonstrated for
+S-shaped waveguides, it remains challenging to ensure both
+curvature continuity and low rates of curvature change.
+Thus, only cosine and raised-sine curves are considered here.
+Figure 2b shows the curvature of cosine and raised-sine curves.
+Although the curvature of the raised–sine curve reaches zero at
+points a and c, its higher rate of curvature change results in
+greater bending loss. Therefore, cosine curves are adopted in this
+work. The expressions of the cosine and raised-sine curves are as
+follows:
+f y
+ð Þ = Δx
+2 ×
+1 −cos
+π × y
+Δy
+
+
+
+
+(3)
+f y
+ð Þ = Δx ×
+y
+Δy −sin ð2πy=ΔyÞ
+2π
+
+
+(4)
+where Δx denotes the center-to-center spacing between the input
+and output waveguides, Δy represents the horizontal routing
+length of the S-bend. The effective bending radius Reff of the
+cosine-shaped waveguide is defined as the radius of an arc-
+shaped bend with identical Δx and Δy, as given by the following
+expression:
+Reff = ðΔy2 + Δx2Þ
+4Δx
+(5)
+Since the curvature of the cosine curve at points a and c is
+non-zero, a lateral offset is introduced to mitigate the mode
+mismatch, as illustrated in Figure 1. In curved waveguides,
+the optical mode field shifts toward the outer surface [49].
+Introducing a lateral offset can enhance the overlap between
+adjacent mode fields, thereby reducing mode mismatch loss
+Lmismatch.
+In order to enhance the refractive index contrast between wave-
+guide and substrate, auxiliary trenches with a laser-induced
+refractive-index reduction are introduced on both sides of the
+guiding core, as illustrated in Figure 1. By fabricating these
+trenches with a height reduction h on both sides, the positive
+refractive index region of the guiding waveguides is sandwiched
+between the negative refractive index regions of the trenches.
+Unlike bend-loss-suppression walls [31], our approach relies
+FIGURE 1
+|
+Schematic of femtosecond laser direct-written TOA-cos
+waveguides.
+FIGURE 2
+|
+(a) Schematic of S-bends formed by arc, cosine, and raised-sine curves. (b) Curvature as a function of the bending path length for each
+S-bend.
+Advanced Photonics Research, 2026
+3 of 10
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 4
+on the negative refractive-index contrast within the trenches,
+rather than stress-induced index modifications. The spacing
+between the two auxiliary trenches is fixed at 20 μm to ensure
+minimal impact on the guiding properties.
+4 | Fabrication and Experimental Results
+4.1 | Parameters of FLDW
+The inscription parameters are first studied to achieve low-loss
+straight waveguides, including repetition rate, laser power,
+processing speed, and writing methods. Low-repetition-rate
+femtosecond lasers are employed for waveguide inscription,
+due to the ability to produce higher refractive index contrast com-
+pared to high-repetition-rate regimes [33]. A repetition rate of
+300 kHz is finally determined, ensuring high processing effi-
+ciency and uniform waveguide quality. Owing to the minimal
+thermal accumulation associated with low-repetition-rate femto-
+second laser processing, the fabricated waveguides exhibited
+highly confined cross-sectional dimensions. Thus, the multi-scan
+method has been employed [50]. Since repeatedly writing at the
+same location can increase the uniformity of waveguides, over-
+writing method has been employed. Based on the multi-scan and
+overwriting strategy, we initially overwrite m times at the starting
+position. The focal point is then shifted by a fixed displacement
+distance s, followed by an additional overwriting of m writing
+passes. This procedure is repeated sequentially in the same
+direction for n cycles, resulting in a total of m × n scanning passes
+throughout the entire fabrication process, as shown in Figure 3a.
+To ensure continuous adhesion between adjacent inscriptions
+and improve processing efficiency, the displacement distance s
+is set to 1.0 μm. The resulting writing methods are designated
+using the notation: m × n × 1 μm.
+Utilizing multi-scan and overwriting methods, 2 × 7 × 1 μm
+straight waveguides are first fabricated for evaluating how
+insertion loss varies with scan speed and laser power. Our
+parameter optimization indicates optimal scan speed and laser
+power of 200 μm/s and 210 mW, respectively, as shown in
+Figure 3b,c. At the repetition rate of 300 kHz, the femtosecond
+laser delivers a pulse density of 1500 pulses/μm with a pulse
+energy of approximately 0.7-μJ/pulse. The resulting waveguide
+cross-sections with varying laser powers are demonstrated in
+Figure 3d. At low laser energy, only positive refractive index
+modification is induced. As the laser power increases, a char-
+acteristic waveguide structure forms, consisting of a bright
+region characterized by a positive refractive index change
+and a dark region exhibiting a negative refractive index varia-
+tion compared to the glass substrate.
+To reduce coupling loss with SMF and improve waveguide
+uniformity, various types of m × n × 1 μm straight waveguides
+are fabricated and evaluated through parameter scanning,
+as illustrated in Figure 3e. When inscribing seven parallel
+tracks along the same direction (n = 7), the insertion loss of
+the waveguides reaches its minimum. Increasing the number
+of processing passes at the same position from m = 2 to
+m = 4 reduces the insertion loss by approximately 0.1 dB.
+Therefore, the 4 × 7 × 1 μm straight waveguides feature the
+insertion loss of 0.25 dB and the polarization-dependent loss
+(PDL) of less than 0.1 dB, with a measurement error of
+±0.05 dB. However, in consideration of processing efficiency,
+configurations with higher values of m are not further investi-
+gated in loss measurement.
+FIGURE 3
+|
+(a) Schematic of multi-scan and overwriting methods. (b,c) Insertion losses of 2 × 7 × 1 μm straight waveguides as a function of scan
+speed at 210 mW and laser power at 200 μm/s. (d) Cross-sectional views of waveguides fabricated at different laser power. (e) Insertion losses of various
+m × n × 1 μm straight waveguides.
+4 of 10
+Advanced Photonics Research, 2026
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 5
+The propagation loss of about 0.13 dB/cm and the coupling loss
+of about 0.06 dB/facet are measured using cut-back method at the
+wavelength of 1310 nm, as shown in Figure 4a. The ultra-low
+coupling loss confirms excellent mode-field compatibility with
+SMF. Figure 4c,d present the insertion losses and vertical
+cross-sectional dimensions of waveguides written at different
+depths, demonstrating uniform fabrication capability across
+the 1.1 mm thick glass substrates. Spherical aberration is miti-
+gated by the nonlinearity arising from laser power above the
+self-focusing threshold [51, 52]. The intensity-dependent positive
+lens counteracts aberration-induced defocusing, maintaining a
+high peak intensity at the writing depth and preventing focal
+elongation. Moreover, a moderate-NA objective (NA = 0.40)
+inherently reduces spherical aberration compared to a high-
+NA one, which enhances depth robustness. As a result, the
+vertical dimensions of waveguides exhibit minimal variation
+across different writing depths.
+Raman spectroscopy is employed to analyze the influence of
+overwriting method on refractive index in the bright region,
+as shown in Figure 4e. The Raman intensity at 490 cm−1
+increases with overwriting times m and eventually saturates.
+The enhanced Raman intensity at 490 cm−1 originates from
+the symmetrical stretching vibrations of bridging oxygens in
+four-membered
+rings.
+Since
+the
+conversion
+from
+higher-
+membered rings to four-membered rings corresponds to local
+densification of the glass, leading to higher refractive index
+[53], the refractive index in the bright region increases with
+overwriting times m. Consequently, overwriting is an effective
+technique for achieving higher refractive index, consistent with
+prior researches [36, 54]. Combining these Raman results with
+the earlier loss measurements, the 4 × 7 × 1 μm waveguide con-
+figuration is confirmed as the optimal design for low-loss bent
+waveguides. Moreover, to avoid adding excessive fabrication
+time, the trenches are designed as 1 × 7 × 1 μm waveguides.
+The refractive index distribution of the TOA-cos waveguide is
+shown in Figure 5. The characterization is performed using an
+advanced in situ 3D refractive-index imaging system [55]. A
+633 nm He-Ne laser beam is split into reference and sample arms.
+FIGURE 4
+|
+(a,b) Cut-back methods of 4 × 7 × 1 μm straight waveguides at the wavelength of 1310 and 1550 nm. (c,d) Insertion losses and vertical
+dimensions of 4 × 7 × 1 μm straight waveguides with different inscription depth. (e) Raman spectra of waveguides with different overwriting times in the
+bright region. (f) Raman intensity at 490 cm−1.
+FIGURE 5
+|
+The refractive index distribution of the TOA-cos wave-
+guide. Top: cross-sectional view of the waveguide. White dotted lines mark
+the refractive index test positions. Bottom: top view of the waveguide.
+Advanced Photonics Research, 2026
+5 of 10
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 6
+The sample beam is focused into the glass by a 20× objective and
+collected by a 50× oil-immersion objective on the opposite side.
+Then, it interferes with the reference beam on a CCD camera.
+The resulting interference fringes are recorded and analyzed to
+reconstruct the refractive-index distribution in regions modified
+by femtosecond laser. The measured refractive index differences
+are +0.0065 in the core and –0.0059 in the trench. The complex
+structures of waveguides may influence the measurements of
+refractive index, resulting in a nonuniform distribution in trenches.
+4.2 | Simulated and Experimental Results of
+TOA-Cos Model
+Simulations are performed to optimize the structure of TOA-cos
+waveguides according to the measured refractive index distribu-
+tion using the beam propagation method (BPM). To study
+trench-induced mode field changes, we simulated the mode
+fields of standard and trench-assisted waveguides, as shown
+in Figure 6. The overlap integral of the two modes is 99.9%, indi-
+cating that the mode mismatch is negligible between standard
+and trench-assisted waveguides.
+The bending losses of curved waveguides with various footprints
+are achieved at the output ports. The total insertion losses of bent
+waveguides are calculated by summing the bending loss with the
+insertion loss of a straight waveguide of equivalent optical path
+length. Radiation loss is quantified by dividing the bending loss
+by the propagation length of the curved section, excluding
+transitional regions where light intensity fluctuates due to mode
+mismatch effects.
+Different trench depth h is simulated to minimize insertion loss,
+as presented in Figure 7a. The simulation results reveal that the
+insertion loss is minimized at a trench depth h of 10.0 μm, which
+exhibits no dependence on the bending radius. At larger effective
+bending radius Reff, the insertion loss exhibits a plateau when the
+trench depth h exceeds 10.0 μm, indicating that the trench design
+becomes effective for Reff below 3.8 mm. Additionally, for trench
+depth h below 10.0 μm, evanescent coupling occurs between
+guiding waveguide and the bright regions of trenches, leading
+to higher insertion loss. The influence of offset across various
+bending radii is also simulated, as illustrated in Figure 7b.
+The simulations reveal that employing an optimal lateral offset
+significantly minimizes insertion loss, and the optimal value is
+dependent on the bending radius. Thanks to the high positioning
+accuracy (0.1 μm) of FLDW system, such precise offset can be
+FIGURE 6
+|
+Simulated mode fields of the (a) waveguide and
+(b) TA-waveguide at 1310 nm.
+FIGURE 7
+|
+(a) The simulated insertion loss of TA-cos waveguides under different trench depth. (b) The simulated insertion loss of TA-cos wave-
+guides with and without optimal lateral offset. (c) The simulated radiation loss of waveguides with and without trench assistance. The value of Δx in
+(a) and (b) is fixed at 190.5 μm.
+6 of 10
+Advanced Photonics Research, 2026
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 7
+reproducibly fabricated. Furthermore, the error bar in Figure 7b
+represents the insertion loss fluctuation caused by the fabricated
+offset deviation of ±0.2 μm. The insertion loss exhibits negligible
+sensitivity to minor variations in lateral offset during fabrication,
+demonstrating the robustness of the proposed TOA-cos design
+against processing tolerances. To more accurately evaluate the
+bending loss Lb, we quantitatively assessed the radiation loss
+Lr at various bending radii, as shown in Figure 7c. The radiation
+loss Lr of the TA-waveguide is lower than that of waveguide with-
+out trenches. Furthermore, the 1.0 dB/cm cutoff bending radius
+reaches 2.5 mm at a wavelength of 1310 and 4.0 mm at a wave-
+length of 1550 nm.
+The measured insertion losses of different bent waveguides are
+presented in Figure 8. The S-bend waveguides are fabricated with
+a fixed Δx of 190.5 μm. Insertion losses are characterized for both
+TE and TM modes at the wavelength of 1310 nm. Figure 8a–c
+present the insertion losses of arc-shaped S-bends, cosine-shaped
+S-bends, and TOA-cos S-bends, respectively. Under the configu-
+ration of Δy of 1400 μm, Δx of 190.5 μm, and total length of
+10 mm, the TOA-cos waveguide achieves a TE-mode insertion
+loss of 0.5 dB. This performance significantly surpasses that of
+the cosine-shaped S-bend (1.0 dB) and the arc-shaped S-bend
+(3.0 dB) under identical parameters. The waveguide has an
+effective bending radius of 2.62 mm, and the simulated radiation
+loss is 0.85 dB/cm. The ideal insertion loss is obtained by adding
+the
+coupling
+loss
+(0.06 dB × 2 = 0.12 dB),
+propagation
+loss
+(0.13 dB/cm × 1.0 cm = 0.13 dB), and radiation loss (0.85 dB/cm ×
+1.4 cm = 0.12 dB), which sums to 0.37 dB. Consequently, the mode-
+mismatch loss is calculated to be 0.13 dB. The measured insertion
+losses for the TE mode align well with the simulated values, which
+confirms the validity of the simulation model and its capability to
+accurately predict the loss characteristics of bending waveguides.
+Furthermore, as the effective bending radius Reff decreases, the
+bending loss of TM mode becomes more pronounced, indicating
+an increase in PDL with reduced bending radius. This is attributed
+to the TM mode’s weaker modal confinement, which makes it more
+susceptible to leaking into radiation modes in bent waveguides.
+Consequently, the TM mode leaks more strongly than the TE mode,
+causing greater polarization dependence in tighter bends.
+Utilizing the TOA-cos model, a compact four-channel FI/FO
+device and several bent waveguides with large footprints are
+demonstrated. As illustrated in Figure 9a, the ultra-compact
+FI/FO device is designed to interface a four-core fiber with a
+40 μm core pitch and a waveguide array with a channel separa-
+tion of 127 μm inside optical transceiver. Each channel comprises
+a 1.5 mm curved waveguide with 0.5 mm straight waveguides on
+both ends. The device achieves a minimal effective bending
+radius Reff of 3.34 mm within a total
+footprint of
+only
+2.5 × 2.0 mm2. The TOA-cos waveguides are employed only for
+small effective bending radii Reff of 3.34 mm, whereas cosine-
+shaped S-bends are utilized for larger radii. Figure 9c demon-
+strates the spectra of the four channels, indicating that the
+FI/FO device is suitable for all telecommunication wavelength.
+The insertion losses for all four channels are less than 0.54 dB at
+the wavelength of 1310 nm. To the best of our knowledge, this FI/
+FO device exhibits the smallest footprint reported to date using
+FLDW in glass substrates, representing a state-of-the-art achieve-
+ment in miniaturization. Although this FI/FO device has not
+been fully integrated with MCFs and photonic chips, our earlier
+work has demonstrated that assembly-induced loss would be
+acceptable for practical application [9]. In addition, multiple
+S-bend waveguides with large center-to-center spacing Δx are
+successfully fabricated, as presented in Figure 10. The TOA-
+cos curved waveguide, with dimensions of Δx = 8.0 mm and
+Δy = 4.0 mm, achieves a low TE mode insertion loss of 0.60 dB
+and a PDL of 0.15 dB. The experimentally measured insertion
+loss is slightly higher than the simulated value, which can be
+attributed to minor imperfections in the fabrication process.
+The excellent performance of large-angle bent waveguides veri-
+fies the multi-channel inscribing capability of the proposed
+model in compact, high-density 3D-PIC.
+FIGURE 8
+|
+Measured insertion losses for TE and TM modes of (a) arc-shaped S-bends. (b) cosine-shaped S-bends. (c) TOA-cos S-bends. The value of
+Δx is fixed at 190.5 μm.
+FIGURE 9
+|
+(a) Micrograph and (b) photograph of the ultra-compact
+3D FI/FO device. (c) The spectra of four channels of FI/FO device.
+Advanced Photonics Research, 2026
+7 of 10
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 8
+5 | Discussion and Conclusion
+The TOA-cos curved waveguide model demonstrates a marked
+advantage over conventional arc-shaped S-bends. Figure 11
+presents a systematic comparison of the simulated insertion
+losses for arc-shaped and TOA-cos S-bends across various Δx
+and Δy values. The white dotted lines represent the insertion loss
+threshold of 1.0 dB. The results clearly demonstrate the superior
+performance of the TOA-cos model under identical waveguide
+parameters.
+In
+practical
+fabrication,
+however,
+fabrication
+imperfections may lead to higher experimental losses compared
+to theoretical predictions. Moreover, the footprint of the TOA-cos
+waveguides remains a primary consideration for high-density
+integration. The longitudinal dimension could potentially be
+reduced by optimizing the trench geometry, such as the applica-
+tion of lens with high numerical aperture (NA). In contrast to
+prior research focusing on mitigating radiation loss Lr, this work
+introduces a novel method that simultaneously suppresses mode
+mismatch and enhances the refractive-index contrast in curved
+waveguides. Consequently, the TOA-cos design can be integrated
+with existing bending-loss-reduction approaches for FLDW, such
+as stress engineering [31] or composite waveguide structures
+[33]. This excellent compatibility significantly broadens the
+practical applicability of our method within the FLDW-based
+compact 3D-PICs.
+In summary, we demonstrated an ultra-compact, low-loss FI/FO
+device based on FLDW for interconnection between MCF and
+high-speed optical transceiver. The fabrication parameters were
+systematically optimized, including repetition rate, laser power,
+scan speed, and processing methodology. Employing multi-scan
+and overwriting methods, the propagation loss and coupling loss
+of the 4 × 7 × 1 μm waveguides were optimized to 0.13 dB/cm and
+0.06 dB/facet at the wavelength of 1310 nm, using a repetition
+rate of 300 kHz, pulse energy of 0.7-μJ/pulse and scan speed
+of 200 μm/s. Different sources of bending loss were investigated,
+with corresponding optimization methods developed. Auxiliary
+trenches were used to reduce radiation loss, while cosine curves
+combined with lateral offsets were employed to mitigate mode
+mismatch loss. Both simulated and experimental approaches
+were utilized to validate the effectiveness of the proposed
+TOA-cos
+model.
+Simulations
+indicated
+that
+the
+bending
+radius of 1.0 dB/cm radiation loss was as low as 2.5 mm at
+1310 nm. Experimentally, the TOA-cos design reduced the
+TE-mode
+insertion
+loss
+to
+0.50 dB
+for
+compact
+S-bends
+(1400 × 190.5 μm2), representing an 83% reduction compared
+to conventional arcs (3.0 dB). Utilizing the TOA-cos design, we
+successfully demonstrated a state-of-the-art FI/FO device featur-
+ing a low insertion loss as small as 0.54 dB combined with an
+exceptionally compact footprint as small as 2.5 × 2.0 mm2. To
+the best of our knowledge, this low-loss FI/FO device represents
+the most compact FLDW-based design in glass substrates
+reported to date, which acts as a critical interface to interconnect
+MCFs with high-speed optical transceivers. Our method enables
+superior performance in high-density, chip-level optical inter-
+connects while maintaining full compatibility with existing
+FLDW-based bending-loss-reduction methods, positioning it as
+a versatile solution for ultra-compact 3D photonic circuits.
+Author Contributions
+Fengrui Yu: conceptualization, methodology, validation, investigation,
+writing – review and editing, writing – original draft, formal analysis, data
+curation. Lin Ma: conceptualization, methodology, resources, project
+administration, supervision, writing – review and editing, funding acqui-
+sition. Mingjing Xu: writing – review and editing. Jinhua Wu: concep-
+tualization, methodology. Zuyuan He: resources, project administration,
+writing – review and editing.
+Acknowledgements
+This work was financially supported by the National Natural Science
+Foundation of China (No. 62275150)
+Funding
+This work was supported by the National Natural Science Foundation of
+China under Grant No. (62275150).
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+Data underlying the results presented in this paper are not publicly avail-
+able at this time but may be obtained from the authors upon reasonable
+request.
+FIGURE 10
+|
+Insertion losses of curved waveguides with large
+footprints.
+FIGURE 11
+|
+Simulated insertion losses of arc-shaped and TOA-cos
+S-bends across varying footprints.
+8 of 10
+Advanced Photonics Research, 2026
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 9
+References
+1. C. Kachris and I. Tomkos, “A Survey on Optical Interconnects for Data
+Centers,” IEEE Communications Surveys & Tutorials 14, no. 4 (2012):
+1021–1036, https://doi.org/10.1109/SURV.2011.122111.00069.
+2. C. A. Thraskias, E. N. Lallas, N. Neumann, et al., “Survey of Photonic
+and Plasmonic Interconnect Technologies for Intra-Datacenter and High-
+Performance
+Computing
+Communications,”
+IEEE
+Communications
+Surveys & Tutorials 20, no. 4 (2018): 2758–2783, https://doi.org/10.
+1109/COMST.2018.2839672.
+3. S. Shekhar, W. Bogaerts, L. Chrostowski, et al., “Roadmapping the Next
+Generation of Silicon Photonics,” Nature Communications 15, no. 1
+(2024): 751–765, https://doi.org/10.1038/s41467-024-44750-0.
+4. M. Morsy-Osman, M. Sowailem, E. El-Fiky, et al., “DSP-Free Coherent-
+Lite Transceiver for Next Generation Single Wavelength Optical Intra-
+Datacenter Interconnects,” Optics Express 26, no. 7 (2018): 8890–8903,
+https://doi.org/10.1364/OE.26.008890.
+5. IEEE, 802.3 New Ethernet Applications Ad Hoc Ethernet for AI
+Assessment, Available at: https://www.ieee802.org/3/ad_hoc/E4AI.
+6. D. Richardson, J. Fini, and L. Nelson, “Space-Division Multiplexing in
+Optical Fibres,” Nature Photonics 7, no. 5 (2013): 354–362, https://doi.org/
+10.1038/nphoton.2013.94.
+7. J.-Y. Huh, S.-K. Kang, J. H. Lee, J. K. Lee, and S. Kim, “Highly
+Alignment Tolerant and High-Sensitivity 100 Gb/s (4 × 25 Gb/s) APD-
+ROSA with a Thin-Film Filter-Based De-Multiplexer,” Optics Express
+24, no. 24 (2016): 27104–27114, https://doi.org/10.1364/OE.24.027104.
+8. M. Ackermann, B. Shen, F. Merget, M. Wolz, and J. Witzens, “Glass-
+Molded Optical Interposers for Wafer Scale Photonic Integrated Circuit
+Packaging
+in
+800G
+Modules
+and
+Co-Packaged
+Optics,”
+Optical
+Interconnects XXII 12007 (2022): 120070M, https://doi.org/10.1117/12.
+2608205.
+9. F. Yu, L. Ma, L. Bai, et al., “Fully-Assembled Low-Loss Fan-in/Fan-Out
+Device by Laser Direct Writing for Coupled-Core Fiber,” Optics and Laser
+Technology 194 (2026): 114521, https://doi.org/10.1016/j.optlastec.2025.
+114521.
+10. M. Sakakura, Y. Lei, L. Wang, Y.-H. Yu, and P. G. Kazansky,
+“Ultralow-Loss Geometric Phase and Polarization Shaping by Ultrafast
+Laser Writing in Silica Glass,” Light: Science & Applications 9, no. 1
+(2020): 15–24, https://doi.org/10.1038/s41377-020-0250-y.
+11. B. Sun, F. Morozko, P. S. Salter, et al., “On-Chip Beam Rotators,
+Adiabatic
+Mode
+Converters,
+and
+Waveplates
+through
+Low-Loss
+Waveguides
+with
+Variable
+Cross-Sections,”
+Light:
+Science
+&
+Applications 11, no. 1 (2022): 214–228, https://doi.org/10.1038/s41377-
+022-00907-4.
+12.
+M.
+Hughes,
+W.
+Yang,
+and
+D.
+Hewak,
+“Fabrication
+and
+Characterization
+of
+Femtosecond
+Laser
+Written
+Waveguides
+in
+Chalcogenide Glass,” Applied Physics Letters 90, no. 13 (2007): 131113,
+https://doi.org/10.1063/1.2718486.
+13. M. Ams, G. Marshall, D. J. Spence, and M. Withford, “Slit Beam
+Shaping Method for Femtosecond Laser Direct-Write Fabrication of
+Symmetric Waveguides in Bulk Glasses,” Optics Express 13, no. 15
+(2005): 5676–5681, https://doi.org/10.1364/OPEX.13.005676.
+14. R. G. H. van Uden, R. A. Correa, E. A. Lopez, et al., “Ultra-High-
+Density Spatial Division Multiplexing with a Few-Mode Multicore
+Fibre,” Nature Photonics 8, no. 11 (2014): 865–870, https://doi.org/10.
+1038/NPHOTON.2014.243.
+15. G. Djogo, J. Li, S. Ho, et al., “Femtosecond Laser Additive and
+Subtractive Micro-Processing: Enabling a High-Channel-Density Silica
+Interposer
+for
+Multicore
+Fibre
+to
+Silicon-Photonic
+Packaging,”
+International Journal of Extreme Manufacturing 1, no. 4 (2019):
+045002, https://doi.org/10.1088/2631-7990/ab4d51.
+16. N. Psaila, S. Nekkanty, D. Shia, and P. Tadayon, “Detachable Optical
+Chiplet Connector for Co-Packaged Photonics,” Journal of Lightwave
+Technology: A Joint Ieee/Osa Publication 41, no. 19 (2023): 6315–6323,
+https://doi.org/10.1109/JLT.2023.3285149.
+17. D. Tan, Z. Wang, B. Xu, and J. Qiu, “Photonic Circuits Written by
+Femtosecond
+Laser
+in
+Glass:
+Improved
+Fabrication
+and
+Recent
+Progress in Photonic Devices,” Advanced Photonics 3, no. 02 (2021):
+024002, https://doi.org/10.1117/1.AP.3.2.024002.
+18. J. Fang, J. Hu, Y. Zhong, et al., “3D Waveguide Device for
+Few-Mode
+Multi-Core
+Fiber
+Optical
+Communications,”
+Photonics
+Research 10, no. 12 (2022): 2677–2685, https://doi.org/10.1364/PRJ.
+465174.
+19. Y. Liang, C. Cai, K. Wang, et al., “Low-Insertion-Loss Femtosecond
+Laser-Inscribed Three-Dimensional High-Density Mux/Demux Devices,”
+Advanced Photonics Nexus 2, no. 03 (2023): 036002, https://doi.org/10.
+1117/1.APN.2.3.036002.
+20. S. Mukherjee and M. C. Rechtsman, “Observation of Floquet Solitons
+in a Topological Bandgap,” Science (new York, N.y.) 368, no. 6493 (2020):
+856–859, https://doi.org/10.1126/science.aba8725.
+21. L. J. Maczewsky, M. Heinrich, M. Kremer, et al., “Nonlinearity-
+Induced Photonic Topological Insulator,” Science (new York, N.y.) 370,
+no. 6517 (2020): 701–704, https://doi.org/10.1126/science.abd2033.
+22. A. Crespi, R. Ramponi, R. Osellame, et al., “Integrated Photonic
+Quantum Gates for Polarization Qubits,” Nature Communications 2
+(2011): 566–571, https://doi.org/10.1038/ncomms1570.
+23. M. Tillmann, B. Daki´c, R. Heilmann, S. Nolte, A. Szameit, and
+P. Walther, “Experimental Boson Sampling,” Nature Photonics 7, no. 7
+(2013): 540–544, https://doi.org/10.1038/NPHOTON.2013.102.
+24. R. R. Thomson, A. K. Kar, and J. Allington-Smith, “Ultrafast Laser
+Inscription:
+An
+Enabling
+Technology
+for
+Astrophotonics,”
+Optics
+Express 17, no. 3 (2009): 1963–1969, https://doi.org/10.1364/OE.17.
+001963.
+25. R. R. Thomson, T. A. Birks, S. G. Leon-Saval, A. K. Kar, and J. Bland-
+Hawthorn, “Ultrafast Laser Inscription of an Integrated Photonic
+Lantern,” Optics Express 19, no. 6 (2011): 5698–5705, https://doi.org/
+10.1364/OE.19.005698.
+26. S. M. Eaton, M. L. Ng, R. Osellame, and P. R. Herman, “High
+Refractive Index Contrast in Fused Silica Waveguides by Tightly
+Focused, High-Repetition Rate Femtosecond Laser,” Journal of Non-
+Crystalline Solids 357, no. 11–13 (2011): 2387–2391, https://doi.org/10.
+1016/j.jnoncrysol.2010.11.082.
+27. M. Bahadori, M. Nikdast, Q. Cheng, and K. Bergman, “Universal
+Design
+of
+Waveguide
+Bends
+in
+Silicon-on-Insulator
+Photonics
+Platform,”
+Journal
+of
+Lightwave
+Technology:
+A
+Joint
+Ieee/Osa
+Publication 37, no. 13 (2019): 3044–3054, https://doi.org/10.1109/JLT.
+2019.2909983.
+28. M. Bahadori, M. Nikdast, S. Rumley, et al., “Design Space Exploration
+of Microring Resonators in Silicon Photonic Interconnects: Impact of the
+Ring Curvature,” Journal of Lightwave Technology: A Joint Ieee/Osa
+Publication 36, no. 13 (2018): 2767–2782, https://doi.org/10.1109/JLT.
+2018.2821359.
+29. L. Zhang, J. Chen, W. Ma, et al., “Low-Loss, Ultracompact n-
+Adjustable Waveguide Bends for Photonic Integrated Circuits,” Optics
+Express 31, no. 2 (2023): 2792–2806, https://doi.org/10.1364/OE.475398.
+30. A. Arriola, S. Gross, N. Jovanovic, et al., “Low Bend Loss Waveguides
+Enable Compact, Efficient 3D Photonic Chips,” Optics Express 21, no. 3
+(2013): 2978–2986, https://doi.org/10.1364/OE.21.002978.
+31. Z. Liu, Y. Liao, Z. Fang, W. Chu, and Y. Cheng, “Suppression of Bend
+Loss in Writing of Three-Dimensional Optical Waveguides with
+Femtosecond Laser Pulses,” Science China Physics, Mechanics &
+Astronomy 61, no. 7 (2018): 70322, https://doi.org/10.1007/s11433-018-
+9202-0.
+32. T. Lee, Q. Sun, M. Beresna, and G. Brambilla, “Low Bend Loss
+Femtosecond
+Laser
+Written
+Waveguides
+Exploiting
+Integrated
+Advanced Photonics Research, 2026
+9 of 10
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+PAGE 10
+Microcrack,” Scientific Reports 11, no. 1 (2021): 23770, https://doi.org/10.
+1038/s41598-021-03116-y.
+33. A. Ross-Adams, T. T. Fernandez, M. Withford, and S. Gross, “Low
+Bend Loss, High Index, Composite Morphology Ultra-Fast Laser
+Written Waveguides for Photonic Integrated Circuits,” Light: Advanced
+Manufacturing 5, no. 1 (2024): 52–61, https://doi.org/10.37188/lam.
+2024.009.
+34. Y. Wang, L. Zhong, K. Y. Lau, et al., “Precise Mode Control of Laser-
+Written Waveguides for Broadband, Low-Dispersion 3D Integrated
+Optics,” Light: Science & Applications 13, no. 1 (2024): 130–139,
+https://doi.org/10.1038/s41377-024-01473-7.
+35. Y. Li, K. Xiao, Z. Li, C. Liu, Y. Yu, and Z. Tian, “Femtosecond Laser
+Direct Writing of Bent Waveguides with High Curvature and Low Loss,”
+Chinese Journal of Lasers 51, no. 16 (2024): 1602403, https://doi.org/10.
+3788/CJL231264.
+36. K. Xiao, Y. Zan, Y. Ouyang, et al., “Low-Loss and Tight-Bend
+Waveguides via Multiple Scans of a Femtosecond Laser,” Optics Letters
+50, no. 5 (2025): 1449–1452, https://doi.org/10.1364/OL.551272.
+37. R. L. Espinola, R. U. Ahmad, F. Pizzuto, M. J. Steel, and R. M. Osgood,
+“A Study of High-Index-Contrast 90° Waveguide Bend Structures,” Optics
+Express 8, no. 9 (2001): 517–528, https://doi.org/10.1364/OE.8.000517.
+38. F. Morichetti, S. Grillanda, S. Manandhar, et al., “Alpha Radiation
+Effects on Silicon Oxynitride Waveguides,” ACS Photonics 3, no. 9
+(2016): 1569–1574, https://doi.org/10.1021/acsphotonics.6b00431.
+39. W. M. Pätzold, A. Demircan, and U. Morgner, “Low-Loss Curved
+Waveguides in Polymers Written with a Femtosecond Laser,” Optics
+Express 25, no. 1 (2017): 263–270, https://doi.org/10.1364/OE.25.000263.
+40. T. Fujisawa, S. Makino, T. Sato, and K. Saitoh, “Low-Loss, Compact,
+and Fabrication-Tolerant Si-Wire 90° Waveguide Bend Using Clothoid
+and Normal Curves for Large Scale Photonic Integrated Circuits,”
+Optics Express 25, no. 8 (2017): 9150–9159, https://doi.org/10.1364/OE.
+25.009150.
+41. F. Vogelbacher, S. Nevlacsil, M. Sagmeister, J. Kraft, K. Unterrainer,
+and R. Hainberger, “Analysis of Silicon Nitride Partial Euler Waveguide
+Bends,” Optics Express 27, no. 22 (2019): 31394–31406, https://doi.org/10.
+1364/OE.27.031394.
+42. J. H. Song, T. D. Kongnyuy, P. D. Heyn, S. Lardenois, R. Jansen, and
+X. Rottenberg, “Low-Loss Waveguide Bends by Advanced Shape for
+Photonic Integrated Circuits,” Journal of Lightwave Technology : A
+Joint Ieee/Osa Publication 38, no. 12 (2020): 3273–3279, https://doi.org/
+10.1109/JLT.2020.2978420.
+43. M. K. Smit, E. C. M. Pennings, and H. Blok, “A Normalized Approach
+to the Design of Low-Loss Optical Waveguide Bends,” Journal of
+Lightwave Technology: A Joint Ieee/Osa Publication 11, no. 11 (1993):
+1737–1742, https://doi.org/10.1109/50.251169.
+44. F. Ladouceur and E. Labeye, “A New General Approach to Optical
+Waveguide Path Design,” Journal of Lightwave Technology: A Joint
+Ieee/Osa Publication 13, no. 3 (1995): 481–492, https://doi.org/10.1109/
+50.372446.
+45. J. H. Song, T. D. Kongnyuy, A. Stassen, V. Mukund, and
+X. Rottenberg, “Adiabatically Bent Waveguides on Silicon Nitride
+Photonics
+for
+Compact
+and
+Dense
+Footprints,”
+IEEE
+Photonics
+Technology Letters 28, no. 20 (2016): 2164–2167, https://doi.org/10.
+1109/LPT.2016.2585760.
+46. F. J. Mustieles, E. Ballesteros, and P. Baquero, “Theoretical S-Bend
+Profile for Optimization of Optical Wave-Guide Radiation Losses,”
+IEEE Photonics Technology Letters 5, no. 5 (1993): 551–553, https://doi.
+org/10.1109/68.215278.
+47. F. Gao, W. Xie, B. Li, et al., “Low-Loss and Compact Bends on Multi-
+Layer SiN-on-SOI Platform for Photonic Integrated Circuits,” IEEE
+Photonics Technology Letters 33, no. 20 (2021): 1131–1134, https://doi.
+org/10.1109/LPT.2021.3107865.
+48. T. Baghdasaryan, K. Vanmol, H. Thienpont, F. Berghmans,
+T. Geernaert, and J. V. Erps, “Design and Two-Photon Direct Laser
+Writing of Low-Loss Waveguides, Tapers and S-Bends,” Journal of
+Physics: Photonics 3, no. 4 (2021): 045001, https://doi.org/10.1088/2515-
+7647/ac1b7d.
+49. Q. Deng, A. H. El-Saeed, A. Elshazly, et al., “Low-Loss and Low-Power
+Silicon Ring Based WDM. 32×100 GHz Filter Enabled by a Novel Bend
+Design,” Laser & Photonics Reviews 19, no. 5 (2025): 2401357, https://doi.
+org/10.1002/lpor.202401357.
+50. Y. Nasu, M. Kohtoku, and Y. Hibino, “Low-Loss Waveguides Written
+with a Femtosecond Laser for Flexible Interconnection in a Planar Light-
+Wave Circuit,” Optics Letters 30, no. 7 (2005): 723–726, https://doi.org/10.
+1364/OL.30.000723.
+51. L. Sudrie, M. Franco, B. Prade, and A. Mysyrowicz, “Study of Damage
+in Fused Silica Induced by Ultra-Short IR Laser Pulses,” Optics
+Communications 191, no. 3–6 (2001): 333–339, https://doi.org/10.1016/
+S0030-4018(01)01152-X.
+52. R. Gattass and E. Mazur, “Femtosecond Laser Micromachining in
+Transparent Materials,” Nature Photonics 2, no. 4 (2008): 219–225,
+https://doi.org/10.1038/nphoton.2008.47.
+53. T. T. Fernandez, S. Gross, A. Arriola, K. Privat, and M. J. Withford,
+“Revisiting
+Ultrafast
+Laser
+Inscribed
+Waveguide
+Formation
+in
+Commercial Alkali-Free Borosilicate Glasses,” Optics Express 28, no. 7
+(2020): 10153–10164, https://doi.org/10.1364/OE.387790.
+54. B. Sun, S. Moser, A. Jesacher, P. S. Salter, R. R. Thomson, and
+M. J. Booth, “Fast, Precise, High Contrast Laser Writing for Photonic
+Chips with Phase Aberrations,” Laser & Photonics Reviews 18, no. 9
+(2024): 2300702, https://doi.org/10.1002/lpor.202300702.
+55. J. Zhou, W. Liu, W. Cheng, et al., “Femtosecond Laser Writing of
+Telecom-Band Depressed-Cladding Waveguides and Mode Modulation
+in SK1310 Glass,” Optical Materials 159 (2025): 116651, https://doi.
+org/10.1016/j.optmat.2025.116651.
+10 of 10
+Advanced Photonics Research, 2026
+ 26999293, 2026, 6, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241, Wiley Online Library on [08/09/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

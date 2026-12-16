@@ -1,0 +1,6 @@
+PASS  36 records agree across BibTeX, JSON, CSV and the review.
+PASS  Registered destinations, project-source hashes and local links.
+Z8204 minus V, in dB: D = +0.347094972 +0.234673991 alpha - X
+O0 minus V, in dB: D = -0.016300206 -2.831795956 alpha - X
+O2 minus V, in dB: D = -0.025404116 -2.821543016 alpha - X
+PASS  Paired arc comparison, legacy crossing terms and v3 budget differences.

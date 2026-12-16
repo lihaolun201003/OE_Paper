@@ -1,0 +1,2627 @@
+[
+  {
+    "id": "Brusberg2025",
+    "authors": [
+      "Lars Brusberg",
+      "Marissa Granados-Baez",
+      "Ryan D. Schilling",
+      "Jorge A. Holguin-Lerma",
+      "Janderson R. Rodrigues",
+      "Lucas W. Yeary",
+      "Aramais R. Zakharian",
+      "Betsy J. Johnson",
+      "Matthew J. Dejneka"
+    ],
+    "title": "Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits",
+    "year": 2025,
+    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
+    "volume": "15",
+    "issue": "8",
+    "pages": "1614-1624",
+    "doi": "10.1109/TCPMT.2025.3526500",
+    "url": "https://doi.org/10.1109/TCPMT.2025.3526500",
+    "scope": "平面玻璃封装、1024 条波导、交叉角和弯曲",
+    "claim": "An ion-exchanged glass panel has already been laid out with 1,024 waveguides connecting an edge to a central co-packaged optics region.",
+    "access": "本地全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Lars",
+        "family": "Brusberg"
+      },
+      {
+        "given": "Marissa",
+        "family": "Granados-Baez"
+      },
+      {
+        "given": "Ryan D.",
+        "family": "Schilling"
+      },
+      {
+        "given": "Jorge A.",
+        "family": "Holguin-Lerma"
+      },
+      {
+        "given": "Janderson R.",
+        "family": "Rodrigues"
+      },
+      {
+        "given": "Lucas W.",
+        "family": "Yeary"
+      },
+      {
+        "given": "Aramais R.",
+        "family": "Zakharian"
+      },
+      {
+        "given": "Betsy J.",
+        "family": "Johnson"
+      },
+      {
+        "given": "Matthew J.",
+        "family": "Dejneka"
+      }
+    ],
+    "evidence_locator": "Sections IV.B–C and V.C, Figs. 4, 5 and 16",
+    "evidence_url": "https://ieeexplore.ieee.org/document/10829687/",
+    "publisher_url": "https://ieeexplore.ieee.org/document/10829687/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/TCPMT.2025.3526500",
+      "https://api.openalex.org/works/https://doi.org/10.1109/TCPMT.2025.3526500",
+      "https://doi.org/api/handles/10.1109/TCPMT.2025.3526500"
+    ],
+    "extra_urls": [],
+    "notes": "面板布局与局部器件测量是两种证据。单侧至中心的单层布局与四边固定端口映射不同。正文和结论中的 90° 数值口径有待复核，勿移植该系数。",
+    "local_source": "上海交通大学/文献/论文/Optical_Design_and_Applications_for_Ion-Exchanged_Glass_Waveguide_Circuits.pdf",
+    "pdf_sha256": "15def37394c3558027f22a15c752a73eff7a6c571055b66f3ed2dfedd5e224ca",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4406089725",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://ieeexplore.ieee.org/document/10829687/"
+  },
+  {
+    "id": "Castro2025",
+    "authors": [
+      "Jose Castro",
+      "Bulent Kose",
+      "Robert Reid",
+      "Paul Huang",
+      "Brett Lane",
+      "Simon Gross",
+      "Michael Withford"
+    ],
+    "title": "Photonic Chip with Embedded Data Center Fabric",
+    "year": 2025,
+    "venue": "Optical Fiber Communication Conference (OFC) 2025",
+    "volume": "",
+    "issue": "",
+    "pages": "W2A.36",
+    "doi": "10.1364/OFC.2025.W2A.36",
+    "url": "https://doi.org/10.1364/OFC.2025.W2A.36",
+    "scope": "激光直写、三维数据中心互连",
+    "claim": "A laser-written three-dimensional optical circuit has been used to implement a folded Clos data-center fabric.",
+    "access": "摘要",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Jose",
+        "family": "Castro"
+      },
+      {
+        "given": "Bulent",
+        "family": "Kose"
+      },
+      {
+        "given": "Robert",
+        "family": "Reid"
+      },
+      {
+        "given": "Paul",
+        "family": "Huang"
+      },
+      {
+        "given": "Brett",
+        "family": "Lane"
+      },
+      {
+        "given": "Simon",
+        "family": "Gross"
+      },
+      {
+        "given": "Michael",
+        "family": "Withford"
+      }
+    ],
+    "evidence_locator": "Optica conference abstract, paper W2A.36",
+    "evidence_url": "https://opg.optica.org/abstract.cfm?uri=OFC-2025-W2A.36",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=OFC-2025-W2A.36",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OFC.2025.W2A.36",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OFC.2025.W2A.36",
+      "https://doi.org/api/handles/10.1364/OFC.2025.W2A.36"
+    ],
+    "extra_urls": [
+      "https://opg.optica.org/abstract.cfm?uri=OFC-2025-W2A.36"
+    ],
+    "notes": "仅引用实现对象和方法。以 Optica 与 DOI 记录中的 Paul Huang 为准。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4410992052",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "publisher": "Optica Publishing Group",
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=OFC-2025-W2A.36"
+  },
+  {
+    "id": "Huang2020",
+    "authors": [
+      "Zhijie Huang",
+      "Lin Ma",
+      "Wanjing Kuang",
+      "Ying Shi",
+      "Zuyuan He"
+    ],
+    "title": "Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect",
+    "year": 2020,
+    "venue": "2020 Opto-Electronics and Communications Conference (OECC)",
+    "volume": "",
+    "issue": "",
+    "pages": "1-3",
+    "doi": "10.1109/OECC48412.2020.9273659",
+    "url": "https://doi.org/10.1109/OECC48412.2020.9273659",
+    "scope": "组内二维板级布线",
+    "claim": "Huang et al. automated a 512-channel planar polymer-waveguide layout and evaluated how the bend radius affected the predicted channel losses.",
+    "access": "本地全文",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Zhijie",
+        "family": "Huang"
+      },
+      {
+        "given": "Lin",
+        "family": "Ma"
+      },
+      {
+        "given": "Wanjing",
+        "family": "Kuang"
+      },
+      {
+        "given": "Ying",
+        "family": "Shi"
+      },
+      {
+        "given": "Zuyuan",
+        "family": "He"
+      }
+    ],
+    "evidence_locator": "pp. 1–3, Figs. 2 and 4–6",
+    "evidence_url": "https://cip.sjtu.edu.cn/wordpress/index.php/result/conference/6",
+    "publisher_url": "https://ieeexplore.ieee.org/document/9273659/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/OECC48412.2020.9273659",
+      "https://api.openalex.org/works/https://doi.org/10.1109/OECC48412.2020.9273659",
+      "https://doi.org/api/handles/10.1109/OECC48412.2020.9273659"
+    ],
+    "extra_urls": [
+      "https://cip.sjtu.edu.cn/wordpress/index.php/result/conference/6"
+    ],
+    "notes": "组内工作。端口模块作为图的顶点，本文的冲突图以路径为顶点。不同材料、波长和截面限制了数值比较。该会议编号为 T5-1.4。",
+    "local_source": "上海交通大学/文献/黄志杰.pdf",
+    "pdf_sha256": "6cfbdd4a95d1dbd4eda9882a30dea61d713242f5c31eef14688d5d2734516421",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W3111735018",
+    "openalex_year": 2020,
+    "openalex_is_retracted": false,
+    "publisher": "IEEE",
+    "handle_target": "https://ieeexplore.ieee.org/document/9273659/"
+  },
+  {
+    "id": "Charles2012",
+    "authors": [
+      "Ned Charles",
+      "Nemanja Jovanovic",
+      "Simon Gross",
+      "Paul Stewart",
+      "Barnaby Norris",
+      "John O’Byrne",
+      "Jon S. Lawrence",
+      "Michael J. Withford",
+      "Peter G. Tuthill"
+    ],
+    "title": "Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides",
+    "year": 2012,
+    "venue": "Applied Optics",
+    "volume": "51",
+    "issue": "27",
+    "pages": "6489-6497",
+    "doi": "10.1364/AO.51.006489",
+    "url": "https://doi.org/10.1364/AO.51.006489",
+    "scope": "玻璃三维路径、相切圆弧、加工顺序",
+    "claim": "Path-length-matched three-dimensional photonic circuits have used rotated trajectories and tangent circular arcs to control separation and curvature.",
+    "access": "本地全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Ned",
+        "family": "Charles"
+      },
+      {
+        "given": "Nemanja",
+        "family": "Jovanovic"
+      },
+      {
+        "given": "Simon",
+        "family": "Gross"
+      },
+      {
+        "given": "Paul",
+        "family": "Stewart"
+      },
+      {
+        "given": "Barnaby",
+        "family": "Norris"
+      },
+      {
+        "given": "John",
+        "family": "O’Byrne"
+      },
+      {
+        "given": "Jon S.",
+        "family": "Lawrence"
+      },
+      {
+        "given": "Michael J.",
+        "family": "Withford"
+      },
+      {
+        "given": "Peter G.",
+        "family": "Tuthill"
+      }
+    ],
+    "evidence_locator": "Sections 2–4, p. 6491 and Figs. 3, 8 and 9",
+    "evidence_url": "https://opg.optica.org/abstract.cfm?URI=ao-51-27-6489",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=ao-51-27-6489",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/AO.51.006489",
+      "https://api.openalex.org/works/https://doi.org/10.1364/AO.51.006489",
+      "https://pubmed.ncbi.nlm.nih.gov/23033018/",
+      "https://doi.org/api/handles/10.1364/AO.51.006489"
+    ],
+    "extra_urls": [],
+    "notes": "两段相切圆弧和附加第三圆弧均有先例。作者讨论直写光束经过已改性玻璃的工艺顾虑，不等于对所有平台规定统一写入顺序。",
+    "local_source": "上海交通大学/文献/论文/ao-51-27-6489.pdf",
+    "pdf_sha256": "92939057a93eb7d73043f6083aefdee3339e7be83e1b8e1a456a8243addd9eae",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2010366757",
+    "openalex_year": 2012,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=ao-51-27-6489"
+  },
+  {
+    "id": "Ling2021",
+    "authors": [
+      "Yi-Chun Ling",
+      "Shuyun Yuan",
+      "S. J. Ben Yoo"
+    ],
+    "title": "Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration",
+    "year": 2021,
+    "venue": "Optical Fiber Communication Conference (OFC) 2021",
+    "volume": "",
+    "issue": "",
+    "pages": "Th1A.37",
+    "doi": "10.1364/OFC.2021.Th1A.37",
+    "url": "https://doi.org/10.1364/OFC.2021.Th1A.37",
+    "scope": "玻璃直写、三维自动布线",
+    "claim": "An automatic three-dimensional routing algorithm was used to design a laser-inscribed eight-channel fan-in/fan-out device subject to path-length, bend-radius and spacing constraints.",
+    "access": "本地全文",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Yi-Chun",
+        "family": "Ling"
+      },
+      {
+        "given": "Shuyun",
+        "family": "Yuan"
+      },
+      {
+        "given": "S. J.",
+        "family": "Ben Yoo"
+      }
+    ],
+    "evidence_locator": "Section 3, Figs. 2 and 3, paper Th1A.37",
+    "evidence_url": "https://opg.optica.org/abstract.cfm?URI=OFC-2021-Th1A.37",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=OFC-2021-Th1A.37",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OFC.2021.Th1A.37",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OFC.2021.Th1A.37",
+      "https://doi.org/api/handles/10.1364/OFC.2021.Th1A.37"
+    ],
+    "extra_urls": [],
+    "notes": "给定器件的等光程与通道间距设计。不能据此宣称首次实现玻璃三维自动布线。",
+    "local_source": "上海交通大学/文献/论文/ofc-2021-th1a.37.pdf",
+    "pdf_sha256": "6464f6db870bfd254bbf297b61831845d5b1bb4a7fd2ebd7c7b36c0cd8af1f93",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W3191851676",
+    "openalex_year": 2021,
+    "openalex_is_retracted": false,
+    "publisher": "Optica Publishing Group",
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=OFC-2021-Th1A.37"
+  },
+  {
+    "id": "Yu2026",
+    "authors": [
+      "Fengrui Yu",
+      "Lin Ma",
+      "Mingjing Xu",
+      "Xiaoke Chen",
+      "Jinhua Wu",
+      "Zuyuan He"
+    ],
+    "title": "Ultra-Compact Low-Loss 3D Glass Waveguide Chip Using Femtosecond Laser Writing Technique",
+    "year": 2026,
+    "venue": "Advanced Photonics Research",
+    "volume": "7",
+    "issue": "6",
+    "pages": "e70241",
+    "doi": "10.1002/adpr.70241",
+    "url": "https://doi.org/10.1002/adpr.70241",
+    "scope": "1310 nm 玻璃直写、弯曲损耗、模式失配",
+    "claim": "Laser-written glass fan-in/fan-out devices have been designed to reduce both bending radiation and mode mismatch at changes in curvature.",
+    "access": "本地全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Fengrui",
+        "family": "Yu"
+      },
+      {
+        "given": "Lin",
+        "family": "Ma"
+      },
+      {
+        "given": "Mingjing",
+        "family": "Xu"
+      },
+      {
+        "given": "Xiaoke",
+        "family": "Chen"
+      },
+      {
+        "given": "Jinhua",
+        "family": "Wu"
+      },
+      {
+        "given": "Zuyuan",
+        "family": "He"
+      }
+    ],
+    "evidence_locator": "Sections 2–3, Eqs. (1) and (2)",
+    "evidence_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241",
+    "publisher_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1002/adpr.70241",
+      "https://api.openalex.org/works/https://doi.org/10.1002/adpr.70241",
+      "https://doi.org/api/handles/10.1002/adpr.70241"
+    ],
+    "extra_urls": [],
+    "notes": "四芯扇入扇出器件采用沟槽和偏移余弦设计，直线损耗和弯曲系数仅适用于对应工艺。卷期采用正式出版记录。",
+    "local_source": "上海交通大学/文献/论文/yufengrui师兄的论文，贴合毕业设计.pdf",
+    "pdf_sha256": "d87cef70f93aaced763546d8defbd5b2d5ffd8d4d5f0233a0de7701bdc7b0af8",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W7165854586",
+    "openalex_year": 2026,
+    "openalex_is_retracted": false,
+    "handle_target": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adpr.70241"
+  },
+  {
+    "id": "Weigel2024",
+    "authors": [
+      "Madeleine Weigel",
+      "Moritz Kleinert",
+      "Martin Kresse",
+      "David de Felipe",
+      "Hauke Conradi",
+      "Jakob Reck",
+      "Klara Mihov",
+      "Tianwen Qian",
+      "Crispin Zawadzki",
+      "Anja Scheu",
+      "Norbert Keil",
+      "Martin Schell"
+    ],
+    "title": "Design and Fabrication of Crossing-Free Waveguide Routing Networks Using a Multi-Layer Polymer-Based Photonic Integration Platform",
+    "year": 2024,
+    "venue": "Journal of Lightwave Technology",
+    "volume": "42",
+    "issue": "5",
+    "pages": "1511-1517",
+    "doi": "10.1109/JLT.2023.3320908",
+    "url": "https://doi.org/10.1109/JLT.2023.3320908",
+    "scope": "聚合物多层、无交叉网络、垂直耦合",
+    "claim": "Weigel et al. fabricated a crossing-free 16 × 4 polymer routing network using four waveguide layers and vertical multimode-interference couplers.",
+    "access": "期刊版全文与图注，表 I 分项经作者接收稿和期刊版相邻正文核对",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Madeleine",
+        "family": "Weigel"
+      },
+      {
+        "given": "Moritz",
+        "family": "Kleinert"
+      },
+      {
+        "given": "Martin",
+        "family": "Kresse"
+      },
+      {
+        "given": "David",
+        "family": "de Felipe"
+      },
+      {
+        "given": "Hauke",
+        "family": "Conradi"
+      },
+      {
+        "given": "Jakob",
+        "family": "Reck"
+      },
+      {
+        "given": "Klara",
+        "family": "Mihov"
+      },
+      {
+        "given": "Tianwen",
+        "family": "Qian"
+      },
+      {
+        "given": "Crispin",
+        "family": "Zawadzki"
+      },
+      {
+        "given": "Anja",
+        "family": "Scheu"
+      },
+      {
+        "given": "Norbert",
+        "family": "Keil"
+      },
+      {
+        "given": "Martin",
+        "family": "Schell"
+      }
+    ],
+    "evidence_locator": "pp. 1511–1517, Figs. 1–5, Sec. IV and accepted manuscript p. 5, Table I",
+    "evidence_url": "https://www.researchgate.net/publication/374704657_Design_and_Fabrication_of_Crossing-free_Waveguide_Routing_Networks_using_a_Multi-layer_Polymer-based_Photonic_Integration_Platform",
+    "publisher_url": "https://ieeexplore.ieee.org/document/10284924/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/JLT.2023.3320908",
+      "https://api.openalex.org/works/https://doi.org/10.1109/JLT.2023.3320908",
+      "https://doi.org/api/handles/10.1109/JLT.2023.3320908"
+    ],
+    "extra_urls": [
+      "https://www.researchgate.net/publication/374704657_Design_and_Fabrication_of_Crossing-free_Waveguide_Routing_Networks_using_a_Multi-layer_Polymer-based_Photonic_Integration_Platform",
+      "https://opg.optica.org/jlt/abstract.cfm?uri=jlt-42-5-1511",
+      "https://www.researchgate.net/profile/Norbert-Keil/publication/374704657_Design_and_Fabrication_of_Crossing-free_Waveguide_Routing_Networks_using_a_Multi-layer_Polymer-based_Photonic_Integration_Platform/links/65dee2c1adf2362b635a9c1d/Design-and-Fabrication-of-Crossing-Free-Waveguide-Routing-Networks-Using-a-Multi-Layer-Polymer-Based-Photonic-Integration-Platform.pdf",
+      "https://www.researchgate.net/publication/374704657_Design_and_Fabrication_of_Crossing-free_Waveguide_Routing_Networks_using_a_Multi-layer_Polymer-based_Photonic_Integration_Platform/fulltext/652a89f20e4a1710e508827f/Design-and-Fabrication-of-Crossing-Free-Waveguide-Routing-Networks-Using-a-Multi-Layer-Polymer-Based-Photonic-Integration-Platform.pdf"
+    ],
+    "notes": "卷期为 2024，早期在线为 2023。文中是被动路由网络，完整开关另需有源级。逐输出插损含耦合、分光等贡献，不与本项目基模附加损耗直接比较。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4387623789",
+    "openalex_year": 2023,
+    "openalex_is_retracted": false,
+    "handle_target": "https://ieeexplore.ieee.org/document/10284924/"
+  },
+  {
+    "id": "Xia2026",
+    "authors": [
+      "Yu Xia",
+      "Yuhao Huang",
+      "Yuemin Li",
+      "Jie Wang",
+      "Yunqi Fu",
+      "Yaoran Huang",
+      "Hongjie Liang",
+      "Hao Fang",
+      "Zheng Li",
+      "Mingfei Liu",
+      "Yitian Tong",
+      "Di Yu",
+      "Chao Xiang"
+    ],
+    "title": "Scalable 3D silicon nitride photonic interposer for high-density optical interconnects",
+    "year": 2026,
+    "venue": "arXiv",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48550/arXiv.2604.12566",
+    "url": "https://doi.org/10.48550/arXiv.2604.12566",
+    "scope": "双层氮化硅中介层、退火、交叉及损耗",
+    "claim": "Xia et al. optimized the layer assignment of a two-layer silicon nitride interposer for a fully connected 12-node network and measured the fabricated interposer.",
+    "access": "预印本全文",
+    "kind": "preprint",
+    "author_parts": [
+      {
+        "family": "Xia",
+        "given": "Yu"
+      },
+      {
+        "family": "Huang",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Li",
+        "given": "Yuemin"
+      },
+      {
+        "family": "Wang",
+        "given": "Jie"
+      },
+      {
+        "family": "Fu",
+        "given": "Yunqi"
+      },
+      {
+        "family": "Huang",
+        "given": "Yaoran"
+      },
+      {
+        "family": "Liang",
+        "given": "Hongjie"
+      },
+      {
+        "family": "Fang",
+        "given": "Hao"
+      },
+      {
+        "family": "Li",
+        "given": "Zheng"
+      },
+      {
+        "family": "Liu",
+        "given": "Mingfei"
+      },
+      {
+        "family": "Tong",
+        "given": "Yitian"
+      },
+      {
+        "family": "Yu",
+        "given": "Di"
+      },
+      {
+        "family": "Xiang",
+        "given": "Chao"
+      }
+    ],
+    "evidence_locator": "arXiv:2604.12566, pp. 1–5, Figs. 1–3",
+    "evidence_url": "https://arxiv.org/pdf/2604.12566",
+    "publisher_url": "https://arxiv.org/abs/2604.12566",
+    "metadata_urls": [
+      "https://arxiv.org/abs/2604.12566",
+      "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2604.12566",
+      "https://doi.org/api/handles/10.48550/arXiv.2604.12566"
+    ],
+    "extra_urls": [
+      "https://arxiv.org/pdf/2604.12566"
+    ],
+    "notes": "双层实测与单层预测比较。交叉按互连链路计数，与逐波导事件数不同。不得标为期刊论文或与 ECOC 同题组报告合并。",
+    "local_source": "",
+    "pdf_sha256": "49e731792d8ef14eae36fd38d5849262f9398a888fba9ef153916ab77e398f38",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W7154504890",
+    "openalex_year": 2026,
+    "openalex_is_retracted": false,
+    "eprint": "2604.12566",
+    "archivePrefix": "arXiv",
+    "primaryClass": "physics.optics",
+    "handle_target": "https://arxiv.org/abs/2604.12566"
+  },
+  {
+    "id": "Condrat2012",
+    "authors": [
+      "Christopher Condrat",
+      "Priyank Kalla",
+      "Steve Blair"
+    ],
+    "title": "A methodology for physical design automation for integrated optics",
+    "year": 2012,
+    "venue": "2012 IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "volume": "",
+    "issue": "",
+    "pages": "598-601",
+    "doi": "10.1109/MWSCAS.2012.6292091",
+    "url": "https://doi.org/10.1109/MWSCAS.2012.6292091",
+    "scope": "平面集成光学布线、MILP",
+    "claim": "Mixed-integer linear optimization has been applied to global optical routing with length, bend and crossing costs.",
+    "access": "公开全文",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Christopher",
+        "family": "Condrat"
+      },
+      {
+        "given": "Priyank",
+        "family": "Kalla"
+      },
+      {
+        "given": "Steve",
+        "family": "Blair"
+      }
+    ],
+    "evidence_locator": "Section 5 and Fig. 2",
+    "evidence_url": "https://collections.lib.utah.edu/dl_files/9a/14/9a14fe243967129c9772f5fc2948f0f4819381e2.pdf",
+    "publisher_url": "https://ieeexplore.ieee.org/document/6292091/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/MWSCAS.2012.6292091",
+      "https://api.openalex.org/works/https://doi.org/10.1109/MWSCAS.2012.6292091",
+      "https://doi.org/api/handles/10.1109/MWSCAS.2012.6292091"
+    ],
+    "extra_urls": [
+      "https://collections.lib.utah.edu/dl_files/9a/14/9a14fe243967129c9772f5fc2948f0f4819381e2.pdf"
+    ],
+    "notes": "全局布线已有整数规划先例。本文的路径库、互斥约束及证书范围另行定义。",
+    "local_source": "",
+    "pdf_sha256": "57ad8536268ac4a309f6c8241ba82eb1a4fcd8e9ae2da50fe6fb902937dd559c",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2074546866",
+    "openalex_year": 2012,
+    "openalex_is_retracted": false,
+    "publisher": "IEEE",
+    "handle_target": "http://ieeexplore.ieee.org/document/6292091/"
+  },
+  {
+    "id": "Deng2025",
+    "authors": [
+      "Jiaren Deng",
+      "Xin Tang",
+      "Keyi Fan",
+      "Chentong Yang",
+      "Xinyu Ouyang",
+      "Yixiong Yan",
+      "Yu Zheng"
+    ],
+    "title": "Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect",
+    "year": 2025,
+    "venue": "Journal of Lightwave Technology",
+    "volume": "43",
+    "issue": "15",
+    "pages": "7208-7218",
+    "doi": "10.1109/JLT.2025.3566775",
+    "url": "https://doi.org/10.1109/JLT.2025.3566775",
+    "scope": "硅光、损耗感知、自动布线",
+    "claim": "Loss-aware silicon photonic routing has incorporated propagation, bend and crossing costs in the search for a path.",
+    "access": "本地全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Jiaren",
+        "family": "Deng"
+      },
+      {
+        "given": "Xin",
+        "family": "Tang"
+      },
+      {
+        "given": "Keyi",
+        "family": "Fan"
+      },
+      {
+        "given": "Chentong",
+        "family": "Yang"
+      },
+      {
+        "given": "Xinyu",
+        "family": "Ouyang"
+      },
+      {
+        "given": "Yixiong",
+        "family": "Yan"
+      },
+      {
+        "given": "Yu",
+        "family": "Zheng"
+      }
+    ],
+    "evidence_locator": "Fig. 7 and Table I",
+    "evidence_url": "https://ieeexplore.ieee.org/document/10982414/",
+    "publisher_url": "https://ieeexplore.ieee.org/document/10982414/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/JLT.2025.3566775",
+      "https://api.openalex.org/works/https://doi.org/10.1109/JLT.2025.3566775",
+      "https://doi.org/api/handles/10.1109/JLT.2025.3566775"
+    ],
+    "extra_urls": [],
+    "notes": "已有分项损耗优化和不同目标对照。平台、器件库及过渡代价与本项目不同。",
+    "local_source": "上海交通大学/文献/论文/jlt-43-15-7208.pdf",
+    "pdf_sha256": "6ac8a22996d9ce24adbadeebf2a0f52dcf54ed199a9313cb73e0572deec5b2a5",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4410027581",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://ieeexplore.ieee.org/document/10982414/"
+  },
+  {
+    "id": "Zhou2026",
+    "authors": [
+      "Hongjian Zhou",
+      "Haoyu Yang",
+      "Ziang Yin",
+      "Nicholas Gangi",
+      "Zhaoran Huang",
+      "Haoxing Ren",
+      "Joaquin Matres",
+      "Jiaqi Gu"
+    ],
+    "title": "LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits",
+    "year": 2026,
+    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "volume": "45",
+    "issue": "6",
+    "pages": "2664-2678",
+    "doi": "10.1109/TCAD.2025.3624197",
+    "url": "https://doi.org/10.1109/TCAD.2025.3624197",
+    "scope": "硅光、曲线详细布线、设计规则",
+    "claim": "LiDAR 2.0 integrates curvilinear detailed routing with insertion-loss estimation and design-rule-aware crossing placement.",
+    "access": "本地作者预印本全文，核对正式卷期",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Hongjian",
+        "family": "Zhou"
+      },
+      {
+        "given": "Haoyu",
+        "family": "Yang"
+      },
+      {
+        "given": "Ziang",
+        "family": "Yin"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Gangi"
+      },
+      {
+        "given": "Zhaoran",
+        "family": "Huang"
+      },
+      {
+        "given": "Haoxing",
+        "family": "Ren"
+      },
+      {
+        "given": "Joaquin",
+        "family": "Matres"
+      },
+      {
+        "given": "Jiaqi",
+        "family": "Gu"
+      }
+    ],
+    "evidence_locator": "arXiv:2505.17239v2, Sections III–IV",
+    "evidence_url": "https://arxiv.org/abs/2505.17239v2",
+    "publisher_url": "https://ieeexplore.ieee.org/document/11214446/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/TCAD.2025.3624197",
+      "https://api.openalex.org/works/https://doi.org/10.1109/TCAD.2025.3624197",
+      "https://doi.org/api/handles/10.1109/TCAD.2025.3624197"
+    ],
+    "extra_urls": [
+      "https://arxiv.org/abs/2505.17239v2",
+      "https://asu.elsevierpure.com/en/publications/lidar-20-hierarchical-curvy-waveguide-detailed-routing-for-large-/"
+    ],
+    "notes": "采用 2026 正式卷期及 Ziang Yin 的作者拼写，DOI 与早期在线年份为 2025。方法取自作者稿。",
+    "local_source": "上海交通大学/文献/论文/2505.17239v2.pdf",
+    "pdf_sha256": "dc1923fadfac7c28c62aecea1c9e38594f599b558b22d3b186e7ac7fd8766d42",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4415444095",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://ieeexplore.ieee.org/document/11214446/"
+  },
+  {
+    "id": "Kirkpatrick1983",
+    "authors": [
+      "S. Kirkpatrick",
+      "C. D. Gelatt, Jr.",
+      "M. P. Vecchi"
+    ],
+    "title": "Optimization by Simulated Annealing",
+    "year": 1983,
+    "venue": "Science",
+    "volume": "220",
+    "issue": "4598",
+    "pages": "671-680",
+    "doi": "10.1126/science.220.4598.671",
+    "url": "https://doi.org/10.1126/science.220.4598.671",
+    "scope": "模拟退火方法来源",
+    "claim": "Simulated annealing uses a temperature-dependent acceptance rule to explore a combinatorial search space.",
+    "access": "公开全文相关章节",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "S.",
+        "family": "Kirkpatrick"
+      },
+      {
+        "suffix": "Jr.",
+        "given": "C. D.",
+        "family": "Gelatt"
+      },
+      {
+        "given": "M. P.",
+        "family": "Vecchi"
+      }
+    ],
+    "evidence_locator": "pp. 672–673, Metropolis procedure and annealing schedule",
+    "evidence_url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/TemperAnneal/KirkpatrickAnnealScience1983.pdf",
+    "publisher_url": "https://www.science.org/doi/10.1126/science.220.4598.671",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1126/science.220.4598.671",
+      "https://api.openalex.org/works/https://doi.org/10.1126/science.220.4598.671",
+      "https://pubmed.ncbi.nlm.nih.gov/17813860/",
+      "https://doi.org/api/handles/10.1126/science.220.4598.671"
+    ],
+    "extra_urls": [
+      "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/TemperAnneal/KirkpatrickAnnealScience1983.pdf"
+    ],
+    "notes": "原始退火文献。具体温度表、移动和目标必须来自项目实现。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2024060531",
+    "openalex_year": 1983,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.science.org/doi/10.1126/science.220.4598.671"
+  },
+  {
+    "id": "Virtanen2020",
+    "authors": [
+      "Pauli Virtanen",
+      "Ralf Gommers",
+      "Travis E. Oliphant",
+      "Matt Haberland",
+      "Tyler Reddy",
+      "David Cournapeau",
+      "Evgeni Burovski",
+      "Pearu Peterson",
+      "Warren Weckesser",
+      "Jonathan Bright",
+      "Stéfan J. van der Walt",
+      "Matthew Brett",
+      "Joshua Wilson",
+      "K. Jarrod Millman",
+      "Nikolay Mayorov",
+      "Andrew R. J. Nelson",
+      "Eric Jones",
+      "Robert Kern",
+      "Eric Larson",
+      "C J Carey",
+      "İlhan Polat",
+      "Yu Feng",
+      "Eric W. Moore",
+      "Jake VanderPlas",
+      "Denis Laxalde",
+      "Josef Perktold",
+      "Robert Cimrman",
+      "Ian Henriksen",
+      "E. A. Quintero",
+      "Charles R. Harris",
+      "Anne M. Archibald",
+      "Antônio H. Ribeiro",
+      "Fabian Pedregosa",
+      "Paul van Mulbregt",
+      "SciPy 1.0 Contributors"
+    ],
+    "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+    "year": 2020,
+    "venue": "Nature Methods",
+    "volume": "17",
+    "issue": "3",
+    "pages": "261-272",
+    "doi": "10.1038/s41592-019-0686-2",
+    "url": "https://doi.org/10.1038/s41592-019-0686-2",
+    "scope": "SciPy 科学计算库",
+    "claim": "SciPy provides open-source numerical algorithms for scientific computing in Python.",
+    "access": "期刊记录及项目官方引用、接口、版本说明",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Pauli",
+        "family": "Virtanen"
+      },
+      {
+        "given": "Ralf",
+        "family": "Gommers"
+      },
+      {
+        "given": "Travis E.",
+        "family": "Oliphant"
+      },
+      {
+        "given": "Matt",
+        "family": "Haberland"
+      },
+      {
+        "given": "Tyler",
+        "family": "Reddy"
+      },
+      {
+        "given": "David",
+        "family": "Cournapeau"
+      },
+      {
+        "given": "Evgeni",
+        "family": "Burovski"
+      },
+      {
+        "given": "Pearu",
+        "family": "Peterson"
+      },
+      {
+        "given": "Warren",
+        "family": "Weckesser"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Bright"
+      },
+      {
+        "given": "Stéfan J.",
+        "family": "van der Walt"
+      },
+      {
+        "given": "Matthew",
+        "family": "Brett"
+      },
+      {
+        "given": "Joshua",
+        "family": "Wilson"
+      },
+      {
+        "given": "K. Jarrod",
+        "family": "Millman"
+      },
+      {
+        "given": "Nikolay",
+        "family": "Mayorov"
+      },
+      {
+        "given": "Andrew R. J.",
+        "family": "Nelson"
+      },
+      {
+        "given": "Eric",
+        "family": "Jones"
+      },
+      {
+        "given": "Robert",
+        "family": "Kern"
+      },
+      {
+        "given": "Eric",
+        "family": "Larson"
+      },
+      {
+        "given": "C J",
+        "family": "Carey"
+      },
+      {
+        "given": "İlhan",
+        "family": "Polat"
+      },
+      {
+        "given": "Yu",
+        "family": "Feng"
+      },
+      {
+        "given": "Eric W.",
+        "family": "Moore"
+      },
+      {
+        "given": "Jake",
+        "family": "VanderPlas"
+      },
+      {
+        "given": "Denis",
+        "family": "Laxalde"
+      },
+      {
+        "given": "Josef",
+        "family": "Perktold"
+      },
+      {
+        "given": "Robert",
+        "family": "Cimrman"
+      },
+      {
+        "given": "Ian",
+        "family": "Henriksen"
+      },
+      {
+        "given": "E. A.",
+        "family": "Quintero"
+      },
+      {
+        "given": "Charles R.",
+        "family": "Harris"
+      },
+      {
+        "given": "Anne M.",
+        "family": "Archibald"
+      },
+      {
+        "given": "Antônio H.",
+        "family": "Ribeiro"
+      },
+      {
+        "given": "Fabian",
+        "family": "Pedregosa"
+      },
+      {
+        "given": "Paul",
+        "family": "van Mulbregt"
+      },
+      {
+        "name": "SciPy 1.0 Contributors"
+      }
+    ],
+    "evidence_locator": "SciPy citation page and scipy.optimize.milp documentation",
+    "evidence_url": "https://scipy.org/citing-scipy/",
+    "publisher_url": "https://www.nature.com/articles/s41592-019-0686-2",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1038/s41592-019-0686-2",
+      "https://api.openalex.org/works/https://doi.org/10.1038/s41592-019-0686-2",
+      "https://doi.org/api/handles/10.1038/s41592-019-0686-2"
+    ],
+    "extra_urls": [
+      "https://scipy.org/citing-scipy/",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html",
+      "https://docs.scipy.org/doc/scipy-1.9.0/release.1.9.0.html",
+      "https://www.nature.com/articles/s41592-020-0772-5"
+    ],
+    "notes": "按 SciPy 官方署名保留 34 位个人作者及集合署名。论文发表于 milp API 推出前，接口在 SciPy 1.9.0 引入，单独见官方文档。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W3003257820",
+    "openalex_year": 2020,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.nature.com/articles/s41592-019-0686-2"
+  },
+  {
+    "id": "Huangfu2018",
+    "authors": [
+      "Q. Huangfu",
+      "J. A. J. Hall"
+    ],
+    "title": "Parallelizing the dual revised simplex method",
+    "year": 2018,
+    "venue": "Mathematical Programming Computation",
+    "volume": "10",
+    "issue": "1",
+    "pages": "119-142",
+    "doi": "10.1007/s12532-017-0130-5",
+    "url": "https://doi.org/10.1007/s12532-017-0130-5",
+    "scope": "HiGHS 推荐算法引用、线性规划内核",
+    "claim": "Huangfu and Hall developed parallel methods for the dual revised simplex algorithm.",
+    "access": "期刊摘要及 HiGHS 官网",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Q.",
+        "family": "Huangfu"
+      },
+      {
+        "given": "J. A. J.",
+        "family": "Hall"
+      }
+    ],
+    "evidence_locator": "Mathematical Programming Computation 10, 119–142 and HiGHS citation guidance",
+    "evidence_url": "https://highs.dev/",
+    "publisher_url": "https://link.springer.com/10.1007/s12532-017-0130-5",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1007/s12532-017-0130-5",
+      "https://api.openalex.org/works/https://doi.org/10.1007/s12532-017-0130-5",
+      "https://doi.org/api/handles/10.1007/s12532-017-0130-5"
+    ],
+    "extra_urls": [
+      "https://highs.dev/",
+      "https://link.springer.com/article/10.1007/s12532-017-0130-5"
+    ],
+    "notes": "卷期为 2018，在线为 2017。论文介绍 LP 算法，MILP 接口、求解状态和证书必须另查软件文档及本地求解输出。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2963956318",
+    "openalex_year": 2017,
+    "openalex_is_retracted": false,
+    "handle_target": "http://link.springer.com/10.1007/s12532-017-0130-5"
+  },
+  {
+    "id": "Suzuki2026",
+    "authors": [
+      "Kenya Suzuki",
+      "Takashi Saida",
+      "Shinsuke Matsui",
+      "Yoshinori Hibino",
+      "Akio Sugita"
+    ],
+    "title": "Stacked Silica-Based Planar Lightwave Circuit",
+    "year": 2026,
+    "venue": "IEICE Transactions on Electronics",
+    "volume": "E109-C",
+    "issue": "6",
+    "pages": "215-223",
+    "doi": "10.1587/transele.2025ECP5032",
+    "url": "https://doi.org/10.1587/transele.2025ECP5032",
+    "scope": "单层及叠层二氧化硅 PLC、交叉角",
+    "claim": "Measurements on silica planar lightwave circuits illustrate how crossing losses depend on angle and vertical separation.",
+    "access": "公开全文相关章节",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Kenya",
+        "family": "Suzuki"
+      },
+      {
+        "given": "Takashi",
+        "family": "Saida"
+      },
+      {
+        "given": "Shinsuke",
+        "family": "Matsui"
+      },
+      {
+        "given": "Yoshinori",
+        "family": "Hibino"
+      },
+      {
+        "given": "Akio",
+        "family": "Sugita"
+      }
+    ],
+    "evidence_locator": "Section 3, Fig. 3",
+    "evidence_url": "https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2025ECP5032/_f",
+    "publisher_url": "https://www.jstage.jst.go.jp/article/transele/E109.C/6/E109.C_2025ECP5032/_article",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1587/transele.2025ECP5032",
+      "https://api.openalex.org/works/https://doi.org/10.1587/transele.2025ECP5032",
+      "https://doi.org/api/handles/10.1587/transele.2025ECP5032"
+    ],
+    "extra_urls": [
+      "https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2025ECP5032/_f"
+    ],
+    "notes": "2026 正式刊期，卷号按出版商印刷为 E109-C。低于串扰检测限不等于零。曲线不可直接替代玻璃直写平台的参数。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4417097786",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.jstage.jst.go.jp/article/transele/E109.C/6/E109.C_2025ECP5032/_article"
+  },
+  {
+    "id": "Arriola2013",
+    "authors": [
+      "Alexander Arriola",
+      "Simon Gross",
+      "Nemanja Jovanovic",
+      "Ned Charles",
+      "Peter G. Tuthill",
+      "Santiago M. Olaizola",
+      "Alexander Fuerbach",
+      "Michael J. Withford"
+    ],
+    "title": "Low bend loss waveguides enable compact, efficient 3D photonic chips",
+    "year": 2013,
+    "venue": "Optics Express",
+    "volume": "21",
+    "issue": "3",
+    "pages": "2978-2986",
+    "doi": "10.1364/OE.21.002978",
+    "url": "https://doi.org/10.1364/OE.21.002978",
+    "scope": "OE 写作、三维器件、弯曲与实测",
+    "claim": "Arriola et al. compared measured bend transmission with beam-propagation calculations for laser-written glass waveguides.",
+    "access": "公开全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Alexander",
+        "family": "Arriola"
+      },
+      {
+        "given": "Simon",
+        "family": "Gross"
+      },
+      {
+        "given": "Nemanja",
+        "family": "Jovanovic"
+      },
+      {
+        "given": "Ned",
+        "family": "Charles"
+      },
+      {
+        "given": "Peter G.",
+        "family": "Tuthill"
+      },
+      {
+        "given": "Santiago M.",
+        "family": "Olaizola"
+      },
+      {
+        "given": "Alexander",
+        "family": "Fuerbach"
+      },
+      {
+        "given": "Michael J.",
+        "family": "Withford"
+      }
+    ],
+    "evidence_locator": "Section 3, Figs. 1, 5 and 6",
+    "evidence_url": "https://research-management.mq.edu.au/ws/portalfiles/portal/62324198/Publisher%20version%20%28open%20access%29.pdf",
+    "publisher_url": "https://opg.optica.org/oe/abstract.cfm?uri=oe-21-3-2978",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.21.002978",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.21.002978",
+      "https://pubmed.ncbi.nlm.nih.gov/23481756/",
+      "https://doi.org/api/handles/10.1364/OE.21.002978"
+    ],
+    "extra_urls": [
+      "https://research-management.mq.edu.au/ws/portalfiles/portal/62324198/Publisher%20version%20%28open%20access%29.pdf",
+      "https://arxiv.org/abs/1302.2658"
+    ],
+    "notes": "先提供器件及波导结构，再比较模型与测试。工艺、波长及尺寸须单独说明。",
+    "local_source": "",
+    "pdf_sha256": "fdf3602a2bf4ee37b3a14ff864243b4d3f82b8647453e6eabc00afa75b37b2ea",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2081353780",
+    "openalex_year": 2013,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/oe/abstract.cfm?uri=oe-21-3-2978"
+  },
+  {
+    "id": "Vogelbacher2019",
+    "authors": [
+      "Florian Vogelbacher",
+      "Stefan Nevlacsil",
+      "Martin Sagmeister",
+      "Jochen Kraft",
+      "Karl Unterrainer",
+      "Rainer Hainberger"
+    ],
+    "title": "Analysis of silicon nitride partial Euler waveguide bends",
+    "year": 2019,
+    "venue": "Optics Express",
+    "volume": "27",
+    "issue": "22",
+    "pages": "31394-31406",
+    "doi": "10.1364/OE.27.031394",
+    "url": "https://doi.org/10.1364/OE.27.031394",
+    "scope": "OE 写作、弯曲辐射与过渡损耗",
+    "claim": "Partial Euler bends illustrate the trade-off between radiative loss and transition loss at changes in curvature.",
+    "access": "作者预印本全文，核对正式卷期",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Florian",
+        "family": "Vogelbacher"
+      },
+      {
+        "given": "Stefan",
+        "family": "Nevlacsil"
+      },
+      {
+        "given": "Martin",
+        "family": "Sagmeister"
+      },
+      {
+        "given": "Jochen",
+        "family": "Kraft"
+      },
+      {
+        "given": "Karl",
+        "family": "Unterrainer"
+      },
+      {
+        "given": "Rainer",
+        "family": "Hainberger"
+      }
+    ],
+    "evidence_locator": "arXiv:1910.07257, Figs. 1–3, 6 and 9",
+    "evidence_url": "https://arxiv.org/pdf/1910.07257",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-27-22-31394",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.27.031394",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.27.031394",
+      "https://pubmed.ncbi.nlm.nih.gov/31684374/",
+      "https://doi.org/api/handles/10.1364/OE.27.031394"
+    ],
+    "extra_urls": [
+      "https://arxiv.org/pdf/1910.07257"
+    ],
+    "notes": "部分欧拉弯曲为氮化硅实例。学习几何定义、数值交叉验证和分项解释。",
+    "local_source": "",
+    "pdf_sha256": "3ccf16cc389c5b4e4e5d9d991d1f86a0f73603e284704d9f88b3790002120a4b",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2980441952",
+    "openalex_year": 2019,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-27-22-31394"
+  },
+  {
+    "id": "Yoo2016",
+    "authors": [
+      "S. J. Ben Yoo",
+      "Binbin Guan",
+      "Ryan P. Scott"
+    ],
+    "title": "Heterogeneous 2D/3D photonic integrated microsystems",
+    "year": 2016,
+    "venue": "Microsystems & Nanoengineering",
+    "volume": "2",
+    "issue": "1",
+    "pages": "16030",
+    "doi": "10.1038/micronano.2016.30",
+    "url": "https://doi.org/10.1038/micronano.2016.30",
+    "scope": "三维玻璃阵列、等光程、通道规模",
+    "claim": "An ultrafast-laser-inscribed array mapped a linear array of 256 waveguides to a 16 × 16 grid under path-length and curvature constraints.",
+    "access": "本地全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "S. J. Ben",
+        "family": "Yoo"
+      },
+      {
+        "given": "Binbin",
+        "family": "Guan"
+      },
+      {
+        "given": "Ryan P.",
+        "family": "Scott"
+      }
+    ],
+    "evidence_locator": "Figs. 6 and 7",
+    "evidence_url": "https://www.nature.com/articles/micronano201630",
+    "publisher_url": "https://www.nature.com/articles/micronano201630",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1038/micronano.2016.30",
+      "https://api.openalex.org/works/https://doi.org/10.1038/micronano.2016.30",
+      "https://pubmed.ncbi.nlm.nih.gov/31057828/",
+      "https://doi.org/api/handles/10.1038/micronano.2016.30"
+    ],
+    "extra_urls": [],
+    "notes": "综述中的 256 路阵列说明早已有规模化的三维光路映射设计。避免将阵列器件视为四边板级网络。",
+    "local_source": "上海交通大学/文献/论文/micronano201630.pdf",
+    "pdf_sha256": "21892352c8f89cdec2d1432a8e3ebb6551342d61830794d054a003ffc1af6fac",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2506244422",
+    "openalex_year": 2016,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.nature.com/articles/micronano201630"
+  },
+  {
+    "id": "Dangel2015",
+    "authors": [
+      "Roger Dangel",
+      "Jens Hofrichter",
+      "Folkert Horst",
+      "Daniel Jubin",
+      "Antonio La Porta",
+      "Norbert Meier",
+      "Ibrahim Murat Soganci",
+      "Jonas Weiss",
+      "Bert Jan Offrein"
+    ],
+    "title": "Polymer waveguides for electro-optical integration in data centers and high-performance computers",
+    "year": 2015,
+    "venue": "Optics Express",
+    "volume": "23",
+    "issue": "4",
+    "pages": "4736-4750",
+    "doi": "10.1364/OE.23.004736",
+    "url": "https://doi.org/10.1364/OE.23.004736",
+    "scope": "OE、光电封装、板级光互连",
+    "claim": "Single-mode polymer waveguides have been developed to interface silicon photonic chips with optical printed circuit boards.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Roger",
+        "family": "Dangel"
+      },
+      {
+        "given": "Jens",
+        "family": "Hofrichter"
+      },
+      {
+        "given": "Folkert",
+        "family": "Horst"
+      },
+      {
+        "given": "Daniel",
+        "family": "Jubin"
+      },
+      {
+        "given": "Antonio",
+        "family": "La Porta"
+      },
+      {
+        "given": "Norbert",
+        "family": "Meier"
+      },
+      {
+        "given": "Ibrahim Murat",
+        "family": "Soganci"
+      },
+      {
+        "given": "Jonas",
+        "family": "Weiss"
+      },
+      {
+        "given": "Bert Jan",
+        "family": "Offrein"
+      }
+    ],
+    "evidence_locator": "PubMed abstract",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/25836510/",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-23-4-4736",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.23.004736",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.23.004736",
+      "https://pubmed.ncbi.nlm.nih.gov/25836510/",
+      "https://doi.org/api/handles/10.1364/OE.23.004736"
+    ],
+    "extra_urls": [],
+    "notes": "用于板级应用背景。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2090895753",
+    "openalex_year": 2015,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-23-4-4736"
+  },
+  {
+    "id": "Mirshafiei2016",
+    "authors": [
+      "Mehrdad Mirshafiei",
+      "Jean-Philippe Bérubé",
+      "Stephane Lessard",
+      "Réal Vallée",
+      "David V. Plant"
+    ],
+    "title": "Glass interposer for short reach optical connectivity",
+    "year": 2016,
+    "venue": "Optics Express",
+    "volume": "24",
+    "issue": "11",
+    "pages": "12375-12384",
+    "doi": "10.1364/OE.24.012375",
+    "url": "https://doi.org/10.1364/OE.24.012375",
+    "scope": "OE、玻璃中介层、封装接口",
+    "claim": "Laser-scribed glass interposers have been investigated for short-reach optical connectivity.",
+    "access": "公开全文相关章节",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Mehrdad",
+        "family": "Mirshafiei"
+      },
+      {
+        "given": "Jean-Philippe",
+        "family": "Bérubé"
+      },
+      {
+        "given": "Stephane",
+        "family": "Lessard"
+      },
+      {
+        "given": "Réal",
+        "family": "Vallée"
+      },
+      {
+        "given": "David V.",
+        "family": "Plant"
+      }
+    ],
+    "evidence_locator": "Figs. 1–3 and 9",
+    "evidence_url": "https://www.researchgate.net/publication/303597987_Glass_interposer_for_short_reach_optical_connectivity",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-24-11-12375",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.24.012375",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.24.012375",
+      "https://pubmed.ncbi.nlm.nih.gov/27410152/",
+      "https://doi.org/api/handles/10.1364/OE.24.012375"
+    ],
+    "extra_urls": [
+      "https://www.researchgate.net/publication/303597987_Glass_interposer_for_short_reach_optical_connectivity"
+    ],
+    "notes": "区分架构概念图与实际测试的耦合接口和器件。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2406832905",
+    "openalex_year": 2016,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-24-11-12375"
+  },
+  {
+    "id": "Xiao2025",
+    "authors": [
+      "Kai-Heng Xiao",
+      "Yi-Hao Zan",
+      "Yang Ouyang",
+      "Si-Xue Fei",
+      "Zhi-Yong Hu",
+      "Li-Nan Fang",
+      "Zhen-Nan Tian",
+      "Qi-Dai Chen"
+    ],
+    "title": "Low-loss and tight-bend waveguides via multiple scans of a femtosecond laser",
+    "year": 2025,
+    "venue": "Optics Letters",
+    "volume": "50",
+    "issue": "5",
+    "pages": "1449-1452",
+    "doi": "10.1364/OL.551272",
+    "url": "https://doi.org/10.1364/OL.551272",
+    "scope": "OL、飞秒多次扫描、玻璃弯曲",
+    "claim": "Femtosecond-laser multiscan writing has been used to tailor the index distribution of tightly bent glass waveguides.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Kai-Heng",
+        "family": "Xiao"
+      },
+      {
+        "given": "Yi-Hao",
+        "family": "Zan"
+      },
+      {
+        "given": "Yang",
+        "family": "Ouyang"
+      },
+      {
+        "given": "Si-Xue",
+        "family": "Fei"
+      },
+      {
+        "given": "Zhi-Yong",
+        "family": "Hu"
+      },
+      {
+        "given": "Li-Nan",
+        "family": "Fang"
+      },
+      {
+        "given": "Zhen-Nan",
+        "family": "Tian"
+      },
+      {
+        "given": "Qi-Dai",
+        "family": "Chen"
+      }
+    ],
+    "evidence_locator": "PubMed abstract",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/40019953/",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=ol-50-5-1449",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OL.551272",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OL.551272",
+      "https://pubmed.ncbi.nlm.nih.gov/40019953/",
+      "https://doi.org/api/handles/10.1364/OL.551272"
+    ],
+    "extra_urls": [],
+    "notes": "摘要所述工作波长和制备技术不同。不可借用半径或损耗数值。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4406740971",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=ol-50-5-1449"
+  },
+  {
+    "id": "Ishigure2015",
+    "authors": [
+      "Takaaki Ishigure",
+      "Keishiro Shitanda",
+      "Yutaro Oizmi"
+    ],
+    "title": "Index-profile design for low-loss crossed multimode waveguide for optical printed circuit board",
+    "year": 2015,
+    "venue": "Optics Express",
+    "volume": "23",
+    "issue": "17",
+    "pages": "22262-22273",
+    "doi": "10.1364/OE.23.022262",
+    "url": "https://doi.org/10.1364/OE.23.022262",
+    "scope": "OE、板级交叉、多模、折射率分布",
+    "claim": "Ray-tracing studies of multimode waveguide crossings have considered both crossing angle and refractive-index profile.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Takaaki",
+        "family": "Ishigure"
+      },
+      {
+        "given": "Keishiro",
+        "family": "Shitanda"
+      },
+      {
+        "given": "Yutaro",
+        "family": "Oizmi"
+      }
+    ],
+    "evidence_locator": "PubMed abstract",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26368198/",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-23-17-22262",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.23.022262",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.23.022262",
+      "https://pubmed.ncbi.nlm.nih.gov/26368198/",
+      "https://doi.org/api/handles/10.1364/OE.23.022262"
+    ],
+    "extra_urls": [],
+    "notes": "摘要中的几何光学结果无法校准当前的基模模型。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W1786881795",
+    "openalex_year": 2015,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-23-17-22262"
+  },
+  {
+    "id": "Sacher2017",
+    "authors": [
+      "Wesley D. Sacher",
+      "Jared C. Mikkelsen",
+      "Patrick Dumais",
+      "Jia Jiang",
+      "Dominic Goodwill",
+      "Xianshu Luo",
+      "Ying Huang",
+      "Yisu Yang",
+      "Antoine Bois",
+      "Patrick Guo-Qiang Lo",
+      "Eric Bernier",
+      "Joyce K. S. Poon"
+    ],
+    "title": "Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions",
+    "year": 2017,
+    "venue": "Optics Express",
+    "volume": "25",
+    "issue": "25",
+    "pages": "30862-30875",
+    "doi": "10.1364/OE.25.030862",
+    "url": "https://doi.org/10.1364/OE.25.030862",
+    "scope": "OE、三层硅和氮化硅、平面外跨越",
+    "claim": "Multilayer silicon nitride-on-silicon photonics has enabled separate measurements of interlayer transitions, overpass loss and crosstalk.",
+    "access": "公开全文相关章节",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Wesley D.",
+        "family": "Sacher"
+      },
+      {
+        "given": "Jared C.",
+        "family": "Mikkelsen"
+      },
+      {
+        "given": "Patrick",
+        "family": "Dumais"
+      },
+      {
+        "given": "Jia",
+        "family": "Jiang"
+      },
+      {
+        "given": "Dominic",
+        "family": "Goodwill"
+      },
+      {
+        "given": "Xianshu",
+        "family": "Luo"
+      },
+      {
+        "given": "Ying",
+        "family": "Huang"
+      },
+      {
+        "given": "Yisu",
+        "family": "Yang"
+      },
+      {
+        "given": "Antoine",
+        "family": "Bois"
+      },
+      {
+        "given": "Patrick Guo-Qiang",
+        "family": "Lo"
+      },
+      {
+        "given": "Eric",
+        "family": "Bernier"
+      },
+      {
+        "given": "Joyce K. S.",
+        "family": "Poon"
+      }
+    ],
+    "evidence_locator": "Figs. 1 and 6–8",
+    "evidence_url": "https://www.researchgate.net/publication/321326479_Tri-layer_silicon_nitride-on-silicon_photonic_platform_for_ultra-low-loss_crossings_and_interlayer_transitions",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-25-25-30862",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.25.030862",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.25.030862",
+      "https://pubmed.ncbi.nlm.nih.gov/29245766/",
+      "https://doi.org/api/handles/10.1364/OE.25.030862"
+    ],
+    "extra_urls": [
+      "https://www.researchgate.net/publication/321326479_Tri-layer_silicon_nitride-on-silicon_photonic_platform_for_ultra-low-loss_crossings_and_interlayer_transitions"
+    ],
+    "notes": "用来区分平面外交叉、层间转接和串扰的测量。实现方式不同于连续的玻璃路径。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2770966813",
+    "openalex_year": 2017,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-25-25-30862"
+  },
+  {
+    "id": "Wu2025",
+    "authors": [
+      "Yuchao Wu",
+      "Xiaofei Yu",
+      "Xianyi Feng",
+      "Yeyu Tong",
+      "Yuzhe Ma"
+    ],
+    "title": "Constraints-aware Adaptive Routing with Hybrid Waveguides for Photonic Integrated Circuits",
+    "year": 2025,
+    "venue": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+    "volume": "",
+    "issue": "",
+    "pages": "1-8",
+    "doi": "10.1109/ICCAD66269.2025.11240866",
+    "url": "https://doi.org/10.1109/ICCAD66269.2025.11240866",
+    "scope": "混合波导类别、自动布线、MILP",
+    "claim": "Adaptive routing with hybrid waveguide classes has used mixed-integer optimization for transition placement.",
+    "access": "作者稿摘要及索引预览",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Yuchao",
+        "family": "Wu"
+      },
+      {
+        "given": "Xiaofei",
+        "family": "Yu"
+      },
+      {
+        "given": "Xianyi",
+        "family": "Feng"
+      },
+      {
+        "given": "Yeyu",
+        "family": "Tong"
+      },
+      {
+        "given": "Yuzhe",
+        "family": "Ma"
+      }
+    ],
+    "evidence_locator": "Abstract and Fig. 1",
+    "evidence_url": "https://personal.hkust-gz.edu.cn/yuzhema/papers/ICCAD2025-Ada-Routing.pdf",
+    "publisher_url": "https://ieeexplore.ieee.org/document/11240866/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/ICCAD66269.2025.11240866",
+      "https://api.openalex.org/works/https://doi.org/10.1109/ICCAD66269.2025.11240866",
+      "https://doi.org/api/handles/10.1109/ICCAD66269.2025.11240866"
+    ],
+    "extra_urls": [
+      "https://personal.hkust-gz.edu.cn/yuzhema/papers/ICCAD2025-Ada-Routing.pdf"
+    ],
+    "notes": "这里的过渡是波导类型转换，与玻璃波导高度变化的物理机制不同。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4416429549",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "publisher": "IEEE",
+    "handle_target": "https://ieeexplore.ieee.org/document/11240866/"
+  },
+  {
+    "id": "Thomson2007",
+    "authors": [
+      "R. R. Thomson",
+      "H. T. Bookey",
+      "N. D. Psaila",
+      "A. Fender",
+      "S. Campbell",
+      "W. N. MacPherson",
+      "J. S. Barton",
+      "D. T. Reid",
+      "A. K. Kar"
+    ],
+    "title": "Ultrafast-laser inscription of a three dimensional fan-out device for multicore fiber coupling applications",
+    "year": 2007,
+    "venue": "Optics Express",
+    "volume": "15",
+    "issue": "18",
+    "pages": "11691-11697",
+    "doi": "10.1364/OE.15.011691",
+    "url": "https://doi.org/10.1364/OE.15.011691",
+    "scope": "OE、早期三维玻璃扇出",
+    "claim": "Ultrafast inscription has been used to connect a linear fiber array to the two-dimensional core array of a multicore fiber.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "R. R.",
+        "family": "Thomson"
+      },
+      {
+        "given": "H. T.",
+        "family": "Bookey"
+      },
+      {
+        "given": "N. D.",
+        "family": "Psaila"
+      },
+      {
+        "given": "A.",
+        "family": "Fender"
+      },
+      {
+        "given": "S.",
+        "family": "Campbell"
+      },
+      {
+        "given": "W. N.",
+        "family": "MacPherson"
+      },
+      {
+        "given": "J. S.",
+        "family": "Barton"
+      },
+      {
+        "given": "D. T.",
+        "family": "Reid"
+      },
+      {
+        "given": "A. K.",
+        "family": "Kar"
+      }
+    ],
+    "evidence_locator": "PubMed abstract",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/19547529/",
+    "publisher_url": "https://opg.optica.org/oe/abstract.cfm?uri=oe-15-18-11691",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.15.011691",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.15.011691",
+      "https://pubmed.ncbi.nlm.nih.gov/19547529/",
+      "https://doi.org/api/handles/10.1364/OE.15.011691"
+    ],
+    "extra_urls": [],
+    "notes": "仅用于三维扇出工艺的历史背景。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W1972641623",
+    "openalex_year": 2007,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/oe/abstract.cfm?uri=oe-15-18-11691"
+  },
+  {
+    "id": "Shang2015",
+    "authors": [
+      "Kuanping Shang",
+      "Shibnath Pathak",
+      "Binbin Guan",
+      "Guangyao Liu",
+      "S. J. B. Yoo"
+    ],
+    "title": "Low-loss compact multilayer silicon nitride platform for 3D photonic integrated circuits",
+    "year": 2015,
+    "venue": "Optics Express",
+    "volume": "23",
+    "issue": "16",
+    "pages": "21334-21342",
+    "doi": "10.1364/OE.23.021334",
+    "url": "https://doi.org/10.1364/OE.23.021334",
+    "scope": "OE、氮化硅多层、垂直耦合器",
+    "claim": "A multilayer silicon nitride platform has combined vertical couplers with multilayer crossings.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Kuanping",
+        "family": "Shang"
+      },
+      {
+        "given": "Shibnath",
+        "family": "Pathak"
+      },
+      {
+        "given": "Binbin",
+        "family": "Guan"
+      },
+      {
+        "given": "Guangyao",
+        "family": "Liu"
+      },
+      {
+        "given": "S. J. B.",
+        "family": "Yoo"
+      }
+    ],
+    "evidence_locator": "PubMed abstract",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/26367981/",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=oe-23-16-21334",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OE.23.021334",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OE.23.021334",
+      "https://pubmed.ncbi.nlm.nih.gov/26367981/",
+      "https://doi.org/api/handles/10.1364/OE.23.021334"
+    ],
+    "extra_urls": [],
+    "notes": "适合作为器件平台补充引用。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2216365894",
+    "openalex_year": 2015,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=oe-23-16-21334"
+  },
+  {
+    "id": "Baghsiahi2014",
+    "authors": [
+      "Hadi Baghsiahi",
+      "Kai Wang",
+      "David R. Selviah"
+    ],
+    "title": "Optical loss and crosstalk in multimode photolithographically fabricated polyacrylate polymer waveguide crossings",
+    "year": 2014,
+    "venue": "Proceedings of SPIE, Integrated Optics: Devices, Materials, and Technologies XVIII",
+    "volume": "8988",
+    "issue": "",
+    "pages": "898807",
+    "doi": "10.1117/12.2039860",
+    "url": "https://doi.org/10.1117/12.2039860",
+    "scope": "聚合物多模、交叉角与辐射损耗",
+    "claim": "Measurements of multimode polymer crossings have been compared with ray-tracing predictions across crossing angles.",
+    "access": "本地全文",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Hadi",
+        "family": "Baghsiahi"
+      },
+      {
+        "given": "Kai",
+        "family": "Wang"
+      },
+      {
+        "given": "David R.",
+        "family": "Selviah"
+      }
+    ],
+    "evidence_locator": "Figs. 3–8",
+    "evidence_url": "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2039860",
+    "publisher_url": "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2039860",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1117/12.2039860",
+      "https://api.openalex.org/works/https://doi.org/10.1117/12.2039860",
+      "https://doi.org/api/handles/10.1117/12.2039860"
+    ],
+    "extra_urls": [],
+    "notes": "多模光源发散及数值孔径会影响模型对比。出版物为 Proc. SPIE 8988，898807 为文章号。",
+    "local_source": "OpticalWaveguideRouter3D/references/core_physics/03_crossing_loss_angle_SPIE2014.pdf",
+    "pdf_sha256": "b61ad97d442cea2b11837b5c9b4d9ffb92fb6d80d60b3efecdba5be93a97fe02",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2127480934",
+    "openalex_year": 2014,
+    "openalex_is_retracted": false,
+    "publisher": "SPIE",
+    "handle_target": "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2039860"
+  },
+  {
+    "id": "Kim2026",
+    "authors": [
+      "Byungsoo Kim",
+      "Soo Ho Choi",
+      "Georgii Zograf",
+      "Young Jin Yoo",
+      "Yongmin Baek",
+      "Seokho Kim",
+      "Jongchan Kim",
+      "Jeehwan Kim",
+      "Sang Hoon Chae",
+      "Hyunseok Kim",
+      "Seunghoon Hong",
+      "Kyusang Lee"
+    ],
+    "title": "Co-packaged optics for high-performance computing and artificial intelligence",
+    "year": 2026,
+    "venue": "Nature Electronics",
+    "volume": "9",
+    "issue": "8",
+    "pages": "853-867",
+    "doi": "10.1038/s41928-026-01681-6",
+    "url": "https://doi.org/10.1038/s41928-026-01681-6",
+    "scope": "共封装光学、应用背景综述",
+    "claim": "Co-packaged optics is being explored for interconnects in high-performance computing and artificial intelligence systems.",
+    "access": "摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Byungsoo",
+        "family": "Kim"
+      },
+      {
+        "given": "Soo Ho",
+        "family": "Choi"
+      },
+      {
+        "given": "Georgii",
+        "family": "Zograf"
+      },
+      {
+        "given": "Young Jin",
+        "family": "Yoo"
+      },
+      {
+        "given": "Yongmin",
+        "family": "Baek"
+      },
+      {
+        "given": "Seokho",
+        "family": "Kim"
+      },
+      {
+        "given": "Jongchan",
+        "family": "Kim"
+      },
+      {
+        "given": "Jeehwan",
+        "family": "Kim"
+      },
+      {
+        "given": "Sang Hoon",
+        "family": "Chae"
+      },
+      {
+        "given": "Hyunseok",
+        "family": "Kim"
+      },
+      {
+        "given": "Seunghoon",
+        "family": "Hong"
+      },
+      {
+        "given": "Kyusang",
+        "family": "Lee"
+      }
+    ],
+    "evidence_locator": "Nature Electronics abstract",
+    "evidence_url": "https://www.nature.com/articles/s41928-026-01681-6",
+    "publisher_url": "https://www.nature.com/articles/s41928-026-01681-6",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1038/s41928-026-01681-6",
+      "https://api.openalex.org/works/https://doi.org/10.1038/s41928-026-01681-6",
+      "https://doi.org/api/handles/10.1038/s41928-026-01681-6"
+    ],
+    "extra_urls": [
+      "https://www.nature.com/articles/s41928-026-01681-6"
+    ],
+    "notes": "背景补充，避免用综述代替具体路由和损耗论断的原始证据。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W7203739640",
+    "openalex_year": 2026,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.nature.com/articles/s41928-026-01681-6"
+  },
+  {
+    "id": "ZhouPHORGE2026",
+    "authors": [
+      "Hongjian Zhou",
+      "Haoyu Yang",
+      "Nicholas Gangi",
+      "Joaquin Matres",
+      "Rena Huang",
+      "Jiaqi Gu"
+    ],
+    "title": "PHORGE: Specification-Driven Inverse Routing Synthesis for Photonic Integrated Circuits",
+    "year": 2026,
+    "venue": "arXiv",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48550/arXiv.2612.19748",
+    "url": "https://doi.org/10.48550/arXiv.2612.19748",
+    "scope": "最新双层 Si/SiN 自动布线与电路响应",
+    "claim": "A recent preprint reports automatic bilayer Si/SiN routing without in-plane crossings on butterfly photonic circuit benchmarks.",
+    "access": "预印本全文",
+    "kind": "preprint",
+    "author_parts": [
+      {
+        "family": "Zhou",
+        "given": "Hongjian"
+      },
+      {
+        "family": "Yang",
+        "given": "Haoyu"
+      },
+      {
+        "family": "Gangi",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Matres",
+        "given": "Joaquin"
+      },
+      {
+        "family": "Huang",
+        "given": "Rena"
+      },
+      {
+        "family": "Gu",
+        "given": "Jiaqi"
+      }
+    ],
+    "evidence_locator": "arXiv:2612.19748, Section IV.A–B, Table I and Fig. 4(d)",
+    "evidence_url": "https://arxiv.org/pdf/2612.19748",
+    "publisher_url": "https://arxiv.org/abs/2612.19748",
+    "metadata_urls": [
+      "https://arxiv.org/abs/2612.19748",
+      "https://hdl.handle.net/api/handles/10.48550/arXiv.2612.19748",
+      "https://doi.org/api/handles/10.48550/arXiv.2612.19748"
+    ],
+    "extra_urls": [
+      "https://arxiv.org/pdf/2612.19748"
+    ],
+    "notes": "2026 年 12 月 12 日的作者预印本。结果为双层片上电路仿真。OpenAlex 以 DOI 检索尚无记录，题名和作者由 arXiv 摘要页与 PDF 首页逐一比对，DOI 用 Handle 记录和 DOI 跳转核实。",
+    "local_source": "",
+    "pdf_sha256": "e9c7ae8222342716725c898caf0eafd0d75670a4431102758f69eb0c1c275904",
+    "verified_on": "2026-12-16",
+    "openalex_id": null,
+    "openalex_year": null,
+    "openalex_is_retracted": null,
+    "eprint": "2612.19748",
+    "archivePrefix": "arXiv",
+    "primaryClass": "cs.ET",
+    "handle_target": "https://arxiv.org/abs/2612.19748"
+  },
+  {
+    "id": "Condrat2014",
+    "authors": [
+      "Christopher Condrat",
+      "Priyank Kalla",
+      "Steve Blair"
+    ],
+    "title": "Crossing-Aware Channel Routing for Integrated Optics",
+    "year": 2014,
+    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "volume": "33",
+    "issue": "6",
+    "pages": "814-825",
+    "doi": "10.1109/TCAD.2014.2317575",
+    "url": "https://doi.org/10.1109/TCAD.2014.2317575",
+    "scope": "图约束轨道分配、交点下界、平面布线",
+    "claim": "Crossing-aware planar channel routers have used both sorting and graph-constrained track assignment to minimize crossings while controlling bends.",
+    "access": "公开作者稿相关章节，核对正式卷期",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Christopher",
+        "family": "Condrat"
+      },
+      {
+        "given": "Priyank",
+        "family": "Kalla"
+      },
+      {
+        "given": "Steve",
+        "family": "Blair"
+      }
+    ],
+    "evidence_locator": "Author manuscript, Sections I.A–B, track-assignment algorithm and evaluation",
+    "evidence_url": "https://my.ece.utah.edu/~kalla/papers/TCAD2014-optical-interconnects-kalla.pdf",
+    "publisher_url": "https://ieeexplore.ieee.org/document/6816121/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/TCAD.2014.2317575",
+      "https://api.openalex.org/works/https://doi.org/10.1109/TCAD.2014.2317575",
+      "https://doi.org/api/handles/10.1109/TCAD.2014.2317575"
+    ],
+    "extra_urls": [
+      "https://my.ece.utah.edu/~kalla/papers/TCAD2014-optical-interconnects-kalla.pdf"
+    ],
+    "notes": "作者稿标题前有会内编号。单平面轨道图的约束对象及其最小交叉证明不直接覆盖本项目的高度及曲率条件。",
+    "local_source": "",
+    "pdf_sha256": "4d6985e9f80509803932078e4807262ece67be15ef6551fa8b29a012cbc07228",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2076012678",
+    "openalex_year": 2014,
+    "openalex_is_retracted": false,
+    "handle_target": "http://ieeexplore.ieee.org/document/6816121/"
+  },
+  {
+    "id": "Xia2025",
+    "authors": [
+      "Yu Xia",
+      "Yuhao Huang",
+      "Mingfei Liu",
+      "Jie Wang",
+      "Zheng Li",
+      "Yuemin Li",
+      "Yunqi Fu",
+      "Chao Xiang"
+    ],
+    "title": "3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects",
+    "year": 2025,
+    "venue": "2025 European Conference on Optical Communications (ECOC)",
+    "volume": "",
+    "issue": "",
+    "pages": "1-4",
+    "doi": "10.1109/ECOC66593.2025.11263305",
+    "url": "https://doi.org/10.1109/ECOC66593.2025.11263305",
+    "scope": "相关作者较早的 ECOC 会议工作",
+    "claim": "An earlier conference report described a fabricated multilayer silicon nitride waveguide interposer for chiplet connectivity.",
+    "access": "作者机构摘要",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Yu",
+        "family": "Xia"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Mingfei",
+        "family": "Liu"
+      },
+      {
+        "given": "Jie",
+        "family": "Wang"
+      },
+      {
+        "given": "Zheng",
+        "family": "Li"
+      },
+      {
+        "given": "Yuemin",
+        "family": "Li"
+      },
+      {
+        "given": "Yunqi",
+        "family": "Fu"
+      },
+      {
+        "given": "Chao",
+        "family": "Xiang"
+      }
+    ],
+    "evidence_locator": "University of Hong Kong repository, ECOC 2025 abstract",
+    "evidence_url": "https://hub.hku.hk/handle/10722/370771",
+    "publisher_url": "https://ieeexplore.ieee.org/document/11263305/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/ECOC66593.2025.11263305",
+      "https://api.openalex.org/works/https://doi.org/10.1109/ECOC66593.2025.11263305",
+      "https://doi.org/api/handles/10.1109/ECOC66593.2025.11263305"
+    ],
+    "extra_urls": [
+      "https://hub.hku.hk/handle/10722/370771",
+      "https://dblp.org/rec/conf/ecoc/XiaHLWLLFX25.html"
+    ],
+    "notes": "该报告与 2026 预印本的作者名单和题名均不同。不可将预印本中的模型与实测细节转引为该会议正式结果。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4417053117",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "publisher": "IEEE",
+    "handle_target": "https://ieeexplore.ieee.org/document/11263305/"
+  },
+  {
+    "id": "Minz2006",
+    "authors": [
+      "Jacob R. Minz",
+      "Somaskanda Thyagaraja",
+      "Sung Kyu Lim"
+    ],
+    "title": "Optical Routing for 3D System-On-Package",
+    "year": 2006,
+    "venue": "Proceedings of the Design Automation & Test in Europe Conference",
+    "volume": "",
+    "issue": "",
+    "pages": "1-2",
+    "doi": "10.1109/DATE.2006.244180",
+    "url": "https://doi.org/10.1109/DATE.2006.244180",
+    "scope": "早期三维系统级封装与光电混合路由",
+    "claim": "Optical routing for three-dimensional system-on-package designs has addressed the assignment of nets to optical and electrical resources.",
+    "access": "公开全文",
+    "kind": "inproceedings",
+    "author_parts": [
+      {
+        "given": "Jacob R.",
+        "family": "Minz"
+      },
+      {
+        "given": "Somaskanda",
+        "family": "Thyagaraja"
+      },
+      {
+        "given": "Sung Kyu",
+        "family": "Lim"
+      }
+    ],
+    "evidence_locator": "DATE 2006, problem formulation and routing phases, pp. 1–2",
+    "evidence_url": "https://gtcad.gatech.edu/www/papers/date06b.pdf",
+    "publisher_url": "https://ieeexplore.ieee.org/document/1656902/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/DATE.2006.244180",
+      "https://api.openalex.org/works/https://doi.org/10.1109/DATE.2006.244180",
+      "https://doi.org/api/handles/10.1109/DATE.2006.244180"
+    ],
+    "extra_urls": [
+      "https://gtcad.gatech.edu/www/papers/date06b.pdf"
+    ],
+    "notes": "三维系统封装中的光电资源分配。以原文首页核实 Jacob R. Minz、Somaskanda Thyagaraja 和 Sung Kyu Lim。与 2007 年相似题名的扩展稿分开。",
+    "local_source": "",
+    "pdf_sha256": "f3005e00bf9cea1b52849afbaa9402a07b555f60d605e1f8ba2001abebdae2bb",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2161693810",
+    "openalex_year": 2006,
+    "openalex_is_retracted": false,
+    "publisher": "IEEE",
+    "handle_target": "http://ieeexplore.ieee.org/document/1656902/"
+  },
+  {
+    "id": "Shyroki2008",
+    "authors": [
+      "Dzmitry M. Shyroki"
+    ],
+    "title": "Exact Equivalent Straight Waveguide Model for Bent and Twisted Waveguides",
+    "year": 2008,
+    "venue": "IEEE Transactions on Microwave Theory and Techniques",
+    "volume": "56",
+    "issue": "2",
+    "pages": "414-419",
+    "doi": "10.1109/TMTT.2007.914637",
+    "url": "https://doi.org/10.1109/TMTT.2007.914637",
+    "scope": "三维曲线坐标的 Maxwell 变换、标量近似边界",
+    "claim": "An exact straight-guide representation of a bent or twisted waveguide generally requires transformed permittivity and permeability tensors.",
+    "access": "DTU 公开出版版全文",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Dzmitry M.",
+        "family": "Shyroki"
+      }
+    ],
+    "evidence_locator": "pp. 414–419, Eq. (1), Sections II–V and Eq. (14)",
+    "evidence_url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3801367/Shyroki.pdf",
+    "publisher_url": "https://ieeexplore.ieee.org/document/4430796/",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1109/TMTT.2007.914637",
+      "https://api.openalex.org/works/https://doi.org/10.1109/TMTT.2007.914637",
+      "https://doi.org/api/handles/10.1109/TMTT.2007.914637"
+    ],
+    "extra_urls": [
+      "https://backend.orbit.dtu.dk/ws/portalfiles/portal/3801367/Shyroki.pdf",
+      "https://orbit.dtu.dk/en/publications/exact-equivalent-straight-waveguide-model-for-bent-and-twisted-wa/"
+    ],
+    "notes": "精确变换涉及张量与矢量项。项目采用沿平行移动标架的一阶弱导标量折射率梯度，文献无法为项目具体系数、弯曲和扭转给出误差界。",
+    "local_source": "",
+    "pdf_sha256": "67cc3b0121fa7c60ac53004cd280e8201d1b71b94b9e69f395c3481aac9a9a09",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2097381560",
+    "openalex_year": 2008,
+    "openalex_is_retracted": false,
+    "handle_target": "http://ieeexplore.ieee.org/document/4430796/"
+  },
+  {
+    "id": "Hadley1992",
+    "authors": [
+      "G. Ronald Hadley"
+    ],
+    "title": "Wide-angle beam propagation using Padé approximant operators",
+    "year": 1992,
+    "venue": "Optics Letters",
+    "volume": "17",
+    "issue": "20",
+    "pages": "1426-1428",
+    "doi": "10.1364/OL.17.001426",
+    "url": "https://doi.org/10.1364/OL.17.001426",
+    "scope": "宽角波束传播、Padé 逼近、前向直通损耗",
+    "claim": "Padé approximants improve the angular accuracy of the forward scalar Helmholtz propagator relative to the paraxial approximation.",
+    "access": "公开作者稿网页全文及出版社摘要",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "G. Ronald",
+        "family": "Hadley"
+      }
+    ],
+    "evidence_locator": "pp. 1426–1428, Eqs. (1)–(6), Table 1 and Figs. 1–3",
+    "evidence_url": "https://www.researchgate.net/publication/26864570_Wide-angle_beam_propagation_using_Pade_approximant_operators",
+    "publisher_url": "https://opg.optica.org/abstract.cfm?URI=ol-17-20-1426",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1364/OL.17.001426",
+      "https://api.openalex.org/works/https://doi.org/10.1364/OL.17.001426",
+      "https://pubmed.ncbi.nlm.nih.gov/19798202/",
+      "https://doi.org/api/handles/10.1364/OL.17.001426"
+    ],
+    "extra_urls": [
+      "https://www.researchgate.net/publication/26864570_Wide-angle_beam_propagation_using_Pade_approximant_operators",
+      "https://opg.optica.org/ol/abstract.cfm?uri=ol-17-20-1426"
+    ],
+    "notes": "文中的平面波传播倾角与波导几何交角属于不同物理量。方法支持宽角近似的原理，不能据此认定特定网格收敛、实现为 Direct、所有交叉均无误差或取得全端口散射。 Crossref 和 Europe PMC 仅标起页，完整页码依 Optica 及正文页眉为 1426–1428。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W2018663761",
+    "openalex_year": 1992,
+    "openalex_is_retracted": false,
+    "handle_target": "https://opg.optica.org/abstract.cfm?URI=ol-17-20-1426"
+  },
+  {
+    "id": "Bishop1975",
+    "authors": [
+      "Richard L. Bishop"
+    ],
+    "title": "There is More than One Way to Frame a Curve",
+    "year": 1975,
+    "venue": "The American Mathematical Monthly",
+    "volume": "82",
+    "issue": "3",
+    "pages": "246-251",
+    "doi": "10.1080/00029890.1975.11993807",
+    "url": "https://doi.org/10.1080/00029890.1975.11993807",
+    "scope": "随弧长平行移动标架、截面姿态",
+    "claim": "A relatively parallel normal frame supplies two transverse directions along a space curve without adding rotation about the tangent.",
+    "access": "作者公开稿第 246–247 页及出版记录",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "Richard L.",
+        "family": "Bishop"
+      }
+    ],
+    "evidence_locator": "pp. 246–247, relatively parallel normal fields",
+    "evidence_url": "https://www.researchgate.net/profile/Richard-Bishop/publication/210222830_There_is_More_than_One_Way_to_Frame_a_Curve/links/53da6f640cf2631430c824f1/There-is-More-than-One-Way-to-Frame-a-Curve.pdf",
+    "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/00029890.1975.11993807",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1080/00029890.1975.11993807",
+      "https://api.openalex.org/works/https://doi.org/10.1080/00029890.1975.11993807",
+      "https://doi.org/api/handles/10.1080/00029890.1975.11993807"
+    ],
+    "extra_urls": [
+      "https://www.researchgate.net/profile/Richard-Bishop/publication/210222830_There_is_More_than_One_Way_to_Frame_a_Curve/links/53da6f640cf2631430c824f1/There-is-More-than-One-Way-to-Frame-a-Curve.pdf",
+      "https://www.tandfonline.com/doi/full/10.1080/00029890.1975.11993807"
+    ],
+    "notes": "仅支撑标架定义。选择方芯实际写入姿态与光学模型仍需独立论证。采用出版社 DOI。",
+    "local_source": "",
+    "pdf_sha256": "",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W1993671632",
+    "openalex_year": 1975,
+    "openalex_is_retracted": false,
+    "handle_target": "https://www.tandfonline.com/doi/full/10.1080/00029890.1975.11993807"
+  },
+  {
+    "id": "Fernandez2025",
+    "authors": [
+      "T Toney Fernandez",
+      "Andrew Ross-Adams",
+      "Mark Bakovic",
+      "Jens Ulrich Thomas",
+      "Oliver Hochrein",
+      "Hadi Mahmodi",
+      "Irina Kabakova",
+      "Karen Privat",
+      "Michael Withford",
+      "Simon Gross"
+    ],
+    "title": "High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices",
+    "year": 2025,
+    "venue": "Advanced Optical Materials",
+    "volume": "13",
+    "issue": "20",
+    "pages": "2403427",
+    "doi": "10.1002/adom.202403427",
+    "url": "https://doi.org/10.1002/adom.202403427",
+    "scope": "1310 nm 飞秒直写玻璃传播损耗与材料依赖",
+    "claim": "Propagation-loss estimates at 1310 nm vary with glass composition and inscription conditions.",
+    "access": "机构公开出版版全文，重点阅读第 4 节",
+    "kind": "article",
+    "author_parts": [
+      {
+        "given": "T Toney",
+        "family": "Fernandez"
+      },
+      {
+        "given": "Andrew",
+        "family": "Ross-Adams"
+      },
+      {
+        "given": "Mark",
+        "family": "Bakovic"
+      },
+      {
+        "given": "Jens Ulrich",
+        "family": "Thomas"
+      },
+      {
+        "given": "Oliver",
+        "family": "Hochrein"
+      },
+      {
+        "given": "Hadi",
+        "family": "Mahmodi"
+      },
+      {
+        "given": "Irina",
+        "family": "Kabakova"
+      },
+      {
+        "given": "Karen",
+        "family": "Privat"
+      },
+      {
+        "given": "Michael",
+        "family": "Withford"
+      },
+      {
+        "given": "Simon",
+        "family": "Gross"
+      }
+    ],
+    "evidence_locator": "Section 4 and Fig. 10",
+    "evidence_url": "https://research-management.mq.edu.au/ws/portalfiles/portal/448190114/Advanced_Optical_Materials_-_2025_-_Fernandez_-_High_Fidelity_Waveguides_Through_Vitreous_Media_Recomposition_for_Next.pdf",
+    "publisher_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427",
+    "metadata_urls": [
+      "https://api.crossref.org/works/10.1002/adom.202403427",
+      "https://api.openalex.org/works/https://doi.org/10.1002/adom.202403427",
+      "https://doi.org/api/handles/10.1002/adom.202403427"
+    ],
+    "extra_urls": [
+      "https://research-management.mq.edu.au/ws/portalfiles/portal/448190114/Advanced_Optical_Materials_-_2025_-_Fernandez_-_High_Fidelity_Waveguides_Through_Vitreous_Media_Recomposition_for_Next.pdf",
+      "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427"
+    ],
+    "notes": "以零耦合损耗假设从插损折算，绝对值是上界估计。两类铝硅酸盐玻璃与方芯模型不同，仅为工艺背景，不能替代本项目测量。",
+    "local_source": "",
+    "pdf_sha256": "65aff1db69e2bcc89b27e971ab9febfcb1a4d62077bcf12cd68de5720d4e94f8",
+    "verified_on": "2026-12-16",
+    "openalex_id": "https://openalex.org/W4408272705",
+    "openalex_year": 2025,
+    "openalex_is_retracted": false,
+    "handle_target": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427"
+  }
+]

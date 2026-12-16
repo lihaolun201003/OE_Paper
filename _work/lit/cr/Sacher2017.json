@@ -1,0 +1,622 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     25
+    ]
+   ],
+   "date-time": "2026-11-25T04:52:41Z",
+   "timestamp": 1795582361772,
+   "version": "4.11.0"
+  },
+  "reference-count": 19,
+  "publisher": "Optica Publishing Group",
+  "issue": "25",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2017,
+       11,
+       27
+      ]
+     ],
+     "date-time": "2017-11-27T00:00:00Z",
+     "timestamp": 1511740800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2017,
+       11,
+       27
+      ]
+     ],
+     "date-time": "2017-11-27T00:00:00Z",
+     "timestamp": 1511740800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100000038",
+    "name": "Natural Sciences and Engineering Research Council of Canada (NSERC)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "CRDPJ 451211-2013"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "CRDPJ 451211-2013"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000038",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "www.osapublishing.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Opt. Express"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2017,
+     12,
+     11
+    ]
+   ]
+  },
+  "DOI": "10.1364/oe.25.030862",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     27
+    ]
+   ],
+   "date-time": "2017-11-27T14:48:11Z",
+   "timestamp": 1511794091000
+  },
+  "page": "30862",
+  "update-policy": "https://doi.org/10.1364/osa_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 106,
+  "title": [
+   "Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions"
+  ],
+  "prefix": "10.1364",
+  "volume": "25",
+  "author": [
+   {
+    "given": "Wesley D.",
+    "family": "Sacher",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jared C.",
+    "family": "Mikkelsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick",
+    "family": "Dumais",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jia",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dominic",
+    "family": "Goodwill",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xianshu",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ying",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yisu",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antoine",
+    "family": "Bois",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick Guo-Qiang",
+    "family": "Lo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Bernier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joyce K. S.",
+    "family": "Poon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     27
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "oe-25-25-30862-R3",
+    "doi-asserted-by": "crossref",
+    "first-page": "195",
+    "DOI": "10.1038/nature11727",
+    "volume": "493",
+    "author": "Sun",
+    "year": "2013",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "oe-25-25-30862-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "6509",
+    "DOI": "10.1364/OE.23.006509",
+    "volume": "23",
+    "author": "Abediasl",
+    "year": "2015",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "145",
+    "DOI": "10.1364/OE.22.000145",
+    "volume": "22",
+    "author": "Guan",
+    "year": "2014",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "29374",
+    "DOI": "10.1364/OE.21.029374",
+    "volume": "21",
+    "author": "Ma",
+    "year": "2013",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "335",
+    "DOI": "10.1364/OL.39.000335",
+    "volume": "39",
+    "author": "Liu",
+    "year": "2014",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "oe-25-25-30862-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "16146",
+    "DOI": "10.1364/OE.18.016146",
+    "volume": "18",
+    "author": "Bock",
+    "year": "2010",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R9",
+    "doi-asserted-by": "crossref",
+    "first-page": "3608",
+    "DOI": "10.1364/OL.38.003608",
+    "volume": "38",
+    "author": "Zhang",
+    "year": "2013",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "oe-25-25-30862-R10",
+    "doi-asserted-by": "crossref",
+    "first-page": "2801",
+    "DOI": "10.1364/OL.32.002801",
+    "volume": "32",
+    "author": "Bogaerts",
+    "year": "2007",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "oe-25-25-30862-R11",
+    "doi-asserted-by": "crossref",
+    "first-page": "18977",
+    "DOI": "10.1364/OE.20.018977",
+    "volume": "20",
+    "author": "Chen",
+    "year": "2012",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R12",
+    "doi-asserted-by": "crossref",
+    "first-page": "901",
+    "DOI": "10.1109/JLT.2015.2392784",
+    "volume": "33",
+    "author": "Sacher",
+    "year": "2015",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-25-25-30862-R13",
+    "doi-asserted-by": "crossref",
+    "first-page": "12002",
+    "DOI": "10.1364/OE.21.012002",
+    "volume": "21",
+    "author": "Jones",
+    "year": "2013",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R14",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1364/IPRSN.2013.IT2A.4",
+    "article-title": "Optical interconnect for 3D integration of ultra-low loss planar lightwave circuits",
+    "volume-title": "Advanced Photonics 2013",
+    "author": "Moreira",
+    "year": "2013"
+   },
+   {
+    "key": "oe-25-25-30862-R15",
+    "doi-asserted-by": "crossref",
+    "first-page": "21334",
+    "DOI": "10.1364/OE.23.021334",
+    "volume": "23",
+    "author": "Shang",
+    "year": "2015",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R18",
+    "doi-asserted-by": "crossref",
+    "first-page": "116101",
+    "DOI": "10.1063/1.5000384",
+    "volume": "2",
+    "author": "Chiles",
+    "year": "2017",
+    "journal-title": "APL Photonics"
+   },
+   {
+    "key": "oe-25-25-30862-R19",
+    "doi-asserted-by": "crossref",
+    "first-page": "255",
+    "DOI": "10.1109/JSTQE.2016.2566263",
+    "volume": "22",
+    "author": "Itoh",
+    "year": "2016",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "oe-25-25-30862-R20",
+    "doi-asserted-by": "crossref",
+    "first-page": "869",
+    "DOI": "10.1109/LPT.2011.2141128",
+    "volume": "23",
+    "author": "Chen",
+    "year": "2011",
+    "journal-title": "IEEE Photon. Technol. Lett."
+   },
+   {
+    "key": "oe-25-25-30862-R21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1865",
+    "DOI": "10.1364/OE.24.001865",
+    "volume": "24",
+    "author": "Shao",
+    "year": "2016",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-25-25-30862-R22",
+    "first-page": "1",
+    "volume": "2",
+    "author": "Luo",
+    "year": "2015",
+    "journal-title": "Frontiers in Materials"
+   },
+   {
+    "key": "oe-25-25-30862-R23",
+    "doi-asserted-by": "crossref",
+    "first-page": "2621",
+    "DOI": "10.1364/AO.26.002621",
+    "volume": "26",
+    "author": "Henry",
+    "year": "1987",
+    "journal-title": "Appl. Opt."
+   }
+  ],
+  "container-title": [
+   "Optics Express"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=oe-25-25-30862&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     2
+    ]
+   ],
+   "date-time": "2024-08-02T16:12:19Z",
+   "timestamp": 1722615139000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=oe-25-25-30862"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     27
+    ]
+   ]
+  },
+  "references-count": 19,
+  "journal-issue": {
+   "issue": "25",
+   "published-online": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/oe.25.030862",
+  "relation": {},
+  "ISSN": [
+   "1094-4087"
+  ],
+  "issn-type": [
+   {
+    "value": "1094-4087",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     27
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "OSA - The Optical Society",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "https://doi.org/10.1364/OE.25.030862",
+    "name": "articlelink",
+    "label": "Crossref DOI link to publisher maintained version"
+   },
+   {
+    "value": "research-article",
+    "name": "content_type",
+    "label": "Article type"
+   },
+   {
+    "value": "Screened by Similarity Check",
+    "name": "cross_check",
+    "label": "Similarity check"
+   },
+   {
+    "value": "Yes",
+    "order": 0,
+    "name": "peer_reviewed",
+    "label": "Peer reviewed",
+    "group": {
+     "name": "peer_review",
+     "label": "Peer review"
+    }
+   },
+   {
+    "value": "Single blind",
+    "order": 1,
+    "name": "review_process",
+    "label": "Review process",
+    "group": {
+     "name": "peer_review",
+     "label": "Peer review"
+    }
+   },
+   {
+    "value": "21 August 2017",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "15 November 2017",
+    "order": 1,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "27 November 2017",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "© 2017 Optical Society of America",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

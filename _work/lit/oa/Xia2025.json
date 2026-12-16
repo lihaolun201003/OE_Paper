@@ -1,0 +1,832 @@
+{
+ "id": "https://openalex.org/W4417053117",
+ "doi": "https://doi.org/10.1109/ecoc66593.2025.11263305",
+ "title": "3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects",
+ "display_name": "3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-09-28",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4417053117",
+  "doi": "https://doi.org/10.1109/ecoc66593.2025.11263305"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/ecoc66593.2025.11263305",
+  "doi": "https://doi.org/10.1109/ecoc66593.2025.11263305",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/ecoc66593.2025.11263305",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4306418339",
+   "display_name": "European Conference on Optical Communication",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": null,
+   "host_organization_name": null,
+   "host_organization_lineage": [],
+   "host_organization_lineage_names": [],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2025 European Conference on Optical Communications (ECOC)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W2916406180",
+   "display_name": "2025 European Conference on Optical Communications (ECOC)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4417053117",
+  "https://openalex.org/W2916406180"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": null,
+    "display_name": "Yu Xia",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yu Xia",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Yuhao Huang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuhao Huang",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5108099309",
+    "display_name": "Mingfei Liu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mingfei Liu",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Jie Wang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jie Wang",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5133653216",
+    "display_name": "Zheng Li",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zheng Li",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Yuemin Li",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuemin Li",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088538926",
+    "display_name": "Yunqi Fu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9633-7473",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9633-7473"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yunqi Fu",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5090519242",
+    "display_name": "Chao Xiang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7081-0346",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7081-0346",
+     "https://orcid.org/0009-0001-7014-6174"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I889458895",
+     "display_name": "University of Hong Kong",
+     "ror": "https://ror.org/02zhqgq86",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chao Xiang",
+   "raw_affiliation_strings": [
+    "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China",
+     "institution_ids": [
+      "https://openalex.org/I889458895"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I889458895"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 6.8897,
+ "has_fulltext": false,
+ "cited_by_count": 6,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97311067,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 91,
+  "max": 92
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "4"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11527",
+  "display_name": "3D IC and TSV technologies",
+  "score": 0.5429999828338623,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11527",
+   "display_name": "3D IC and TSV technologies",
+   "score": 0.5429999828338623,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.2667999863624573,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10829",
+   "display_name": "Interconnection Networks and Systems",
+   "score": 0.09019999951124191,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/silicon-nitride-waveguides",
+   "display_name": "silicon nitride waveguides",
+   "score": 0.9259999990463257
+  },
+  {
+   "id": "https://openalex.org/keywords/chiplet-interconnects",
+   "display_name": "chiplet interconnects",
+   "score": 0.902999997138977
+  },
+  {
+   "id": "https://openalex.org/keywords/photonic-integration",
+   "display_name": "photonic integration",
+   "score": 0.4830000102519989
+  },
+  {
+   "id": "https://openalex.org/keywords/3d-photonic-integration",
+   "display_name": "3D photonic integration",
+   "score": 0.5410000085830688
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7774999737739563
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.733299970626831
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.7045000195503235
+  },
+  {
+   "id": "https://openalex.org/C158802814",
+   "wikidata": "https://www.wikidata.org/wiki/Q6056418",
+   "display_name": "Interposer",
+   "level": 4,
+   "score": 0.6758000254631042
+  },
+  {
+   "id": "https://openalex.org/C2777431650",
+   "wikidata": "https://www.wikidata.org/wiki/Q413828",
+   "display_name": "Silicon nitride",
+   "level": 3,
+   "score": 0.6248000264167786
+  },
+  {
+   "id": "https://openalex.org/C99844830",
+   "wikidata": "https://www.wikidata.org/wiki/Q102441924",
+   "display_name": "Scaling",
+   "level": 2,
+   "score": 0.48980000615119934
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.487199991941452
+  },
+  {
+   "id": "https://openalex.org/C119423029",
+   "wikidata": "https://www.wikidata.org/wiki/Q3749103",
+   "display_name": "Silicon photonics",
+   "level": 3,
+   "score": 0.39419999718666077
+  },
+  {
+   "id": "https://openalex.org/C194760766",
+   "wikidata": "https://www.wikidata.org/wiki/Q410851",
+   "display_name": "Nitride",
+   "level": 3,
+   "score": 0.38100001215934753
+  },
+  {
+   "id": "https://openalex.org/C116141437",
+   "wikidata": "https://www.wikidata.org/wiki/Q7541404",
+   "display_name": "Slot-waveguide",
+   "level": 4,
+   "score": 0.33649998903274536
+  },
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.33379998803138733
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.32109999656677246
+  },
+  {
+   "id": "https://openalex.org/C139159486",
+   "wikidata": "https://www.wikidata.org/wiki/Q5953298",
+   "display_name": "Hybrid silicon laser",
+   "level": 3,
+   "score": 0.31540000438690186
+  },
+  {
+   "id": "https://openalex.org/C2984692560",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Integrated optics",
+   "level": 2,
+   "score": 0.26829999685287476
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.26109999418258667
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/ecoc66593.2025.11263305",
+   "doi": "https://doi.org/10.1109/ecoc66593.2025.11263305",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/ecoc66593.2025.11263305",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306418339",
+    "display_name": "European Conference on Optical Communication",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 European Conference on Optical Communications (ECOC)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G4037188605",
+   "display_name": null,
+   "funder_award_id": "2024YFA1409300,RGC T46-705/23-R,STG3/E-704/23-N,ITC GHP/230/22GD,NSFC 6232290014",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320335777",
+   "display_name": "National Key Research and Development Program of China",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 11,
+ "referenced_works": [
+  "https://openalex.org/W2961819198",
+  "https://openalex.org/W3003257820",
+  "https://openalex.org/W4223582955",
+  "https://openalex.org/W4385490806",
+  "https://openalex.org/W4385517082",
+  "https://openalex.org/W4400081466",
+  "https://openalex.org/W4402475837",
+  "https://openalex.org/W4407693499",
+  "https://openalex.org/W4409283793",
+  "https://openalex.org/W4409736607",
+  "https://openalex.org/W4410993124"
+ ],
+ "related_works": [
+  "https://openalex.org/W7154504890",
+  "https://openalex.org/W3180873317",
+  "https://openalex.org/W7019715590",
+  "https://openalex.org/W3004786788",
+  "https://openalex.org/W3088487264",
+  "https://openalex.org/W427867918",
+  "https://openalex.org/W2067087706",
+  "https://openalex.org/W7144963356",
+  "https://openalex.org/W2049604382",
+  "https://openalex.org/W3032138329"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "present": [
+   1
+  ],
+  "a": [
+   2
+  ],
+  "3D": [
+   3,
+   18
+  ],
+  "multilayer": [
+   4
+  ],
+  "routing": [
+   5
+  ],
+  "waveguide": [
+   6,
+   21,
+   34
+  ],
+  "solution": [
+   7
+  ],
+  "targeting": [
+   8
+  ],
+  "high-density": [
+   9
+  ],
+  "optical": [
+   10
+  ],
+  "connectivity": [
+   11
+  ],
+  "for": [
+   12,
+   27
+  ],
+  "scale-up": [
+   13
+  ],
+  "chiplet": [
+   14
+  ],
+  "interconnects.": [
+   15
+  ],
+  "The": [
+   16
+  ],
+  "fabricated": [
+   17
+  ],
+  "silicon": [
+   19
+  ],
+  "nitride": [
+   20
+  ],
+  "interposer": [
+   22
+  ],
+  "exhibits": [
+   23
+  ],
+  "key": [
+   24
+  ],
+  "performance": [
+   25
+  ],
+  "needed": [
+   26
+  ],
+  "scaling": [
+   28
+  ],
+  "to": [
+   29
+  ],
+  "higher": [
+   30
+  ],
+  "densities": [
+   31
+  ],
+  "and": [
+   32
+  ],
+  "more": [
+   33
+  ],
+  "layers.": [
+   35
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417053117",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 6
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2025-12-05T00:00:00"
+}

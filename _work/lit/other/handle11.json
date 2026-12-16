@@ -1,0 +1,30 @@
+{
+ "responseCode": 1,
+ "handle": "10.48550/arXiv.2609.00065",
+ "values": [
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "10.admin/codata",
+     "index": 300,
+     "permissions": "111111111111"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2026-09-02T02:10:05Z"
+  },
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://arxiv.org/abs/2609.00065"
+   },
+   "ttl": 86400,
+   "timestamp": "2026-09-02T02:10:05Z"
+  }
+ ]
+}

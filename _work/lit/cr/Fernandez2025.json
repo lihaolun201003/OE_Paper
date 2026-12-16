@@ -1,0 +1,503 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     22
+    ]
+   ],
+   "date-time": "2026-06-22T18:06:33Z",
+   "timestamp": 1782151593548,
+   "version": "3.54.5"
+  },
+  "reference-count": 28,
+  "publisher": "Wiley",
+  "issue": "20",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       6
+      ]
+     ],
+     "date-time": "2025-03-06T00:00:00Z",
+     "timestamp": 1741219200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "advanced.onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Advanced Optical Materials"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     7
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>A newly designed optical aluminosilicate glass that supports femotsecond laser written ultra‐low loss optical waveguides is presented in this paper. Propagation losses as low as −0.020 ± 0.003 and −0.037 ± 0.003 dB cm<jats:sup>−1</jats:sup> at 1310 and 1550 nm, respectively, are enabled by engineering the glass composition. Raman, Brillouin and electron microscopies are used to understand the origins of femtosecond laser‐induced refractive index changes.</jats:p>",
+  "DOI": "10.1002/adom.202403427",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     10
+    ]
+   ],
+   "date-time": "2025-03-10T01:13:33Z",
+   "timestamp": 1741569213000
+  },
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices"
+  ],
+  "prefix": "10.1002",
+  "volume": "13",
+  "author": [
+   {
+    "given": "T Toney",
+    "family": "Fernandez",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Ross‐Adams",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark",
+    "family": "Bakovic",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Modular Photonics Pty. Ltd.  16 University Avenue North Ryde NSW 2109 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jens Ulrich",
+    "family": "Thomas",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Oliver",
+    "family": "Hochrein",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hadi",
+    "family": "Mahmodi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Irina",
+    "family": "Kabakova",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karen",
+    "family": "Privat",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electron Microscope Unit Mark Wainwright Analytical Centre University of New South Wales  Sydney 2052 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Withford",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "Gross",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Engineering Macquarie University  NSW 2109 Australia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     6
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_9_1_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1515/nanoph-2021-0419"
+   },
+   {
+    "key": "e_1_2_9_2_1",
+    "volume": "3",
+    "author": "Tan D.",
+    "year": "2021",
+    "journal-title": "Adv. Photonics"
+   },
+   {
+    "key": "e_1_2_9_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OE.26.024190"
+   },
+   {
+    "key": "e_1_2_9_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/adfm.202103103"
+   },
+   {
+    "key": "e_1_2_9_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1063/5.0063788"
+   },
+   {
+    "key": "e_1_2_9_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2138/am-1996-3-401"
+   },
+   {
+    "key": "e_1_2_9_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0038-1098(82)90329-5"
+   },
+   {
+    "key": "e_1_2_9_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1021/acs.chemrev.9b00019"
+   },
+   {
+    "key": "e_1_2_9_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/BOE.517534"
+   },
+   {
+    "key": "e_1_2_9_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OL.40.005654"
+   },
+   {
+    "key": "e_1_2_9_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s42003-021-01860-5"
+   },
+   {
+    "key": "e_1_2_9_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/adpr.202000211"
+   },
+   {
+    "key": "e_1_2_9_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1127/ejm/2/4/0427"
+   },
+   {
+    "key": "e_1_2_9_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OE.387790"
+   },
+   {
+    "key": "e_1_2_9_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-022-18701-y"
+   },
+   {
+    "key": "e_1_2_9_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1063/5.0119961"
+   },
+   {
+    "key": "e_1_2_9_17_1",
+    "unstructured": "T. T.Fernandez Y.Hwang H.Mahmodi D.Otten L.Plenecassagne S.Cozic S.Gross I.Kabakova M.Withford M.Poulain A.Fuerbach D.Lancaster 2024 https://arxiv.org/abs/2409.07674."
+   },
+   {
+    "key": "e_1_2_9_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-020-79139-8"
+   },
+   {
+    "key": "e_1_2_9_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OE.21.002978"
+   },
+   {
+    "key": "e_1_2_9_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OE.22.015473"
+   },
+   {
+    "key": "e_1_2_9_21_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "S.Huang M.Li K. P.Chen S. M.Garner M.‐j.Li in:Optical Fiber Communication Conference.OSA Washington D.C. ISBN 978‐1‐55752‐993‐0 ISSN 21622701 2014 M3K.4 https://www.osapublishing.org/abstract.cfm?uri=OFC‐2014‐M3K.4.",
+    "DOI": "10.1364/OFC.2014.M3K.4"
+   },
+   {
+    "key": "e_1_2_9_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/OPEX.13.005676"
+   },
+   {
+    "key": "e_1_2_9_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.37188/lam.2024.009"
+   },
+   {
+    "key": "e_1_2_9_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00339-013-8090-8"
+   },
+   {
+    "key": "e_1_2_9_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41377-020-0298-8"
+   },
+   {
+    "key": "e_1_2_9_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/AO.23.004486"
+   },
+   {
+    "key": "e_1_2_9_27_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-021-03116-y"
+   },
+   {
+    "key": "e_1_2_9_28_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1103/PhysRevApplied.22.064079"
+   }
+  ],
+  "container-title": [
+   "Advanced Optical Materials"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adom.202403427",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     6
+    ]
+   ],
+   "date-time": "2025-10-06T23:53:11Z",
+   "timestamp": 1759794791000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     6
+    ]
+   ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+   "issue": "20",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      7
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1002/adom.202403427"
+  ],
+  "URL": "https://doi.org/10.1002/adom.202403427",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "2195-1071",
+   "2195-1071"
+  ],
+  "issn-type": [
+   {
+    "value": "2195-1071",
+    "type": "print"
+   },
+   {
+    "value": "2195-1071",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     6
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2025-01-25",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-03-06",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ],
+  "article-number": "2403427"
+ }
+}

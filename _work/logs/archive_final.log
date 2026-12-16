@@ -1,0 +1,15 @@
+实验数据来源核对表.csv 122 matched 122 differences 0
+source_manifest.csv 329 matched 329 differences 0
+matched_sources.csv 101 matched 101 differences 0
+source_map.csv 71 matched 71 differences 0
+budgets_sources.csv 48 matched 48 differences 0
+certificates_sources.csv 60 matched 60 differences 0
+components_sources.csv 25 matched 25 differences 0
+controls_sources.csv 861 matched 861 differences 0
+domain_sources.csv 10 matched 10 differences 0
+legacy_sources.csv 26 matched 26 differences 0
+native_sources.csv 2560 matched 2560 differences 0
+sensitivity_sources.csv 29 matched 29 differences 0
+论文与组会材料索引.csv 123 matched 123 differences 0
+Indexed metadata only, independent of raw SHA-256 checks {'unchanged_size_and_timestamp': 291907, 'additional_paths': 0}
+Unique hashed paths 3388 total mismatches 0

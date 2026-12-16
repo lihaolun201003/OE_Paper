@@ -1,0 +1,166 @@
+[0001]
+二维光波导自动布线复现与优化
+本科毕业设计二维部分阶段汇报
+汇报人：李昊伦
+
+[0002]
+二维光波导自动布线：从 AutoRouter 到可信基线
+二维损耗均为模型估计（model-estimated loss）
+2 / 9
+原 AutoRouter 精确复刻
+典型二维波导构造
+input port
+vertical segment
+R
+circular bend
+routing track
+crossing
+output port
+
+[0003]
+二维布线本质：受约束的轨道分配
+二维损耗均为模型估计（model-estimated loss）
+3 / 9
+FRAG：复用轨道中的碎片区域
+HIER：根据邻居几何缩小回溯范围
+端点连接
+枚举水平轨道
+检查端点区间
+回溯邻近轨道
+交叉/间距核查
+提交路线
+圆弧平滑
+端点顺序、水平轨道、弯曲半径、邻近波导和交叉约束共同限制自由度
+
+[0004]
+增加搜索自由度：为什么收益仍然很小？
+二维损耗均为模型估计（model-estimated loss）
+4 / 9
+2D-SEARCH：固定 R5，512 通道
+Legacy
+first feasible track
+commit
+多候选与局部重布
+multiple candidates
+loss-aware score
+rip-up & reroute
+accept / rollback
+K ≥ 4 后损耗进入平台，耗时继续增加
+K 消融为独立配置；时间不与左侧主实验混用
+主实验平均损耗
+5.5162 → 5.5146 dB
+−0.03%     1.77 s → 93.99 s（×53）
+
+[0005]
+弯曲损耗主导：半径才是一阶变量
+二维损耗均为模型估计（model-estimated loss）
+5 / 9
+2D-RADIUS：改变半径参数
+R
+90°
+大半径需要更大的避让空间
+R = 5 mm：2.3826 dB / 90°
+R = 6 mm：1.9037 dB / 90°（−20.1%）
+512 通道：bend 占 total loss 约 83%
+R5 baseline
+5.5162 dB
+固定 R6
+4.5582 dB
+510 / 512 布通；均值只统计布通路线
+约 −17.4%
+自适应 R5 / R6
+512 / 512 布通
+4.5593 dB
+拥挤处保留 R5，兼顾低损耗与完整布通
+大半径降低弯曲损耗，同时消耗更多二维布局空间
+
+[0006]
+改变路径几何
+二维损耗均为模型估计（model-estimated loss）
+6 / 9
+D56 vs F56：512/512 条路线逐路半径完全一致
+传统 U-shaped route（D56）
+Freeform / S-shaped route（F56）
+Port
+90°
+水平中间段
+90°
+总转角大，中间段被强制水平
+θ < 90°
+斜向中间段
+θ < 90°
+释放中间段方向，减少总绝对转角
+平均损耗
+4.5607 → 3.2947 dB
+−27.76%
+bend component：3.6040 → 2.1384 dB（−40.67%）
+F56：288 条 freeform + 224 条 U-shaped；每条路线仍保留两个圆弧
+
+[0007]
+新的瓶颈
+二维损耗均为模型估计（model-estimated loss）
+7 / 9
+Benefit：弯曲与长度改善
+Cost：小角交叉与间距恶化
+指标
+D56
+F56
+Mean loss (dB)
+4.5607
+3.2947
+Bend loss (dB)
+3.6040
+2.1384
+Max length (mm)
+280.62
+205.72
+指标
+D56
+F56
+Crossing loss (dB)
+0.3343
+0.5650
+<10° crossings
+3
+842
+Spacing 违规对
+525
+1231
+Min spacing (mm)
+0.003960
+0.000451
+bend −40.67%
+crossing +69.04%
+2D-ANGLE：用更多小角交叉，换取更小的弯曲角
+小角度交叉损耗模型存在不确定性，3.2947 dB 不能视为器件实测
+
+[0008]
+二维优化告诉了我们什么？
+二维损耗均为模型估计（model-estimated loss）
+9 / 9
+二维研究链
+SEARCH
+更多候选
+几乎无收益
+RADIUS
+增大 R
+损耗下降，空间更紧张
+ANGLE
+释放路径方向
+弯曲下降，小角交叉增加
+ROBUST
+保护 worst-case
+缓解风险，仍受平面限制
+1
+二维 SEARCH 不是主要瓶颈
+2
+弯曲损耗主导，降低弯曲损耗
+与布局密度产生冲突
+3
+更多二维自由度将问题转为
+弯曲 / 交叉 / 间距 / 密度
+之间的 trade-off
+2D constrained geometry
+增加真正的空间自由度
+Native 3D Routing
+下一阶段：让路径从搜索阶段开始就在 (x, y, z) 空间中联合生成

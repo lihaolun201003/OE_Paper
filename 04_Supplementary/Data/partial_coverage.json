@@ -1,0 +1,50 @@
+{
+  "status": "POST HOC DIAGNOSTIC ONLY",
+  "scope": "V and LA. Full-angle contexts retained, with 75 common crossing nodes and v3 fundamental component prices. No imputed terms. No frozen LA v3 result.",
+  "max_abs_V_control_error_db": 4.440892098500626e-16,
+  "missing_path_ids": [
+    106,
+    112,
+    126,
+    203,
+    409,
+    410,
+    418,
+    489,
+    859,
+    869,
+    898,
+    951,
+    974
+  ],
+  "complete_case": {
+    "n": 1011,
+    "delta_prop": 0.0016701575236988903,
+    "known_contrast_db": -0.012674674857186303,
+    "known_shared_low_db": -0.03229084121586824,
+    "known_shared_high_db": 0.008603276861383867,
+    "delta_known_planar": 0.004196662627900989,
+    "delta_vertical": 0.0008608655770407543,
+    "delta_angle": -0.019402360585826936,
+    "complete_subset_LA_db": 1.0270734139283086,
+    "complete_subset_V_db": 1.0397480887854949,
+    "improved": 279,
+    "tied": 514,
+    "worse": 218
+  },
+  "symbolic_all_1024": {
+    "n": 1024,
+    "delta_prop": 0.0016459576642372132,
+    "known_contrast_db": -0.014784654780393792,
+    "known_shared_low_db": -0.03447840332297961,
+    "known_shared_high_db": 0.006567790711745884,
+    "delta_known_planar": 0.0023620165379392498,
+    "delta_vertical": 0.0008499366195197291,
+    "delta_angle": -0.019642565602089986,
+    "unknown_uses": 13,
+    "missing_keys": 11,
+    "formula": "LA minus V = known_contrast_db + total_unknown_charge_db / 1024",
+    "break_even_unknown_sum_db": 15.139486495123244,
+    "break_even_unknown_mean_per_use_db": 1.1645758842402496
+  }
+}

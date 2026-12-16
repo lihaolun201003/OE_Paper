@@ -1,0 +1,458 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     3
+    ]
+   ],
+   "date-time": "2026-11-03T15:03:38Z",
+   "timestamp": 1793718218950,
+   "version": "4.6.1"
+  },
+  "reference-count": 15,
+  "publisher": "Optica Publishing Group",
+  "issue": "4",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       2,
+       17
+      ]
+     ],
+     "date-time": "2015-02-17T00:00:00Z",
+     "timestamp": 1424131200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       2,
+       17
+      ]
+     ],
+     "date-time": "2015-02-17T00:00:00Z",
+     "timestamp": 1424131200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Dow Corning Corporation (Midland, MI, USA)"
+   },
+   {
+    "name": "European Union Seventh Framework projects FIREFLY, RAPIDO, and CARRICOOL",
+    "id": [
+     {
+      "id": "https://ror.org/019w4f821",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Opt. Express"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     23
+    ]
+   ]
+  },
+  "DOI": "10.1364/oe.23.004736",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     17
+    ]
+   ],
+   "date-time": "2015-02-17T16:44:39Z",
+   "timestamp": 1424191479000
+  },
+  "page": "4736",
+  "source": "Crossref",
+  "is-referenced-by-count": 201,
+  "title": [
+   "Polymer waveguides for electro-optical integration in data centers and high-performance computers"
+  ],
+  "prefix": "10.1364",
+  "volume": "23",
+  "author": [
+   {
+    "given": "Roger",
+    "family": "Dangel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jens",
+    "family": "Hofrichter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Folkert",
+    "family": "Horst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel",
+    "family": "Jubin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antonio",
+    "family": "La Porta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Norbert",
+    "family": "Meier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ibrahim Murat",
+    "family": "Soganci",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonas",
+    "family": "Weiss",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bert Jan",
+    "family": "Offrein",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "oe-23-4-4736-R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "448",
+    "DOI": "10.1109/JLT.2011.2172989",
+    "volume": "30",
+    "author": "Taubenblatt",
+    "year": "2012",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-4-4736-R2",
+    "doi-asserted-by": "crossref",
+    "first-page": "141",
+    "DOI": "10.1147/JRD.2011.2163967",
+    "volume": "55",
+    "author": "Coteus",
+    "year": "2011",
+    "journal-title": "IBM J. Res. Develop."
+   },
+   {
+    "key": "oe-23-4-4736-R3",
+    "first-page": "155",
+    "volume": "11",
+    "author": "Miller",
+    "year": "1997",
+    "journal-title": "Int. J. Optoelectron."
+   },
+   {
+    "key": "oe-23-4-4736-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "59900E",
+    "DOI": "10.1117/12.633532",
+    "volume": "5990",
+    "author": "Offrein",
+    "year": "2005",
+    "journal-title": "Proc. SPIE"
+   },
+   {
+    "key": "oe-23-4-4736-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "759",
+    "DOI": "10.1109/TADVP.2008.2005996",
+    "volume": "31",
+    "author": "Dangel",
+    "year": "2008",
+    "journal-title": "IEEE Trans. Adv. Packag."
+   },
+   {
+    "key": "oe-23-4-4736-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "345",
+    "DOI": "10.1109/TADVP.2009.2014877",
+    "volume": "32",
+    "author": "Doany",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Adv. Packag."
+   },
+   {
+    "key": "oe-23-4-4736-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "76070K",
+    "DOI": "10.1117/12.841904",
+    "volume": "7607",
+    "author": "Jubin",
+    "year": "2010",
+    "journal-title": "Proc. SPIE"
+   },
+   {
+    "key": "oe-23-4-4736-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "3915",
+    "DOI": "10.1109/JLT.2013.2282499",
+    "volume": "31",
+    "author": "Dangel",
+    "year": "2013",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "oe-23-4-4736-R9",
+    "doi-asserted-by": "crossref",
+    "first-page": "1743",
+    "DOI": "10.1109/LPT.2009.2032151",
+    "volume": "21",
+    "author": "Horst",
+    "year": "2009",
+    "journal-title": "IEEE Photon. Technol. Lett."
+   },
+   {
+    "key": "oe-23-4-4736-R10",
+    "doi-asserted-by": "crossref",
+    "first-page": "11652",
+    "DOI": "10.1364/OE.21.011652",
+    "volume": "21",
+    "author": "Horst",
+    "year": "2013",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-4-4736-R11",
+    "doi-asserted-by": "crossref",
+    "first-page": "2749",
+    "DOI": "10.1364/OL.29.002749",
+    "volume": "29",
+    "author": "Taillaert",
+    "year": "2004",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "oe-23-4-4736-R12",
+    "doi-asserted-by": "crossref",
+    "first-page": "11622",
+    "DOI": "10.1364/OE.14.011622",
+    "volume": "14",
+    "author": "Roelkens",
+    "year": "2006",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "oe-23-4-4736-R13",
+    "doi-asserted-by": "crossref",
+    "first-page": "141120",
+    "DOI": "10.1063/1.2795337",
+    "volume": "91",
+    "author": "Shiraishi",
+    "year": "2007",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "oe-23-4-4736-R14",
+    "doi-asserted-by": "crossref",
+    "first-page": "085002",
+    "DOI": "10.1088/1464-4258/11/8/085002",
+    "volume": "11",
+    "author": "Liu",
+    "year": "2009",
+    "journal-title": "J. Opt. A, Pure Appl. Opt."
+   },
+   {
+    "key": "oe-23-4-4736-R15",
+    "doi-asserted-by": "crossref",
+    "first-page": "16075",
+    "DOI": "10.1364/OE.21.016075",
+    "volume": "21",
+    "author": "Soganci",
+    "year": "2013",
+    "journal-title": "Opt. Express"
+   }
+  ],
+  "container-title": [
+   "Optics Express"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=oe-23-4-4736&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     2
+    ]
+   ],
+   "date-time": "2024-08-02T16:03:05Z",
+   "timestamp": 1722614585000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=oe-23-4-4736"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     17
+    ]
+   ]
+  },
+  "references-count": 15,
+  "journal-issue": {
+   "issue": "4",
+   "published-online": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2015
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/oe.23.004736",
+  "relation": {},
+  "ISSN": [
+   "1094-4087"
+  ],
+  "issn-type": [
+   {
+    "value": "1094-4087",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     17
+    ]
+   ]
+  }
+ }
+}

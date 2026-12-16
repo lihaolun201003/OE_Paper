@@ -1,0 +1,871 @@
+{
+ "id": "https://openalex.org/W2134518251",
+ "doi": "https://doi.org/10.1364/josaa.8.000724",
+ "title": "Comparison of finite-difference and Fourier-transform solutions of the parabolic wave equation with emphasis on integrated-optics applications",
+ "display_name": "Comparison of finite-difference and Fourier-transform solutions of the parabolic wave equation with emphasis on integrated-optics applications",
+ "alternate_titles": [],
+ "publication_year": 1991,
+ "publication_date": "1991-05-01",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2134518251",
+  "doi": "https://doi.org/10.1364/josaa.8.000724",
+  "mag": "2134518251"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/josaa.8.000724",
+  "doi": "https://doi.org/10.1364/josaa.8.000724",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1364/josaa.8.000724",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S130108588",
+   "display_name": "Journal of the Optical Society of America A",
+   "issn_l": "1084-7529",
+   "issn": [
+    "1084-7529",
+    "1520-8532"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-c",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-1",
+    "poland-70",
+    "russia-white-list-2"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Journal of the Optical Society of America A",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2134518251"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5113139375",
+    "display_name": "Robert Scarmozzino",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I78577930",
+     "display_name": "Columbia University",
+     "ror": "https://ror.org/00hj8s172",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I78577930"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "R. Scarmozzino",
+   "raw_affiliation_strings": [
+    "Microelectronics Sciences Laboratory, Columbia University, New York, New York 10027 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Microelectronics Sciences Laboratory, Columbia University, New York, New York 10027 USA",
+     "institution_ids": [
+      "https://openalex.org/I78577930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5113740517",
+    "display_name": "Richard M. Osgood",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I78577930",
+     "display_name": "Columbia University",
+     "ror": "https://ror.org/00hj8s172",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I78577930"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "R. M. Osgood",
+   "raw_affiliation_strings": [
+    "Microelectronics Sciences Laboratory, Columbia University, New York, New York 10027 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Microelectronics Sciences Laboratory, Columbia University, New York, New York 10027 USA",
+     "institution_ids": [
+      "https://openalex.org/I78577930"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I78577930"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 6.9107,
+ "has_fulltext": false,
+ "cited_by_count": 219,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97563025,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "8",
+  "issue": "5",
+  "first_page": "724",
+  "last_page": "731"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.6996999979019165,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.6996999979019165,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11263",
+   "display_name": "Electromagnetic Simulation and Numerical Methods",
+   "score": 0.2345000058412552,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11416",
+   "display_name": "Numerical Solvers for Ordinary Differential Equations",
+   "score": 0.01489999983459711,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2612",
+    "display_name": "Numerical Analysis"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/26",
+    "display_name": "Mathematics"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/parabolic-wave-equation",
+   "display_name": "paraxial wave equation",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/finite-difference-method",
+   "display_name": "finite difference method",
+   "score": 0.8830000162124634
+  },
+  {
+   "id": "https://openalex.org/keywords/beam-propagation-method",
+   "display_name": "beam propagation method",
+   "score": 0.9419999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/fourier-transform-solution",
+   "display_name": "Fourier transform solution",
+   "score": 0.5789999961853027
+  },
+  {
+   "id": "https://openalex.org/keywords/integrated-photonics",
+   "display_name": "integrated photonics",
+   "score": 0.824999988079071
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-tapers",
+   "display_name": "tapered waveguide",
+   "score": 0.8659999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/y-branch-waveguide",
+   "display_name": "Y-branch waveguide",
+   "score": 0.8790000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/coupled-waveguides",
+   "display_name": "coupled waveguides",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/numerical-accuracy-comparison",
+   "display_name": "numerical accuracy comparison",
+   "score": 0.7699999809265137
+  },
+  {
+   "id": "https://openalex.org/keywords/scalar-wave-propagation",
+   "display_name": "scalar wave propagation",
+   "score": 0.492000013589859
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C102519508",
+   "wikidata": "https://www.wikidata.org/wiki/Q6520159",
+   "display_name": "Fourier transform",
+   "level": 2,
+   "score": 0.7436173558235168
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.5665549039840698
+  },
+  {
+   "id": "https://openalex.org/C135562815",
+   "wikidata": "https://www.wikidata.org/wiki/Q4876189",
+   "display_name": "Beam propagation method",
+   "level": 3,
+   "score": 0.5613772869110107
+  },
+  {
+   "id": "https://openalex.org/C57691317",
+   "wikidata": "https://www.wikidata.org/wiki/Q1289248",
+   "display_name": "Scalar (mathematics)",
+   "level": 2,
+   "score": 0.5531267523765564
+  },
+  {
+   "id": "https://openalex.org/C50826107",
+   "wikidata": "https://www.wikidata.org/wiki/Q5475803",
+   "display_name": "Fourier transform on finite groups",
+   "level": 5,
+   "score": 0.5474080443382263
+  },
+  {
+   "id": "https://openalex.org/C191711199",
+   "wikidata": "https://www.wikidata.org/wiki/Q1003236",
+   "display_name": "Fourier optics",
+   "level": 3,
+   "score": 0.525104820728302
+  },
+  {
+   "id": "https://openalex.org/C205951836",
+   "wikidata": "https://www.wikidata.org/wiki/Q1147751",
+   "display_name": "Finite difference method",
+   "level": 2,
+   "score": 0.5216532349586487
+  },
+  {
+   "id": "https://openalex.org/C59696629",
+   "wikidata": "https://www.wikidata.org/wiki/Q193846",
+   "display_name": "Wave equation",
+   "level": 2,
+   "score": 0.5141866207122803
+  },
+  {
+   "id": "https://openalex.org/C110521144",
+   "wikidata": "https://www.wikidata.org/wiki/Q193460",
+   "display_name": "Scalar field",
+   "level": 2,
+   "score": 0.505858838558197
+  },
+  {
+   "id": "https://openalex.org/C181330731",
+   "wikidata": "https://www.wikidata.org/wiki/Q2068418",
+   "display_name": "Finite difference",
+   "level": 2,
+   "score": 0.49985575675964355
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.4907556474208832
+  },
+  {
+   "id": "https://openalex.org/C154236941",
+   "wikidata": "https://www.wikidata.org/wiki/Q942347",
+   "display_name": "Physical optics",
+   "level": 2,
+   "score": 0.45049867033958435
+  },
+  {
+   "id": "https://openalex.org/C57733114",
+   "wikidata": "https://www.wikidata.org/wiki/Q1006032",
+   "display_name": "Discrete Fourier transform (general)",
+   "level": 5,
+   "score": 0.42903825640678406
+  },
+  {
+   "id": "https://openalex.org/C134306372",
+   "wikidata": "https://www.wikidata.org/wiki/Q7754",
+   "display_name": "Mathematical analysis",
+   "level": 1,
+   "score": 0.42128559947013855
+  },
+  {
+   "id": "https://openalex.org/C76563020",
+   "wikidata": "https://www.wikidata.org/wiki/Q4817582",
+   "display_name": "Fractional Fourier transform",
+   "level": 4,
+   "score": 0.31962308287620544
+  },
+  {
+   "id": "https://openalex.org/C203024314",
+   "wikidata": "https://www.wikidata.org/wiki/Q1365258",
+   "display_name": "Fourier analysis",
+   "level": 3,
+   "score": 0.3081599473953247
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.30324336886405945
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.1642218828201294
+  },
+  {
+   "id": "https://openalex.org/C74650414",
+   "wikidata": "https://www.wikidata.org/wiki/Q11397",
+   "display_name": "Classical mechanics",
+   "level": 1,
+   "score": 0.1410134732723236
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.0827951729297638
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1364/josaa.8.000724",
+   "doi": "https://doi.org/10.1364/josaa.8.000724",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1364/josaa.8.000724",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S130108588",
+    "display_name": "Journal of the Optical Society of America A",
+    "issn_l": "1084-7529",
+    "issn": [
+     "1084-7529",
+     "1520-8532"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of the Optical Society of America A",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320332180",
+   "display_name": "Defense Advanced Research Projects Agency",
+   "ror": "https://ror.org/02caytj08"
+  },
+  {
+   "id": "https://openalex.org/F4320332467",
+   "display_name": "U.S. Air Force",
+   "ror": "https://ror.org/006gmme17"
+  },
+  {
+   "id": "https://openalex.org/F4320338279",
+   "display_name": "Air Force Office of Scientific Research",
+   "ror": "https://ror.org/011e9bt93"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 9,
+ "referenced_works": [
+  "https://openalex.org/W2003194576",
+  "https://openalex.org/W2008452388",
+  "https://openalex.org/W2063176060",
+  "https://openalex.org/W2073731654",
+  "https://openalex.org/W2120427374",
+  "https://openalex.org/W2123412819",
+  "https://openalex.org/W2146298244",
+  "https://openalex.org/W2150898299",
+  "https://openalex.org/W2167445048"
+ ],
+ "related_works": [
+  "https://openalex.org/W1592910710",
+  "https://openalex.org/W2075338572",
+  "https://openalex.org/W2111981970",
+  "https://openalex.org/W2010857518",
+  "https://openalex.org/W2162413529",
+  "https://openalex.org/W4321141602",
+  "https://openalex.org/W2972891183",
+  "https://openalex.org/W2327233299",
+  "https://openalex.org/W2078592507",
+  "https://openalex.org/W2015060959"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0
+  ],
+  "solution": [
+   1
+  ],
+  "of": [
+   2,
+   30,
+   45
+  ],
+  "the": [
+   3,
+   8,
+   14,
+   17,
+   28,
+   50,
+   68,
+   76,
+   93
+  ],
+  "scalar": [
+   4
+  ],
+  "wave": [
+   5
+  ],
+  "equation": [
+   6
+  ],
+  "in": [
+   7,
+   36,
+   85
+  ],
+  "parabolic": [
+   9
+  ],
+  "approximation": [
+   10
+  ],
+  "is": [
+   11,
+   53,
+   64,
+   73
+  ],
+  "considered": [
+   12
+  ],
+  "through": [
+   13
+  ],
+  "finite-difference": [
+   15,
+   77
+  ],
+  "and": [
+   16,
+   33,
+   40,
+   55
+  ],
+  "Fourier-transform": [
+   18,
+   94
+  ],
+  "(i.e.,": [
+   19
+  ],
+  "beam": [
+   20
+  ],
+  "propagation": [
+   21,
+   35
+  ],
+  "method)": [
+   22
+  ],
+  "techniques.": [
+   23
+  ],
+  "Examples": [
+   24
+  ],
+  "are": [
+   25
+  ],
+  "taken": [
+   26
+  ],
+  "from": [
+   27
+  ],
+  "field": [
+   29
+  ],
+  "integrated": [
+   31
+  ],
+  "optics": [
+   32
+  ],
+  "include": [
+   34
+  ],
+  "straight,": [
+   37
+  ],
+  "tapered,": [
+   38
+  ],
+  "Y-branched,": [
+   39
+  ],
+  "coupled": [
+   41
+  ],
+  "waveguides.": [
+   42
+  ],
+  "A": [
+   43
+  ],
+  "comparison": [
+   44,
+   57
+  ],
+  "numerical": [
+   46,
+   62
+  ],
+  "results": [
+   47
+  ],
+  "obtained": [
+   48
+  ],
+  "by": [
+   49
+  ],
+  "two": [
+   51
+  ],
+  "methods": [
+   52,
+   63
+  ],
+  "presented,": [
+   54
+  ],
+  "a": [
+   56,
+   80
+  ],
+  "with": [
+   58,
+   92
+  ],
+  "other": [
+   59
+  ],
+  "analytical": [
+   60
+  ],
+  "or": [
+   61,
+   87
+  ],
+  "also": [
+   65
+  ],
+  "given.": [
+   66
+  ],
+  "In": [
+   67
+  ],
+  "numerous": [
+   69
+  ],
+  "cases": [
+   70
+  ],
+  "studied": [
+   71
+  ],
+  "it": [
+   72
+  ],
+  "shown": [
+   74
+  ],
+  "that": [
+   75
+  ],
+  "method": [
+   78
+  ],
+  "yields": [
+   79
+  ],
+  "large,": [
+   81
+  ],
+  "order-of-magnitude": [
+   82
+  ],
+  "range": [
+   83
+  ],
+  "improvement": [
+   84
+  ],
+  "accuracy": [
+   86
+  ],
+  "computational": [
+   88
+  ],
+  "speed": [
+   89
+  ],
+  "when": [
+   90
+  ],
+  "compared": [
+   91
+  ],
+  "method.": [
+   95
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2134518251",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 18
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2013,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2012,
+   "cited_by_count": 6
+  }
+ ],
+ "updated_date": "2026-12-12T07:42:16.572039",
+ "created_date": "2016-06-24T00:00:00"
+}

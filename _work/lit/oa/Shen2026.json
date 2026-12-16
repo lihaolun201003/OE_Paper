@@ -1,0 +1,1449 @@
+{
+ "id": "https://openalex.org/W7203739640",
+ "doi": "https://doi.org/10.1038/s41928-026-01681-6",
+ "title": "Co-packaged optics for high-performance computing and artificial intelligence",
+ "display_name": "Co-packaged optics for high-performance computing and artificial intelligence",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-08-19",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W7203739640",
+  "doi": "https://doi.org/10.1038/s41928-026-01681-6"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1038/s41928-026-01681-6",
+  "doi": "https://doi.org/10.1038/s41928-026-01681-6",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1038/s41928-026-01681-6",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210239724",
+   "display_name": "Nature Electronics",
+   "issn_l": "2520-1131",
+   "issn": [
+    "2520-1131"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Electronics",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7203739640"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "review",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5147503644",
+    "display_name": "Byungsoo Kim",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I193775966",
+     "display_name": "Yonsei University",
+     "ror": "https://ror.org/01wjejq96",
+     "country_code": "KR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I193775966"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I51556381",
+     "display_name": "University of Virginia",
+     "ror": "https://ror.org/0153tk833",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ],
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Byungsoo Kim",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+    "Department of Integrated Display Engineering, Yonsei University, Seoul, Republic of Korea",
+    "School of Electrical and Electronic Engineering, Yonsei University, Seoul, Republic of Korea"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+     "institution_ids": [
+      "https://openalex.org/I51556381"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Integrated Display Engineering, Yonsei University, Seoul, Republic of Korea",
+     "institution_ids": [
+      "https://openalex.org/I193775966"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Electrical and Electronic Engineering, Yonsei University, Seoul, Republic of Korea",
+     "institution_ids": [
+      "https://openalex.org/I193775966"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5086992136",
+    "display_name": "Soo Ho Choi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9927-0101",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9927-0101"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I157725225",
+     "display_name": "University of Illinois Urbana-Champaign",
+     "ror": "https://ror.org/047426m28",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I157725225"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Soo Ho Choi",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9927-0101",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA",
+     "institution_ids": [
+      "https://openalex.org/I157725225"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5084814471",
+    "display_name": "George Zograf",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0791-5636",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0791-5636"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I172675005",
+     "display_name": "Nanyang Technological University",
+     "ror": "https://ror.org/02e7b5302",
+     "country_code": "SG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I172675005"
+     ]
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Georgii Zograf",
+   "raw_affiliation_strings": [
+    "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore, Singapore",
+    "School of Materials Science and Engineering, Nanyang Technological University, Singapore, Singapore"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-0791-5636",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I172675005"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Nanyang Technological University, Singapore, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I172675005"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009098108",
+    "display_name": "Young Jin Yoo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6490-2324",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6490-2324"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Young Jin Yoo",
+   "raw_affiliation_strings": [
+    "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-6490-2324",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5089729827",
+    "display_name": "Yongmin Baek",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4387-3042",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4387-3042"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I51556381",
+     "display_name": "University of Virginia",
+     "ror": "https://ror.org/0153tk833",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yongmin Baek",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4387-3042",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+     "institution_ids": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5010936600",
+    "display_name": "Seokho Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4197-2386",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4197-2386"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I51556381",
+     "display_name": "University of Virginia",
+     "ror": "https://ror.org/0153tk833",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Seokho Kim",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+     "institution_ids": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101596278",
+    "display_name": "Jongchan Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3005-9268",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3005-9268"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I193775966",
+     "display_name": "Yonsei University",
+     "ror": "https://ror.org/01wjejq96",
+     "country_code": "KR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I193775966"
+     ]
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jongchan Kim",
+   "raw_affiliation_strings": [
+    "Department of Integrated Display Engineering, Yonsei University, Seoul, Republic of Korea",
+    "School of Electrical and Electronic Engineering, Yonsei University, Seoul, Republic of Korea"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3005-9268",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Integrated Display Engineering, Yonsei University, Seoul, Republic of Korea",
+     "institution_ids": [
+      "https://openalex.org/I193775966"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Electrical and Electronic Engineering, Yonsei University, Seoul, Republic of Korea",
+     "institution_ids": [
+      "https://openalex.org/I193775966"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101719490",
+    "display_name": "Jeehwan Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1547-0967",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1547-0967"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jeehwan Kim",
+   "raw_affiliation_strings": [
+    "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1547-0967",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5063618782",
+    "display_name": "Sang Hoon Chae",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9612-5371",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9612-5371"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I172675005",
+     "display_name": "Nanyang Technological University",
+     "ror": "https://ror.org/02e7b5302",
+     "country_code": "SG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I172675005"
+     ]
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Sang Hoon Chae",
+   "raw_affiliation_strings": [
+    "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore, Singapore",
+    "School of Materials Science and Engineering, Nanyang Technological University, Singapore, Singapore"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9612-5371",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I172675005"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Nanyang Technological University, Singapore, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I172675005"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100326523",
+    "display_name": "Hyunseok Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3091-8413",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3091-8413"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I157725225",
+     "display_name": "University of Illinois Urbana-Champaign",
+     "ror": "https://ror.org/047426m28",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I157725225"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Hyunseok Kim",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3091-8413",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA",
+     "institution_ids": [
+      "https://openalex.org/I157725225"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5147496124",
+    "display_name": "Seunghoon Hong",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405272917",
+     "display_name": "SK Hynix (South Korea)",
+     "ror": "https://ror.org/04z2p0w98",
+     "country_code": "KR",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4405272917"
+     ]
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Seunghoon Hong",
+   "raw_affiliation_strings": [
+    "AI Infra Optimization Team, SK hynix Inc., Seoul, Republic of Korea"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "AI Infra Optimization Team, SK hynix Inc., Seoul, Republic of Korea",
+     "institution_ids": [
+      "https://openalex.org/I4405272917"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5054502235",
+    "display_name": "Kyusang Lee",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7123-3395",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7123-3395"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I51556381",
+     "display_name": "University of Virginia",
+     "ror": "https://ror.org/0153tk833",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Kyusang Lee",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+    "Department of Material Science and Engineering, University of Virginia, Charlottesville, VA, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-7123-3395",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA, USA",
+     "institution_ids": [
+      "https://openalex.org/I51556381"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Material Science and Engineering, University of Virginia, Charlottesville, VA, USA",
+     "institution_ids": [
+      "https://openalex.org/I51556381"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 3,
+ "institutions_distinct_count": 6,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5054502235",
+  "https://openalex.org/A5063618782",
+  "https://openalex.org/A5100326523",
+  "https://openalex.org/A5101596278",
+  "https://openalex.org/A5101719490",
+  "https://openalex.org/A5147496124"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I157725225",
+  "https://openalex.org/I172675005",
+  "https://openalex.org/I193775966",
+  "https://openalex.org/I4405272917",
+  "https://openalex.org/I51556381",
+  "https://openalex.org/I63966007"
+ ],
+ "apc_list": {
+  "value": 12850,
+  "currency": "USD",
+  "value_usd": 12850
+ },
+ "apc_paid": null,
+ "fwci": 3.9481,
+ "has_fulltext": false,
+ "cited_by_count": 15,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.93999544,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "9",
+  "issue": "8",
+  "first_page": "853",
+  "last_page": "867"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11429",
+  "display_name": "Semiconductor Lasers and Optical Devices",
+  "score": 0.8223000168800354,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.8223000168800354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11527",
+   "display_name": "3D IC and TSV technologies",
+   "score": 0.07880000025033951,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10829",
+   "display_name": "Interconnection Networks and Systems",
+   "score": 0.05570000037550926,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/co-packaged-optics",
+   "display_name": "co-packaged optics",
+   "score": 0.9909999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-interconnects",
+   "display_name": "optical interconnects",
+   "score": 0.8690000176429749
+  },
+  {
+   "id": "https://openalex.org/keywords/chip-to-chip-interconnects",
+   "display_name": "chip-to-chip interconnects",
+   "score": 0.9399999976158142
+  },
+  {
+   "id": "https://openalex.org/keywords/high-performance-computing",
+   "display_name": "high-performance computing",
+   "score": 0.8880000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/artificial-intelligence",
+   "display_name": "artificial intelligence",
+   "score": 0.8799999952316284
+  },
+  {
+   "id": "https://openalex.org/keywords/electro-optical-conversion",
+   "display_name": "electro-optical conversion",
+   "score": 0.7940000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/optoelectronic-conversion",
+   "display_name": "optoelectronic conversion",
+   "score": 0.8569999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/2-5d-interposers",
+   "display_name": "2.5D interposers",
+   "score": 0.824999988079071
+  },
+  {
+   "id": "https://openalex.org/keywords/3d-heterogeneous-integration",
+   "display_name": "3D heterogeneous integration",
+   "score": 0.9810000061988831
+  },
+  {
+   "id": "https://openalex.org/keywords/thermal-management",
+   "display_name": "thermal management",
+   "score": 0.753000020980835
+  },
+  {
+   "id": "https://openalex.org/keywords/manufacturability",
+   "display_name": "manufacturability",
+   "score": 0.7250000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-networks",
+   "display_name": "optical networks",
+   "score": 0.6919999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/bandwidth-and-latency",
+   "display_name": "bandwidth and latency",
+   "score": 0.6679999828338623
+  },
+  {
+   "id": "https://openalex.org/keywords/energy-efficiency",
+   "display_name": "energy efficiency",
+   "score": 0.7689999938011169
+  },
+  {
+   "id": "https://openalex.org/keywords/technology-roadmap",
+   "display_name": "technology roadmap",
+   "score": 0.6940000057220459
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6959999799728394
+  },
+  {
+   "id": "https://openalex.org/C148204187",
+   "wikidata": "https://www.wikidata.org/wiki/Q176541",
+   "display_name": "Optical computing",
+   "level": 2,
+   "score": 0.5390999913215637
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.5192999839782715
+  },
+  {
+   "id": "https://openalex.org/C62064638",
+   "wikidata": "https://www.wikidata.org/wiki/Q553878",
+   "display_name": "Design for manufacturability",
+   "level": 2,
+   "score": 0.4966999888420105
+  },
+  {
+   "id": "https://openalex.org/C26517878",
+   "wikidata": "https://www.wikidata.org/wiki/Q228039",
+   "display_name": "Key (lock)",
+   "level": 2,
+   "score": 0.4805000126361847
+  },
+  {
+   "id": "https://openalex.org/C151857401",
+   "wikidata": "https://www.wikidata.org/wiki/Q640621",
+   "display_name": "Optical engineering",
+   "level": 2,
+   "score": 0.46399998664855957
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.4560000002384186
+  },
+  {
+   "id": "https://openalex.org/C104267543",
+   "wikidata": "https://www.wikidata.org/wiki/Q208163",
+   "display_name": "Signal processing",
+   "level": 3,
+   "score": 0.4253000020980835
+  },
+  {
+   "id": "https://openalex.org/C82876162",
+   "wikidata": "https://www.wikidata.org/wiki/Q17096504",
+   "display_name": "Latency (audio)",
+   "level": 2,
+   "score": 0.42160001397132874
+  },
+  {
+   "id": "https://openalex.org/C2776257435",
+   "wikidata": "https://www.wikidata.org/wiki/Q1576430",
+   "display_name": "Bandwidth (computing)",
+   "level": 2,
+   "score": 0.382099986076355
+  },
+  {
+   "id": "https://openalex.org/C188087704",
+   "wikidata": "https://www.wikidata.org/wiki/Q369577",
+   "display_name": "Standardization",
+   "level": 2,
+   "score": 0.3763999938964844
+  },
+  {
+   "id": "https://openalex.org/C157170001",
+   "wikidata": "https://www.wikidata.org/wiki/Q4781507",
+   "display_name": "Applications of artificial intelligence",
+   "level": 2,
+   "score": 0.36719998717308044
+  },
+  {
+   "id": "https://openalex.org/C2742236",
+   "wikidata": "https://www.wikidata.org/wiki/Q924713",
+   "display_name": "Efficient energy use",
+   "level": 2,
+   "score": 0.3621000051498413
+  },
+  {
+   "id": "https://openalex.org/C2780165032",
+   "wikidata": "https://www.wikidata.org/wiki/Q16869822",
+   "display_name": "Energy consumption",
+   "level": 2,
+   "score": 0.35850000381469727
+  },
+  {
+   "id": "https://openalex.org/C46637626",
+   "wikidata": "https://www.wikidata.org/wiki/Q6693015",
+   "display_name": "Low latency (capital markets)",
+   "level": 2,
+   "score": 0.35100001096725464
+  },
+  {
+   "id": "https://openalex.org/C126780896",
+   "wikidata": "https://www.wikidata.org/wiki/Q899871",
+   "display_name": "Distortion (music)",
+   "level": 4,
+   "score": 0.32339999079704285
+  },
+  {
+   "id": "https://openalex.org/C26840048",
+   "wikidata": "https://www.wikidata.org/wiki/Q7098880",
+   "display_name": "Optical performance monitoring",
+   "level": 4,
+   "score": 0.31060001254081726
+  },
+  {
+   "id": "https://openalex.org/C186370098",
+   "wikidata": "https://www.wikidata.org/wiki/Q442787",
+   "display_name": "Energy (signal processing)",
+   "level": 2,
+   "score": 0.30489999055862427
+  },
+  {
+   "id": "https://openalex.org/C129404179",
+   "wikidata": "https://www.wikidata.org/wiki/Q1469765",
+   "display_name": "Optical communication",
+   "level": 2,
+   "score": 0.3003999888896942
+  },
+  {
+   "id": "https://openalex.org/C101336846",
+   "wikidata": "https://www.wikidata.org/wiki/Q17105111",
+   "display_name": "Optical switch",
+   "level": 2,
+   "score": 0.29670000076293945
+  },
+  {
+   "id": "https://openalex.org/C761482",
+   "wikidata": "https://www.wikidata.org/wiki/Q118093",
+   "display_name": "Transmission (telecommunications)",
+   "level": 2,
+   "score": 0.2946000099182129
+  },
+  {
+   "id": "https://openalex.org/C23375383",
+   "wikidata": "https://www.wikidata.org/wiki/Q176499",
+   "display_name": "Unconventional computing",
+   "level": 2,
+   "score": 0.29440000653266907
+  },
+  {
+   "id": "https://openalex.org/C557945733",
+   "wikidata": "https://www.wikidata.org/wiki/Q389772",
+   "display_name": "Data transmission",
+   "level": 2,
+   "score": 0.29109999537467957
+  },
+  {
+   "id": "https://openalex.org/C79974875",
+   "wikidata": "https://www.wikidata.org/wiki/Q483639",
+   "display_name": "Cloud computing",
+   "level": 2,
+   "score": 0.27649998664855957
+  },
+  {
+   "id": "https://openalex.org/C118524514",
+   "wikidata": "https://www.wikidata.org/wiki/Q173212",
+   "display_name": "Computer architecture",
+   "level": 1,
+   "score": 0.2750999927520752
+  },
+  {
+   "id": "https://openalex.org/C6899612",
+   "wikidata": "https://www.wikidata.org/wiki/Q852911",
+   "display_name": "Resistive touchscreen",
+   "level": 2,
+   "score": 0.2628999948501587
+  },
+  {
+   "id": "https://openalex.org/C132771110",
+   "wikidata": "https://www.wikidata.org/wiki/Q506922",
+   "display_name": "Adaptive optics",
+   "level": 2,
+   "score": 0.26159998774528503
+  },
+  {
+   "id": "https://openalex.org/C182019814",
+   "wikidata": "https://www.wikidata.org/wiki/Q1143830",
+   "display_name": "Resistive random-access memory",
+   "level": 3,
+   "score": 0.26080000400543213
+  },
+  {
+   "id": "https://openalex.org/C50644808",
+   "wikidata": "https://www.wikidata.org/wiki/Q192776",
+   "display_name": "Artificial neural network",
+   "level": 2,
+   "score": 0.2547000050544739
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1038/s41928-026-01681-6",
+   "doi": "https://doi.org/10.1038/s41928-026-01681-6",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1038/s41928-026-01681-6",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210239724",
+    "display_name": "Nature Electronics",
+    "issn_l": "2520-1131",
+    "issn": [
+     "2520-1131"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Electronics",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.7207000255584717
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1049420640",
+   "display_name": null,
+   "funder_award_id": "RS-2024-00442483",
+   "funder_id": "https://openalex.org/F4320322120",
+   "funder_display_name": "National Research Foundation of Korea"
+  },
+  {
+   "id": "https://openalex.org/G126092109",
+   "display_name": null,
+   "funder_award_id": "M23M6c0109",
+   "funder_id": "https://openalex.org/F4320334747",
+   "funder_display_name": "Singapore Institute of Manufacturing Technology"
+  },
+  {
+   "id": "https://openalex.org/G1299309779",
+   "display_name": null,
+   "funder_award_id": "DMR-2309037",
+   "funder_id": "https://openalex.org/F4320333422",
+   "funder_display_name": "Materials Research Science and Engineering Center, Harvard University"
+  },
+  {
+   "id": "https://openalex.org/G1320603014",
+   "display_name": null,
+   "funder_award_id": "DMR-2309037",
+   "funder_id": "https://openalex.org/F4320337367",
+   "funder_display_name": "Division of Materials Research"
+  },
+  {
+   "id": "https://openalex.org/G1406075993",
+   "display_name": null,
+   "funder_award_id": "FA9550‐23‐1‐0159",
+   "funder_id": "https://openalex.org/F4320338279",
+   "funder_display_name": "Air Force Office of Scientific Research"
+  },
+  {
+   "id": "https://openalex.org/G1658175868",
+   "display_name": null,
+   "funder_award_id": "RS-2025-02263458",
+   "funder_id": "https://openalex.org/F4320322120",
+   "funder_display_name": "National Research Foundation of Korea"
+  },
+  {
+   "id": "https://openalex.org/G2397017853",
+   "display_name": "IUCRC Phase I: University of Illinois at Urbana-Champaign (UIUC): Center for Advanced Semiconductor Chips with Accelerated Performance (ASAP)",
+   "funder_award_id": "2231625",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G2906989002",
+   "display_name": null,
+   "funder_award_id": "RS-2025-25442127",
+   "funder_id": "https://openalex.org/F4320322120",
+   "funder_display_name": "National Research Foundation of Korea"
+  },
+  {
+   "id": "https://openalex.org/G3157206645",
+   "display_name": null,
+   "funder_award_id": "RS-2025-02263458",
+   "funder_id": "https://openalex.org/F4320321681",
+   "funder_display_name": "Ministry of Trade, Industry and Energy"
+  },
+  {
+   "id": "https://openalex.org/G3702454669",
+   "display_name": null,
+   "funder_award_id": "ECCS-2332060",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G3855578934",
+   "display_name": null,
+   "funder_award_id": "ECCS-2328839",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G4271021208",
+   "display_name": null,
+   "funder_award_id": "EEC-2231625",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G4571462592",
+   "display_name": null,
+   "funder_award_id": "ECCS-2328839",
+   "funder_id": "https://openalex.org/F4320337367",
+   "funder_display_name": "Division of Materials Research"
+  },
+  {
+   "id": "https://openalex.org/G5100412175",
+   "display_name": null,
+   "funder_award_id": "RS‐2025‐02263458",
+   "funder_id": "https://openalex.org/F4320322064",
+   "funder_display_name": "Korea Institute for Advancement of Technology"
+  },
+  {
+   "id": "https://openalex.org/G5770941729",
+   "display_name": "Collaborative Research: FuSe:Substrate-inverted Multi-Material Integration Technology",
+   "funder_award_id": "2328839",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G7726746099",
+   "display_name": null,
+   "funder_award_id": "2309037",
+   "funder_id": "https://openalex.org/F4320337367",
+   "funder_display_name": "Division of Materials Research"
+  },
+  {
+   "id": "https://openalex.org/G7772162190",
+   "display_name": "Integrating Federated Split Neural Network with Artificial Stereoscopic Compound Eyes for Optical Flow Sensing in 3D Space with Precision",
+   "funder_award_id": "2332060",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G8394886932",
+   "display_name": "Illinois Materials Research Science and Engineering Center (I-MRSEC)",
+   "funder_award_id": "2309037",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G8983917382",
+   "display_name": null,
+   "funder_award_id": "2328839",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320321681",
+   "display_name": "Ministry of Trade, Industry and Energy",
+   "ror": "https://ror.org/008nkqk13"
+  },
+  {
+   "id": "https://openalex.org/F4320322064",
+   "display_name": "Korea Institute for Advancement of Technology",
+   "ror": "https://ror.org/015w1qa96"
+  },
+  {
+   "id": "https://openalex.org/F4320322120",
+   "display_name": "National Research Foundation of Korea",
+   "ror": "https://ror.org/013aysd81"
+  },
+  {
+   "id": "https://openalex.org/F4320328359",
+   "display_name": "Ministry of Science and ICT, South Korea",
+   "ror": "https://ror.org/01wpjm123"
+  },
+  {
+   "id": "https://openalex.org/F4320333422",
+   "display_name": "Materials Research Science and Engineering Center, Harvard University",
+   "ror": "https://ror.org/01qa5ep47"
+  },
+  {
+   "id": "https://openalex.org/F4320334747",
+   "display_name": "Singapore Institute of Manufacturing Technology",
+   "ror": "https://ror.org/00f44np30"
+  },
+  {
+   "id": "https://openalex.org/F4320337367",
+   "display_name": "Division of Materials Research",
+   "ror": "https://ror.org/01pc7k308"
+  },
+  {
+   "id": "https://openalex.org/F4320337392",
+   "display_name": "Division of Electrical, Communications and Cyber Systems",
+   "ror": "https://ror.org/01krpsy48"
+  },
+  {
+   "id": "https://openalex.org/F4320338279",
+   "display_name": "Air Force Office of Scientific Research",
+   "ror": "https://ror.org/011e9bt93"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 126,
+ "referenced_works": [
+  "https://openalex.org/W881161943",
+  "https://openalex.org/W1542036482",
+  "https://openalex.org/W1990759845",
+  "https://openalex.org/W2043261541",
+  "https://openalex.org/W2057482298",
+  "https://openalex.org/W2113824838",
+  "https://openalex.org/W2170638585",
+  "https://openalex.org/W2176084219",
+  "https://openalex.org/W2275604773",
+  "https://openalex.org/W2316964734",
+  "https://openalex.org/W2406832905",
+  "https://openalex.org/W2468172470",
+  "https://openalex.org/W2527555700",
+  "https://openalex.org/W2557821098",
+  "https://openalex.org/W2731422849",
+  "https://openalex.org/W2797501353",
+  "https://openalex.org/W2883358148",
+  "https://openalex.org/W2886146119",
+  "https://openalex.org/W2892135951",
+  "https://openalex.org/W2900206957",
+  "https://openalex.org/W2913891200",
+  "https://openalex.org/W2947828412",
+  "https://openalex.org/W2980192586",
+  "https://openalex.org/W3006808337",
+  "https://openalex.org/W3029584541",
+  "https://openalex.org/W3039586294",
+  "https://openalex.org/W3075325345",
+  "https://openalex.org/W3083958169",
+  "https://openalex.org/W3096230432",
+  "https://openalex.org/W3098813036",
+  "https://openalex.org/W3106162083",
+  "https://openalex.org/W3111830702",
+  "https://openalex.org/W3153086166",
+  "https://openalex.org/W3156679438",
+  "https://openalex.org/W3165400812",
+  "https://openalex.org/W3166752161",
+  "https://openalex.org/W3188674373",
+  "https://openalex.org/W3209312816",
+  "https://openalex.org/W3212286684",
+  "https://openalex.org/W4220784968",
+  "https://openalex.org/W4223950390",
+  "https://openalex.org/W4281554469",
+  "https://openalex.org/W4281660482",
+  "https://openalex.org/W4281734351",
+  "https://openalex.org/W4285204032",
+  "https://openalex.org/W4285799263",
+  "https://openalex.org/W4293085225",
+  "https://openalex.org/W4294710640",
+  "https://openalex.org/W4296209134",
+  "https://openalex.org/W4306841613",
+  "https://openalex.org/W4309232901",
+  "https://openalex.org/W4311930020",
+  "https://openalex.org/W4312130152",
+  "https://openalex.org/W4312353166",
+  "https://openalex.org/W4312922626",
+  "https://openalex.org/W4313468720",
+  "https://openalex.org/W4313596643",
+  "https://openalex.org/W4318819815",
+  "https://openalex.org/W4318978840",
+  "https://openalex.org/W4322760471",
+  "https://openalex.org/W4327898871",
+  "https://openalex.org/W4361213761",
+  "https://openalex.org/W4366684341",
+  "https://openalex.org/W4376610386",
+  "https://openalex.org/W4385490806",
+  "https://openalex.org/W4385516881",
+  "https://openalex.org/W4385541925",
+  "https://openalex.org/W4386221797",
+  "https://openalex.org/W4386568912",
+  "https://openalex.org/W4386980061",
+  "https://openalex.org/W4387805647",
+  "https://openalex.org/W4387873859",
+  "https://openalex.org/W4388014200",
+  "https://openalex.org/W4388095444",
+  "https://openalex.org/W4389226876",
+  "https://openalex.org/W4390343942",
+  "https://openalex.org/W4390547179",
+  "https://openalex.org/W4390692188",
+  "https://openalex.org/W4391109424",
+  "https://openalex.org/W4391232091",
+  "https://openalex.org/W4391910519",
+  "https://openalex.org/W4392982840",
+  "https://openalex.org/W4393145114",
+  "https://openalex.org/W4394691658",
+  "https://openalex.org/W4395675287",
+  "https://openalex.org/W4396892875",
+  "https://openalex.org/W4399389418",
+  "https://openalex.org/W4400081466",
+  "https://openalex.org/W4400421890",
+  "https://openalex.org/W4400509263",
+  "https://openalex.org/W4400733442",
+  "https://openalex.org/W4401463286",
+  "https://openalex.org/W4401635126",
+  "https://openalex.org/W4401692725",
+  "https://openalex.org/W4401722301",
+  "https://openalex.org/W4402389838",
+  "https://openalex.org/W4402475837",
+  "https://openalex.org/W4402995495",
+  "https://openalex.org/W4403919485",
+  "https://openalex.org/W4405965274",
+  "https://openalex.org/W4406604043",
+  "https://openalex.org/W4406794482",
+  "https://openalex.org/W4408282298",
+  "https://openalex.org/W4408337923",
+  "https://openalex.org/W4408502001",
+  "https://openalex.org/W4408553954",
+  "https://openalex.org/W4408712329",
+  "https://openalex.org/W4409283612",
+  "https://openalex.org/W4409808365",
+  "https://openalex.org/W4410373523",
+  "https://openalex.org/W4410631568",
+  "https://openalex.org/W4411086606",
+  "https://openalex.org/W4412561295",
+  "https://openalex.org/W4413011640",
+  "https://openalex.org/W4413139419",
+  "https://openalex.org/W4413167928",
+  "https://openalex.org/W4413267708",
+  "https://openalex.org/W4413357623",
+  "https://openalex.org/W4413757313",
+  "https://openalex.org/W4414310990",
+  "https://openalex.org/W4414311229",
+  "https://openalex.org/W4414341915",
+  "https://openalex.org/W7124989270",
+  "https://openalex.org/W7126033479",
+  "https://openalex.org/W7135068291",
+  "https://openalex.org/W7135220296"
+ ],
+ "related_works": [
+  "https://openalex.org/W7133548296",
+  "https://openalex.org/W7140226864",
+  "https://openalex.org/W4414091505",
+  "https://openalex.org/W7154830397",
+  "https://openalex.org/W4417439072",
+  "https://openalex.org/W4323360982",
+  "https://openalex.org/W7116743017",
+  "https://openalex.org/W7212264445",
+  "https://openalex.org/W7223201341",
+  "https://openalex.org/W4411725519"
+ ],
+ "abstract_inverted_index": null,
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7203739640",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 15
+  }
+ ],
+ "updated_date": "2026-12-14T07:07:11.269271",
+ "created_date": "2026-08-20T00:00:00"
+}

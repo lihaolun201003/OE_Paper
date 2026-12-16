@@ -1,0 +1,26 @@
+﻿number,key,title,doi,url,blocks
+1,Mirshafiei2016,Glass interposer for short reach optical connectivity,10.1364/OE.24.012375,https://doi.org/10.1364/OE.24.012375,I2
+2,Brusberg2025,Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits,10.1109/TCPMT.2025.3526500,https://doi.org/10.1109/TCPMT.2025.3526500,I2
+3,Huang2020,Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect,10.1109/OECC48412.2020.9273659,https://doi.org/10.1109/OECC48412.2020.9273659,I2
+4,Charles2012,"Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides",10.1364/AO.51.006489,https://doi.org/10.1364/AO.51.006489,"I2,R62"
+5,Ling2021,Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration,10.1364/OFC.2021.Th1A.37,https://doi.org/10.1364/OFC.2021.Th1A.37,I2
+6,Yoo2016,Heterogeneous 2D/3D photonic integrated microsystems,10.1038/micronano.2016.30,https://doi.org/10.1038/micronano.2016.30,I2
+7,Castro2025,Photonic Chip with Embedded Data Center Fabric,10.1364/OFC.2025.W2A.36,https://doi.org/10.1364/OFC.2025.W2A.36,I2
+8,Arriola2013,"Low bend loss waveguides enable compact, efficient 3D photonic chips",10.1364/OE.21.002978,https://doi.org/10.1364/OE.21.002978,I2
+9,Vogelbacher2019,Analysis of silicon nitride partial Euler waveguide bends,10.1364/OE.27.031394,https://doi.org/10.1364/OE.27.031394,I2
+10,Yu2026,Ultra-Compact Low-Loss 3D Glass Waveguide Chip Using Femtosecond Laser Writing Technique,10.1002/adpr.70241,https://doi.org/10.1002/adpr.70241,"I2,O21"
+11,Sacher2017,Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions,10.1364/OE.25.030862,https://doi.org/10.1364/OE.25.030862,I3
+12,Weigel2024,Design and Fabrication of Crossing-Free Waveguide Routing Networks Using a Multi-Layer Polymer-Based Photonic Integration Platform,10.1109/JLT.2023.3320908,https://doi.org/10.1109/JLT.2023.3320908,I3
+13,Xia2026,Scalable 3D silicon nitride photonic interposer for high-density optical interconnects,10.48550/arXiv.2604.12566,https://doi.org/10.48550/arXiv.2604.12566,I3
+14,Condrat2012,A methodology for physical design automation for integrated optics,10.1109/MWSCAS.2012.6292091,https://doi.org/10.1109/MWSCAS.2012.6292091,I4
+15,Condrat2014,Crossing-Aware Channel Routing for Integrated Optics,10.1109/TCAD.2014.2317575,https://doi.org/10.1109/TCAD.2014.2317575,I4
+16,Deng2025,Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect,10.1109/JLT.2025.3566775,https://doi.org/10.1109/JLT.2025.3566775,I4
+17,Zhou2026,LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits,10.1109/TCAD.2025.3624197,https://doi.org/10.1109/TCAD.2025.3624197,I4
+18,ZhouPHORGE2026,PHORGE: Specification-Driven Inverse Routing Synthesis for Photonic Integrated Circuits,10.48550/arXiv.2612.19748,https://doi.org/10.48550/arXiv.2612.19748,I4
+19,Kirkpatrick1983,Optimization by Simulated Annealing,10.1126/science.220.4598.671,https://doi.org/10.1126/science.220.4598.671,M22
+20,Bishop1975,There is More than One Way to Frame a Curve,10.1080/00029890.1975.11993807,https://doi.org/10.1080/00029890.1975.11993807,O12
+21,Shyroki2008,Exact Equivalent Straight Waveguide Model for Bent and Twisted Waveguides,10.1109/TMTT.2007.914637,https://doi.org/10.1109/TMTT.2007.914637,O12
+22,Hadley1992,Wide-angle beam propagation using Padé approximant operators,10.1364/OL.17.001426,https://doi.org/10.1364/OL.17.001426,O13
+23,Fernandez2025,High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices,10.1002/adom.202403427,https://doi.org/10.1002/adom.202403427,O21
+24,Virtanen2020,SciPy 1.0: fundamental algorithms for scientific computing in Python,10.1038/s41592-019-0686-2,https://doi.org/10.1038/s41592-019-0686-2,O32
+25,Huangfu2018,Parallelizing the dual revised simplex method,10.1007/s12532-017-0130-5,https://doi.org/10.1007/s12532-017-0130-5,O32

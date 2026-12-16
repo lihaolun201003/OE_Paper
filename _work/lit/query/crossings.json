@@ -1,0 +1,1147 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 1918916,
+  "items": [
+   {
+    "DOI": "10.1117/12.22146",
+    "title": [
+     "Glass waveguide optical amplifiers"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1990,
+       7,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optics in Complex Systems"
+    ],
+    "author": [
+     {
+      "given": "Ming-Jun",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Wei-Jian",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Richard",
+      "family": "Leonelli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S. Iraj",
+      "family": "Najafi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "1319",
+    "page": "112"
+   },
+   {
+    "DOI": "10.1364/oe.24.012375",
+    "title": [
+     "Glass interposer for short reach optical connectivity"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       5,
+       27
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Express"
+    ],
+    "author": [
+     {
+      "given": "Mehrdad",
+      "family": "Mirshafiei",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jean-Philippe",
+      "family": "Bérubé",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stephane",
+      "family": "Lessard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Réal",
+      "family": "Vallée",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David V.",
+      "family": "Plant",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "24",
+    "issue": "11",
+    "page": "12375"
+   },
+   {
+    "DOI": "10.1063/1.1663322",
+    "title": [
+     "Eccentric-core glass optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1974,
+       2,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Applied Physics"
+    ],
+    "author": [
+     {
+      "given": "T.",
+      "family": "Miyashita",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Ibaraki Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Tokai Ibaraki, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "T.",
+      "family": "Edahiro",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Ibaraki Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Tokai Ibaraki, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Takahashi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Ibaraki Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Tokai Ibaraki, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Horiguchi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Ibaraki Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Tokai Ibaraki, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Masuno",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Ibaraki Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Tokai Ibaraki, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "45",
+    "issue": "2",
+    "page": "808-809"
+   },
+   {
+    "DOI": "10.1109/tcpmt.2022.3210375",
+    "title": [
+     "Substrate Integrated Waveguide Filters in Glass Interposer for mmWave Applications"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       10
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Transactions on Components, Packaging and Manufacturing Technology"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-3452-6903",
+      "authenticated-orcid": false,
+      "given": "Mutee",
+      "family": "ur Rehman",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "3D Systems Packaging Research Center, Georgia Tech, Atlanta, GA, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-3283-1493",
+      "authenticated-orcid": false,
+      "given": "Lakshmi Narasimha Vijay",
+      "family": "Kumar",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "3D Systems Packaging Research Center, Georgia Tech, Atlanta, GA, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Madhavan",
+      "family": "Swaminathan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "3D Systems Packaging Research Center, Georgia Tech, Atlanta, GA, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "12",
+    "issue": "10",
+    "page": "1719-1722"
+   },
+   {
+    "DOI": "10.1109/ectc32862.2020.00288",
+    "title": [
+     "3D Composite Glass-silicon Interposer Integrated With Polymer Arrayed Waveguide Grating"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       6
+      ]
+     ]
+    },
+    "container-title": [
+     "2020 IEEE 70th Electronic Components and Technology Conference (ECTC)"
+    ],
+    "author": [
+     {
+      "given": "Ziji",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jintang",
+      "family": "Shang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1844-1848"
+   },
+   {
+    "DOI": "10.1117/12.768584",
+    "title": [
+     "Optical waveguide gratings in chalcogenide glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       2,
+       7
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Integrated Optics: Devices, Materials, and Technologies XII"
+    ],
+    "author": [
+     {
+      "given": "Xin",
+      "family": "Xia",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Mehmet",
+      "family": "Solmaz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Hyunsoo",
+      "family": "Park",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Xing",
+      "family": "Cheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Christi K.",
+      "family": "Madsen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6896",
+    "page": "689607"
+   },
+   {
+    "DOI": "10.1063/1.1654644",
+    "title": [
+     "Optical Kerr effect in glass waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1973,
+       3,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "R.H.",
+      "family": "Stolen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Bell Telephone Laboratories, Holmdel, New Jersey 07733"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Ashkin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Bell Telephone Laboratories, Holmdel, New Jersey 07733"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "22",
+    "issue": "6",
+    "page": "294-296"
+   },
+   {
+    "DOI": "10.1063/1.1654461",
+    "title": [
+     "Fused-silica-core glass fiber as a low-loss optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1973,
+       1,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Daisuke",
+      "family": "Kato",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Laser Research Section, Electrotechnical Laboratory, Tanashi, Tokyo, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "22",
+    "issue": "1",
+    "page": "3-4"
+   },
+   {
+    "DOI": "10.1070/qe1976v006n03abeh011098",
+    "title": [
+     "Graded-index glass fiber optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1976,
+       3,
+       31
+      ]
+     ]
+    },
+    "container-title": [
+     "Soviet Journal of Quantum Electronics"
+    ],
+    "author": [
+     {
+      "given": "A V",
+      "family": "Belov",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A N",
+      "family": "Gur'yanov",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D D",
+      "family": "Gusovskiĭ",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "G G",
+      "family": "Devyatykh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Evgenii M",
+      "family": "Dianov",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "V G",
+      "family": "Luzhain",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A V",
+      "family": "Nikolaĭchik",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A M",
+      "family": "Prokhorov",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A S",
+      "family": "Yushin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6",
+    "issue": "3",
+    "page": "371-372"
+   },
+   {
+    "DOI": "10.1063/1.1654046",
+    "title": [
+     "Raman Oscillation in Glass Optical Waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1972,
+       1,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "R. H.",
+      "family": "Stolen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Bell Telephone Laboratories, Holmdel, New Jersey 07733"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "E. P.",
+      "family": "Ippen",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Bell Telephone Laboratories, Holmdel, New Jersey 07733"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A. R.",
+      "family": "Tynes",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Bell Telephone Laboratories, Holmdel, New Jersey 07733"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "20",
+    "issue": "2",
+    "page": "62-64"
+   },
+   {
+    "DOI": "10.1109/jqe.1972.1077248",
+    "title": [
+     "Optical Kerr effect in glass waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1972,
+       6
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Journal of Quantum Electronics"
+    ],
+    "author": [
+     {
+      "given": "R.",
+      "family": "Stolen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Bell Labs., Inc., Holmdel, NJ, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Ashkin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "8",
+    "issue": "6",
+    "page": "548-549"
+   },
+   {
+    "DOI": "10.1364/igwo.1986.fdd4",
+    "title": [
+     "Diffused channel glass waveguide optical splitters"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    },
+    "container-title": [
+     "Topical Meeting on Integrated and Guided-Wave Optics"
+    ],
+    "author": [
+     {
+      "given": "Terry W.",
+      "family": "Cline",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "FDD4"
+   },
+   {
+    "DOI": "10.1109/ectc.2015.7159609",
+    "title": [
+     "Integrated low loss RF passive components on glass interposer technology"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "2015 IEEE 65th Electronic Components and Technology Conference (ECTC)"
+    ],
+    "author": [
+     {
+      "given": "Arian",
+      "family": "Rahimi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yong-Kyu",
+      "family": "Yoon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "308-313"
+   },
+   {
+    "DOI": "10.1109/estc.2012.6542128",
+    "title": [
+     "TGV technology for Glass interposer"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "2012 4th Electronic System-Integration Technology Conference"
+    ],
+    "author": [
+     {
+      "given": "Shintaro",
+      "family": "Takahashi",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "AGC Electronics, Asahi Glass Co., Ltd., 1-5-1 Marunouchi, Chiyoda-ku, Tokyo 100-8405, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kentaro",
+      "family": "Tatsukoshi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "AGC Electronics, Asahi Glass Co., Ltd., 1-5-1 Marunouchi, Chiyoda-ku, Tokyo 100-8405, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Motoshi",
+      "family": "Ono",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "AGC Electronics, Asahi Glass Co., Ltd., 1-5-1 Marunouchi, Chiyoda-ku, Tokyo 100-8405, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kenji",
+      "family": "Kitaoka",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "AGC Electronics, Asahi Glass Co., Ltd., 1-5-1 Marunouchi, Chiyoda-ku, Tokyo 100-8405, Japan"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1-3"
+   },
+   {
+    "DOI": "10.4071/isom-wa15",
+    "title": [
+     "Low Cost Glass Interposer Development"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       10,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "International Symposium on Microelectronics"
+    ],
+    "author": [
+     {
+      "given": "Yu-Hua",
+      "family": "Chen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "1Unimicron Technology Corp. No. 290, Chung-Lun Village, Hsin-Feng, Hsinchu, Taiwan, 304"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shaun",
+      "family": "Hsu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "1Unimicron Technology Corp. No. 290, Chung-Lun Village, Hsin-Feng, Hsinchu, Taiwan, 304"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Urmi",
+      "family": "Ray",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "2Qualcomm Technologies, Inc., 5775 Morehouse Drive, San Diego, CA 92121-1714"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ravi",
+      "family": "Shenoy",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "2Qualcomm Technologies, Inc., 5775 Morehouse Drive, San Diego, CA 92121-1714"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kwan-Yu",
+      "family": "Lai",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "2Qualcomm Technologies, Inc., 5775 Morehouse Drive, San Diego, CA 92121-1714"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Aric B.",
+      "family": "Shorey",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "3Corning Incorporated, HP-CB-05 Corning, NY 14831"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Rachel",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "3Corning Incorporated, HP-CB-05 Corning, NY 14831"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "suffix": "III",
+      "given": "Windsor P.",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "3Corning Incorporated, HP-CB-05 Corning, NY 14831"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dyi-Chung",
+      "family": "Hu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "1Unimicron Technology Corp. No. 290, Chung-Lun Village, Hsin-Feng, Hsinchu, Taiwan, 304"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "2014",
+    "issue": "1",
+    "page": "000397-000401"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

@@ -1,0 +1,1812 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 5048977,
+  "items": [
+   {
+    "DOI": "10.1109/icept50128.2020.9202997",
+    "title": [
+     "3D composite photonic interposer integrated with low-cost silicon nitride optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "2020 21st International Conference on Electronic Packaging Technology (ICEPT)"
+    ],
+    "author": [
+     {
+      "given": "Ziji",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jintang",
+      "family": "Shang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-3"
+   },
+   {
+    "DOI": "10.1117/12.2052891",
+    "title": [
+     "High-density silicon optical interposer for inter-chip interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       5,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Silicon Photonics and Photonic Integrated Circuits IV"
+    ],
+    "author": [
+     {
+      "given": "T.",
+      "family": "Nakamura",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Urino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Arakawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "9133",
+    "page": "91330R"
+   },
+   {
+    "DOI": "10.1063/5.0160441",
+    "title": [
+     "High-bandwidth density silicon photonic resonators for energy-efficient optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       11,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Reviews"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-0058-8177",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Novick",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-6252-7807",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "James",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0007-2836-8391",
+      "authenticated-orcid": false,
+      "given": "L. Y.",
+      "family": "Dai",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-2284-7985",
+      "authenticated-orcid": false,
+      "given": "Z.",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4752-797X",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Rizzo",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Air Force Research Laboratory Information Directorate 2 , Rome, New York 13441, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-4242-8879",
+      "authenticated-orcid": false,
+      "given": "Y.",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7032-2839",
+      "authenticated-orcid": false,
+      "given": "M.",
+      "family": "Hattink",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0005-1744-7911",
+      "authenticated-orcid": false,
+      "given": "V.",
+      "family": "Gopal",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0941-9639",
+      "authenticated-orcid": false,
+      "given": "K.",
+      "family": "Jang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-5141-5597",
+      "authenticated-orcid": false,
+      "given": "R.",
+      "family": "Parsons",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-8580-1728",
+      "authenticated-orcid": false,
+      "given": "K.",
+      "family": "Bergman",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electrical Engineering at Columbia University in the City of New York 1 , New York 10027, USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "10",
+    "issue": "4"
+   },
+   {
+    "DOI": "10.1109/ecoc66593.2025.11263305",
+    "title": [
+     "3D Silicon Nitride Waveguide Interposers for High-Density Scale-up Chiplet Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       28
+      ]
+     ]
+    },
+    "container-title": [
+     "2025 European Conference on Optical Communications (ECOC)"
+    ],
+    "author": [
+     {
+      "given": "Yu",
+      "family": "Xia",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuhao",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mingfei",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jie",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zheng",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuemin",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yunqi",
+      "family": "Fu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Chao",
+      "family": "Xiang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The University of Hong Kong,Department of Electrical and Electronic Engineering,Hong Kong,China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1-4"
+   },
+   {
+    "DOI": "10.1364/cleo_si.2013.ctu1l.5",
+    "title": [
+     "High-density Silicon Optical Interposer for Inter-chip Interconnects based on Compact and High Speed Components"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2013
+      ]
+     ]
+    },
+    "container-title": [
+     "CLEO: 2013"
+    ],
+    "author": [
+     {
+      "given": "Takahiro",
+      "family": "Nakamura",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yutaka",
+      "family": "Urino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Junichi",
+      "family": "Fujikata",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tatsuya",
+      "family": "Usuki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Masashige",
+      "family": "Ishizaka",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Koji",
+      "family": "Yamada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tsuyoshi",
+      "family": "Horikawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yasuhiko",
+      "family": "Arakawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "CTu1L.5"
+   },
+   {
+    "DOI": "10.1109/jlt.2020.2971394",
+    "title": [
+     "Design, Fabrication, and Comparison of 3D Multimode Optical Interconnects on Silicon Interposer"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       7,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Lightwave Technology"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-2974-7509",
+      "authenticated-orcid": false,
+      "given": "Sujay",
+      "family": "Charania",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-9112-5890",
+      "authenticated-orcid": false,
+      "given": "Niels",
+      "family": "Neumann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sebastian",
+      "family": "Killge",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-3404-1970",
+      "authenticated-orcid": false,
+      "given": "Felix",
+      "family": "Winkler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zaid",
+      "family": "Al-Husseini",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-5437-5575",
+      "authenticated-orcid": false,
+      "given": "Laszlo",
+      "family": "Szilagyi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-1851-6828",
+      "authenticated-orcid": false,
+      "given": "Ronny",
+      "family": "Henker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Frank",
+      "family": "Ellinger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dirk",
+      "family": "Plettemeier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Johann W.",
+      "family": "Bartha",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "38",
+    "issue": "13",
+    "page": "3454-3460"
+   },
+   {
+    "DOI": "10.1007/978-3-642-10503-6_1",
+    "title": [
+     "Silicon Optical Interposers for High-Density Optical Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016
+      ]
+     ]
+    },
+    "container-title": [
+     "Topics in Applied Physics",
+     "Silicon Photonics III"
+    ],
+    "author": [
+     {
+      "given": "Yutaka",
+      "family": "Urino",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       },
+       {
+        "role": "corresponding-author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Takahiro",
+      "family": "Nakamura",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yasuhiko",
+      "family": "Arakawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-39"
+   },
+   {
+    "DOI": "10.1109/ccece.2016.7726634",
+    "title": [
+     "Silicon photonic devices for high-capacity optical interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "2016 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)"
+    ],
+    "author": [
+     {
+      "given": "Wei",
+      "family": "Shi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Raphael",
+      "family": "Dube-Demers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jonathan",
+      "family": "St-Yves",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sophie",
+      "family": "LaRochelle",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-4"
+   },
+   {
+    "DOI": "10.4071/isom-2012-wp63",
+    "title": [
+     "Full Integration and Electrical Characterization of 3D Silicon Interposer Demonstrator Incorporating High Density TSVs and Interconnects"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       1,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "International Symposium on Microelectronics"
+    ],
+    "author": [
+     {
+      "given": "Ken",
+      "family": "Miyairi",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "*Product Planning & Development Dept1. Research and Development Division, SHINKO ELECTRIC INDUSTRIES CO., LTD., 36, Kita Owaribe Nagano-shi, 381-0014, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Masahiro",
+      "family": "Sunohara",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "*Product Planning & Development Dept1. Research and Development Division, SHINKO ELECTRIC INDUSTRIES CO., LTD., 36, Kita Owaribe Nagano-shi, 381-0014, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jean",
+      "family": "Charbonnier",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Myriam",
+      "family": "Assous",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jean-Philippe",
+      "family": "Bally",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Robert",
+      "family": "Cuchet",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Helene",
+      "family": "Feldis",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Kei",
+      "family": "Murayama",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "*Product Planning & Development Dept1. Research and Development Division, SHINKO ELECTRIC INDUSTRIES CO., LTD., 36, Kita Owaribe Nagano-shi, 381-0014, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Mitsuhiro",
+      "family": "Aizawa",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "*Product Planning & Development Dept1. Research and Development Division, SHINKO ELECTRIC INDUSTRIES CO., LTD., 36, Kita Owaribe Nagano-shi, 381-0014, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Gilles",
+      "family": "Simon",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "**CEA, Leti, MINATEC Campus, 17 rue des Martyrs - 38054 GRENOBLE Cedex 9"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Mitsutoshi",
+      "family": "Higashi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "*Product Planning & Development Dept1. Research and Development Division, SHINKO ELECTRIC INDUSTRIES CO., LTD., 36, Kita Owaribe Nagano-shi, 381-0014, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "2012",
+    "issue": "1",
+    "page": "000984-000990"
+   },
+   {
+    "DOI": "10.1364/oe.576420",
+    "title": [
+     "Silicon nitride photonic platform on glass for scalable, high-density optical redistribution layers in panel-level packaging"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       19
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Express"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-4613-0516",
+      "authenticated-orcid": true,
+      "given": "Taewon",
+      "family": "Jin",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Seokhyeon",
+      "family": "Yoon",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kyungjin",
+      "family": "Jo",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Heeyun",
+      "family": "Jung",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Seokyoung",
+      "family": "Shin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jonggeon",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Seungwoo",
+      "family": "Park",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Byungou",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Korea Advanced Nano Fab Center"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wonmyoung",
+      "family": "Choi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Korea Advanced Nano Fab Center"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Minchul",
+      "family": "Jang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Korea Advanced Nano Fab Center"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0002-7552-2754",
+      "authenticated-orcid": true,
+      "given": "Soo-Yong",
+      "family": "Jung",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electronics and Telecommunications Research Institute (ETRI)"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-4263-8585",
+      "authenticated-orcid": true,
+      "given": "Myunghwan",
+      "family": "Kim",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electronics and Telecommunications Research Institute (ETRI)"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jong Jin",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electronics and Telecommunications Research Institute (ETRI)"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-8072-1251",
+      "authenticated-orcid": true,
+      "given": "Younghyun",
+      "family": "Kim",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "id": [
+         {
+          "id": "https://ror.org/046865y68",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+         }
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "33",
+    "issue": "24",
+    "page": "50422"
+   },
+   {
+    "DOI": "10.7567/ssdm.2014.b-7-1",
+    "title": [
+     "High-density Silicon Optical Interposer for Inter-chip Interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       9,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "Extended Abstracts of the 2014 International Conference on Solid State Devices and Materials"
+    ],
+    "author": [
+     {
+      "given": "T.",
+      "family": "Nakamura",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Urino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Arakawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.1109/jstqe.2019.2910415",
+    "title": [
+     "Foundry-Enabled Scalable All-to-All Optical Interconnects Using Silicon Nitride Arrayed Waveguide Router Interposers and Silicon Photonic Transceivers"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Journal of Selected Topics in Quantum Electronics"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-8121-3678",
+      "authenticated-orcid": false,
+      "given": "Yu",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xian",
+      "family": "Xiao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kaiqi",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Siwei",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Anirban",
+      "family": "Samanta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yichi",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-6183-5322",
+      "authenticated-orcid": false,
+      "given": "Kuanping",
+      "family": "Shang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Roberto",
+      "family": "Proietti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-3020-5712",
+      "authenticated-orcid": false,
+      "given": "Katsunari",
+      "family": "Okamoto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S. J. Ben",
+      "family": "Yoo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "25",
+    "issue": "5",
+    "page": "1-9"
+   },
+   {
+    "DOI": "10.1109/ectc51846.2026.00311",
+    "title": [
+     "Optical Multi-Chip Interconnect Bridge (OMIB) Interposer Demonstration to Enable High-density Photonic Interconnects for High-Performance Computing Applications"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       26
+      ]
+     ]
+    },
+    "container-title": [
+     "2026 IEEE 76th Electronic Components and Technology Conference (ECTC)"
+    ],
+    "author": [
+     {
+      "given": "Digvijay",
+      "family": "Raorane",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Marvell Technology, Inc.,Santa Clara,USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ankur",
+      "family": "Aggarwal",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Marvell Technology, Inc.,Santa Clara,USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Suresh",
+      "family": "Pothukuchi",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Marvell Technology, Inc.,Santa Clara,USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Saket",
+      "family": "Chadda",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Marvell Technology, Inc.,Santa Clara,USA"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1898-1902"
+   },
+   {
+    "DOI": "10.1109/ipc65510.2025.11282178",
+    "title": [
+     "Scalable, Low-Loss, High-Precision-Alignment 3D Photonic Interposer Fabricated Using 3D Ultrafast Laser Inscription on Multilayer Silicon Photonics"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "2025 IEEE Photonics Conference (IPC)"
+    ],
+    "author": [
+     {
+      "given": "S. -H.",
+      "family": "Lee",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "University of California,Department of Electrical and Computer Engineering,Davis,CA,USA,95616"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y. -C.",
+      "family": "Ling",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California,Department of Electrical and Computer Engineering,Davis,CA,USA,95616"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Charalampous",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California,Department of Electrical and Computer Engineering,Davis,CA,USA,95616"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California,Department of Electrical and Computer Engineering,Davis,CA,USA,95616"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S.J. Ben",
+      "family": "Yoo",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California,Department of Electrical and Computer Engineering,Davis,CA,USA,95616"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-2"
+   },
+   {
+    "DOI": "10.32657/10356/67281",
+    "title": [
+     "Development of 3D electro-optical integration based on silicon photonic TSV interposer"
+    ],
+    "author": [
+     {
+      "given": "Yan",
+      "family": "Yang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

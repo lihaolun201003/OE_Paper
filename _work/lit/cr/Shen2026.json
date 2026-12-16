@@ -1,0 +1,1852 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     9
+    ]
+   ],
+   "date-time": "2026-12-09T23:23:26Z",
+   "timestamp": 1796858606288,
+   "version": "4.11.3"
+  },
+  "reference-count": 127,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       19
+      ]
+     ],
+     "date-time": "2026-08-19T00:00:00Z",
+     "timestamp": 1787097600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       19
+      ]
+     ],
+     "date-time": "2026-08-19T00:00:00Z",
+     "timestamp": 1787097600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100000181",
+    "name": "United States Department of Defense | United States Air Force | AFMC | Air Force Office of Scientific Research",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "FA9550-23-1-0159"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "FA9550-23-1-0159"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000181",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000001",
+    "name": "National Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "ECCS-2332060"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "ECCS-2332060"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000001",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003725",
+    "name": "National Research Foundation of Korea",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RS-2024-00442483"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RS-2024-00442483"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003725",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003725",
+    "name": "National Research Foundation of Korea",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RS-2025-25442127"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RS-2025-25442127"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003725",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003725",
+    "name": "National Research Foundation of Korea",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RS-2024-00442483"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RS-2024-00442483"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003725",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001471",
+    "name": "A*STAR | Singapore Institute of Manufacturing Technology",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "M23M6c0109"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "M23M6c0109"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001471",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003661",
+    "name": "Korea Institute for Advancement of Technology",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RS-2025-02263458"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RS-2025-02263458"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003661",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Nat Electron"
+  ],
+  "DOI": "10.1038/s41928-026-01681-6",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     19
+    ]
+   ],
+   "date-time": "2026-08-19T09:01:47Z",
+   "timestamp": 1787130107000
+  },
+  "page": "853-867",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 5,
+  "title": [
+   "Co-packaged optics for high-performance computing and artificial intelligence"
+  ],
+  "prefix": "10.1038",
+  "volume": "9",
+  "author": [
+   {
+    "given": "Byungsoo",
+    "family": "Kim",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9927-0101",
+    "authenticated-orcid": false,
+    "given": "Soo Ho",
+    "family": "Choi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0791-5636",
+    "authenticated-orcid": false,
+    "given": "Georgii",
+    "family": "Zograf",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6490-2324",
+    "authenticated-orcid": false,
+    "given": "Young Jin",
+    "family": "Yoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4387-3042",
+    "authenticated-orcid": false,
+    "given": "Yongmin",
+    "family": "Baek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seokho",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3005-9268",
+    "authenticated-orcid": false,
+    "given": "Jongchan",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1547-0967",
+    "authenticated-orcid": false,
+    "given": "Jeehwan",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9612-5371",
+    "authenticated-orcid": false,
+    "given": "Sang Hoon",
+    "family": "Chae",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3091-8413",
+    "authenticated-orcid": false,
+    "given": "Hyunseok",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seunghoon",
+    "family": "Hong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7123-3395",
+    "authenticated-orcid": false,
+    "given": "Kyusang",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "1681_CR1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-023-41736-2",
+    "volume": "14",
+    "author": "M Xie",
+    "year": "2023",
+    "unstructured": "Xie, M. et al. Monolithic 3D integration of 2D transistors and vertical RRAMs in 1T–4R structure for high-density memory. Nat. Commun. 14, 5952 (2023).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-28999-x",
+    "volume": "13",
+    "author": "L Meng",
+    "year": "2022",
+    "unstructured": "Meng, L. et al. Dual-gated single-molecule field-effect transistors beyond Moore’s law. Nat. Commun. 13, 1410 (2022).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "eadu4323",
+    "DOI": "10.1126/sciadv.adu4323",
+    "volume": "11",
+    "author": "Q Li",
+    "year": "2025",
+    "unstructured": "Li, Q. et al. 3D stacked IGZO 2T0C DRAM array with multibit capability for computing in memory applications. Sci. Adv. 11, eadu4323 (2025).",
+    "journal-title": "Sci. Adv."
+   },
+   {
+    "key": "1681_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "733",
+    "DOI": "10.1126/science.ade7656",
+    "volume": "378",
+    "author": "S Datta",
+    "year": "2022",
+    "unstructured": "Datta, S. et al. Toward attojoule switching energy in logic transistors. Science 378, 733–740 (2022).",
+    "journal-title": "Science"
+   },
+   {
+    "key": "1681_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "442",
+    "DOI": "10.1038/s41928-018-0117-x",
+    "volume": "1",
+    "author": "S Salahuddin",
+    "year": "2018",
+    "unstructured": "Salahuddin, S. et al. The era of hyper-scaling in electronics. Nat. Electron. 1, 442–450 (2018).",
+    "journal-title": "Nat. Electron."
+   },
+   {
+    "key": "1681_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "74",
+    "DOI": "10.1038/nature22994",
+    "volume": "547",
+    "author": "MM Shulaker",
+    "year": "2017",
+    "unstructured": "Shulaker, M. M. et al. Three-dimensional integration of nanotechnologies for computing and data storage on a single chip. Nature 547, 74–78 (2017).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "21",
+    "DOI": "10.1038/s41565-023-01491-3",
+    "volume": "19",
+    "author": "F Borsoi",
+    "year": "2024",
+    "unstructured": "Borsoi, F. et al. Shared control of a 16 semiconductor quantum dot crossbar array. Nat. Nanotechnol. 19, 21–27 (2024).",
+    "journal-title": "Nat. Nanotechnol."
+   },
+   {
+    "key": "1681_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "33",
+    "DOI": "10.1109/MM.2024.3373763",
+    "volume": "44",
+    "author": "A Gholami",
+    "year": "2024",
+    "unstructured": "Gholami, A. et al. AI and memory wall. IEEE Micro 44, 33–39 (2024).",
+    "journal-title": "IEEE Micro"
+   },
+   {
+    "key": "1681_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "e173",
+    "DOI": "10.1038/lsa.2014.54",
+    "volume": "3",
+    "author": "L Alloatti",
+    "year": "2014",
+    "unstructured": "Alloatti, L. et al. 100 GHz silicon-organic hybrid modulator. Light Sci. Appl. 3, e173 (2014).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "910",
+    "DOI": "10.1038/s41928-023-01048-1",
+    "volume": "6",
+    "author": "K Li",
+    "year": "2023",
+    "unstructured": "Li, K. et al. An integrated CMOS–silicon photonics transmitter with a 112 gigabaud transmission and picojoule per bit energy efficiency. Nat. Electron. 6, 910–921 (2023).",
+    "journal-title": "Nat. Electron."
+   },
+   {
+    "key": "1681_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "93",
+    "DOI": "10.1038/s41377-019-0202-6",
+    "volume": "8",
+    "author": "Y Hu",
+    "year": "2019",
+    "unstructured": "Hu, Y. et al. III/V-on-Si MQW lasers by using a novel photonic integration method of regrowth on a bonding template. Light Sci. Appl. 8, 93 (2019).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "368",
+    "DOI": "10.1038/s41586-025-08854-x",
+    "volume": "640",
+    "author": "SR Ahmed",
+    "year": "2025",
+    "unstructured": "Ahmed, S. R. et al. Universal photonic artificial intelligence acceleration. Nature 640, 368–374 (2025).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "220501",
+    "DOI": "10.1063/5.0050117",
+    "volume": "118",
+    "author": "N Margalit",
+    "year": "2021",
+    "unstructured": "Margalit, N. et al. Perspective on the future of silicon photonics and electronics. Appl. Phys. Lett. 118, 220501 (2021).",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "1681_CR14",
+    "first-page": "1",
+    "volume": "26",
+    "author": "Y Zhang",
+    "year": "2020",
+    "unstructured": "Zhang, Y. et al. Scalable 3D silicon photonic electronic integrated circuits and their applications. IEEE J. Sel. Top. Quantum Electron. 26, 1–10 (2020).",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "1681_CR15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-35327-w",
+    "volume": "13",
+    "author": "K Zou",
+    "year": "2022",
+    "unstructured": "Zou, K. et al. High-capacity free-space optical communications using wavelength- and mode-division-multiplexing in the mid-infrared region. Nat. Commun. 13, 7662 (2022).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-022-16288-y",
+    "volume": "12",
+    "author": "C Kim",
+    "year": "2022",
+    "unstructured": "Kim, C. et al. Robust Co alloy design for Co interconnects using a self-forming barrier layer. Sci. Rep. 12, 12291 (2022).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "1681_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "446",
+    "DOI": "10.1109/15.974624",
+    "volume": "43",
+    "author": "A Deutsch",
+    "year": "2001",
+    "unstructured": "Deutsch, A. et al. Frequency-dependent losses on high-performance interconnections. IEEE Trans. Electromagn. Compat. 43, 446–465 (2001).",
+    "journal-title": "IEEE Trans. Electromagn. Compat."
+   },
+   {
+    "key": "1681_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "083502",
+    "DOI": "10.1063/1.4942649",
+    "volume": "108",
+    "author": "IAD Williamson",
+    "year": "2016",
+    "unstructured": "Williamson, I. A. D. et al. Suppression of the skin effect in radio frequency transmission lines via gridded conductor fibers. Appl. Phys. Lett. 108, 083502 (2016).",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "1681_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "516",
+    "DOI": "10.1038/s44287-024-00070-5",
+    "volume": "1",
+    "author": "T-Y Wang",
+    "year": "2024",
+    "unstructured": "Wang, T.-Y. et al. Polymeric insulating materials characteristics for high-voltage applications. Nat. Rev. Electr. Eng. 1, 516–528 (2024).",
+    "journal-title": "Nat. Rev. Electr. Eng."
+   },
+   {
+    "key": "1681_CR20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang, W. et al. Rail-only: a low-cost high-performance network for training LLMs with trillion parameters. In 2024 IEEE Symposium on High-Performance Interconnects (HOTI) 1–10 (IEEE, 2024).",
+    "DOI": "10.1109/HOTI63208.2024.00013"
+   },
+   {
+    "key": "1681_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1211",
+    "DOI": "10.3390/mi15101211",
+    "volume": "15",
+    "author": "W Tian",
+    "year": "2024",
+    "unstructured": "Tian, W. et al. Progress in research on co-packaged optics. Micromachines 15, 1211 (2024).",
+    "journal-title": "Micromachines"
+   },
+   {
+    "key": "1681_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "22",
+    "DOI": "10.1109/MCOM.001.2500029",
+    "volume": "63",
+    "author": "S Priyadarshi",
+    "year": "2025",
+    "unstructured": "Priyadarshi, S. Advancing AI scalability and performance with optical interconnects. IEEE Commun. Mag. 63, 22–27 (2025).",
+    "journal-title": "IEEE Commun. Mag."
+   },
+   {
+    "key": "1681_CR23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Fathololoumi, S. 4 Tb/s optical compute interconnect chiplet for XPU-to-XPU connectivity. In 2024 IEEE Hot Chips 36 Symposium (HCS) 1–18 (IEEE, 2024).",
+    "DOI": "10.1109/HCS61935.2024.10665032"
+   },
+   {
+    "key": "1681_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lou, L. et al. From silicon to system: recent advances in wireline transceiver ICs and integration applications for next-generation AI infrastructure. In 2025 IEEE 8th International Conference on Integrated Circuits, Technologies and Applications (ICTA) 151–157 (IEEE, 2025).",
+    "DOI": "10.1109/ICTA68203.2025.11330022"
+   },
+   {
+    "key": "1681_CR25",
+    "unstructured": "Lightmatter announces Passage L200, the fastest co-packaged optics for AI. Lightmatter https://lightmatter.co/press-release/lightmatter-announces-passage-l200-the-fastest-co-packaged-optics-for-ai/ (31 March 2025)."
+   },
+   {
+    "key": "1681_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "152536",
+    "DOI": "10.1109/ACCESS.2021.3125092",
+    "volume": "9",
+    "author": "KMU Ahmed",
+    "year": "2021",
+    "unstructured": "Ahmed, K. M. U. et al. A review of data centers energy consumption and reliability modeling. IEEE Access 9, 152536–152563 (2021).",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "1681_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "19",
+    "DOI": "10.1109/JSSC.2022.3223052",
+    "volume": "58",
+    "author": "B Ye",
+    "year": "2023",
+    "unstructured": "Ye, B. et al. A 2.29-pJ/b 112-Gb/s wireline transceiver with RX four-tap FFE for medium-reach applications in 28-nm CMOS. IEEE J. Solid State Circuits 58, 19–29 (2023).",
+    "journal-title": "IEEE J. Solid State Circuits"
+   },
+   {
+    "key": "1681_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "1423",
+    "DOI": "10.1109/TCPMT.2022.3207195",
+    "volume": "12",
+    "author": "D Das Sharma",
+    "year": "2022",
+    "unstructured": "Das Sharma, D. et al. Universal Chiplet Interconnect Express (UCIe): an open industry standard for innovations with chiplets at package level. IEEE Trans. Compon. Packaging Manuf. Technol. 12, 1423–1431 (2022).",
+    "journal-title": "IEEE Trans. Compon. Packaging Manuf. Technol."
+   },
+   {
+    "key": "1681_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "354",
+    "DOI": "10.1109/JETCAS.2024.3445829",
+    "volume": "14",
+    "author": "A Das",
+    "year": "2024",
+    "unstructured": "Das, A. et al. Chip and package-scale interconnects for general-purpose, domain-specific, and quantum computing systems—overview, challenges, and opportunities. IEEE J. Emerg. Sel. Top. Circuits Syst. 14, 354–370 (2024).",
+    "journal-title": "IEEE J. Emerg. Sel. Top. Circuits Syst."
+   },
+   {
+    "key": "1681_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "060901",
+    "DOI": "10.1063/5.0263644",
+    "volume": "138",
+    "author": "X Wang",
+    "year": "2025",
+    "unstructured": "Wang, X. et al. Perspectives of active Si photonics devices for data communication and optical sensing. J. Appl. Phys. 138, 060901 (2025).",
+    "journal-title": "J. Appl. Phys."
+   },
+   {
+    "key": "1681_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "1984",
+    "DOI": "10.1109/JLT.2020.3043653",
+    "volume": "39",
+    "author": "B Buscaino",
+    "year": "2021",
+    "unstructured": "Buscaino, B. et al. External vs. integrated light sources for intra-data center co-packaged optical interfaces. J. Lightwave Technol. 39, 1984–1996 (2021).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1007/s12200-022-00055-y",
+    "volume": "16",
+    "author": "M Tan",
+    "year": "2023",
+    "unstructured": "Tan, M. et al. Co-packaged optics (CPO): status, challenges, and solutions. Front. Optoelectron. 16, 1 (2023).",
+    "journal-title": "Front. Optoelectron."
+   },
+   {
+    "key": "1681_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "2539",
+    "DOI": "10.1364/OL.486089",
+    "volume": "48",
+    "author": "R Koscica",
+    "year": "2023",
+    "unstructured": "Koscica, R. et al. Heterogeneous integration of a III–V quantum dot laser on high thermal conductivity silicon carbide. Opt. Lett. 48, 2539–2542 (2023).",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "1681_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "1501009",
+    "DOI": "10.1109/JSTQE.2024.3444923",
+    "volume": "31",
+    "author": "D Coenen",
+    "year": "2025",
+    "unstructured": "Coenen, D. et al. Thermal scaling analysis of large hybrid laser arrays for co-packaged optics. IEEE J. Sel. Top. Quantum Electron. 31, 1501009 (2025).",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "1681_CR35",
+    "doi-asserted-by": "publisher",
+    "first-page": "081104",
+    "DOI": "10.1063/5.0223167",
+    "volume": "125",
+    "author": "S Ghosh",
+    "year": "2024",
+    "unstructured": "Ghosh, S. et al. Scalable transfer printing approach to heterogeneous integration of InP lasers on silicon-on-insulator waveguide platform. Appl. Phys. Lett. 125, 081104 (2024).",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "1681_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "2966",
+    "DOI": "10.1039/D3NR05311C",
+    "volume": "16",
+    "author": "ET Hughes",
+    "year": "2024",
+    "unstructured": "Hughes, E. T. et al. Gradual degradation in InAs quantum dot lasers on Si and GaAs. Nanoscale 16, 2966–2973 (2024).",
+    "journal-title": "Nanoscale"
+   },
+   {
+    "key": "1681_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "749",
+    "DOI": "10.1364/OPTICA.423360",
+    "volume": "8",
+    "author": "C Shang",
+    "year": "2021",
+    "unstructured": "Shang, C. et al. High-temperature reliable quantum-dot lasers on Si with misfit and threading dislocation filters. Optica 8, 749–754 (2021).",
+    "journal-title": "Optica"
+   },
+   {
+    "key": "1681_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "96",
+    "DOI": "10.1038/s41377-026-02185-w",
+    "volume": "15",
+    "author": "Y Shi",
+    "year": "2026",
+    "unstructured": "Shi, Y. et al. Exploring the feedback limits of quantum dot lasers for isolator-free photonic integrated circuits. Light Sci. Appl. 15, 96 (2026).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "491",
+    "DOI": "10.1038/s41566-022-01003-0",
+    "volume": "16",
+    "author": "J Geler-Kremer",
+    "year": "2022",
+    "unstructured": "Geler-Kremer, J. et al. A ferroelectric multilevel non-volatile photonic phase shifter. Nat. Photon. 16, 491–497 (2022).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "868",
+    "DOI": "10.1038/s41563-025-02158-1",
+    "volume": "24",
+    "author": "D Chelladurai",
+    "year": "2025",
+    "unstructured": "Chelladurai, D. et al. Barium titanate and lithium niobate permittivity and Pockels coefficients from megahertz to sub-terahertz frequencies. Nat. Mater. 24, 868–875 (2025).",
+    "journal-title": "Nat. Mater."
+   },
+   {
+    "key": "1681_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "176",
+    "DOI": "10.1038/s43246-025-00908-x",
+    "volume": "6",
+    "author": "M Reynaud",
+    "year": "2025",
+    "unstructured": "Reynaud, M. et al. Enhancement of electro-optic response in BaTiO3 films integrated on Si via heating and cooling rate control. Commun. Mater. 6, 176 (2025).",
+    "journal-title": "Commun. Mater."
+   },
+   {
+    "key": "1681_CR42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-025-63850-z",
+    "volume": "16",
+    "author": "Z Xu",
+    "year": "2025",
+    "unstructured": "Xu, Z. et al. Ferroelectric-based Pockels photonic memory. Nat. Commun. 16, 8329 (2025).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "237",
+    "DOI": "10.1038/s42254-025-00825-5",
+    "volume": "7",
+    "author": "Y Hu",
+    "year": "2025",
+    "unstructured": "Hu, Y. et al. Integrated electro-optics on thin-film lithium niobate. Nat. Rev. Phys. 7, 237–254 (2025).",
+    "journal-title": "Nat. Rev. Phys."
+   },
+   {
+    "key": "1681_CR44",
+    "doi-asserted-by": "publisher",
+    "first-page": "101",
+    "DOI": "10.1038/s41586-018-0551-y",
+    "volume": "562",
+    "author": "C Wang",
+    "year": "2018",
+    "unstructured": "Wang, C. et al. Integrated lithium niobate electro-optic modulators operating at CMOS-compatible voltages. Nature 562, 101–104 (2018).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "23728",
+    "DOI": "10.1364/OE.26.023728",
+    "volume": "26",
+    "author": "PO Weigel",
+    "year": "2018",
+    "unstructured": "Weigel, P. O. et al. Bonded thin film lithium niobate modulator on a silicon photonics platform exceeding 100 GHz 3-dB electrical modulation bandwidth. Opt. Express 26, 23728–23739 (2018).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "1456",
+    "DOI": "10.1109/JLT.2019.2893500",
+    "volume": "37",
+    "author": "F Eltes",
+    "year": "2019",
+    "unstructured": "Eltes, F. et al. A BaTiO3-based electro-optic pockels modulator monolithically integrated on an advanced silicon photonics platform. J. Lightwave Technol. 37, 1456–1462 (2019).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR47",
+    "doi-asserted-by": "publisher",
+    "first-page": "030804",
+    "DOI": "10.1116/6.0000923",
+    "volume": "39",
+    "author": "W Guo",
+    "year": "2021",
+    "unstructured": "Guo, W. et al. Epitaxial integration of BaTiO3 on Si for electro-optic applications. J. Vac. Sci. Technol. A 39, 030804 (2021).",
+    "journal-title": "J. Vac. Sci. Technol. A"
+   },
+   {
+    "key": "1681_CR48",
+    "doi-asserted-by": "publisher",
+    "first-page": "256",
+    "DOI": "10.1038/s41566-020-0590-4",
+    "volume": "14",
+    "author": "I Datta",
+    "year": "2020",
+    "unstructured": "Datta, I. et al. Low-loss composite photonic platform based on 2D semiconductor monolayers. Nat. Photon. 14, 256–262 (2020).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR49",
+    "doi-asserted-by": "publisher",
+    "first-page": "511",
+    "DOI": "10.1038/nphoton.2015.122",
+    "volume": "9",
+    "author": "CT Phare",
+    "year": "2015",
+    "unstructured": "Phare, C. T. et al. Graphene electro-optic modulator with 30 GHz bandwidth. Nat. Photon. 9, 511–514 (2015).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR50",
+    "doi-asserted-by": "publisher",
+    "first-page": "527",
+    "DOI": "10.1038/nphoton.2010.157",
+    "volume": "4",
+    "author": "J Michel",
+    "year": "2010",
+    "unstructured": "Michel, J. et al. High-performance Ge-on-Si photodetectors. Nat. Photon. 4, 527–534 (2010).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR51",
+    "doi-asserted-by": "publisher",
+    "first-page": "925",
+    "DOI": "10.1038/s41566-021-00893-w",
+    "volume": "15",
+    "author": "S Lischke",
+    "year": "2021",
+    "unstructured": "Lischke, S. et al. Ultra-fast germanium photodiode with 3-dB bandwidth of 265 GHz. Nat. Photon. 15, 925–931 (2021).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "1793",
+    "DOI": "10.1021/acsphotonics.4c02111",
+    "volume": "12",
+    "author": "W Sun",
+    "year": "2025",
+    "unstructured": "Sun, W. et al. Ultralow-LO-power silicon photonic coherent receiver with balanced Ge/Si avalanche photodiodes. ACS Photon. 12, 1793–1801 (2025).",
+    "journal-title": "ACS Photon."
+   },
+   {
+    "key": "1681_CR53",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-025-57689-7",
+    "volume": "16",
+    "author": "A Sun",
+    "year": "2025",
+    "unstructured": "Sun, A. et al. Edge-guided inverse design of digital metamaterial-based mode multiplexers for high-capacity multi-dimensional optical interconnect. Nat. Commun. 16, 2372 (2025).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "68",
+    "DOI": "10.1038/s42005-022-00839-w",
+    "volume": "5",
+    "author": "C Sideris",
+    "year": "2022",
+    "unstructured": "Sideris, C. et al. Foundry-fabricated grating coupler demultiplexer inverse-designed via fast integral methods. Commun. Phys. 5, 68 (2022).",
+    "journal-title": "Commun. Phys."
+   },
+   {
+    "key": "1681_CR55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-35446-4",
+    "volume": "13",
+    "author": "KY Yang",
+    "year": "2022",
+    "unstructured": "Yang, K. Y. et al. Multi-dimensional data transmission using inverse-designed silicon photonics and microcombs. Nat. Commun. 13, 7862 (2022).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR56",
+    "doi-asserted-by": "publisher",
+    "first-page": "27",
+    "DOI": "10.1038/s44310-024-00024-7",
+    "volume": "1",
+    "author": "X Zhou",
+    "year": "2024",
+    "unstructured": "Zhou, X. et al. Silicon photonics for high-speed communications and photonic signal processing. npj Nanophoton. 1, 27 (2024).",
+    "journal-title": "npj Nanophoton."
+   },
+   {
+    "key": "1681_CR57",
+    "doi-asserted-by": "publisher",
+    "first-page": "20",
+    "DOI": "10.1109/JLT.2015.2465382",
+    "volume": "34",
+    "author": "T Komljenovic",
+    "year": "2016",
+    "unstructured": "Komljenovic, T. et al. Heterogeneous silicon photonic integrated circuits. J. Lightwave Technol. 34, 20–35 (2016).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "985208",
+    "DOI": "10.3389/fphy.2022.985208",
+    "volume": "10",
+    "author": "Y Xu",
+    "year": "2022",
+    "unstructured": "Xu, Y. et al. Methods and applications of on-chip beam splitting: a review. Front. Phys. 10, 985208 (2022).",
+    "journal-title": "Front. Phys."
+   },
+   {
+    "key": "1681_CR59",
+    "doi-asserted-by": "publisher",
+    "first-page": "109",
+    "DOI": "10.1038/s41377-021-00549-y",
+    "volume": "10",
+    "author": "A Rao",
+    "year": "2021",
+    "unstructured": "Rao, A. et al. Towards integrated photonic interposers for processing octave-spanning microresonator frequency combs. Light Sci. Appl. 10, 109 (2021).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "40",
+    "DOI": "10.1364/OE.504032",
+    "volume": "32",
+    "author": "Y Zhang",
+    "year": "2024",
+    "unstructured": "Zhang, Y. et al. Low-loss and broadband wafer-scale optical interposers for large-scale heterogeneous integration. Opt. Express 32, 40 (2024).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "6100819",
+    "DOI": "10.1109/JSTQE.2022.3181939",
+    "volume": "28",
+    "author": "D Liang",
+    "year": "2022",
+    "unstructured": "Liang, D. et al. An energy-efficient and bandwidth-scalable DWDM heterogeneous silicon photonics integration platform. IEEE J. Sel. Top. Quantum Electron. 28, 6100819 (2022).",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "1681_CR62",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-024-50208-0",
+    "volume": "15",
+    "author": "H Larocque",
+    "year": "2024",
+    "unstructured": "Larocque, H. et al. Tunable quantum emitters on large-scale foundry silicon photonics. Nat. Commun. 15, 5781 (2024).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR63",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zahran, S. R. et al. Bondwire integration challenges in E-band systems: from PCB to die level. In 2023 53rd EuMC 846–849 (IEEE, 2023).",
+    "DOI": "10.23919/EuMC58039.2023.10290383"
+   },
+   {
+    "key": "1681_CR64",
+    "doi-asserted-by": "publisher",
+    "first-page": "010801",
+    "DOI": "10.1115/1.4062529",
+    "volume": "146",
+    "author": "JH Lau",
+    "year": "2024",
+    "unstructured": "Lau, J. H. Recent advances and trends in chiplet design and heterogeneous integration packaging. J. Electron. Packag. 146, 010801 (2024).",
+    "journal-title": "J. Electron. Packag."
+   },
+   {
+    "key": "1681_CR65",
+    "doi-asserted-by": "publisher",
+    "first-page": "3911",
+    "DOI": "10.1109/TED.2025.3574287",
+    "volume": "72",
+    "author": "R Mahajan",
+    "year": "2025",
+    "unstructured": "Mahajan, R. et al. Scaling EMIB—a comprehensive architecture portfolio for localized interconnects. IEEE Trans. Electron Devices 72, 3911–3914 (2025).",
+    "journal-title": "IEEE Trans. Electron Devices"
+   },
+   {
+    "key": "1681_CR66",
+    "doi-asserted-by": "publisher",
+    "first-page": "1790",
+    "DOI": "10.1007/s10854-023-11185-0",
+    "volume": "34",
+    "author": "J Zhao",
+    "year": "2023",
+    "unstructured": "Zhao, J. et al. Development of high performance 2.5D packaging using glass interposer with through glass vias. J. Mater. Sci. Mater. Electron. 34, 1790 (2023).",
+    "journal-title": "J. Mater. Sci. Mater. Electron."
+   },
+   {
+    "key": "1681_CR67",
+    "doi-asserted-by": "publisher",
+    "first-page": "12375",
+    "DOI": "10.1364/OE.24.012375",
+    "volume": "24",
+    "author": "M Mirshafiei",
+    "year": "2016",
+    "unstructured": "Mirshafiei, M. et al. Glass interposer for short reach optical connectivity. Opt. Express 24, 12375 (2016).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR68",
+    "doi-asserted-by": "publisher",
+    "first-page": "171",
+    "DOI": "10.3390/s24010171",
+    "volume": "24",
+    "author": "C Yu",
+    "year": "2024",
+    "unstructured": "Yu, C. et al. Application of through glass via (TGV) technology for sensors manufacturing and packaging. Sensors 24, 171 (2024).",
+    "journal-title": "Sensors"
+   },
+   {
+    "key": "1681_CR69",
+    "doi-asserted-by": "publisher",
+    "first-page": "131517",
+    "DOI": "10.1016/j.optcom.2025.131517",
+    "volume": "579",
+    "author": "C Ge",
+    "year": "2025",
+    "unstructured": "Ge, C. et al. High-speed wafer-level TGV interposer for 2.5D CPO. Opt. Commun. 579, 131517 (2025).",
+    "journal-title": "Opt. Commun."
+   },
+   {
+    "key": "1681_CR70",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, X. et al. Die-embedded glass interposer with minimum warpage for 5G/6G applications. In 2023 IEEE 73rd Electronic Components and Technology Conference (ECTC) 2247–2254 (IEEE, 2023).",
+    "DOI": "10.1109/ECTC51909.2023.00389"
+   },
+   {
+    "key": "1681_CR71",
+    "doi-asserted-by": "publisher",
+    "first-page": "1903",
+    "DOI": "10.1364/OL.591247",
+    "volume": "51",
+    "author": "S Yoon",
+    "year": "2026",
+    "unstructured": "Yoon, S. et al. Stitching-loss-tolerant silicon nitride waveguides on glass for panel-level optical interconnects. Opt. Lett. 51, 1903 (2026).",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "1681_CR72",
+    "doi-asserted-by": "publisher",
+    "first-page": "1152",
+    "DOI": "10.1109/JLT.2022.3219379",
+    "volume": "41",
+    "author": "BG Lee",
+    "year": "2023",
+    "unstructured": "Lee, B. G. et al. Beyond CPO: a motivation and approach for bringing optics onto the silicon interposer. J. Lightwave Technol. 41, 1152–1162 (2023).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR73",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yeary, L. et al. Co-packaged optics on glass substrates for 102.4 Tb/s data center switches. In 2023 IEEE Electronic Components and Technology Conference (ECTC) 224–227 (IEEE, 2023).",
+    "DOI": "10.1109/ECTC51909.2023.00046"
+   },
+   {
+    "key": "1681_CR74",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Stojanovic, V. et al. High-density 3D electronic-photonic integration. In 2015 Fourth Berkeley Symposium on Energy Efficient Electronics Systems (E3S) 1–2 (IEEE, 2015).",
+    "DOI": "10.1109/E3S.2015.7336803"
+   },
+   {
+    "key": "1681_CR75",
+    "doi-asserted-by": "publisher",
+    "first-page": "422",
+    "DOI": "10.1038/s41928-024-01187-z",
+    "volume": "7",
+    "author": "C Xiang",
+    "year": "2024",
+    "unstructured": "Xiang, C. et al. Building 3D integrated circuits with electronics and photonics. Nat. Electron. 7, 422–424 (2024).",
+    "journal-title": "Nat. Electron."
+   },
+   {
+    "key": "1681_CR76",
+    "doi-asserted-by": "publisher",
+    "first-page": "71",
+    "DOI": "10.1038/s44287-024-00019-8",
+    "volume": "1",
+    "author": "SA Chew",
+    "year": "2024",
+    "unstructured": "Chew, S. A. et al. Wafer-to-wafer hybrid bonding at 400-nm interconnect pitch. Nat. Rev. Electr. Eng. 1, 71–72 (2024).",
+    "journal-title": "Nat. Rev. Electr. Eng."
+   },
+   {
+    "key": "1681_CR77",
+    "doi-asserted-by": "publisher",
+    "first-page": "502",
+    "DOI": "10.1038/s41566-025-01633-0",
+    "volume": "19",
+    "author": "S Daudlin",
+    "year": "2025",
+    "unstructured": "Daudlin, S. et al. Three-dimensional photonic integration for ultra-low-energy, high-bandwidth interchip data links. Nat. Photon. 19, 502–509 (2025).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR78",
+    "doi-asserted-by": "publisher",
+    "first-page": "2000239",
+    "DOI": "10.1002/lpor.202000239",
+    "volume": "14",
+    "author": "J You",
+    "year": "2020",
+    "unstructured": "You, J. et al. Hybrid/integrated silicon photonics based on 2D materials in optical communication nanosystems. Laser Photon. Rev. 14, 2000239 (2020).",
+    "journal-title": "Laser Photon. Rev."
+   },
+   {
+    "key": "1681_CR79",
+    "doi-asserted-by": "publisher",
+    "first-page": "2339",
+    "DOI": "10.1109/JLT.2016.2517699",
+    "volume": "34",
+    "author": "A Alvarado",
+    "year": "2016",
+    "unstructured": "Alvarado, A. et al. On the impact of optimal modulation and FEC overhead on future optical networks. J. Lightwave Technol. 34, 2339–2352 (2016).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR80",
+    "unstructured": "Lundberg, L. et al. Power consumption of a minimal-DSP coherent link with a polarization multiplexed pilot-tone. In ECOC 2016: 42nd European Conference on Optical Communication 1–3 (VDE, 2016)."
+   },
+   {
+    "key": "1681_CR81",
+    "doi-asserted-by": "publisher",
+    "first-page": "221111",
+    "DOI": "10.1063/1.4971350",
+    "volume": "109",
+    "author": "R Wang",
+    "year": "2016",
+    "unstructured": "Wang, R. et al. Heterogeneously integrated III–V-on-silicon 2.3x μm distributed feedback lasers based on a type-II active region. Appl. Phys. Lett. 109, 221111 (2016).",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "1681_CR82",
+    "doi-asserted-by": "publisher",
+    "first-page": "11",
+    "DOI": "10.1007/s12200-025-00156-4",
+    "volume": "18",
+    "author": "S Wu",
+    "year": "2025",
+    "unstructured": "Wu, S. et al. Simulation and experimental investigation of liquid-cooling thermal management for high-bandwidth co-packaged optics. Front. Optoelectron. 18, 11 (2025).",
+    "journal-title": "Front. Optoelectron."
+   },
+   {
+    "key": "1681_CR83",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-025-14480-4",
+    "volume": "15",
+    "author": "R Parsons",
+    "year": "2025",
+    "unstructured": "Parsons, R. et al. Highly uniform thermally undercut silicon photonic devices in a 300 mm CMOS foundry process. Sci. Rep. 15, 29906 (2025).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "1681_CR84",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1016/j.vlsi.2022.03.004",
+    "volume": "86",
+    "author": "X Chen",
+    "year": "2022",
+    "unstructured": "Chen, X. et al. Improving the thermal reliability of photonic chiplets on multicore processors. Integration 86, 9–21 (2022).",
+    "journal-title": "Integration"
+   },
+   {
+    "key": "1681_CR85",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-025-63174-y",
+    "volume": "16",
+    "author": "C Lin",
+    "year": "2025",
+    "unstructured": "Lin, C. et al. Miniaturized Mg3Bi2-based thermoelectric cooler for localized electronic thermal management. Nat. Commun. 16, 7779 (2025).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR86",
+    "doi-asserted-by": "publisher",
+    "first-page": "448",
+    "DOI": "10.1109/LED.2024.3351990",
+    "volume": "45",
+    "author": "Y Zhong",
+    "year": "2024",
+    "unstructured": "Zhong, Y. et al. Heterogeneous integration of diamond-on-chip-on-glass interposer for efficient thermal management. IEEE Electron Device Lett. 45, 448–451 (2024).",
+    "journal-title": "IEEE Electron Device Lett."
+   },
+   {
+    "key": "1681_CR87",
+    "doi-asserted-by": "publisher",
+    "first-page": "211",
+    "DOI": "10.1038/s41586-020-2666-1",
+    "volume": "585",
+    "author": "R van Erp",
+    "year": "2020",
+    "unstructured": "van Erp, R. et al. Co-designing electronics with microfluidics for more sustainable cooling. Nature 585, 211–216 (2020).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR88",
+    "doi-asserted-by": "publisher",
+    "first-page": "488",
+    "DOI": "10.1038/s41578-021-00283-2",
+    "volume": "6",
+    "author": "Y Li",
+    "year": "2021",
+    "unstructured": "Li, Y. et al. Transforming heat transfer with thermal metamaterials and devices. Nat. Rev. Mater. 6, 488–507 (2021).",
+    "journal-title": "Nat. Rev. Mater."
+   },
+   {
+    "key": "1681_CR89",
+    "doi-asserted-by": "publisher",
+    "first-page": "412",
+    "DOI": "10.1038/s41566-024-01409-y",
+    "volume": "18",
+    "author": "S Yang",
+    "year": "2024",
+    "unstructured": "Yang, S. et al. Nonreciprocal thermal photonics. Nat. Photon. 18, 412–424 (2024).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR90",
+    "doi-asserted-by": "publisher",
+    "first-page": "21682",
+    "DOI": "10.1364/OE.398363",
+    "volume": "28",
+    "author": "J Ling",
+    "year": "2020",
+    "unstructured": "Ling, J. et al. Athermal lithium niobate microresonator. Opt. Express 28, 21682 (2020).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR91",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-024-44750-0",
+    "volume": "15",
+    "author": "S Shekhar",
+    "year": "2024",
+    "unstructured": "Shekhar, S. et al. Roadmapping the next generation of silicon photonics. Nat. Commun. 15, 751 (2024).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR92",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Heck, M. J. INSPIRE: InP on SiN photonic integrated circuits realized through wafer-scale micro-transfer printing. In Integrated Photonics Platforms II Proc. SPIE 12148 (SPIE, 2022).",
+    "DOI": "10.1117/12.2631228"
+   },
+   {
+    "key": "1681_CR93",
+    "doi-asserted-by": "publisher",
+    "first-page": "34153",
+    "DOI": "10.1364/OE.563685",
+    "volume": "33",
+    "author": "S Qin",
+    "year": "2025",
+    "unstructured": "Qin, S. et al. Micro-transfer printing of O-band InGaAs/InP photodiodes on a silicon nitride photonic platform. Opt. Express 33, 34153–34169 (2025).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR94",
+    "doi-asserted-by": "publisher",
+    "first-page": "3467",
+    "DOI": "10.1021/acsphotonics.2c00891",
+    "volume": "9",
+    "author": "L Ranno",
+    "year": "2022",
+    "unstructured": "Ranno, L. et al. Integrated photonics packaging: challenges and opportunities. ACS Photon. 9, 3467–3485 (2022).",
+    "journal-title": "ACS Photon."
+   },
+   {
+    "key": "1681_CR95",
+    "doi-asserted-by": "publisher",
+    "first-page": "41",
+    "DOI": "10.1038/s43586-022-00122-w",
+    "volume": "2",
+    "author": "H Kim",
+    "year": "2022",
+    "unstructured": "Kim, H. et al. Remote epitaxy. Nat. Rev. Methods Primers 2, 41 (2022).",
+    "journal-title": "Nat. Rev. Methods Primers"
+   },
+   {
+    "key": "1681_CR96",
+    "doi-asserted-by": "publisher",
+    "first-page": "498",
+    "DOI": "10.1038/s41578-023-00558-w",
+    "volume": "8",
+    "author": "Y Meng",
+    "year": "2023",
+    "unstructured": "Meng, Y. et al. Photonic van der Waals integration from 2D materials to 3D nanomembranes. Nat. Rev. Mater. 8, 498–517 (2023).",
+    "journal-title": "Nat. Rev. Mater."
+   },
+   {
+    "key": "1681_CR97",
+    "doi-asserted-by": "publisher",
+    "first-page": "125",
+    "DOI": "10.1038/s41377-025-01803-3",
+    "volume": "14",
+    "author": "J Shim",
+    "year": "2025",
+    "unstructured": "Shim, J. et al. Room-temperature waveguide-integrated photodetector using bolometric effect for mid-infrared spectroscopy applications. Light Sci. Appl. 14, 125 (2025).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR98",
+    "doi-asserted-by": "publisher",
+    "first-page": "81",
+    "DOI": "10.1038/s41586-022-05612-1",
+    "volume": "614",
+    "author": "J Shin",
+    "year": "2023",
+    "unstructured": "Shin, J. et al. Vertical full-colour micro-LEDs via 2D materials-based layer transfer. Nature 614, 81–87 (2023).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR99",
+    "doi-asserted-by": "publisher",
+    "first-page": "258",
+    "DOI": "10.1038/s41377-023-01298-w",
+    "volume": "12",
+    "author": "L Qi",
+    "year": "2023",
+    "unstructured": "Qi, L. et al. Monolithic full-color active-matrix micro-LED micro-display using InGaN/AlGaInP heterogeneous integration. Light Sci. Appl. 12, 258 (2023).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "1681_CR100",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pezeshki, B. et al. 304 channel microLED based CMOS transceiver IC with aggregate 1 Tbps and sub-pJ per bit capability. In Proceedings Optical Fiber Communication Conference (OFC) 2024 Technical Digest Series, Paper M3A.1 (Optica Publishing Group, 2024).",
+    "DOI": "10.1364/OFC.2024.M3A.1"
+   },
+   {
+    "key": "1681_CR101",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Benyahya, K. et al. MOSAIC: breaking the optics versus copper trade-off with a wide-and-slow architecture and microLEDs. In Proceeding of the ACM SIGCOMM 2025 Conference 234–247 (ACM, 2025).",
+    "DOI": "10.1145/3718958.3750510"
+   },
+   {
+    "key": "1681_CR102",
+    "doi-asserted-by": "publisher",
+    "first-page": "358",
+    "DOI": "10.1038/s44287-024-00050-9",
+    "volume": "1",
+    "author": "N Farmakidis",
+    "year": "2024",
+    "unstructured": "Farmakidis, N. et al. Integrated photonic neuromorphic computing: opportunities and challenges. Nat. Rev. Electr. Eng. 1, 358–373 (2024).",
+    "journal-title": "Nat. Rev. Electr. Eng."
+   },
+   {
+    "key": "1681_CR103",
+    "doi-asserted-by": "publisher",
+    "first-page": "102",
+    "DOI": "10.1038/s41566-020-00754-y",
+    "volume": "15",
+    "author": "BJ Shastri",
+    "year": "2021",
+    "unstructured": "Shastri, B. J. et al. Photonics for artificial intelligence and neuromorphic computing. Nat. Photon. 15, 102–114 (2021).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR104",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-35506-9",
+    "volume": "14",
+    "author": "B Bai",
+    "year": "2023",
+    "unstructured": "Bai, B. et al. Microcomb-based integrated photonic processing unit. Nat. Commun. 14, 66 (2023).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR105",
+    "doi-asserted-by": "publisher",
+    "first-page": "78",
+    "DOI": "10.1038/s41586-023-06251-w",
+    "volume": "620",
+    "author": "C Xiang",
+    "year": "2023",
+    "unstructured": "Xiang, C. et al. 3D integration enables ultralow-noise isolator-free lasers in silicon photonics. Nature 620, 78–85 (2023).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR106",
+    "doi-asserted-by": "publisher",
+    "first-page": "010901",
+    "DOI": "10.1063/5.0181099",
+    "volume": "9",
+    "author": "G Roelkens",
+    "year": "2024",
+    "unstructured": "Roelkens, G. et al. Present and future of micro-transfer printing for heterogeneous photonic integrated circuits. APL Photon. 9, 010901 (2024).",
+    "journal-title": "APL Photon."
+   },
+   {
+    "key": "1681_CR107",
+    "doi-asserted-by": "publisher",
+    "first-page": "669",
+    "DOI": "10.1038/s41566-024-01413-2",
+    "volume": "18",
+    "author": "B Dong",
+    "year": "2024",
+    "unstructured": "Dong, B. et al. Turnkey locking of quantum-dot lasers directly grown on Si. Nat. Photon. 18, 669–676 (2024).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR108",
+    "doi-asserted-by": "publisher",
+    "first-page": "63",
+    "DOI": "10.1038/s41586-024-08364-2",
+    "volume": "637",
+    "author": "Y De Koninck",
+    "year": "2025",
+    "unstructured": "De Koninck, Y. et al. GaAs nano-ridge laser diodes fully fabricated in a 300-mm CMOS pilot line. Nature 637, 63–69 (2025).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "1681_CR109",
+    "doi-asserted-by": "publisher",
+    "first-page": "eadi5339",
+    "DOI": "10.1126/sciadv.adi5339",
+    "volume": "9",
+    "author": "C Han",
+    "year": "2023",
+    "unstructured": "Han, C. et al. Slow-light silicon modulator with 110-GHz bandwidth. Sci. Adv. 9, eadi5339 (2023).",
+    "journal-title": "Sci. Adv."
+   },
+   {
+    "key": "1681_CR110",
+    "doi-asserted-by": "publisher",
+    "first-page": "359",
+    "DOI": "10.1038/s41566-019-0378-6",
+    "volume": "13",
+    "author": "M He",
+    "year": "2019",
+    "unstructured": "He, M. et al. High-performance hybrid silicon and lithium niobate Mach–Zehnder modulators for 100 Gbit s−1 and beyond. Nat. Photon. 13, 359–364 (2019).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR111",
+    "doi-asserted-by": "publisher",
+    "first-page": "360",
+    "DOI": "10.1038/s41566-023-01161-9",
+    "volume": "17",
+    "author": "M Eppenberger",
+    "year": "2023",
+    "unstructured": "Eppenberger, M. et al. Resonant plasmonic micro-racetrack modulators with high bandwidth and high temperature tolerance. Nat. Photon. 17, 360–367 (2023).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR112",
+    "doi-asserted-by": "publisher",
+    "first-page": "42",
+    "DOI": "10.1038/s41563-018-0208-0",
+    "volume": "18",
+    "author": "S Abel",
+    "year": "2019",
+    "unstructured": "Abel, S. et al. Large Pockels effect in micro- and nanostructured barium titanate integrated on silicon. Nat. Mater. 18, 42–47 (2019).",
+    "journal-title": "Nat. Mater."
+   },
+   {
+    "key": "1681_CR113",
+    "doi-asserted-by": "publisher",
+    "first-page": "928",
+    "DOI": "10.1038/s41566-024-01495-y",
+    "volume": "18",
+    "author": "Y Peng",
+    "year": "2024",
+    "unstructured": "Peng, Y. et al. An 8 × 160 Gb s−1 all-silicon avalanche photodiode chip. Nat. Photon. 18, 928–934 (2024).",
+    "journal-title": "Nat. Photon."
+   },
+   {
+    "key": "1681_CR114",
+    "doi-asserted-by": "publisher",
+    "first-page": "867",
+    "DOI": "10.1038/ncomms1876",
+    "volume": "3",
+    "author": "H Lee",
+    "year": "2012",
+    "unstructured": "Lee, H. et al. Ultra-low-loss optical delay line on a silicon chip. Nat. Commun. 3, 867 (2012).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR115",
+    "doi-asserted-by": "publisher",
+    "first-page": "4374",
+    "DOI": "10.1109/JLT.2021.3066203",
+    "volume": "39",
+    "author": "SY Siew",
+    "year": "2021",
+    "unstructured": "Siew, S. Y. et al. Review of silicon photonics technology and platform development. J. Lightwave Technol. 39, 4374–4389 (2021).",
+    "journal-title": "J. Lightwave Technol."
+   },
+   {
+    "key": "1681_CR116",
+    "doi-asserted-by": "publisher",
+    "first-page": "2236",
+    "DOI": "10.1038/s41467-021-21973-z",
+    "volume": "12",
+    "author": "J Liu",
+    "year": "2021",
+    "unstructured": "Liu, J. et al. High-yield, wafer-scale fabrication of ultralow-loss, dispersion-engineered silicon nitride photonic circuits. Nat. Commun. 12, 2236 (2021).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "1681_CR117",
+    "doi-asserted-by": "publisher",
+    "first-page": "10525",
+    "DOI": "10.1364/OE.483907",
+    "volume": "31",
+    "author": "X Zhu",
+    "year": "2023",
+    "unstructured": "Zhu, X. et al. Low-loss fiber-to-chip edge coupler for silicon nitride integrated circuits. Opt. Express 31, 10525–10532 (2023).",
+    "journal-title": "Opt. Express"
+   },
+   {
+    "key": "1681_CR118",
+    "doi-asserted-by": "publisher",
+    "first-page": "073003",
+    "DOI": "10.1088/2040-8978/18/7/073003",
+    "volume": "18",
+    "author": "D Thomson",
+    "year": "2016",
+    "unstructured": "Thomson, D. et al. Roadmap on silicon photonics. J. Opt. 18, 073003 (2016).",
+    "journal-title": "J. Opt."
+   },
+   {
+    "key": "1681_CR119",
+    "doi-asserted-by": "publisher",
+    "first-page": "eadn4372",
+    "DOI": "10.1126/sciadv.adn4372",
+    "volume": "10",
+    "author": "H Wang",
+    "year": "2024",
+    "unstructured": "Wang, H. et al. Ultralow-loss optical interconnect enabled by topological unidirectional guided resonance. Sci. Adv. 10, eadn4372 (2024).",
+    "journal-title": "Sci. Adv."
+   },
+   {
+    "key": "1681_CR120",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1109/JSTQE.2026.3674145",
+    "volume": "32",
+    "author": "A Samanta",
+    "year": "2026",
+    "unstructured": "Samanta, A., Lee, S.-H., Cheng, C.-Y., Palermo, S. & Yoo, S. J. B. 3D electronic–photonic heterogeneous interconnect platforms enabling energy-efficient scalable architectures for future HPC systems. IEEE J. Sel. Top. Quantum Electron. 32, 1–14 (2026).",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "1681_CR121",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Stojanovic, V. A UCIe optical I/O retimer chiplet for AI scale-up. In 2025 IEEE Hot Chips 37 Symposium (HCS) 1–22 (IEEE, 2025).",
+    "DOI": "10.1109/HCS66204.2025.11154419"
+   },
+   {
+    "key": "1681_CR122",
+    "doi-asserted-by": "publisher",
+    "first-page": "2079",
+    "DOI": "10.1109/TCPMT.2024.3488003",
+    "volume": "14",
+    "author": "R Cao",
+    "year": "2024",
+    "unstructured": "Cao, R. et al. Thermomechanical and compression analyses for large-scale co-packaged optics (CPO) assembly. IEEE Trans. Compon. Packaging Manuf. Technol. 14, 2079–2087 (2024).",
+    "journal-title": "IEEE Trans. Compon. Packaging Manuf. Technol."
+   },
+   {
+    "key": "1681_CR123",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Winterbottom, P. Photonic interconnect for accelerated computing celestial AI photonic fabric module—the world’s first SoC with in-die optical IO. In 2025 IEEE Hot Chips 37 Symposium (HCS) 1–13 (IEEE, 2025).",
+    "DOI": "10.1109/HCS66204.2025.11154399"
+   },
+   {
+    "key": "1681_CR124",
+    "first-page": "8200209",
+    "volume": "29",
+    "author": "R Nagarajan",
+    "year": "2023",
+    "unstructured": "Nagarajan, R. et al. 2.5 D heterogeneous integration for silicon photonics engines in optical transceivers. IEEE J. Sel. Top. Quantum Electron. 29, 8200209 (2023).",
+    "journal-title": "IEEE J. Sel. Top. Quantum Electron."
+   },
+   {
+    "key": "1681_CR125",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, H. Y. et al. The cost study of 300mm through silicon interposer (TSI) with BEOL interconnect. In 2013 IEEE 15th Electronics Packaging Technology Conference (EPTC 2013) 664–668 (IEEE, 2013).",
+    "DOI": "10.1109/EPTC.2013.6745802"
+   },
+   {
+    "key": "1681_CR126",
+    "doi-asserted-by": "publisher",
+    "first-page": "651",
+    "DOI": "10.1109/TCPMT.2025.3533926",
+    "volume": "15",
+    "author": "JH Lau",
+    "year": "2025",
+    "unstructured": "Lau, J. H. Current advances and outlooks in hybrid bonding. IEEE Trans. Compon. Packaging Manuf. Technol. 15, 651–681 (2025).",
+    "journal-title": "IEEE Trans. Compon. Packaging Manuf. Technol."
+   },
+   {
+    "key": "1681_CR127",
+    "doi-asserted-by": "publisher",
+    "first-page": "349",
+    "DOI": "10.1038/s41586-018-0028-z",
+    "volume": "556",
+    "author": "AH Atabaki",
+    "year": "2018",
+    "unstructured": "Atabaki, A. H. et al. Integrating photonics with silicon nanoelectronics for the next generation of systems on a chip. Nature 556, 349–354 (2018).",
+    "journal-title": "Nature"
+   }
+  ],
+  "container-title": [
+   "Nature Electronics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41928-026-01681-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41928-026-01681-6",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41928-026-01681-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     20
+    ]
+   ],
+   "date-time": "2026-08-20T22:02:21Z",
+   "timestamp": 1787263341000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41928-026-01681-6"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     19
+    ]
+   ]
+  },
+  "references-count": 127,
+  "journal-issue": {
+   "issue": "8",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "1681"
+  ],
+  "URL": "https://doi.org/10.1038/s41928-026-01681-6",
+  "relation": {},
+  "ISSN": [
+   "2520-1131"
+  ],
+  "issn-type": [
+   {
+    "value": "2520-1131",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     19
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "18 November 2025",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "8 July 2026",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "19 August 2026",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "S.H. is an employee of SK hynix Inc. The other authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "label": "Competing interests",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethics"
+    }
+   }
+  ]
+ }
+}

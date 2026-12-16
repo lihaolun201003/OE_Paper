@@ -1,0 +1,1944 @@
+{
+ "version": "6.9",
+ "hitCount": 12,
+ "request": {
+  "queryString": "(EXT_ID:23481756 OR EXT_ID:23033018 OR EXT_ID:25836510 OR EXT_ID:26368198 OR EXT_ID:17813860 OR EXT_ID:27410152 OR EXT_ID:29245766 OR EXT_ID:26367981 OR EXT_ID:19547529 OR EXT_ID:31684374 OR EXT_ID:40019953 OR EXT_ID:31057828) AND SRC:MED",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 25,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "40019953",
+    "source": "MED",
+    "pmid": "40019953",
+    "doi": "10.1364/ol.551272",
+    "title": "Low-loss and tight-bend waveguides via multiple scans of a femtosecond laser.",
+    "authorString": "Xiao KH, Zan YH, Ouyang Y, Fei SX, Hu ZY, Fang LN, Tian ZN, Chen QD.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Xiao KH",
+       "lastName": "Xiao",
+       "firstName": "Kai-Heng",
+       "initials": "KH"
+      },
+      {
+       "fullName": "Zan YH",
+       "lastName": "Zan",
+       "firstName": "Yi-Hao",
+       "initials": "YH"
+      },
+      {
+       "fullName": "Ouyang Y",
+       "lastName": "Ouyang",
+       "firstName": "Yang",
+       "initials": "Y"
+      },
+      {
+       "fullName": "Fei SX",
+       "lastName": "Fei",
+       "firstName": "Si-Xue",
+       "initials": "SX"
+      },
+      {
+       "fullName": "Hu ZY",
+       "lastName": "Hu",
+       "firstName": "Zhi-Yong",
+       "initials": "ZY"
+      },
+      {
+       "fullName": "Fang LN",
+       "lastName": "Fang",
+       "firstName": "Li-Nan",
+       "initials": "LN"
+      },
+      {
+       "fullName": "Tian ZN",
+       "lastName": "Tian",
+       "firstName": "Zhen-Nan",
+       "initials": "ZN"
+      },
+      {
+       "fullName": "Chen QD",
+       "lastName": "Chen",
+       "firstName": "Qi-Dai",
+       "initials": "QD"
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0009-0009-9260-8737"
+      }
+     ]
+    },
+    "journalInfo": {
+     "issue": "5",
+     "volume": "50",
+     "journalIssueId": 3906657,
+     "dateOfPublication": "2025 Mar",
+     "monthOfPublication": 3,
+     "yearOfPublication": 2025,
+     "journal": {
+      "medlineAbbreviation": "Opt Lett",
+      "title": "Optics letters",
+      "essn": "1539-4794",
+      "issn": "0146-9592",
+      "nlmid": "7708433",
+      "isoabbreviation": "Opt Lett"
+     },
+     "printPublicationDate": "2025-03-01"
+    },
+    "pubYear": "2025",
+    "pageInfo": "1449-1452",
+    "abstractText": "In this paper, in situ multiple scans of a femtosecond laser are employed to optimize the refractive index distribution in a glass optical waveguide. The emergence of second bright core boundary (SBCB) and the increasing density of three- and four-membered rings in silica were thoroughly investigated. They can lead to a higher refractive index in a waveguide core and enhance the light confinement capability, which can increase the spatial integration density of bent waveguide structures. A 90° tightly bent single-mode waveguide is prepared at 808 nm, achieving a minimum bending loss of 1.028 dB/cm at a bending radius of 10 mm. This study will facilitate the preparation of on-chip large-scale, highly integrated photonic chips.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "National Key Research and Development Program of China",
+       "grantId": "2021YFF0502700",
+       "orderIn": 0
+      },
+      {
+       "agency": "Innovation Program for Quantum Science and Technology",
+       "grantId": "2021ZD0300701",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Key Research and Development Program of China",
+       "grantId": "2024YFB4608100",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Natural Science Foundation of China",
+       "grantId": "82003284",
+       "orderIn": 0
+      },
+      {
+       "agency": "The First Hospital of Jilin University’s 5th Fund to Nurture National Natural Science Foundation to Linan Fang",
+       "grantId": "04054820002",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Natural Science Foundation of China",
+       "grantId": "62375103",
+       "orderIn": 0
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OL.551272"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-02-28",
+    "dateOfRevision": "2025-02-28",
+    "firstPublicationDate": "2025-03-01",
+    "firstIndexDate": "2025-03-01",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "31684374",
+    "source": "MED",
+    "pmid": "31684374",
+    "doi": "10.1364/oe.27.031394",
+    "title": "Analysis of silicon nitride partial Euler waveguide bends.",
+    "authorString": "Vogelbacher F, Nevlacsil S, Sagmeister M, Kraft J, Unterrainer K, Hainberger R.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Vogelbacher F",
+       "lastName": "Vogelbacher",
+       "firstName": "Florian",
+       "initials": "F",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-3782-652X"
+       }
+      },
+      {
+       "fullName": "Nevlacsil S",
+       "lastName": "Nevlacsil",
+       "firstName": "Stefan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-9504-342X"
+       }
+      },
+      {
+       "fullName": "Sagmeister M",
+       "lastName": "Sagmeister",
+       "firstName": "Martin",
+       "initials": "M"
+      },
+      {
+       "fullName": "Kraft J",
+       "lastName": "Kraft",
+       "firstName": "Jochen",
+       "initials": "J"
+      },
+      {
+       "fullName": "Unterrainer K",
+       "lastName": "Unterrainer",
+       "firstName": "Karl",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1970-9071"
+       }
+      },
+      {
+       "fullName": "Hainberger R",
+       "lastName": "Hainberger",
+       "firstName": "Rainer",
+       "initials": "R",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7604-4136"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7604-4136"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-9504-342X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1970-9071"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-3782-652X"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "22",
+     "volume": "27",
+     "journalIssueId": 2877587,
+     "dateOfPublication": "2019 Oct",
+     "monthOfPublication": 10,
+     "yearOfPublication": 2019,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2019-10-01"
+    },
+    "pubYear": "2019",
+    "pageInfo": "31394-31406",
+    "abstractText": "In this work, we present a detailed analysis of individual loss mechanisms in silicon nitride partial Euler bends at a wavelength of 850 nm. This structure optimizes the transmission through small radii optical waveguide bends. The partial Euler bend geometry balances losses arising from the transition from the straight to the bend waveguide mode and radiative losses of the bend waveguide mode. Numerical analyses are presented for 45-degree bends commonly employed in S-bend configurations to create lateral offsets, as well as 90- and 180-degree bends. Additionally, 90-degree partial Euler bends were fabricated on a silicon nitride photonic platform to experimentally complement the theoretical findings. The optimized waveguide bends allow for a reduced effective radius without increasing the total bend loss and, thus, enable a higher component density in photonic integrated circuits.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "H2020 Industrial Leadership",
+       "grantId": "688173",
+       "orderIn": 0
+      },
+      {
+       "agency": "Österreichische Forschungsförderungsgesellschaft",
+       "grantId": "850649",
+       "orderIn": 0
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.27.031394"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.27.031394"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 32,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2019-11-05",
+    "dateOfCreation": "2019-11-06",
+    "dateOfRevision": "2020-01-08",
+    "firstPublicationDate": "2019-10-01",
+    "firstIndexDate": "2019-11-05",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "29245766",
+    "source": "MED",
+    "pmid": "29245766",
+    "doi": "10.1364/oe.25.030862",
+    "title": "Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions.",
+    "authorString": "Sacher WD, Mikkelsen JC, Dumais P, Jiang J, Goodwill D, Luo X, Huang Y, Yang Y, Bois A, Lo PG, Bernier E, Poon JKS.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Sacher WD",
+       "lastName": "Sacher",
+       "firstName": "Wesley D",
+       "initials": "WD",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-3306-4556"
+       }
+      },
+      {
+       "fullName": "Mikkelsen JC",
+       "lastName": "Mikkelsen",
+       "firstName": "Jared C",
+       "initials": "JC"
+      },
+      {
+       "fullName": "Dumais P",
+       "lastName": "Dumais",
+       "firstName": "Patrick",
+       "initials": "P"
+      },
+      {
+       "fullName": "Jiang J",
+       "lastName": "Jiang",
+       "firstName": "Jia",
+       "initials": "J"
+      },
+      {
+       "fullName": "Goodwill D",
+       "lastName": "Goodwill",
+       "firstName": "Dominic",
+       "initials": "D"
+      },
+      {
+       "fullName": "Luo X",
+       "lastName": "Luo",
+       "firstName": "Xianshu",
+       "initials": "X"
+      },
+      {
+       "fullName": "Huang Y",
+       "lastName": "Huang",
+       "firstName": "Ying",
+       "initials": "Y"
+      },
+      {
+       "fullName": "Yang Y",
+       "lastName": "Yang",
+       "firstName": "Yisu",
+       "initials": "Y",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-2450-1857"
+       }
+      },
+      {
+       "fullName": "Bois A",
+       "lastName": "Bois",
+       "firstName": "Antoine",
+       "initials": "A"
+      },
+      {
+       "fullName": "Lo PG",
+       "lastName": "Lo",
+       "firstName": "Patrick Guo-Qiang",
+       "initials": "PG"
+      },
+      {
+       "fullName": "Bernier E",
+       "lastName": "Bernier",
+       "firstName": "Eric",
+       "initials": "E"
+      },
+      {
+       "fullName": "Poon JKS",
+       "lastName": "Poon",
+       "firstName": "Joyce K S",
+       "initials": "JKS",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-3691-4344"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-3691-4344"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-2450-1857"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-3306-4556"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "25",
+     "volume": "25",
+     "journalIssueId": 2630283,
+     "dateOfPublication": "2017 Dec",
+     "monthOfPublication": 12,
+     "yearOfPublication": 2017,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2017-12-01"
+    },
+    "pubYear": "2017",
+    "pageInfo": "30862-30875",
+    "abstractText": "We present a three-layer silicon nitride on silicon platform for constructing very large photonic integrated circuits. Efficient interlayer transitions are enabled by the close spacing between adjacent layers, while ultra-low-loss crossings are enabled by the large spacing between the topmost and bottommost layers. We demonstrate interlayer taper transitions with losses < 0.15 dB for wavelengths spanning from 1480 nm to 1620 nm. Our overpass waveguide crossings exhibit insertion loss < 2.1 mdB and crosstalk below -56 dB in the wavelength range between 1480 nm and 1620 nm with losses as low as 0.28 mdB. Our platform architecture is suited to meet the demands of large-scale photonic circuits which contain hundreds of crossings.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Natural Sciences and Engineering Research Council of Canada (NSERC)",
+       "grantId": "CRDPJ 451211-2013",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.25.030862"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.25.030862"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 24,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2018-02-07",
+    "dateOfCreation": "2017-12-17",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2017-12-01",
+    "firstIndexDate": "2017-12-16",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "31057828",
+    "source": "MED",
+    "pmid": "31057828",
+    "pmcid": "PMC6444722",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC6444722"
+     ]
+    },
+    "doi": "10.1038/micronano.2016.30",
+    "title": "Heterogeneous 2D/3D photonic integrated microsystems.",
+    "authorString": "Yoo SJB, Guan B, Scott RP.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Yoo SJB",
+       "lastName": "Yoo",
+       "firstName": "S J Ben",
+       "initials": "SJB",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Electrical and Computer Engineering, University of California, Davis, CA 95616, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Guan B",
+       "lastName": "Guan",
+       "firstName": "Binbin",
+       "initials": "B",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Electrical and Computer Engineering, University of California, Davis, CA 95616, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Scott RP",
+       "lastName": "Scott",
+       "firstName": "Ryan P",
+       "initials": "RP",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Electrical and Computer Engineering, University of California, Davis, CA 95616, USA."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "volume": "2",
+     "journalIssueId": 2489021,
+     "dateOfPublication": "2016 ",
+     "monthOfPublication": 0,
+     "yearOfPublication": 2016,
+     "journal": {
+      "medlineAbbreviation": "Microsyst Nanoeng",
+      "title": "Microsystems & nanoengineering",
+      "essn": "2055-7434",
+      "issn": "2096-1030",
+      "nlmid": "101695458",
+      "isoabbreviation": "Microsyst Nanoeng"
+     },
+     "printPublicationDate": "2016-01-01"
+    },
+    "pubYear": "2016",
+    "pageInfo": "16030",
+    "abstractText": "The continuing trend of exponential growth in data communications and processing are driving the need for large-scale heterogeneous integration. Similar to the trend we have observed in electronic integrated circuit development, we are witnessing a growing trend in 3D photonic integrated circuits (PICs) development in addition to that in 2D PICs. There are two main methods for fabricating 3D PICs. The first method, which utilizes ultrafast laser inscription (ULI), offers freeform shaping of waveguides in arbitrary contours and formations. The second method, which utilizes multilayer stacking and coupling of planar PICs, exploits relatively mature 2D PIC fabrication processes applied to each layer sequentially. Both the fabrication methods for 3D PICs have advantages and disadvantages such that certain applications may favor one method over the other. However, a joining of 2D PICs with 3D PICs can help develop integrated microsystems with new functionalities such as non-mechanical beam steering, space-division multiplexing (SDM), programmable arbitrary beam shaping, and photonic signal processing. We discuss examples of 3D PICs and 2D/3D integrated PICs in two applications: SDM via orbital-angular-momentum (OAM) multiplexing/demultiplexing and optical beam steering using optical phased arrays. Although a 2D PIC by itself can function as an OAM multiplexer or demultiplexer, it has limitations in supporting both polarizations. Alternatively, a 3D PIC fabricated by ULI can easily support both polarizations with low propagation loss. A combination of a 3D PIC and a 2D PIC designed and fabricated for OAM applications has successfully multiplexed and demultiplexed 15 OAM states to demonstrate polarization-diversified SDM coherent optical communications using multiple OAM states. Coherent excitation of multi-ring OAM states can allow highly scalable SDM utilizing Laguerre-Gaussian modes or linearly polarized (LP) modes. The preliminary fabrication of multi-ring OAM multiplexers and demultiplexers using the multilayer 3D PIC method and the ULI 3D PIC method has also been pursued. Large-scale (for example, 16×16 optical phased array) 3D PICs fabricated with the ULI technique have been demonstrated. Through these examples, we show that heterogeneous 2D/3D photonic integration retains the advantages of 2D PICs and 3D waveguides, which can potentially benefit many other applications.",
+    "affiliation": "Department of Electrical and Computer Engineering, University of California, Davis, CA 95616, USA.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic-eCollection",
+    "pubTypeList": {
+     "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+     ]
+    },
+    "keywordList": {
+     "keyword": [
+      "Photonic Integrated Circuits",
+      "Three-dimensional Photonics",
+      "Ultrafast Laser Inscription"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://www.nature.com/articles/micronano201630.pdf"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/micronano.2016.30"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC6444722"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC6444722?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 17,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2019-05-07",
+    "dateOfRevision": "2020-09-30",
+    "electronicPublicationDate": "2016-08-01",
+    "firstPublicationDate": "2016-08-01",
+    "firstIndexDate": "2019-05-08",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "27410152",
+    "source": "MED",
+    "pmid": "27410152",
+    "doi": "10.1364/oe.24.012375",
+    "title": "Glass interposer for short reach optical connectivity.",
+    "authorString": "Mirshafiei M, Bérubé JP, Lessard S, Vallée R, Plant DV.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Mirshafiei M",
+       "lastName": "Mirshafiei",
+       "firstName": "Mehrdad",
+       "initials": "M"
+      },
+      {
+       "fullName": "Bérubé JP",
+       "lastName": "Bérubé",
+       "firstName": "Jean-Philippe",
+       "initials": "JP"
+      },
+      {
+       "fullName": "Lessard S",
+       "lastName": "Lessard",
+       "firstName": "Stephane",
+       "initials": "S"
+      },
+      {
+       "fullName": "Vallée R",
+       "lastName": "Vallée",
+       "firstName": "Réal",
+       "initials": "R",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8437-2463"
+       }
+      },
+      {
+       "fullName": "Plant DV",
+       "lastName": "Plant",
+       "firstName": "David V",
+       "initials": "DV"
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8437-2463"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "11",
+     "volume": "24",
+     "journalIssueId": 2429757,
+     "dateOfPublication": "2016 May",
+     "monthOfPublication": 5,
+     "yearOfPublication": 2016,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2016-05-01"
+    },
+    "pubYear": "2016",
+    "pageInfo": "12375-12384",
+    "abstractText": "We propose a glass interposer containing femtosecond laser-scribed waveguides to interconnect silicon photonic chips. The glass interposer has an insertion loss of about 1.5 dB/cm, and simplifies alignment of silicon photonic chips. Our experiment shows that the insertion loss for the grating coupler/inscribed glass interface was only 0.5 dB higher than the estimated coupling loss of grating coupler to SMF. The 3 dB coupling degradation occurs after 5 µm of in-plane displacement between the laser-inscribed waveguide and the grating coupler.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "NSF National Nanotechnology Infrastructure",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.24.012375"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.24.012375"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 3,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2018-01-30",
+    "dateOfCreation": "2016-07-14",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2016-05-01",
+    "firstIndexDate": "2016-07-14",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "26368198",
+    "source": "MED",
+    "pmid": "26368198",
+    "doi": "10.1364/oe.23.022262",
+    "title": "Index-profile design for low-loss crossed multimode waveguide for optical printed circuit board.",
+    "authorString": "Ishigure T, Shitanda K, Oizmi Y.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Ishigure T",
+       "lastName": "Ishigure",
+       "firstName": "Takaaki",
+       "initials": "T"
+      },
+      {
+       "fullName": "Shitanda K",
+       "lastName": "Shitanda",
+       "firstName": "Keishiro",
+       "initials": "K"
+      },
+      {
+       "fullName": "Oizmi Y",
+       "lastName": "Oizmi",
+       "firstName": "Yutaro",
+       "initials": "Y"
+      }
+     ]
+    },
+    "journalInfo": {
+     "issue": "17",
+     "volume": "23",
+     "journalIssueId": 2323935,
+     "dateOfPublication": "2015 Aug",
+     "monthOfPublication": 8,
+     "yearOfPublication": 2015,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2015-08-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "22262-22273",
+    "abstractText": "We present an index profile design for remarkably low loss multimode optical crossed waveguide. In this paper, we theoretically calculate the light propagation loss in crossed waveguides with step-index (SI) and graded-index (GI) square cores utilizing a ray tracing simulation. In this simulation, we focus on the index exponent values for the GI profile, which allows low crossing loss even if the number of crossing is as large as 50 or even if the crossing angle is as low as 20°. It is revealed that an index exponent of 2.0 for the GI core strongly contributes to exhibit 35 times lower loss (0.072 dB after 50-perpendicular crosses) compared to the loss of the SI-core counterpart (2.58 dB after the same crossings). The GI cores with a smaller index exponent exhibit better loss in crossed waveguides with a wide range of crossing angles from 30° to 90°. Furthermore, we discuss the effect of the refractive index profile at the intersection on the optical loss of crossed waveguides.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "New Energy and Industrial Technology Development Organisation (NEDO)",
+       "grantId": "P12004",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.23.022262"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.23.022262"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 2,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2015-12-03",
+    "dateOfCreation": "2015-09-15",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2015-08-01",
+    "firstIndexDate": "2015-09-16",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "26367981",
+    "source": "MED",
+    "pmid": "26367981",
+    "doi": "10.1364/oe.23.021334",
+    "title": "Low-loss compact multilayer silicon nitride platform for 3D photonic integrated circuits.",
+    "authorString": "Shang K, Pathak S, Guan B, Liu G, Yoo SJ.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Shang K",
+       "lastName": "Shang",
+       "firstName": "Kuanping",
+       "initials": "K"
+      },
+      {
+       "fullName": "Pathak S",
+       "lastName": "Pathak",
+       "firstName": "Shibnath",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-6667-2609"
+       }
+      },
+      {
+       "fullName": "Guan B",
+       "lastName": "Guan",
+       "firstName": "Binbin",
+       "initials": "B"
+      },
+      {
+       "fullName": "Liu G",
+       "lastName": "Liu",
+       "firstName": "Guangyao",
+       "initials": "G"
+      },
+      {
+       "fullName": "Yoo SJ",
+       "lastName": "Yoo",
+       "firstName": "S J B",
+       "initials": "SJ"
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-6667-2609"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "16",
+     "volume": "23",
+     "journalIssueId": 2323934,
+     "dateOfPublication": "2015 Aug",
+     "monthOfPublication": 8,
+     "yearOfPublication": 2015,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2015-08-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "21334-21342",
+    "abstractText": "We design, fabricate, and demonstrate a silicon nitride (Si(3)N(4)) multilayer platform optimized for low-loss and compact multilayer photonic integrated circuits. The designed platform, with 200 nm thick waveguide core and 700 nm interlayer gap, is compatible for active thermal tuning and applicable to realizing compact photonic devices such as arrayed waveguide gratings (AWGs). We achieve ultra-low loss vertical couplers with 0.01 dB coupling loss, multilayer crossing loss of 0.167 dB at 90° crossing angle, 50 μm bending radius, 100 × 2 μm(2) footprint, lateral misalignment tolerance up to 400 nm, and less than -52 dB interlayer crosstalk at 1550 nm wavelength. Based on the designed platform, we demonstrate a 27 × 32 × 2 multilayer star coupler.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Defense Advanced Research Projects Agency (DARPA)",
+       "grantId": "W31P4Q-13-1-006",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Science Foundation (NSF)",
+       "grantId": "ECCS-1028729",
+       "orderIn": 0
+      },
+      {
+       "agency": "Defense Advanced Research Projects Agency (DARPA)",
+       "grantId": "W911NF-12-1-0311",
+       "orderIn": 0
+      },
+      {
+       "agency": "Defense Advanced Research Projects Agency (DARPA)",
+       "grantId": "HR0011-11-1-0005",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.23.021334"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 32,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2015-12-02",
+    "dateOfCreation": "2015-09-15",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2015-08-01",
+    "firstIndexDate": "2015-09-16",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "25836510",
+    "source": "MED",
+    "pmid": "25836510",
+    "doi": "10.1364/oe.23.004736",
+    "title": "Polymer waveguides for electro-optical integration in data centers and high-performance computers.",
+    "authorString": "Dangel R, Hofrichter J, Horst F, Jubin D, La Porta A, Meier N, Soganci IM, Weiss J, Offrein BJ.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Dangel R",
+       "lastName": "Dangel",
+       "firstName": "Roger",
+       "initials": "R"
+      },
+      {
+       "fullName": "Hofrichter J",
+       "lastName": "Hofrichter",
+       "firstName": "Jens",
+       "initials": "J"
+      },
+      {
+       "fullName": "Horst F",
+       "lastName": "Horst",
+       "firstName": "Folkert",
+       "initials": "F"
+      },
+      {
+       "fullName": "Jubin D",
+       "lastName": "Jubin",
+       "firstName": "Daniel",
+       "initials": "D"
+      },
+      {
+       "fullName": "La Porta A",
+       "lastName": "La Porta",
+       "firstName": "Antonio",
+       "initials": "A"
+      },
+      {
+       "fullName": "Meier N",
+       "lastName": "Meier",
+       "firstName": "Norbert",
+       "initials": "N"
+      },
+      {
+       "fullName": "Soganci IM",
+       "lastName": "Soganci",
+       "firstName": "Ibrahim Murat",
+       "initials": "IM"
+      },
+      {
+       "fullName": "Weiss J",
+       "lastName": "Weiss",
+       "firstName": "Jonas",
+       "initials": "J"
+      },
+      {
+       "fullName": "Offrein BJ",
+       "lastName": "Offrein",
+       "firstName": "Bert Jan",
+       "initials": "BJ"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "4",
+     "volume": "23",
+     "journalIssueId": 2270643,
+     "dateOfPublication": "2015 Feb",
+     "monthOfPublication": 2,
+     "yearOfPublication": 2015,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2015-02-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "4736-4750",
+    "abstractText": "To satisfy the intra- and inter-system bandwidth requirements of future data centers and high-performance computers, low-cost low-power high-throughput optical interconnects will become a key enabling technology. To tightly integrate optics with the computing hardware, particularly in the context of CMOS-compatible silicon photonics, optical printed circuit boards using polymer waveguides are considered as a formidable platform. IBM Research has already demonstrated the essential silicon photonics and interconnection building blocks. A remaining challenge is electro-optical packaging, i.e., the connection of the silicon photonics chips with the system. In this paper, we present a new single-mode polymer waveguide technology and a scalable method for building the optical interface between silicon photonics chips and single-mode polymer waveguides.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "European Union Seventh Framework projects FIREFLY, RAPIDO, and CARRICOOL",
+       "orderIn": 0
+      },
+      {
+       "agency": "Dow Corning Corporation (Midland, MI, USA)",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.23.004736"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.23.004736"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 35,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2015-06-12",
+    "dateOfCreation": "2015-04-04",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2015-02-01",
+    "firstIndexDate": "2015-04-04",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "23481756",
+    "source": "MED",
+    "pmid": "23481756",
+    "doi": "10.1364/oe.21.002978",
+    "title": "Low bend loss waveguides enable compact, efficient 3D photonic chips.",
+    "authorString": "Arriola A, Gross S, Jovanovic N, Charles N, Tuthill PG, Olaizola SM, Fuerbach A, Withford MJ.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Arriola A",
+       "lastName": "Arriola",
+       "firstName": "Alexander",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "MQ Photonics Research Centre, Dept. of Physics and Astronomy, Macquarie University, NSW 2109, Australia. alex.arriola@mq.edu.au"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gross S",
+       "lastName": "Gross",
+       "firstName": "Simon",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-5130-183X"
+       }
+      },
+      {
+       "fullName": "Jovanovic N",
+       "lastName": "Jovanovic",
+       "firstName": "Nemanja",
+       "initials": "N"
+      },
+      {
+       "fullName": "Charles N",
+       "lastName": "Charles",
+       "firstName": "Ned",
+       "initials": "N"
+      },
+      {
+       "fullName": "Tuthill PG",
+       "lastName": "Tuthill",
+       "firstName": "Peter G",
+       "initials": "PG",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7026-6291"
+       }
+      },
+      {
+       "fullName": "Olaizola SM",
+       "lastName": "Olaizola",
+       "firstName": "Santiago M",
+       "initials": "SM"
+      },
+      {
+       "fullName": "Fuerbach A",
+       "lastName": "Fuerbach",
+       "firstName": "Alexander",
+       "initials": "A",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8908-9176"
+       }
+      },
+      {
+       "fullName": "Withford MJ",
+       "lastName": "Withford",
+       "firstName": "Michael J",
+       "initials": "MJ",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-6414-8739"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-5130-183X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7026-6291"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8908-9176"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-6414-8739"
+      }
+     ]
+    },
+    "journalInfo": {
+     "issue": "3",
+     "volume": "21",
+     "journalIssueId": 2019323,
+     "dateOfPublication": "2013 Feb",
+     "monthOfPublication": 2,
+     "yearOfPublication": 2013,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2013-02-01"
+    },
+    "pubYear": "2013",
+    "pageInfo": "2978-2986",
+    "abstractText": "We present a novel method to fabricate low bend loss femtosecond-laser written waveguides that exploits the differential thermal stabilities of laser induced refractive index modifications. The technique consists of a two-step process; the first involves fabricating large multimode waveguides, while the second step consists of a thermal post-annealing process, which erases the outer ring of the refractive index profile, enabling single mode operation in the C-band. By using this procedure we report waveguides with sharp bends (down to 16.6 mm radius) and high (80%) normalized throughputs. This procedure was used to fabricate an efficient 3D, photonic device known as a \"pupil-remapper\" with negligible bend losses for the first time. The process will also allow for complex chips, based on 10's - 100's of waveguides to be realized in a compact foot print with short fabrication times.",
+    "affiliation": "MQ Photonics Research Centre, Dept. of Physics and Astronomy, Macquarie University, NSW 2109, Australia. alex.arriola@mq.edu.au",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "Journal Article"
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Refractometry",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "IS",
+          "qualifierName": "instrumentation"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Surface Plasmon Resonance",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "IS",
+          "qualifierName": "instrumentation"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Equipment Design"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Equipment Failure Analysis"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Lasers"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.21.002978"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/OE.21.002978"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 41,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2013-08-26",
+    "dateOfCreation": "2013-03-14",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2013-02-01",
+    "firstIndexDate": "2013-03-14",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "23033018",
+    "source": "MED",
+    "pmid": "23033018",
+    "doi": "10.1364/ao.51.006489",
+    "title": "Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides.",
+    "authorString": "Charles N, Jovanovic N, Gross S, Stewart P, Norris B, O'Byrne J, Lawrence JS, Withford MJ, Tuthill PG.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Charles N",
+       "lastName": "Charles",
+       "firstName": "Ned",
+       "initials": "N",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Sydney Institute for Astronomy, School of Physics, University of Sydney, Australia. ccharles@physics.usyd.edu.au"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Jovanovic N",
+       "lastName": "Jovanovic",
+       "firstName": "Nemanja",
+       "initials": "N"
+      },
+      {
+       "fullName": "Gross S",
+       "lastName": "Gross",
+       "firstName": "Simon",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-5130-183X"
+       }
+      },
+      {
+       "fullName": "Stewart P",
+       "lastName": "Stewart",
+       "firstName": "Paul",
+       "initials": "P"
+      },
+      {
+       "fullName": "Norris B",
+       "lastName": "Norris",
+       "firstName": "Barnaby",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8352-7515"
+       }
+      },
+      {
+       "fullName": "O'Byrne J",
+       "lastName": "O'Byrne",
+       "firstName": "John",
+       "initials": "J"
+      },
+      {
+       "fullName": "Lawrence JS",
+       "lastName": "Lawrence",
+       "firstName": "Jon S",
+       "initials": "JS",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-6998-6993"
+       }
+      },
+      {
+       "fullName": "Withford MJ",
+       "lastName": "Withford",
+       "firstName": "Michael J",
+       "initials": "MJ",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-6414-8739"
+       }
+      },
+      {
+       "fullName": "Tuthill PG",
+       "lastName": "Tuthill",
+       "firstName": "Peter G",
+       "initials": "PG",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7026-6291"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-5130-183X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7026-6291"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-6414-8739"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-6998-6993"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8352-7515"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "27",
+     "volume": "51",
+     "journalIssueId": 1970690,
+     "dateOfPublication": "2012 Sep",
+     "monthOfPublication": 9,
+     "yearOfPublication": 2012,
+     "journal": {
+      "medlineAbbreviation": "Appl Opt",
+      "title": "Applied optics",
+      "essn": "1539-4522",
+      "issn": "1559-128X",
+      "nlmid": "0247660",
+      "isoabbreviation": "Appl Opt"
+     },
+     "printPublicationDate": "2012-09-01"
+    },
+    "pubYear": "2012",
+    "pageInfo": "6489-6497",
+    "abstractText": "A method for designing physically path-length-matched, three-dimensional photonic circuits is described. We focus specifically on the case in which all the waveguides are uniquely routed from the input to output-a problem that has not been addressed to date and that allows for the waveguides to be used in interferometric measurements. Circuit elements were fabricated via the femtosecond laser direct-write technique. We demonstrate via interferometric methods that the fabricated circuits were indeed optically path-length matched to within 45 μm, which is within the coherence length required for many applications.",
+    "affiliation": "Sydney Institute for Astronomy, School of Physics, University of Sydney, Australia. ccharles@physics.usyd.edu.au",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/AO.51.006489"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 11,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2013-01-18",
+    "dateOfCreation": "2012-10-04",
+    "dateOfRevision": "2018-10-23",
+    "firstPublicationDate": "2012-09-01",
+    "firstIndexDate": "2012-10-04",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "19547529",
+    "source": "MED",
+    "pmid": "19547529",
+    "doi": "10.1364/oe.15.011691",
+    "title": "Ultrafast-laser inscription of a three dimensional fan-out device for multicore fiber coupling applications.",
+    "authorString": "Thomson RR, Bookey HT, Psaila ND, Fender A, Campbell S, Macpherson WN, Barton JS, Reid DT, Kar AK.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Thomson RR",
+       "lastName": "Thomson",
+       "firstName": "R R",
+       "initials": "RR",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-4978-1488"
+       }
+      },
+      {
+       "fullName": "Bookey HT",
+       "lastName": "Bookey",
+       "firstName": "H T",
+       "initials": "HT"
+      },
+      {
+       "fullName": "Psaila ND",
+       "lastName": "Psaila",
+       "firstName": "N D",
+       "initials": "ND"
+      },
+      {
+       "fullName": "Fender A",
+       "lastName": "Fender",
+       "firstName": "A",
+       "initials": "A"
+      },
+      {
+       "fullName": "Campbell S",
+       "lastName": "Campbell",
+       "firstName": "S",
+       "initials": "S"
+      },
+      {
+       "fullName": "Macpherson WN",
+       "lastName": "Macpherson",
+       "firstName": "W N",
+       "initials": "WN",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-5785-4291"
+       }
+      },
+      {
+       "fullName": "Barton JS",
+       "lastName": "Barton",
+       "firstName": "J S",
+       "initials": "JS"
+      },
+      {
+       "fullName": "Reid DT",
+       "lastName": "Reid",
+       "firstName": "D T",
+       "initials": "DT",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-0385-4939"
+       }
+      },
+      {
+       "fullName": "Kar AK",
+       "lastName": "Kar",
+       "firstName": "A K",
+       "initials": "AK",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8926-4664"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-5785-4291"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-0385-4939"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8926-4664"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-4978-1488"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "18",
+     "volume": "15",
+     "journalIssueId": 1631706,
+     "dateOfPublication": "2007 Sep",
+     "monthOfPublication": 9,
+     "yearOfPublication": 2007,
+     "journal": {
+      "medlineAbbreviation": "Opt Express",
+      "title": "Optics express",
+      "essn": "1094-4087",
+      "issn": "1094-4087",
+      "nlmid": "101137103",
+      "isoabbreviation": "Opt Express"
+     },
+     "printPublicationDate": "2007-09-01"
+    },
+    "pubYear": "2007",
+    "pageInfo": "11691-11697",
+    "abstractText": "A fan-out device has been fabricated using ultrafast-laser waveguide-inscription that enables each core of a multicore optical fiber (MCF) to be addressed by a single mode fiber held in a fiber V-groove array (FVA). By utilizing the unique three-dimensional fabrication capability of this technique we demonstrate coupling between an FVA consisting of a one-dimensional array of fibers and an MCF consisting of a two-dimensional array of cores. When coupled to all cores of the MCF simultaneously, the average insertion loss per core was 5.0 dB in the 1.55 mum spectral region. Furthermore, the fan-out exhibited low cross-talk and low polarization dependent loss.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Engineering and Physical Sciences Research Council",
+       "grantId": "EP/C515218/1",
+       "orderIn": 0
+      },
+      {
+       "agency": "Engineering and Physical Sciences Research Council",
+       "grantId": "EP/D047269/1",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1364/oe.15.011691"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/oe.15.011691"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 24,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2012-10-02",
+    "dateOfCreation": "2009-06-24",
+    "dateOfRevision": "2019-05-16",
+    "firstPublicationDate": "2007-09-01",
+    "firstIndexDate": "2009-12-25",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "17813860",
+    "source": "MED",
+    "pmid": "17813860",
+    "doi": "10.1126/science.220.4598.671",
+    "title": "Optimization by simulated annealing.",
+    "authorString": "Kirkpatrick S, Gelatt CD, Vecchi MP.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Kirkpatrick S",
+       "lastName": "Kirkpatrick",
+       "firstName": "S",
+       "initials": "S"
+      },
+      {
+       "fullName": "Gelatt CD Jr",
+       "lastName": "Gelatt",
+       "firstName": "C D",
+       "initials": "CD"
+      },
+      {
+       "fullName": "Vecchi MP",
+       "lastName": "Vecchi",
+       "firstName": "M P",
+       "initials": "MP"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "wikipedia"
+     ]
+    },
+    "journalInfo": {
+     "issue": "4598",
+     "volume": "220",
+     "journalIssueId": 38961,
+     "dateOfPublication": "1983 May",
+     "monthOfPublication": 5,
+     "yearOfPublication": 1983,
+     "journal": {
+      "medlineAbbreviation": "Science",
+      "title": "Science (New York, N.Y.)",
+      "essn": "1095-9203",
+      "issn": "0036-8075",
+      "nlmid": "0404511",
+      "isoabbreviation": "Science"
+     },
+     "printPublicationDate": "1983-05-01"
+    },
+    "pubYear": "1983",
+    "pageInfo": "671-680",
+    "abstractText": "There is a deep and useful connection between statistical mechanics (the behavior of systems with many degrees of freedom in thermal equilibrium at a finite temperature) and multivariate or combinatorial optimization (finding the minimum of a given function depending on many parameters). A detailed analogy with annealing in solids provides a framework for optimization of the properties of very large and complex systems. This connection to statistical mechanics exposes new information and provides an unfamiliar perspective on traditional optimization problems and methods.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1126/science.220.4598.671"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 5109,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2010-07-02",
+    "dateOfCreation": "1983-05-13",
+    "dateOfRevision": "2025-04-01",
+    "firstPublicationDate": "1983-05-01",
+    "firstIndexDate": "2010-07-03",
+    "hasEvaluations": "N"
+   }
+  ]
+ }
+}

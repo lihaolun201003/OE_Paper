@@ -1,0 +1,1226 @@
+
+PAGE 1
+PHORGE: Specification-Driven Inverse Routing Synthesis for
+Photonic Integrated Circuits
+Hongjian Zhou1, Haoyu Yang3, Nicholas Gangi2, Joaquin Matres4, Rena Huang2, Jiaqi Gu1,†
+1Arizona State University
+2Rensselaer Polytechnic Institute
+3NVIDIA Corporation
+4GDSFactory
+†jiaqigu@asu.edu
+Abstract— Routing in photonic integrated circuits (PICs) does more
+than establish connectivity: routed waveguides contribute phase, delay,
+loss, dispersion, and reflection that collectively determine the end-to-end
+circuit response. Yet existing PIC routing remains largely connectivity-
+first and geometry-centric, relying on local path-level surrogates that
+neither capture complete circuit interactions nor provide scalable global
+synthesis capability. We present PHORGE, a specification-driven inverse
+routing synthesis framework that reformulates photonic routing from
+geometric path construction into physical synthesis toward prescribed
+circuit behavior. To make this globally coupled mixed discrete-continuous
+problem tractable, PHORGE combines constructive routing synthesis
+with differentiable inverse routing refinement, first generating a legal,
+specification-informed routing initialization and then jointly refining the
+routing against the end-to-end post-layout circuit response. Across diverse
+2D/3D large-scale PIC benchmarks, PHORGE achieves a 61.3× reduction
+in power-normalized end-to-end circuit-response error over path-length
+matching routing, while maintaining zero design-rule violations and a
+path-level RMS phase error of only 1.07◦. We further demonstrate a
+fabrication-aware use case in which reserved routing degrees of free-
+dom passively compensate fabrication-induced response errors. PHORGE
+demonstrates that routing geometry can serve as a controllable physical
+synthesis resource for scalable, functionally faithful PIC physical design.
+We will open-source the code upon acceptance.
+I. INTRODUCTION
+Photonic integrated circuits (PICs) are emerging as a key technol-
+ogy for high-bandwidth communication, energy-efficient computing,
+sensing, and quantum information processing. As PICs advance
+toward very-large-scale photonic integration (VLPI), manually trans-
+lating complex circuits into manufacturable, high-performance lay-
+outs becomes untenable, making scalable electronic-photonic design
+automation (EPDA) essential. Importantly, EPDA needs to move
+beyond design-rule-compliant layout generation because physical
+implementation directly determines circuit functionality.
+Waveguide routing sits at the center of this challenge. In PICs,
+routing is part of functionality: optical paths contribute phase, delay,
+loss, dispersion, and reflection through their physical geometry. These
+effects are critical in coherent and resonant systems, including optical
+filters, photonic computing cores, and optical phased arrays, where
+routing deviations perturb interference and accumulate across circuit
+stages [1], [2]. Although active tuning can compensate for some
+mismatch, its power and calibration overhead make precise passive
+routing essential [2], [3], [4]. Achieving such fidelity still requires
+manual coordination of path lengths, bends, detours, and symmetry
+through repeated layout-simulation iterations, which becomes im-
+practical at scale [5]. Automated routing must therefore advance
+beyond legal connectivity toward physical interconnect synthesis that
+faithfully realizes the intended circuit behavior.
+Despite this intrinsic coupling, existing PIC routing largely re-
+tains a connectivity-first, geometry-centric paradigm. Early methods
+primarily construct legal optical paths while optimizing geometric
+and layout objectives such as waveguide length, bend and crossing
+counts, congestion, and estimated insertion loss [6], [7], [8]. Yet four
+fundamental gaps remain. ➊Geometry-to-physics gap: Geometric
+or simplified path-level quantities cannot fully capture the actual
+optical response arising from heterogeneous waveguides, dispersion,
+bends, crossings, vias, and transitions. In Fig. 1a, even geometrically
+matched paths can exhibit substantially different phase responses.
+➋Net-to-circuit gap: Independently satisfying local path constraints
+does not guarantee the desired end-to-end response, as routed paths
+interact through interference, reflection, and resonance, particularly
+in resonant, grating-assisted, and inverse-designed structures where
+bidirectional propagation can be intrinsic. Figure 1b shows how
+locally matched stages can still yield a mismatched circuit response.
+➌Local-to-global synthesis gap: Circuit-response routing is a
+globally coupled, mixed discrete-continuous, and highly nonconvex
+problem, whereas route-first, post-process-later approaches reduce it
+to sequential path search followed by heuristic per-net correction,
+providing neither global resource planning nor scalable circuit-level
+co-optimization. ➍Pre-fab-to-fabricated gap: Routing is typically
+closed against the designed post-layout response, while residual
+fabrication-induced device errors can still perturb the realized circuit
+behavior even after fabrication correction. This raises a further op-
+portunity: can routing degrees of freedom themselves provide passive
+circuit-level compensation for post-fab errors?
+To bridge these gaps, we present PHORGE, a specification-driven
+inverse routing synthesis framework that advances PIC routing
+from net-by-net geometric construction toward circuit-response-driven
+physical synthesis. Rather than treating circuit behavior as a con-
+sequence of routing, PHORGE directly synthesizes physically legal
+routes toward prescribed circuit responses. To make this globally
+coupled problem scalable, PHORGE combines constructive routing
+with differentiable end-to-end circuit-response refinement, preserving
+continuous routing freedom for subsequent inverse synthesis. To-
+gether, PHORGE advances photonic routing from geometry to physics,
+from individual nets to complete circuits, and from local heuristic
+correction to globally coordinated inverse synthesis.
+Our main contributions are summarized as follows:
+• We introduce specification-driven inverse routing synthesis, a
+new PIC routing paradigm that directly synthesizes physically
+legal routing realizations from prescribed path- and circuit-level
+responses, moving beyond geometry-centric matching toward
+functional physical synthesis.
+• We develop constructive parametric routing synthesis that
+jointly plans net-group topology, crossing arrays, and rout-
+ing synthesis regions, and analytically constructs specification-
+informed detours while preserving continuous synthesis freedom.
+• We develop differentiable
+circuit-response-driven
+inverse
+routing synthesis that differentiates through the end-to-end post-
+layout circuit response to jointly refine routing geometry toward
+arXiv:2612.19748v1  [cs.ET]  12 Dec 2026
+
+
+PAGE 2
+Coherent
+optical FFT
+need phase
+matching
+Geometric-length match
+(equal physical length \(L\))
+Max phase mismatch
+S-parameter NMSE
+1.07
+111.52 deg
+Optical-path-length match
+(equal optical path \(\sum_i n_{\text{eff},i}L_i\))
+Max phase mismatch
+S-parameter NMSE
+2.88e-3
+8.94e-4 deg
+Geometry matching is not enough
+equal physical length \(\neq\) equal optical path
+\(L_i=L_j\)
+\(OPL_i=OPL_j\)
+(a)
+Optical FFT by stage-wise matching routing
+Stage-wise matching is not enough 
+locally matched stages \(\neq\) globally matched circuit 
+Stage 1
+Stage 2
+\(\cdots\)
+Stage N
+\(\cdots\)
+Max phase mismatch:
+4.18
+3.3e-2
+7.48
+3.4e-2
+3.27
+3.1e-2
+forward error
+accumulation
+reflection &
+resonance
+across stages
+error
+amplifies
+\(\rightarrow\)
+\(\rightarrow\)
+\(\rightarrow\)
+\(\rightarrow\)
+\(\rightarrow\)
+\(\rightarrow\)
+(b)
+Fig. 1: Motivation for specification-driven routing synthesis. (a) Geometric-length matching does not guarantee matched optical response. (b)
+Stage-wise matching can fail to preserve the circuit response due to error accumulation and bidirectional interaction.
+end-to-end specifications.
+• Extensive evaluations across 2D/3D PIC benchmarks show that
+PHORGE achieves zero design-rule violations and reduces power-
+normalized circuit-response SNMSE by 61.3× over path-length
+matching, while achieving a path-level RMS phase error of only
+1.07◦. A fabrication-aware study further shows that reserved
+routing degrees of freedom can compensate for fab-induced
+response errors, reducing the burden on active tuning.
+II. PRELIMINARIES
+A. PIC Waveguide Routing
+Unlike Manhattan routing in electronic ICs, PIC routing requires
+curvilinear waveguides satisfying bending, spacing, port-orientation,
+and crossing constraints. Recent automated routers employ curvy-
+aware A∗search, crossing insertion, and design-rule handling to
+achieve scalable, near-DRC-clean routing [7], [9], [10]. However,
+these methods primarily optimize connectivity, legality, and inser-
+tion loss, while circuit functionality also depends on precise path
+symmetry, phase, delay, and optical-response relationships. Bridging
+this automation-to-quality gap requires routing optimization beyond
+geometric objectives toward circuit-level functional fidelity.
+B. Functional Constraints in PIC Routing
+Phase-sensitive PICs require path symmetry, phase/delay matching,
+and loss balancing to preserve coherent interference and circuit
+functionality [11], [12], [6], [8], [7]. Existing constraint-aware routers
+support length, loss, and multi-attribute matching, but remain funda-
+mentally path-centric, optimizing individual routes or matched groups
+rather than the complete circuit response. Under bidirectional propa-
+gation, reflections and resonance couple optical paths, making local
+path matching insufficient to guarantee end-to-end circuit fidelity.
+C. Differentiable PIC S-Parameter Simulation
+The end-to-end PIC response involves bidirectional propagation,
+where reflections and multiple round trips couple optical paths
+through interference and resonance. Each component d is charac-
+terized by a wavelength-dependent scattering matrix Sd(λ), relating
+incident and scattered optical amplitudes as bd = Sd(λ)ad. Intercon-
+necting these component models and solving the network equations
+yields the circuit-level response Sckt(λ), capturing global transmis-
+sion, reflection, and interference effects [13]. Recent differentiable
+circuit simulators [14], [15] enable efficient computation of circuit-
+response gradients with respect to physical parameters, allowing end-
+to-end circuit specifications to directly guide layout synthesis.
+III. PROPOSED ROUTING SYNTHESIS FRAMEWORK PHORGE
+A. Problem Formulation and Framework Overview
+Given a placed PIC with optical nets N = {ni}N
+i=1 and a target
+circuit response S∗, PHORGE seeks a design-rule-compliant routing
+solution R = {Ri}N
+i=1 that realizes the prescribed functionality:
+arg min
+R
+D (Sckt(R), S∗) ,
+s.t. R ∈ΩDRC,
+(1)
+where Sckt(R) is the post-layout circuit response, D measures
+response discrepancy, and ΩDRC denotes the legal routing space. We
+use the schematic-level circuit response as S∗to preserve the intended
+functionality after physical routing.
+Unlike conventional geometric routing objectives, Eq. (1) directly
+targets the globally coupled optical response induced by routing
+geometry. The problem is inherently mixed discrete-continuous:
+routing topology, crossing configurations, primitive selection, and
+synthesis-region placement involve discrete decisions, while waveg-
+uide geometry introduces continuous design variables that affect
+the circuit response through interference, reflection, and resonance.
+Jointly optimizing these decisions against the complete circuit re-
+sponse is computationally challenging. The key insight of PHORGE
+is to resolve discrete routing decisions while proactively preserving
+continuous geometric freedom for circuit-level functional synthesis.
+Specifically, each route is decomposed into a fixed routing portion
+and a continuously parameterized synthesis region:
+Ri(θi) = Rdisc
+i
+⊕Rpara
+i
+(θi),
+(2)
+where ⊕denotes the concatenation of connected waveguide segments.
+Rdisc
+i
+is the path geometry established through discrete routing, while
+Rpara
+i
+(θi) is a parametric waveguide segment within a reserved
+Parametric Synthesis Region (PSR). Constructive synthesis selects
+the parametric detour pattern and PSR placement, while θi controls
+continuous geometric adjustments within the selected structure.
+In Fig. 2, PHORGE combines two stages. Constructive routing
+synthesis coordinates group-level topology, crossing array planning,
+and parametric synthesis region allocation to generate a legal,
+specification-informed routing initialization. Differentiable inverse
+
+
+PAGE 3
+end-to-end circuit-spec-driven 
+inverse routing synthesis
+(c)
+crossing
+array
+Port
+Fanout port
+Blockage
+Candidate panel
+Group path
+Net path
+Parametric synthesis region
+Crossing
+group path
+skeleton routing
+crossing array insertion
+\(\Theta\gets\prod_{\Omega_{\text{PSR}}}(\Theta-\eta \frac{\text{d}\mathcal{D}}{\text{d}\Theta})\)
+\(\mathcal{D}(S(\mathcal{R}(\Theta)-S^*)\)
+response
+mismatch
+ drops with
+refinement
+1
+...
+analytical detour generation
+enough
+space
+not enough space
+Parametric synthesis region allocation
+(a)
+(b)
+skeleton-
+guided
+candidate
+panels
+Fig. 2: Overview of the proposed PHORGE framework. (a) Crossing-array planning before routing, and net-group skeleton routing. (b) Parametric
+synthesis region allocation across skeleton-guided candidate panels. (c) Reflection-aware end-to-end inverse routing synthesis.
+routing synthesis then jointly refines the reserved geometric parame-
+ters against the end-to-end post-layout circuit response.
+B. Constructive Parametric Routing Synthesis
+Constructive synthesis generates a legal routing initialization R0
+while preserving sufficient geometric freedom for subsequent in-
+verse refinement. To avoid circuit-level optimization during routing
+construction, PHORGE uses stage-wise forward-transmission targets
+{T ∗
+k,j} for correlated nets nk,j in routing groups Gk. These targets
+encode local phase, delay, or transmission requirements and provide
+tractable guidance for initial path synthesis.
+Constructive synthesis seeks a DRC-legal, specification-informed
+routing initialization R0 while preserving continuous geometric free-
+dom for subsequent inverse refinement. In pre-routing PIC schematics,
+Devices are typically connected with ideal connections with zero
+phase shift and insertion loss. To preserve these ideal connection rela-
+tionships after routing, PHORGE organizes correlated nets into groups
+Gk = {nk,j}Nk
+j=1 and assigns stage-wise forward-transmission targets
+T ∗
+k,j(λ) that enforce equal-phase matching within each group. These
+tractable local targets guide initial path synthesis without requiring
+globally coupled circuit optimization during routing construction.
+1) Net-Group Skeleton Routing and Crossing Array Planning:
+Conventional net-by-net routing commits geometry sequentially, po-
+tentially consuming critical synthesis space and creating crossing
+conflicts before correlated nets are considered. PHORGE instead plans
+shared routing topology and crossing resources at the group level
+before detailed routing. For each group, we construct a coarse routing
+skeleton using representative source and destination ports and an
+enlarged-width A∗search. The skeleton provides soft spatial look-
+ahead/hints for routing-resource allocation without restricting individ-
+ual nets to a fixed corridor. Guided by this skeleton, PHORGE derives
+provisional, port-aligned routing tracks for individual nets, which
+provide the geometric basis for estimating optical path requirements
+and identifying accessible synthesis regions.
+For topologically required waveguide crossings, PHORGE performs
+lightweight channel-based greedy routing [16] to estimate group-
+level crossing locations. These crossings are jointly compacted into
+a structured array that minimizes footprint while satisfying crossing
+spacing and port-access constraints (Fig. 2(a)). Once the array is fixed,
+its internal connections are constructed directly, and the remaining
+connections are completed using crossing-free, curvy-aware A∗rout-
+ing [17]. This group-level planning resolves crossing decisions before
+individual path construction, reducing routing conflicts and preserving
+contiguous space for subsequent parametric synthesis.
+2) Skeleton-Guided Parametric Synthesis Region Planning: Con-
+ventional route-first approaches search for compensation space only
+after detailed routing, when available whitespace may already be
+fragmented or consumed. PHORGE instead treats geometric synthesis
+freedom as a first-class routing resource, proactively reserving space
+for functional synthesis before detailed routing commits the layout.
+Skeleton-Guided Candidate Panel Construction. A key observation
+is that not all whitespace is equally useful for functional synthesis: a
+synthesis region must be accessible to the expected route and com-
+patible with its topology. PHORGE exploits the group-level routing
+skeleton Kk to identify such regions. For each skeleton segment κm
+k ,
+we expand it laterally and longitudinally toward surrounding obstacles
+to generate a candidate panel Qm
+k , as illustrated in Fig. 2(b). By
+inheriting the skeleton’s location and orientation, these panels trans-
+form unconstrained whitespace exploration into structured, routing-
+compatible synthesis-space planning.
+Specification-Informed Detour Demand Estimation. The required
+synthesis capacity depends on the optical path compensation needed
+by each net and the geometric primitive used to realize it. For each
+net nk,j, PHORGE estimates the optical path length ˆ︁
+OPLk,j from its
+provisional routing track using analytical straight-waveguide and bend
+models, including contributions from crossing arrays. The additional
+optical path length required to satisfy the group matching target is
+∆OPLk,j = OPL∗
+k −ˆ︁
+OPLk,j,
+(3)
+where OPL∗
+k is determined from the longest estimated optical path
+in the group with an additional compensation margin.
+Joint PSR Placement and Analytical Detour Synthesis. The central
+challenge is that synthesis requirements and resource availability
+are coupled: the required PSR footprint depends on the target OPL
+compensation and detour primitive, while the available panel dimen-
+sions constrain the realizable geometry. PHORGE therefore jointly
+determines which parametric primitive to use, where to place its PSR,
+and how to synthesize the detour within the available space (Fig. 2(b)).
+Candidate panels are searched in decreasing area, with accordion
+and trombone detours analytically constructed from the required OPL
+compensation, bending constraints, and available routing space. For
+example, an accordion detour determines its loop count and straight-
+segment lengths by accounting for the optical path contributions of
+straight waveguides and bends. Crucially, detour selection adapts to
+the geometric freedom of the host routing track. For port-connected
+tracks, PHORGE considers one-sided and alternating accordion pat-
+terns alongside a single-run trombone, prioritizing candidates with
+fewer bends subject to available longitudinal space. For movable inte-
+rior tracks, PHORGE first redistributes routing tracks within the panel
+
+
+PAGE 4
+and updates their OPL compensation requirements, then attempts a
+single-run trombone followed by a single-lobe accordion if the former
+cannot be constructed or placed. This adaptive selection supports
+diverse routing configurations, e.g., folded PIC layouts (Fig. 4(b)).
+Candidate detours are tested at different longitudinal positions
+along their host tracks, and the first placement passing routing-grid
+clearance checks is selected. Accepted placements update the occu-
+pied routing resources, preventing conflicts with subsequent detours
+in the same panel. If all candidate panels are exhausted without a
+feasible placement, the corresponding detour is omitted.
+Successfully placed detours retain continuous geometric parameters
+for subsequent circuit-level refinement. The matched routes are then
+materialized as connected straight-waveguide and bend components,
+including the preplanned crossing array, while remaining unrouted
+nets are completed through detailed A∗routing. The resulting R0
+provides a specification-informed routing initialization with preserved
+geometric freedom for end-to-end inverse synthesis.
+C. Specification-Driven Differentiable Inverse Routing Synthesis
+Constructive synthesis generates a DRC-legal routing initialization
+R0 that approximately realizes stage-wise forward-transmission tar-
+gets. However, local path matching cannot guarantee the intended end-
+to-end circuit response due to globally coupled interference, reflec-
+tion, and resonance. Rather than treating this discrepancy as a post-
+layout verification error, PHORGE turns circuit-response mismatch
+into global physical synthesis feedback, directly optimizing routing
+geometry toward the prescribed circuit functionality.
+The key insight is that constructive synthesis has already resolved
+discrete routing decisions while deliberately preserving continuous
+geometric freedom within the PSRs. With the discrete routing topol-
+ogy fixed, the original mixed discrete-continuous problem reduces to
+a compact, differentiable inverse synthesis problem:
+Θ∗= arg min
+Θ∈ΩPSR
+D
+(︂
+Sckt
+(︂
+Rpara(Θ); Rdisc)︂
+, S∗)︂
+,
+(4)
+where Θ = {θk,j} collects the continuous geometric parameters of
+the selected detour primitives, such as adjustable straight-segment
+lengths, and ΩPSR denotes their feasible parameter domain. The prim-
+itive types, PSR placements, and routing topology remain fixed during
+refinement. This globally coupled objective coordinates geometric
+adjustments across interconnected routes to compensate for circuit
+interactions omitted by the constructive OPL-matching surrogate.
+To evaluate Sckt, PHORGE extracts the post-layout circuit into
+interconnected physical primitives, including straight waveguides,
+bends, crossings, and original photonic devices. Each component is
+represented by a wavelength-dependent complex S-parameter model,
+whose physical parameters depend on the routed geometry. The dif-
+ferentiable circuit solver evaluates the complete bidirectional network,
+including transmission and reflection. Gradients of the end-to-end
+circuit-response discrepancy are propagated through the circuit solver
+and component models to the adjustable detour parameters. This
+circuit-in-the-loop inverse synthesis enables routing geometry to be
+optimized directly against the prescribed circuit functionality.
+PHORGE jointly refines the continuous detour parameters using
+Adam to minimize the circuit-response discrepancy, as shown in
+Fig. 2(c). At each iteration, the updated straight-segment lengths mod-
+ify the corresponding waveguide S-parameters, which are propagated
+through the differentiable circuit solver to evaluate the new end-to-
+end response and its gradients. The routing topology, primitive types,
+Fig. 3: Our accelerated PIC circuit simulator achieves 27.5× faster
+runtime and 26% less memory per inverse path refinement iteration
+on large PICs with thousands of instances.
+TABLE I: PIC benchmark statistics.
+Benchmark
+Clements
+Clements folded
+ADEPT
+Butterfly
+Butterfly-3D
+Size
+8×8
+16×16
+8×8
+16×16
+8×8
+16×16
+8×8
+16×16
+8×8
+16×16
+#Nets
+87
+303
+87
+303
+127
+319
+95
+255
+79
+191
+#Instances
+60
+184
+60
+184
+104
+225
+76
+200
+56
+128
+Die W×H (mm)
+5×3
+9×5
+8×8
+8×8
+7.5×4
+14×7
+5×4
+6.5×4
+12×4
+16×4
+and bend configurations remain fixed, while parameter bounds restrict
+geometric adjustments to the available synthesis space. This optimiza-
+tion avoids repeated combinatorial routing and enables circuit-level
+response refinement across all coupled optical paths in parallel.
+Here we use frequency-domain S-parameter simulation, while the
+formulation can accommodate other differentiable circuit-response
+models. Scalable differentiable solvers [18] enable practical simulator-
+in-the-loop layout synthesis across large-scale PICs.
+1) Accelerated Simulation-in-the-Loop Refinement: The construc-
+tive stage provides a close physical warm start, limiting circuit-level
+refinement to only 10–20 iterations across the evaluated benchmarks.
+To reduce per-iteration cost, PHORGE exploits the strong structural
+invariance across successive circuit solves. We reuse sparse symbolic
+factorization in the S-parameter solver, performing only numerical
+refactorization as component values change. It also solves only for
+the sparse circuit observables required by the optimization objective,
+avoiding full-circuit evaluations.
+As shown in Fig. 3, these optimizations become increasingly bene-
+ficial with circuit scale, achieving a 27.5× runtime reduction and 26%
+lower peak memory per refinement iteration for a large-scale 3,700-
+instance PIC relative to vanilla SAX. Together, the specification-
+informed warm start and reuse-aware sparse-observable simulation
+reduce both the number and cost of refinement iterations, making
+full-circuit inverse routing synthesis practical at large PIC scales.
+IV. EVALUATION RESULTS
+A. Evaluation Setting
+Platform.
+PHORGE is implemented in Python on a Linux server
+with a 64-core AMD EPYC 9554 CPU and 768 GB memory. Our
+differentiable S-parameter circuit simulator is adapted from SAX.
+Benchmarks.
+In Table I, we evaluate ten designs across four PIC
+benchmark families with distinct routing challenges. Clements [19]
+MZI meshes feature regular, approximately symmetric connec-
+tivity. ADEPT [20] circuits combine irregular crossings, multi-
+port MMIs, and heterogeneous optical responses, challenging joint
+routing-resource planning and circuit-response synthesis. Butter-
+fly/OFFT [21], [22] networks feature dense permutations and large
+path-length disparities, stressing crossing-array planning and paramet-
+ric synthesis capacity. Butterfly-3D extends OFFT to heterogeneous
+Si/SiN bilayer routing with interlayer escalator couplers, introducing
+layer-dependent propagation and bending constraints. We evaluate
+
+
+PAGE 5
+multiple circuit scales to assess routing scalability and increasing
+circuit-level interactions.
+Simulation Settings. We evaluate post-layout circuit responses using
+our accelerated differentiable S-parameter simulator adapted from
+SAX [14]. All waveguides, bends, crossings, and photonic devices are
+modeled using complex S-parameters. The effective indices are 2.4
+and 2.35 for 500nm Si straight waveguides and bends, respectively,
+and 1.70 for both 800nm SiN waveguides and bends. The minimum
+bending radii are 5 µm for Si and 20 µm for SiN. We control the
+reflection strength of each component by adjusting the diagonal
+entries of its S-matrix. Under normal reflection, MZIs, heaters, and
+MMIs have 1%–2% power reflectivity, while other components have
+approximately 0.1%. We use Adam for 20 refinement steps with
+learning-rate decay from 2 × 10−4 to 2 × 10−5.
+Evaluation Metrics. We evaluate PHORGE in terms of both physical-
+design quality and functional fidelity. Physical-design metrics include:
+➊Design-rule violations (#DRV), defined as the number of vio-
+lations of the prescribed photonic layout rules. DRC is performed
+using KLayout with the open-source SiEPIC design-rule deck [23].
+➋Runtime measures the wall-clock time of the complete routing-
+synthesis flow. ➌Maximum insertion loss (ILmax) [17] reports
+the largest insertion loss among all optical paths, including device,
+propagation, bend, and crossing losses. Functional-fidelity metrics
+include: ➍Path-level phase mismatch: for each matching group Gk,
+we remove the optimal common phase offset αk and compute residual
+phase error for net j ∈Gk and overall RMS phase mismatch:
+δϕk,j = wrap (︁
+ϕroute
+k,j
+−ϕ∗
+k,j −αk
+)︁
+, RMSphase =
+√︄
+1
+N
+∑︂
+k
+∑︂
+j∈Gk
+δϕ2
+k,j,
+(5)
+where ϕroute
+k,j
+and ϕ∗
+k,j are the routed and target phases; wrap(·) maps
+phase to [−π, π); and N is the total number of evaluated nets.
+➎End-to-end circuit S-parameter NMSE (SNMSE) measures the
+discrepancy between the routed and schematic-level output responses
+across target wavelengths Λ:
+SNMSE =
+∑︂
+λ∈Λ⃦⃦
+Sroute
+out
+(λ) −Ssch
+out(λ)⃦⃦
+2
+F
+/︂∑︂
+λ∈Λ⃦⃦
+Ssch
+out(λ)⃦⃦
+2
+F .
+(6)
+We report NMSE both with and without power normalization (w/ PN,
+w/o PN). The former emphasizes relative output amplitude and phase
+fidelity, while the latter additionally captures overall attenuation.
+Baselines. We compare PHORGE against a third-party open-source
+PIC router [24], [25] and an internal path-length-matching baseline.
+The third-party router represents route-first geometric compensation,
+inserting length-matching detours into available post-routing whites-
+pace. Because this approach may produce design-rule violations, its
+functional-fidelity results are reported alongside the corresponding
+DRV counts. The internal baseline uses PHORGE’s constructive rout-
+ing framework with geometric path-length matching and without in-
+verse refinement, isolating the benefit of specification-driven synthesis
+over geometric matching. This configuration reflects the matching
+objectives of prior PIC routers [6], [11], without reproducing their
+complete routing algorithms. We further evaluate PHORGE’s phase-
+aware constructive routing without circuit-level inverse refinement in
+Table III. This baseline accounts for the effective indices of straight
+waveguides and bends to match the optical path lengths.
+B. Main Result
+Circuit-response fidelity. Table II demonstrates that PHORGE sub-
+stantially improves functional fidelity across all ten benchmarks. It
+achieves a geometric-mean phase mismatch of only 1.07◦, repre-
+senting 24.69× and 47.17× reductions over the third-party router
+and path-length matching, respectively. More importantly, PHORGE
+reduces power-normalized circuit-response SNMSE to 0.010, a 61.3×
+improvement over path-length matching. These results demonstrate
+that end-to-end circuit-response optimization achieves functional fi-
+delity beyond local geometric path matching.
+Physical design quality and efficiency.
+PHORGE achieves zero
+KLayout-reported DRVs across all benchmarks while maintaining
+insertion loss comparable to both baselines. In contrast, the third-
+party route-first baseline produces numerous DRVs, highlighting the
+importance of reserving synthesis capacity before detailed routing.
+Despite circuit-level refinement, PHORGE completes every benchmark
+within five minutes, with a geometric-mean runtime of 124.45 s.
+As shown in Fig. 5, inverse refinement dominates the runtime of
+Butterfly-3D 16 × 16. Given our accelerated simulation (Fig. 3), this
+cost remains practical for large-scale PIC physical design.
+Performance across diverse routing regimes.
+The benchmark
+results demonstrate that PHORGE remains effective across sub-
+stantially different physical design conditions. Regular Clements
+meshes achieve very low RMSphase values of 0.44◦–0.79◦. More
+challenging ADEPT circuits (Fig. 4a), which combine nonuniform
+crossings with multi-port couplers and stronger path-dependent re-
+sponse variation, are also successfully handled by PHORGE, with
+RMSphase maintained at 2.66◦and 5.98◦for the 8 × 8 and 16 × 16
+designs. The folded Clements layouts in Fig. 4b further demonstrate
+adaptive detour synthesis under nonuniform port orientations and
+constrained routing geometry, supporting realistic PIC floorplans
+and optical I/O packaging. For the Butterfly/OFFT benchmarks,
+PHORGE successfully accommodates the large path disparities and
+dense permutation routing through coordinated crossing and PSR
+planning in Fig. 4c. The heterogeneous Butterfly-3D (Fig. 4d) further
+demonstrates the flexibility of PHORGE across multiple routing layers:
+moving crossing paths to the Si/SiN bilayer eliminates in-plane cross-
+ings and reduces ILmax from 16.68 to 12.73 dB for the 8×8 circuit
+and from 27.29 to 15.78 dB for the 16 × 16 circuit, demonstrating
+the benefit of crossing-free bilayer routing in preserving the overall
+transmitted signal.
+C. Ablation Studies and Extended Analysis
+Necessity of circuit-level inverse refinement even with phase-
+aware constructive routing. Table III compares PHORGE against its
+phase-aware constructive routing baseline, which performs effective-
+index-aware OPL matching without circuit-level inverse refinement.
+Although this baseline approximately satisfies local phase-matching
+objectives, it cannot fully capture the globally coupled circuit re-
+sponse. Under normal reflection, scaling ADEPT from 8×8 to 16×16
+increases the baseline power-normalized SNMSE from 3.45 × 10−2
+to 1.36 × 10−1. Circuit-level refinement reduces phase mismatch by
+2.6×-5.0× and SNMSE by 1.6×–10.5× across zero, normal, and
+strong reflection settings. Even under strong reflection (4%–6%),
+refinement reduces the 16×16 phase mismatch from 23.56◦to 9.05◦.
+These results establish the benefit of end-to-end response optimization
+beyond local phase-aware matching, even without reflections, with
+increasing importance in deeper, more reflective PICs.
+Benefit of crossing-array planning.
+Figure 6 shows that plan-
+ning crossings collectively before detailed routing avoids rip-up-and-
+reroute and whitespace fragmentation caused by dynamic crossing
+insertion in conventional A∗search. By compacting required crossings
+
+
+PAGE 6
+Crossing arrays significantly simplify
+crossing insertion in waveguide routing
+(a)
+Accordion
+detour 
+Folded PIC
+signal path
+Trombone
+detour 
+Adaptive track adjustment
+for PSR insertion
+(b)
+PSR planning + crossing array: reliable
+routing in the dense permutation in OFFT
+(c)
+SiN escalator
+Si-
+Bilayer Si/SiN routing enables
+crossing-free PIC layout
+(d)
+Fig. 4: (a) Crossing arrays significantly simplify the crossing insertion challenge in waveguide routing. (b) PHORGE is able to automatically
+determine the suitable detour pattern in the routing synthesis region. (c) PSR planning and crossing array approaches enable PHORGE to
+successfully handle routing in compact butterfly permutation regions with dense crossings. (d) In emerging bilayer PICs, PHORGE can achieve
+Si/SiN routing with large SiN waveguide bending radius and heterogeneous Si/SiN path response matching.
+TABLE II: Compare PHORGE with geometry-centric baselines on various benchmarks in terms of insertion loss ILmax (dB), runtime RT (s),
+# of DRVs, phase mismatch error (degrees), and normalized MSE of circuit S-parameters with/without power normalization (PN).
+Third-party open-source PIC router [24], [25]
+PHORGE with path-length matching [6], [11]; w/o refinement
+PHORGE
+SNMSE
+SNMSE
+SNMSE
+Benchmark
+ILmax
+RT (s)
+# DRV
+RMSphase
+w/o PN
+w/ PN
+ILmax
+RT (s)
+# DRV
+RMSphase
+w/o PN
+w/ PN
+ILmax
+RT (s)
+# DRV
+RMSphase
+w/o PN
+w/ PN
+Clements 8x8
+16.50
+4.23
+3818
+2.08
+0.165
+0.014
+16.76
+4.56
+0
+4.82
+0.013
+0.008
+16.76
+56.67
+0
+0.44
+0.018
+0.010
+Clements 16x16
+26.93
+11.16
+8133
+2.37
+0.149
+0.017
+27.58
+11.71
+0
+97.01
+1.109
+1.215
+27.58
+202.85
+0
+0.69
+0.022
+0.005
+Clements_folded 8x8
+17.17
+8.25
+10197
+47.04
+0.634
+0.727
+17.30
+9.29
+0
+90.99
+1.350
+1.518
+17.30
+62.27
+0
+0.62
+0.026
+0.015
+Clements_folded 16x16
+28.30
+12.33
+21151
+40.47
+0.661
+0.813
+28.92
+30.13
+0
+98.29
+1.188
+1.533
+28.93
+226.90
+0
+0.79
+0.084
+0.016
+ADEPT 8x8
+17.03
+7.98
+5426
+74.74
+1.060
+1.390
+17.13
+8.87
+0
+81.24
+1.048
+1.307
+17.13
+92.03
+0
+2.66
+0.059
+0.011
+ADEPT 16x16
+25.53
+19.64
+10901
+80.99
+1.095
+1.486
+26.09
+23.73
+0
+79.91
+0.903
+1.226
+26.10
+295.66
+0
+5.98
+0.213
+0.013
+Butterfly 8x8
+16.32
+7.02
+16614
+33.47
+0.358
+0.375
+16.68
+7.19
+0
+51.14
+1.211
+1.485
+16.68
+71.16
+0
+0.48
+0.088
+0.006
+Butterfly 16x16
+27.08
+18.42
+40767
+49.37
+0.841
+1.259
+27.28
+20.33
+0
+40.81
+0.250
+0.174
+27.29
+204.25
+0
+2.50
+0.160
+0.010
+Butterfly_3d 8x8
+12.54
+10.49
+7070
+33.47
+0.358
+0.375
+12.73
+12.88
+0
+43.45
+0.788
+1.048
+12.73
+67.84
+0
+1.09
+0.078
+0.012
+Butterfly_3d 16x16
+15.19
+23.02
+15377
+52.82
+1.131
+1.915
+15.77
+72.28
+0
+43.57
+0.596
+0.734
+15.78
+204.49
+0
+0.64
+0.072
+0.007
+Geo-mean
+19.49
+10.89
+11130
+26.42
+0.521
+0.398
+19.84
+14.56
+0
+50.47
+0.562
+0.613
+19.84
+124.45
+0
+1.07
+0.062
+0.010
+Ratio
+0.98
+0.09
+-
+24.69
+8.40
+39.80
+1.00
+0.12
+-
+47.17
+9.06
+61.30
+1.00
+1.00
+-
+1.00
+1.00
+1.00
+Fig. 5: Runtime breakdown of PHORGE on Butterfly_3d 16×16.
+Crossing insertion during A* search
+Slow ripup-reroute (~20s)
+Hard to schedule routing synthesis region
+Crossing array insertion
+Crossing-free A*
+Fast routing (~1s)
+Leave whitespace for easy PSR planning
+Fig. 6: Left: Conventional A* inserts crossings during search, causing
+costly rip-up-and-reroute and failing to place PSRs. Right: Our
+crossing-array-first strategy enables crossing-free A* routing, reduc-
+ing runtime while preserving whitespace for efficient PSR planning.
+into structured arrays, PHORGE reduces the remaining problem to
+crossing-free routing, cutting runtime from 20 s to 1 s in the illustrated
+case while preserving space for PSR placement. This validates the
+global planning principle: resolving shared topological decisions
+before individual routes commit physical resources improves routing
+efficiency and preserves functional synthesis capacity.
+Fabrication-aware response compensation.
+Fabrication-induced
+device deviations can introduce residual phase errors even after lithog-
+raphy correction, particularly in sensitive inverse-designed struc-
+tures [26], [3]. To investigate fabrication-aware routing, we inject
+residual phase errors into device responses to emulate post-fabrication
+nominal errors and optimize the reserved routing parameters against
+the perturbed circuit model. This evaluates the potential of PHORGE to
+TABLE III: Ablation of circuit-level inverse refinement under in-
+creasing bidirectional coupling. The phase-aware constructive routing
+("w/o Refinement") provides the OPL/phase matching initialization,
+while end-to-end differentiable refinement ("w/ Refinement") closes
+residual circuit-response mismatch. PN: power normalization.
+Benchmarks
+Reflection
+strength
+w/o Refinement
+w/ Refinement
+RMSphase ↓
+SNMSE ↓(w/ PN)
+RMSphase ↓
+SNMSE ↓(w/ PN)
+ADEPT
+8×8
+Zero
+1.45
+2.09E-03
+0.43
+5.21E-04
+Normal
+13.27
+3.45E-02
+2.66
+1.09E-02
+Strong
+15.64
+5.50E-02
+5.62
+2.19E-02
+ADEPT
+16×16
+Zero
+3.02
+3.83E-03
+0.85
+2.37E-03
+Normal
+20.81
+1.36E-01
+5.98
+1.30E-02
+Strong
+23.56
+1.87E-01
+9.05
+6.36E-02
+TABLE IV: Fabrication-aware routing path refinement effectively
+compensates for fabrication-induced deviations, substantially reduc-
+ing phase mismatch and NMSE of circuit S-parameters.
+Benchmark
+Nominal routing & fab-aware eval.
+w/ Fab-aware refinement
+RMSphase ↓
+SNMSE ↓(w/ PN)
+RMSphase ↓
+SNMSE ↓(w/ PN)
+Clements 8×8
+58.36
+8.73E-01
+1.79
+2.30E-02
+ADEPT 8×8
+57.26
+7.57E-01
+3.93
+2.83E-03
+Butterfly 8×8
+40.74
+5.74E-01
+7.37
+1.07E-02
+Butterfly 3d_8×8
+37.96
+8.82E-01
+3.39
+9.55E-02
+compensate for fabrication-induced response mismatch under nominal
+cases when fabrication-conditioned device models are available.
+In Table IV, the modeled perturbations increase RMSphase
+to 37.96◦–58.36◦and power-normalized SNMSE to 0.574–0.882.
+Fabrication-aware refinement reduces these errors to 1.79◦–7.37◦and
+2.83 × 10−3–9.55 × 10−2, respectively. These results demonstrate
+that reserved routing degrees of freedom can serve as passive circuit-
+level response-compensation resources, extending specification-driven
+routing toward nominal fab-error-aware physical design.
+V. CONCLUSION
+We presented PHORGE, a specification-driven inverse routing syn-
+thesis framework that advances PIC routing from connectivity-first
+geometric construction to circuit-response-driven physical synthesis.
+
+
+PAGE 7
+By combining constructive routing synthesis with differentiable end-
+to-end circuit-response-driven path refinement, PHORGE bridges the
+geometry-to-physics, net-to-circuit, and local-to-global synthesis gaps
+while retaining scalability through a compact continuous refinement
+space. We further show that reserved routing degrees of freedom
+can passively compensate residual fabrication-induced errors. More
+fundamentally, PHORGE turns routing freedom from a geometric
+constraint into a physical synthesis resource, enabling routing to be
+synthesized from desired circuit behavior for functionally faithful
+physical design of large, heterogeneous, and complex PICs.
+REFERENCES
+[1] S. Banerjee, M. Nikdast, and K. Chakrabarty, “Characterizing coherent
+integrated photonic neural networks under imperfections,” Journal of
+lightwave technology, vol. 41, no. 5, pp. 1464–1479, 2023.
+[2] S. Chung, M. Nakai, S. Idres, Y. Ni, and H. Hashemi, “19.1 optical
+phased-array fmcw lidar with on-chip calibration,” in 2021 IEEE Inter-
+national Solid-State Circuits Conference (ISSCC), vol. 64.
+IEEE, 2021,
+pp. 286–288.
+[3] H. Zhou, H. Yang, H. Ren, J. Matres, and J. Gu, “End-to-end physical
+design automation flow for yield-optimized inverse-designed large-scale
+electronic-photonic integrated circuits,” in Proc. DAC, 2026.
+[4] X. Xu, G. Ren, T. Feleppa, X. Liu, A. Boes, A. Mitchell, and A. J.
+Lowery, “Self-calibrating programmable photonic integrated circuits,”
+Nature Photonics, vol. 16, no. 8, pp. 595–602, 2022.
+[5] H. Zhou, H. Yang, N. Gangi, Z. R. Huang, H. Ren, and J. Gu,
+“Apollo: Automated routing-informed placement for large-scale photonic
+integrated circuits,” in 2025 IEEE/ACM International Conference On
+Computer Aided Design (ICCAD).
+IEEE, 2025, pp. 1–9.
+[6] F.-Y. Chuang and Y.-W. Chang, “On-chip optical routing with waveguide
+matching constraints,” in 2021 IEEE/ACM International Conference On
+Computer Aided Design (ICCAD).
+IEEE, 2021, pp. 1–6.
+[7] Y. Wu, X. Yu, X. Feng, Y. Tong, and Y. Ma, “Constraints-aware adaptive
+routing with hybrid waveguides for photonic integrated circuits,” in
+2025 IEEE/ACM International Conference On Computer Aided Design
+(ICCAD).
+IEEE, 2025, pp. 1–8.
+[8] Y. Wu, W. Guan, Y. Tong, and Y. Ma, “Automatic routing for photonic
+integrated circuits under delay matching constraints,” in 2025 Design,
+Automation & Test in Europe Conference (DATE).
+IEEE, 2025, pp.
+1–2.
+[9] Y.-K. Chuang, K.-J. Chen, K.-L. Lin, S.-Y. Fang, B. Li, and U. Schlicht-
+mann, “Planaronoc: concurrent placement and routing considering cross-
+ing minimization for optical networks-on-chip,” in Proceedings of the
+55th Annual Design Automation Conference, 2018, pp. 1–6.
+[10] A. Boos, L. Ramini, U. Schlichtmann, and D. Bertozzi, “Proton: An
+automatic place-and-route tool for optical networks-on-chip,” in 2013
+IEEE/ACM International Conference on Computer-Aided Design (IC-
+CAD).
+IEEE, 2013, pp. 138–145.
+[11] X. Wang and D. Stroobandt, “Length-matching routing for programmable
+photonic circuits using best-first strategy,” in 2025 International Confer-
+ence on Field Programmable Technology (ICFPT).
+IEEE, 2025, pp.
+154–162.
+[12] N. Charles, N. Jovanovic, S. Gross, P. Stewart, B. Norris, J. O’Byrne, J. S.
+Lawrence, M. J. Withford, and P. G. Tuthill, “Design of optically path-
+length-matched, three-dimensional photonic circuits comprising uniquely
+routed waveguides,” Applied optics, vol. 51, no. 27, pp. 6489–6497, 2012.
+[13] D. Azhigulov, Z. Lu, J. Pond, L. Chrostowski, and S. Shekhar, “En-
+abling data-driven and bidirectional model development in verilog-a for
+photonic devices,” Optics Express, vol. 32, no. 17, pp. 29 965–29 975,
+2024.
+[14] F. Laporte, “SAX: S-matrices with autograd and XLA,” https://github.
+com/gdsfactory/sax, 2025, version 0.18.2, accessed Sept. 26, 2026.
+[15] C. Daunt, “Circulax: A differentiable circuit simulator built on JAX,”
+https://github.com/gdsfactory/circulax, 2026, version 0.2.3, accessed
+Sept. 26, 2026.
+[16] C. Condrat, P. Kalla, and S. Blair, “Crossing-aware channel routing
+for photonic waveguides,” in 2013 IEEE 56th International Midwest
+Symposium on Circuits and Systems (MWSCAS).
+IEEE, 2013, pp. 649–
+652.
+[17] H. Zhou, H. Yang, Z. Yin, N. Gangi, Z. Huang, H. Ren, J. Matres,
+and J. Gu, “Lidar 2.0: Hierarchical curvy waveguide detailed rout-
+ing for large-scale photonic integrated circuits,” IEEE Transactions on
+Computer-Aided Design of Integrated Circuits and Systems, 2025.
+[18] Z. Gao, J. Gu, L. Daniel, R. Rohrer, and D. S. Boning, “Spipe:
+Differentiable spice-level co-simulation program for integrated photonics
+and electronics,” IEEE TCAD, vol. 45, no. 3, pp. 1487–1498, 2026.
+[19] W. R. Clements, P. C. Humphreys, B. J. Metcalf et al., “Optimal Design
+for Universal Multiport Interferometers,” Optica, 2018.
+[20] J. Gu, H. Zhu, C. Feng, Z. Jiang, M. Liu, S. Zhang, R. T. Chen, and
+D. Z. Pan, “Adept: Automatic differentiable design of photonic tensor
+cores,” in Proc. DAC, 2022.
+[21] C. Feng, J. Gu, H. Zhu, Z. Ying, Z. Zhao, D. Z. Pan, and R. T. Chen,
+“A compact butterfly-style silicon photonic-electronic neural chip for
+hardware-efficient deep learning,” ACS Photonics, Nov 2022.
+[22] H. H. Zhu, J. Zou, H. Zhang, Y. Z. Shi, S. B. Luo et al., “Space-efficient
+optical computing with an integrated chip diffractive neural network,”
+Nature Communications, 2022.
+[23] L. Chrostowski, H. Shoman, M. Hammood, H. Yun, J. Jhoja, E. Luan,
+S. Lin, A. Mistry, D. Witt, N. A. F. Jaeger, S. Shekhar et al., “Silicon
+photonic circuit design using rapid prototyping foundry process design
+kits,” IEEE Journal of Selected Topics in Quantum Electronics, vol. 25,
+no. 5, pp. 1–26, 2019.
+[24] J. Matres, S. Bilodeau, N. Savola, M. de Cea, W. K. Yeung, E. Timur-
+dogan, J. D. Fischbach, H. Gehring, L. Grosjean, Y. Mahlau, F. Laporte,
+S. Goeldi, and T. Tamas, “GDSFactory: An open-source python library
+for chip design and simulation,” in 2026 IEEE Photonics Society Summer
+Topicals Meeting Series, 2026.
+[25] P. Kharel, L. H. Gabrielli, C. Wojcik, W. Jin, D. Marek, Q. Zhao,
+M. Bolinches-Gisbert, X. Chen, M. Minkov, T. W. Hughes, and Z. Yu,
+“Unified photonic design automation platform for multiphysics simula-
+tions and fabrication-aware PIC design,” in Integrated Optics: Design,
+Devices, Systems, and Applications VIII, ser. Proceedings of SPIE, vol.
+13530, 2025, p. 135300H.
+[26] H. Zhou, H. Yang, N. Gangi, T. Xu, R. Huang, and J. Gu,
+“PRISM: Photonics-Informed Inverse Lithography for Manufacturable
+Inverse-Designed Photonic Integrated Circuits,” ACM TODAES, 2026.
+[Online]. Available: https://arxiv.org/abs/2602.15762

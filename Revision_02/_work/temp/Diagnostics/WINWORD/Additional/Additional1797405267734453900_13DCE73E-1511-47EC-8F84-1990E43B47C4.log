@@ -1,0 +1,26 @@
+Timestamp	Process	TID	Area	Category	EventID	Level	Message	Correlation
+12/16/2026 07:14:27.875	WINWORD (0x43F0)	0x8C08	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":""}	
+12/16/2026 07:14:29.920	WINWORD (0x43F0)	0x8C08	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:14:42.486	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{1}"}	
+12/16/2026 07:14:42.487	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{2}"}	
+12/16/2026 07:14:42.487	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{3}"}	
+12/16/2026 07:14:42.487	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{4}"}	
+12/16/2026 07:14:42.489	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{5}"}	
+12/16/2026 07:14:42.491	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{6}"}	
+12/16/2026 07:14:42.491	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{7}"}	
+12/16/2026 07:14:42.492	WINWORD (0x43F0)	0x2960	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{8}"}	
+12/16/2026 07:14:42.508	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{9}"}	
+12/16/2026 07:14:42.508	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{10}"}	
+12/16/2026 07:14:42.509	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{11}"}	
+12/16/2026 07:14:42.516	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{12}"}	
+12/16/2026 07:14:42.516	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{13}"}	
+12/16/2026 07:14:42.516	WINWORD (0x43F0)	0x2960	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{14}"}	
+12/16/2026 07:14:42.521	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{15}"}	
+12/16/2026 07:14:42.521	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{16}"}	
+12/16/2026 07:14:42.521	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{17}"}	
+12/16/2026 07:14:42.521	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{18}"}	
+12/16/2026 07:14:42.523	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{19}"}	
+12/16/2026 07:14:42.523	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{20}"}	
+12/16/2026 07:14:42.524	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{21}"}	
+12/16/2026 07:14:42.524	WINWORD (0x43F0)	0x2960	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{22}"}	
+12/16/2026 07:14:42.524	WINWORD (0x43F0)	0x2960	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{23}"}	

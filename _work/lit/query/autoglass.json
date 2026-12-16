@@ -1,0 +1,1446 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 1955484,
+  "items": [
+   {
+    "DOI": "10.1109/jlt.2025.3566775",
+    "title": [
+     "Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Lightwave Technology"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0002-9582-5023",
+      "authenticated-orcid": false,
+      "given": "Jiaren",
+      "family": "Deng",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-5658-7697",
+      "authenticated-orcid": false,
+      "given": "Xin",
+      "family": "Tang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Keyi",
+      "family": "Fan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0008-8322-4187",
+      "authenticated-orcid": false,
+      "given": "Chentong",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0004-9259-0024",
+      "authenticated-orcid": false,
+      "given": "Xinyu",
+      "family": "Ouyang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-4887-3877",
+      "authenticated-orcid": false,
+      "given": "Yixiong",
+      "family": "Yan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "College of Automotive and Mechanical Engineering, Changsha University of Science &amp; Technology, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0411-3868",
+      "authenticated-orcid": false,
+      "given": "Yu",
+      "family": "Zheng",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "State Key Laboratory of Precision Manufacturing for Extreme Service Performance, the College of Mechanical and Electrical Engineering, Central South University, Changsha, China"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "43",
+    "issue": "15",
+    "page": "7208-7218"
+   },
+   {
+    "DOI": "10.1117/12.2008299",
+    "title": [
+     "Embedded planar glass waveguide optical interconnect for data centre applications"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       2,
+       27
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optoelectronic Interconnects XIII"
+    ],
+    "author": [
+     {
+      "given": "Richard",
+      "family": "Pitwon",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Henning",
+      "family": "Schröder",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Lars",
+      "family": "Brusberg",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jasper",
+      "family": "Graham-Jones",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Kai",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "8630",
+    "page": "86300Z"
+   },
+   {
+    "DOI": "10.1117/12.569052",
+    "title": [
+     "On-chip switched optical waveguide interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       1,
+       17
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optoelectronic Devices and Integration"
+    ],
+    "author": [
+     {
+      "given": "Yuanji",
+      "family": "Tang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Suning",
+      "family": "Tang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jibing",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jennifer",
+      "family": "Colegrove",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Douglas M.",
+      "family": "Craig",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "5644",
+    "page": "165"
+   },
+   {
+    "DOI": "10.11591/ijece.v6i6.12056",
+    "title": [
+     "Optical Interconnect Waveguide in Electronic Circuit"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       12,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "International Journal of Electrical and Computer Engineering (IJECE)"
+    ],
+    "author": [
+     {
+      "given": "Siti Sarah",
+      "family": "Binti Md Sallah",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sawal Hamid",
+      "family": "Md Ali",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nurjuliana",
+      "family": "Binti Juhari",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P. Sushitha",
+      "family": "Menon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Md Shabiul",
+      "family": "Islam",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6",
+    "issue": "6",
+    "page": "2708"
+   },
+   {
+    "DOI": "10.1049/el.2016.3735",
+    "title": [
+     "Subwavelength T‐slot waveguide optical interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       2
+      ]
+     ]
+    },
+    "container-title": [
+     "Electronics Letters"
+    ],
+    "author": [
+     {
+      "given": "V.",
+      "family": "Priye",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Electronics Engineering Indian Institute of Technology (Indian School of Mines) Dhanbad India"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "V.",
+      "family": "Kumar",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Electronics Engineering Indian Institute of Technology (Indian School of Mines) Dhanbad India"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "53",
+    "issue": "4",
+    "page": "266-268"
+   },
+   {
+    "DOI": "10.11591/ijece.v6i6.pp2708-2715",
+    "title": [
+     "Optical Interconnect Waveguide in Electronic Circuit"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       12,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "International Journal of Electrical and Computer Engineering (IJECE)"
+    ],
+    "author": [
+     {
+      "given": "Siti Sarah",
+      "family": "Binti Md Sallah",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sawal Hamid",
+      "family": "Md Ali",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nurjuliana",
+      "family": "Binti Juhari",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P. Sushitha",
+      "family": "Menon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Md Shabiul",
+      "family": "Islam",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6",
+    "issue": "6",
+    "page": "2708"
+   },
+   {
+    "DOI": "10.1109/oecc48412.2020.9273659",
+    "title": [
+     "Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10,
+       4
+      ]
+     ]
+    },
+    "container-title": [
+     "2020 Opto-Electronics and Communications Conference (OECC)"
+    ],
+    "author": [
+     {
+      "given": "Zhijie",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Lin",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Wanjing",
+      "family": "Kuang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Ying",
+      "family": "Shi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Zuyuan",
+      "family": "He",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-3"
+   },
+   {
+    "DOI": "10.1117/12.2672668",
+    "title": [
+     "Automatic balanced waveguide equilong routing algorithm"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       10
+      ]
+     ]
+    },
+    "container-title": [
+     "14th International Photonics and Optoelectronics Meetings (POEM 2022)"
+    ],
+    "author": [
+     {
+      "given": "siyao",
+      "family": "Chang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Ying",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Daigao",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Lei",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Xi",
+      "family": "Xiao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "46"
+   },
+   {
+    "DOI": "10.1117/12.589453",
+    "title": [
+     "Array waveguide evanescent coupler for optical interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       3,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Photonics Packaging and Integration V"
+    ],
+    "author": [
+     {
+      "given": "Jame J.",
+      "family": "Yang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jian",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Michael R.",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "5731",
+    "page": "79"
+   },
+   {
+    "DOI": "10.1364/fio.2005.ftui4",
+    "title": [
+     "Terabus: A Waveguide-Based Parallel Optical Interconnect"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "container-title": [
+     "Frontiers in Optics"
+    ],
+    "author": [
+     {
+      "given": "F.",
+      "family": "Doany",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Kash",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Kuchta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Pepeljugoski",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "L.",
+      "family": "Schares",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Scliaub",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Schow",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Trewhella",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Baks",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Kwark",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Schuster",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "L.",
+      "family": "Shan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Patel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Tsang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Rosner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "F.",
+      "family": "Libsch",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Budd",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Chiniwalla",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Dangel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "B.",
+      "family": "Offrein",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Guckenberger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Kucharski",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Tan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Trott",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Tandon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Nystrom",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "FTuI4"
+   },
+   {
+    "DOI": "10.1117/12.22146",
+    "title": [
+     "Glass waveguide optical amplifiers"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1990,
+       7,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optics in Complex Systems"
+    ],
+    "author": [
+     {
+      "given": "Ming-Jun",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Wei-Jian",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Richard",
+      "family": "Leonelli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S. Iraj",
+      "family": "Najafi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "1319",
+    "page": "112"
+   },
+   {
+    "DOI": "10.1109/ectc.2005.1442028",
+    "title": [
+     "10Gbps multi-mode waveguide for optical interconnect"
+    ],
+    "container-title": [
+     "Proceedings Electronic Components and Technology, 2005. ECTC '05."
+    ],
+    "author": [
+     {
+      "family": "Yi-Ming Chen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Cheng-Lin Yang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Yao-Ling Cheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Hsiu-Hsiang Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Ying-Chih Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Yen Chu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "family": "Tsung-Eong Hsieh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "2",
+    "page": "1739-1743"
+   },
+   {
+    "DOI": "10.1109/leos.2002.1159513",
+    "title": [
+     "Waveguide strategies for optical interconnect on CMOS"
+    ],
+    "container-title": [
+     "The 15th Annual Meeting of the IEEE Lasers and Electro-Optics Society"
+    ],
+    "author": [
+     {
+      "given": "T.V.",
+      "family": "Clapp",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "L.W.",
+      "family": "Cahill",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "W.A.",
+      "family": "Crossland",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "2",
+    "page": "728-729"
+   },
+   {
+    "DOI": "10.1364/cleo_si.2015.sw1k.5",
+    "title": [
+     "Board-Level Optical Interconnect Using Glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015
+      ]
+     ]
+    },
+    "container-title": [
+     "CLEO: 2015"
+    ],
+    "author": [
+     {
+      "given": "Sheng",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ming-Jun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kevin P.",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "SW1K.5"
+   },
+   {
+    "DOI": "10.2514/6.1994-1110",
+    "title": [
+     "Semiconductor waveguide optical routing device"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1994,
+       2,
+       28
+      ]
+     ]
+    },
+    "container-title": [
+     "15th International Communicatons Satellite Systems Conference and Exhibit"
+    ],
+    "author": [
+     {
+      "given": "J.",
+      "family": "Sarma",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Green",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "I.",
+      "family": "Middlemast",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "I.",
+      "family": "Flint",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

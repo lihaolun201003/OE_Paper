@@ -1,0 +1,964 @@
+RESEARCH ARTICLE
+www.advopticalmat.de
+High Fidelity Waveguides Through Vitreous Media
+Recomposition for Next Generation Photonic Devices
+T Toney Fernandez,* Andrew Ross-Adams, Mark Bakovic, Jens Ulrich Thomas,
+Oliver Hochrein, Hadi Mahmodi, Irina Kabakova, Karen Privat, Michael Withford,
+and Simon Gross
+A newly designed optical aluminosilicate glass that supports femotsecond
+laser written ultra-low loss optical waveguides is presented in this paper.
+Propagation losses as low as −0.020 ± 0.003 and −0.037 ± 0.003 dB cm−1 at
+1310 and 1550 nm, respectively, are enabled by engineering the glass
+composition. Raman, Brillouin and electron microscopies are used to
+understand the origins of femtosecond laser-induced refractive index changes.
+1. Introduction
+Integral to our modern optical communication networks are
+photonic integrated circuits.[1,2] To enhance energy eﬃciency,
+these components should be low-loss, necessitating high-quality
+optical waveguides. Ultrafast laser inscription is an attractive
+technique for waveguide fabrication in optical glass, speciﬁcally
+T T. Fernandez, A. Ross-Adams, M. Withford
+MQ Photonics Research Centre
+School of Mathematical and Physical Sciences
+Macquarie University
+NSW 2109, Australia
+E-mail: toney.teddyfernandez@unisa.edu.au
+M.Bakovic
+ModularPhotonics Pty.Ltd.
+16 University Avenue,North Ryde,NSW2109,Australia
+J.U.Thomas,O.Hochrein
+Schott AG
+Hattenbergstrasse10, 55122 Mainz,Germany
+H.Mahmodi, I.Kabakova
+School of Mathematical andPhysical Sciences
+University of Technology Sydney
+Ultimo,NSW2007,Australia
+K.Privat
+Electron MicroscopeUnit
+Mark Wainwright Analytical Centre
+University of New South Wales
+Sydney 2052,Australia
+S.Gross
+School of Engineering
+MacquarieUniversity
+NSW2109,Australia
+© 2025 The Author(s). Advanced Optical Materials published by
+Wiley-VCH GmbH. This is an open access article under the terms of the
+Creative Commons Attribution License, which permits use, distribution
+and reproduction in any medium, provided the original work is properly
+cited.
+DOI: 10.1002/adom.202403427
+for interfacing with novel optical ﬁbers,
+such as few-mode and multicore, that are
+proposed to form the backbone of future
+communication networks.[3] To date ul-
+trafast laser inscription has at large re-
+lied on commercial glasses which are ei-
+ther lossy due to transition metal inclu-
+sions, or feature a low index change and
+diﬃcult to control waveguide morphology.
+This is caused by having to rely on non-
+ideal glass compositions when fabricating
+waveguides in the cumulative heating regime, which oﬀers high
+fabrication throughput reaching tens of millimetres per second,
+and smooth waveguides with low scattering due to the isotropic
+heat diﬀusion in glass. By investigating a wide range of commer-
+cial glasses with varying compositions we have shown that there
+is still much to be desired to reach the goal of optimally perform-
+ing waveguides. A truly engineered waveguide for the application
+of photonic integrated circuits should feature losses below 0.1 dB
+cm−1, exhibit a circular morphology for improved coupling to op-
+tical ﬁbers and enable control over its refractive index contrast,
+i.e., numerical aperture, to achieve high index contrast for tight
+bends and thus more compact, higher density circuits, as well
+as allowing for matching the index contrast of commercial opti-
+cal ﬁbers.
+Modifying the glass composition enables to remove the index
+contrast bottle neck, allows for engineering the viscosity to tailor
+the morphology of the resulting waveguides and in general
+widening the parameter window for laser-inscription.[1,2] Novel
+glass compositions have been designed in this work that for
+the ﬁrst time enable ultra-low loss, high index contrast laser
+written waveguides over a wide parameter window. We demon-
+strate that the performance of this glass is superior in terms of
+controlling the refractive index change and waveguide morphol-
+ogy compared to commercially available glass materials. The
+measured waveguide propagation losses at 1310 and 1550 nm
+wavelength were below 0.05 dB cm−1, while supporting a stable
+fundamental mode when light is injected into the waveguide
+core. This is lower than any prior reports in other commercial
+glasses for laser-written single-mode waveguide. Moreover, the
+circular waveguide morphology across a broad window of laser
+inscription parameters ensures low-loss coupling to optical
+ﬁbers and facilitates low sensitivity of the photonic device’s
+optical performance against variations and ﬂuctuations in the in-
+scription laser parameters. In summary, we present a new class
+of waveguides with superior ﬁdelity, accurately preserving and
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (1 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Table 1. Optical, thermal, and mechanical properties of the NCAS and
+KCAS glass.
+Glass
+n1310nm
+n1550nm
+Tg [°C]
+CTE [ppm K−1]
+𝜌[g cm−3]
+NCAS
+1.5151
+1.5135
+655
+7.97
+2.5233
+KCAS
+1.5103
+1.5085
+752
+7.09
+2.5017
+reproducing their designed optical, structural, and functional
+characteristics. This includes precise control over mode-ﬁeld
+distribution, core geometry, refractive index proﬁle, propagation
+loss, and alignment with design speciﬁcations, ensuring optimal
+light-guiding performance with minimal deviations.
+2. Experimental Section
+Glasses were fabricated by choosing a particular composition
+from a formula that we have put forward to produce high qual-
+ity/ﬁdelity waveguides, as reported in ref. [4]. The composi-
+tions were speciﬁcally chosen to have monovalent sodium and
+potassium, which makes the glass compatible with ion-exchange
+chemical strengthening processes and feature properties com-
+parable to Gorilla/Xensation/Dragontrail series of display cover
+glasses from the family of aluminosilicates. The glasses were fab-
+ricated at the commercial facility of Schott AG, Mainz, Germany,
+where it was prepared using the conventional melt quenching
+technique. Highly pure raw materials (5N) were used for the fab-
+rication of the glass to keep metallic impurities, such as iron, to
+the lowest possible. The glasses were melted in crucibles made
+of silica glass, which were placed in inductively heatable plat-
+inum crucibles. The melting and reﬁning (chlorine was specif-
+ically used as the ﬁning agent) temperatures ranged between
+1550 and 1640 °C. The bubble- and relic-free glass was cast into
+blocks (approximately 120 × 120 × 30 mm). Subsequently, the
+glasses were subjected to controlled cooling at a rate of 30 °C
+h−1 in the temperature range from 680 °C to 25 °C. As dis-
+cussed in our previous reports,[4] when the ratio of
+Al2O3
+Al2O3+MO
+is kept above 0.5, it is possible to extract the highest refrac-
+tive index contrast when using high repetition rate femtosec-
+ond lasers for the fabrication of optical waveguides. Simulta-
+neously, the ratio ensures that a circular morphology core is
+maintained. The addition of alkali helps to slightly lower this ra-
+tio ([(Aluminium):(alkali(R)+alkaline earth(M))] =
+Al2O3
+Al2O3+(R2O+MO)
+to be ≈0.45), without aﬀecting index contrast and circular core
+morphology but enhance the meltability of the composition and
+adding the ability for chemical strengthening via ion-exchange.
+A detailed discussion of the same can be found in refs. [4, 5].
+All waveguides in this study were written using a 5.1 MHz high-
+repetition rate Ti:sapphire chirped-pulse femtosecond oscillator
+(Femtosource XL500, Femtolasers GmbH) emitting 50 fs pulses
+and operating at a center wavelength of 800 nm. Circularly polar-
+ized laser pulses were focused into the glass using an Olympus
+UPLANSAPO 100× oil immersion microscope objective (NA =
+1.4). Waveguides were written at a depth of 170 μm below the top
+surface using a set of 3-axis computer-controlled high precision
+Aerotech air-bearing linear stages. All glasses were investigated
+under identical experimental conditions. As a control measure
+to aid comparison, identical 30 μm diameter structures were in-
+scribed in all glasses by adjusting the pulse energy at feedrates
+of 10, 20, 50, 100, 200, 500, 1000, 2000, and 3000 mm min−1. For
+KCAS pulse energies of 120, 123, 129, 137, 150, 167, 184, 232,
+and 267 nJ (in order of feedrates) were used, while for NCAS the
+pulse energies were 107, 111, 116, 125, 140, 156, 171, 218, and
+234 nJ. This meant that in each glass and for each feedrate, the
+deposited energy was adjusted to result in a temperature distri-
+bution where at a distance of 15 μm away from the focal spot the
+temperature was insuﬃcient to induce any further refractive in-
+dex modiﬁcation. A more detailed discussion on making such 30
+μm structures can be found in ref. [4].
+3. Results and Discussion
+3.1. Bulk Glass Properties
+We have fabricated waveguides in glasses with two diﬀerent com-
+positions according to (in wt.%): 57SiO2.19Al2O3.12CaO.12R2O
+(R = Na or K, hereby referred to as NCAS and KCAS, respec-
+tively). Table 1 shows the general properties of both glasses.
+The Raman spectra, shown in Figure 1, with the major features
+labeled, illustrate the vitreous nature of both glasses. The main
+peak at 492 cm−1 for NCAS (489 cm−1 for KCAS) corresponds
+to the well known D1 band of silica glass, which is attributed to
+the disputed[6] symmetric oxygen ring breathing vibrations pro-
+posed by Galeener et al.[7] The high frequency band found in the
+glasses can be assigned to a superposition of three separate bands
+originating from the two (Q2, 982 cm−1) and one (Q3, 1035 cm−1
+for NCAS, and 1049cm−1 for KCAS) non-bridging and as well
+as fully-bridged oxygen groups (Q4, 1145 cm−1) within the glass.
+There are relatively large number of single (Q3) non-bridging oxy-
+gen (NBO) groups in NCAS compared to KCAS. It is because,
+Raman measurements are conducted under identical focusing
+conditions (unit volume). This means that NCAS will have larger
+number of Na2O units per unit volume, due to its smaller size,
+contributing to Q3 than K2O. The well deﬁned shoulder for Q4
+in KCAS shows the formation of more fully polymerized bridged-
+oxygen groups and is reﬂected in the much higher Tg (752 °C) of
+the glass compared to NCAS (655 °C). This is correlated to a rela-
+tively well deﬁned peak in KCAS at 574 cm−1, which corresponds
+to the rocking motion of Si–O in fully polymerized Q4 units. Alu-
+minium, if acting as a network modiﬁer, should contribute to the
+Q1 high frequency band (≈920 cm−1) owing to its identical 3+
+valency state. Upon deconvolution of the bands, there is a small
+contribution showing the formation of Q1 units. This is again re-
+lated to the weak band observed at 656 cm−1 for NCAS and 669
+cm−1 for KCAS, respectively, as they originate from the Si–O–Si
+bending motions of Q1.
+The isotropic nature of the custom glasses was conﬁrmed by
+the presence of single Stokes and anti-Stokes peaks in the Bril-
+louin frequency shift (BFS) spectra, as vitreous media lack long-
+range order or symmetry. Figure 1 illustrates the BFS signals ob-
+tained for both glasses. The BFS[8] in a material is inﬂuenced
+by the excitation wavelength (𝜆), refractive index (n), longitudi-
+nal modulus (M), and physical density (𝜌), and is expressed as:
+BFS = 2n
+𝜆
+√
+M
+𝜌. The higher frequency shift observed for NCAS
+conﬁrms a greater contribution of Q3 units, resulting in a higher
+refractive index (n). In contrast, the longitudinal modulus of
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (2 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 1. Raman spectra (top) of NCAS and KCAS bulk glasses (blue and orange spheres correspond to oxygen and silicon respectively) and and Brillouin
+frequency shift spectrum (bottom) of both glass.
+KCAS (76.05 GPa) is slightly lower than that of NCAS (79.85 GPa)
+and closer to Corning Gorilla Glass (77 GPa). This similarity
+suggests that KCAS exhibits mechanical properties comparable
+to commercially available high-strength glasses, making it a vi-
+able candidate for applications requiring rigidity and structural
+stability. The lower modulus of KCAS can be attributed to its
+slightly less dense atomic packing and reduced network con-
+nectivity compared to NCAS, which could also contribute to in-
+creased ﬂexibility and better thermal shock resistance.
+The designed glasses could serve as ion-exchangeable mate-
+rials suitable for chemical strengthening due to the presence of
+alkali ions (Na+ and K+), making them potential candidates for
+protective applications in display technologies, similar to Gorilla
+Glass, Xensation, and Dragontrail. To meet the demands of such
+applications, it is critical to evaluate their mechanical properties,
+particularly hardness and fracture toughness, which determine
+their resistance to scratches and fracture. Understanding these
+properties is not only essential for benchmarking against existing
+market products but also for enabling the integration of optical
+circuits within these glasses, adding multifunctionality to display
+devices.[9–12] Therefore, micro-indentation measurements were
+performed to assess the mechanical robustness of the glasses and
+their suitability for advanced applications. The tests were con-
+ducted on Schott Xensation, Corning Gorilla, Asahi Dragontrail,
+and KCAS glasses using the Vickers hardness method. All tested
+glasses were non-chemically strengthened (not subjected to ion
+exchange). The measurements were conducted using varying
+loads from 5 to 200 gf, with an applied load time of 15 s for all
+specimens. The experiments were carried out in a temperature-
+regulated environment to ensure consistent results and can be
+found in Figure 2. The KCAS glass demonstrated comparable
+performance to other display glasses in terms of hardness and
+resistance to cracking. In comparison, Asahi Dragontrail exhib-
+ited relatively lower fracture toughness due to the propagation of
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (3 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 2. Microindentation marks on the Xensation, Gorilla and KCAS samples on the left. On the right the Vickers hardness (HV) versus load.
+radial cracks under a load as low as 100 gf (omitted in Figure 2).
+Schott Xensation performed well under lower loads but exhib-
+ited radial cracks at a load of 200 gf. Both, Corning Gorilla and
+KCAS, showed exceptional resistance to crack formation, main-
+taining integrity even under the maximum applied load of 200 gf.
+The Vickers hardness values for the tested glasses were calculated
+using the following formula:HV = 1.8544⋅P
+d2
+, where HV is the Vick-
+ers hardness (in kgf mm2), P is the applied load (in kgf), and d is
+the mean diagonal length of the indentation.
+The measured Vickers hardness values at the maximum load
+of 200 gf for a standard soda-lime silicate laboratory glass slide
+was 461.4 kgf/mm2 (4.52 GPa), while Schott Xensation recorded
+593 kgf/mm2 (5.81 GPa), Asahi Dragontrail registered 596.5
+kgf/mm2 (5.85 GPa), Corning Gorilla achieved 595 kgf/mm2
+(5.88 GPa), and KCAS measured 595 kgf/mm2 (5.83 GPa).
+3.2. Waveguides in NCAS and KCAS
+The diﬀerential interference contrast (DIC) images of the waveg-
+uide cross-sections, written as stated in Section 2, are depicted in
+Figure 3. The KCAS sample exhibits a distinct circular core mor-
+phology across a wide range of inscription feedrates. This mor-
+phology from the microscope images is also evident in the re-
+fractive index maps obtained using a refracted near-ﬁeld (RNF)
+proﬁlometer (Rinck Elektronik) at a wavelength of 635 nm. Ex-
+amples of NCAS and KCAS waveguides written at a feedrate of
+500 mm min−1 are shown in Figure 4. The measured refractive
+index contrasts across the explored parameter space is illustrated
+in Figure 5. For comparison we have included the contrasts mea-
+Figure 3. DIC microscope images of the waveguide cross-sections in the
+NCAS (top row) and KCAS (bottom row) sample as a function of feedrate.
+sured for other commercial glasses using the identical inscrip-
+tion setup and recipe. Commercial silicate glasses used as pro-
+tective glasses for display devices like Corning Gorilla, Schott
+Xensation and Asahi Dragontrail can only produce weak posi-
+tive index changes due to a lack of densiﬁcation. Thus, the re-
+fractive index increase relies on a change in polarizability of the
+glass network. The reasons for poor control over waveguide prop-
+erties for those glasses are discussed in detailed in our previ-
+ous report.[4] With optimized glass compositions it is possible
+to overcome this shortfall as demonstrated by the index contrast
+of NCAS and KCAS being signiﬁcantly higher than that of Go-
+rilla or Dragontrail and reaches values close to traditional boro-
+aluminosilicate glasses such as Corning Eagle2000, EagleXG and
+Schott AF32. Since NCAS and KCAS contain monovalent cations
+the glass is compatible with ion-exchange processes to create
+stress layers, as done for commercial protective display glasses.
+Within the commercial silicate glass family it was identiﬁed
+that upon waveguide formation the glass modiﬁers (alkali and
+alkaline earths) create a densiﬁed (high index change) zone and
+the sole glass former (silicon) cause a rareﬁed (low index change)
+zone. As reported previously, simply raising the glass modi-
+ﬁer content of the glass composition is detrimental to form-
+ing waveguides with high positive index changes.[5] Designing
+the glass composition to have [(Aluminium):(alkali(R) + alkaline
+earth(M))] =
+Al2O3
+Al2O3+(R2O+MO) ratio of ≈0.45 and the silicon content
+to be close to 60 wt.% were the key factors to achieving a high
+index contrast, broad inscription window while maintaining a
+circular morphology.[4] The former factor provides a higher mi-
+gration drive leading to densiﬁcation. Alkaline earths posses a
+higher diﬀusion coeﬃcient at lower melt viscosities.[13] Hence,
+a higher silicon content provides a higher melt viscosity during
+laser inscription, facilitating diﬀusion of alkaline earths during
+waveguide inscription.[14]
+3.2.1. Origin of Refractive Index Change in KCAS
+Spatial maps of the Brillouin frequency shift of the KCAS waveg-
+uides provide direct evidence of localized density changes and/or
+changes in the longitudinal modulus. Figure 6a illustrates the
+spatially resolved BFS across the laser-modiﬁed area. It is evident
+that the laser-induced structural modiﬁcation has red-shifted the
+Brillouin frequency relative to the pristine bulk glass. The largest
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (4 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 4. (a1 and b1) 2D and (a2 and b2) 1D refractive index proﬁles of NCAS and KCAS waveguides inscribed at a feedrate of 500 mm min−1. The 1D
+proﬁles (a2 and b2) represent horizontal line proﬁles taken at the points of maximum positive index change within the 2D proﬁles (a1 and b1).
+observed shift was about −291 MHz. To date only blue-shifts, in-
+creases in the magnitude of BFS, have been reported, for instance
+in ﬂuoride glasses[15] and fused silica.[16] This is the ﬁrst time
+a red-shift has been reported for a femtosecond laser-modiﬁed
+volume (We also acknowledge a concurrent report of a sim-
+ilar redshift in a ﬂuoride glass.[17] However, based on our
+experimental timeline, the result presented in this work repre-
+sent the earliest observed instance of this phenomenon). Despite
+the diﬀerence in the laser-induced BFS, all three glasses actually
+feature an increased refractive index to from a guiding region.
+An increase in refractive index should increase the BFS, accord-
+Figure 5. Refractive index contrast (absolute diﬀerence between the max-
+imum positive index change and the maximum negative index change)
+as a function of inscripiton feedrate for waveguides in the NCAS and
+KCAS glass compared to a range of commerical glasses from the alumi-
+nosilicate (Corning Gorilla 3, Asahi Dragontrail & Xensation) and boro-
+aluminosilicate (Schott AF32, Corning EagleXG & Eagle2000) family.
+ing to the relation BFS = 2n
+𝜆
+√
+M
+𝜌, provided that the square root
+of the ratio between longitudinal modulus and density remains
+⩾1. Backscattered electron microscope images generally provide
+evidences, if the guiding region is characterized by an increase
+in density. Areas of increased density are characterized by an
+increase in intensity/brightness in the backscattered electron
+microscope images. In ﬂuoride glasses, no densiﬁcation was
+observed, explaining the blue-shift. In fused silica the guiding re-
+gion showed areas of both, high and moderate density increases,
+but the BFS still blue-shifted. This blue-shift was attributed to
+the structural reorganization of the glass network after inscrip-
+tion, leading to open or unfulﬁlled networks that are easier to
+compress or expand. This changes the longitudinal modulus,
+which in turn aﬀects the Brillouin frequency shift. Table 2
+summarizes the behavior of BFS and plausible explanations for
+the waveguide-formation in diﬀerent glasses.
+It is interesting to note, that compared to previous reports, as
+shown in Table 2, the Brillouin frequency in KCAS has a net red-
+shift, irrespective of positive or negative refractive index change.
+The spatial map of the full width at half maximum (FWHM) of
+the Brillouin frequency is illustrated in Figure 6b. The scale bar
+and color map is normalized to the bulk FWHM. It is evident that
+the central area, where the high index contrast core is situated, re-
+tains almost the same FWHM as the pristine bulk whereas the
+area surrounding the core shows a broadening and a larger distri-
+bution in FWHM. Broadening of the FWHM is usually expected
+where there is strong bond-breaking and recombination, thus re-
+sulting in a more random glass network which leads to a larger
+distribution of FWHM values.[18]
+Vertical linescans of the BFS across the waveguide cross-
+sections were performed for the waveguides formed at diﬀerent
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (5 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 6. a) BFS and its b) FWHM map of a KCAS waveguide written with a feedrate of 500 mm min−1.
+Table 2. Comparison of BFS shifts for diﬀerent glasses from previous reports. H/ZBLAN[15] and ZBAN[17] are two ﬂuoride glasses that feature positive
+index change waveguides.
+BFS shift in
+Glass
+Δn+ve
+Δn−ve
+Densiﬁcation
+Δn+ve region
+H/ZBLAN[15]
+blue (+172 MHz)
+red (-135 MHz)
+No
+√
+M
+𝜌≥1
+Fused silica[16]
+blue (+400 MHz)
+red (-90 MHz)
+Moderate to high
+Formation of highly compressive open glass network
+ZBAN[17]
+red (-260 MHz)
+red (-150 MHz)
+High
+√
+M
+𝜌≤1
+KCAS
+red (-291 MHz)
+red (-165 MHz)
+High
+√
+M
+𝜌≤1
+quench rates (feedrates), as shown in Figure 7. Similar to the
+area scan (Figure 6) of the 500 mm min−1 KCAS waveguides,
+the Brillouin frequency was net red-shifted irrespective of the in-
+scription feedrate. The location and direction of these linescans
+is indicated in the DIC image of the KCAS waveguide written at
+100 mm min−1, as shown in Figure 8. The maximum BFS rel-
+ative to the unmodiﬁed bulk is associated with the waveguide
+inscribed at the maximum tested feedrate of 3000 mm min−1.
+This structure features the highest magnitude in BFS close to
+its vertical center. This central feature exhibits a monotonically
+decreasing magnitude of BFS with decreasing feedrate. The cor-
+responding BSE images are shown in Figure 8 along with DIC
+images for comparison. The waveguide cores in the BSE images
+of these waveguides exhibit similar behavior to the BFS lines-
+can, where the contrast monotonically decreases with feedrate.
+At a feedrate of 3000 mm min−1, the core shows the brightest
+pixels. The brightness in the BSE images, which is attributed to
+the Z-contrast from densiﬁcation, suggests that strong densiﬁca-
+tion within the core causes the red-shift in BFS, as the numera-
+tor in the BFS equation BFS = 2n
+𝜆
+√
+M
+𝜌increases. With deceasing
+feedrate, the observed reduction in BFS red-shift magnitude cor-
+relates with lower density, consistent with the BSE images. In
+contrast, other glasses, such as Z/HBLAN and fused silica, show
+a blue-shift due to a sole change in bond polarizability without
+any densiﬁcation, driven by the refractive index (n). The negative
+index change zones, common across various glass types, always
+tend to exhibit a red-shift (see Table 2), likely due to the formation
+of a highly compressible network characterized by micro/nano-
+voids. Although these are general trends, a local peak in the ap-
+proximate centre of the waveguides, indicated by black arrows
+in Figure 7, continues to grow toward the negative BFS scale as
+the feedrate increases from 1000 to 3000 mm min−1, and toward
+the positive BFS scale as the feedrate decreases from 200 to 100
+mm min−1. This local peak is entirely absent in the waveguide
+fabricated with a feedrate of 500 mm min−1. An explanation for
+this phenomenon is provided in the next section, along with the
+EPMA analysis.
+Electron probe microanalysis (EPMA) is utilized to understand
+these changes in BFS with respect to potential elemental migra-
+tion, i.e., laser-induced changes in the local glass composition.
+Figure 9 shows the elemental mapping of potassium and cal-
+cium for the KCAS sample at three diﬀerent feedrates. For fee-
+drates ⩾200 mm min−1, both potassium and calcium migrate
+to the core and contribute toward the positive index. Whereas
+for feedrates ⩽200 mm min−1, potassium no longer follows
+the calcium migration. It depletes within the waveguide core
+area and accumulates to form a second concentric ring. Cal-
+cium still migrates to the core resulting in a depleted concentric
+ring surrounding the accumulation area. This explains why the
+BSE shows relatively lower intensity within the core even though
+the DIC image indicates a positive index there. Potassium pos-
+sesses are larger atomic/ionic radius (0.227/0.133 nm) compared
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (6 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 7. Top to bottom vertical line scans of the Brillouin frequency for all investigated KCAS waveguides, shown in second row of Figure 3. The
+propagation direction of the inscription fs-laser is from top to bottom. A growing local peak in both the positive and negative directions of the BFS is
+indicated by black arrows.
+Figure 8. a) Diﬀerential interference contrast microscope images and b) backscattered electron microscope images of KCAS waveguides written with
+diﬀerent feedrates.
+to calcium (0.197/0.099 nm). Hence it provides a larger electron
+beam scattering cross-section compared to calcium resulting in
+greater brightness. Since the acquisition parameters for the elec-
+tron beam probe measurements were identical for all elemental
+migration maps, the observed relative surge in calcium migration
+toward the core explains the increase in index change at slower
+feedrates (Figure 5).
+Figure 9. Elemental migration of calcium and potassium within the
+KCAS waveguide cross-sections written with feedrates of 2000, 500, and
+100 mm min−1, respectively.
+As discussed earlier, the Brillouin area map in Figure 6 for
+the KCAS waveguides shows a distinct local peak in the Brillouin
+frequency shift (BFS) in the center of the positive index change
+region. This peak shifts toward a lower BFS as the feedrate in-
+creases and toward a higher BFS as the feedrate decreases. The
+waveguide written at 500 mm min−1 appears to be a transition
+zone, as no distinct local peak was observed.
+Comparing these observations with the elemental migration
+data from EPMA, the local peak corresponds to the migration
+of both potassium (K) and calcium (Ca). While the BFS re-
+sponse is inﬂuenced by the migration of both elements, the lo-
+cal peak in the center is more strongly associated with potas-
+sium migration. For the waveguide written at 500 mm min−1,
+the positive index change is predominantly due to calcium den-
+siﬁcation, as seen in Figure 9. As the feedrate decreases, potas-
+sium is depleted from the guiding region, likely strengthening
+the calcium bonds. Calcium, with its higher ﬁeld-strength com-
+pared to potassium, forms stronger bonds (CaO2 contributes to
+a stronger network due to calcium’s higher charge density). In
+contrast, potassium, being larger and less electronegative, forms
+weaker bonds. The stronger calcium bonds reduce the com-
+pressibility of the glass network, leading to an increased bulk
+modulus and a corresponding shift in the BFS to higher fre-
+quencies. This eﬀect partially counteracts the overall red shift in
+the BFS.
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (7 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+The dimensions of the central patch in the EPMA data align
+with potassium migration, explaining the inversion in the direc-
+tion of the local BFS peak at diﬀerent feedrates. In summary, the
+increase in refractive index and density within the guiding region
+suggests that variations in the longitudinal modulus are critical
+in determining the central local peak of the BFS.
+4. Waveguide Propagation Losses
+The glass was speciﬁcally melted with high purity (5N) raw mate-
+rials to avoid residual absorption bands due to impurities. More-
+over, the addition of alkaline elements facilitates glass forma-
+tion and polymerisation of the glass network to minimize in-
+trinsic scattering losses. To verify the performance of the glass,
+the insertion losses of long samples, 41.4 mm and 40.4 mm
+for KCAS and NCAS, respectively, were measured at 1310 nm
+and 1550 nm wavelength. At both wavelengths, the light sources
+were of broad spectral bandwidth, asuperluminescence diode at
+1310 nm (Thorlabs S5FC1021S) and an erbium ampliﬁed spon-
+taneous emission source covering 1530–1610 nm (Thorlabs ASE-
+FL7002) with peak spectral power density at ≈1550 nm. Both ex-
+hibit a high power stability and their spectral bandwidth avoids
+Fabry–Perot interferences during testing due to the low spectral
+coherence. For measuring the insertion losses, a generic telecom-
+munication single-mode optical ﬁber (ITU-T G652D compliant)
+was aligned to the input of the waveguides and its alignment op-
+timised in 5-degrees of freedom (X, Y, and Z position as well
+as pitch and yaw) using a motorised alignment stage (Suruga
+Seiki ES6701). The power emerging from the other end of the
+waveguide was captured using a graded-index multimode opti-
+cal ﬁber with 62.5 μm core diameter, 0.275 numerical aperture
+(OM1 standard compliant), and directed onto an optical power
+meter (HP/Agilent 81424A). The alignment of the output multi-
+mode ﬁber was also optimised in 5-degrees of freedom (Suruga
+Seiki ES6701.) Through deliberate transverse misalignment of
+the multimode ﬁber it was veriﬁed that the ﬁber was only captur-
+ing light emerging from the waveguide and no light was present
+in the bulk the sample, as also visible in the clean waveguide
+mode-ﬁeld proﬁles in Figure 10. The gap between the ﬁbers and
+sample were ﬁlled using generic immersion oil for microscopy
+(nD = 1.518) to avoid any Fresnel reﬂection losses and Fabry-
+Perot eﬀects. The insertion loss IL was calculated from IL = 10
+× Log10(Pout/Pin), where Pin is the power measured exiting the in-
+put single-mode ﬁber pigtail prior to alignment and Pout is the
+power measured at the output of the multimode ﬁber pigtail. It
+was assumed that the multimode ﬁber pigtail is loss-less. The in-
+put and output powers where measured using the same optical
+power meter avoid introducing calibration errors between diﬀer-
+ent power meters. Pin was measured before and after alignment
+and found to be stable to better than ±0.01 dBm. Per deﬁnition,
+the insertion loss IL contains all loss-contributing factors such
+as propagation loss PL and any coupling losses at the input and
+output of the waveguides. The IL is deﬁned as IL = PL × L +
+CL, where L is the length of the sample. The coupling losses CL
+encompass losses from the mismatch in electric-ﬁeld proﬁle be-
+tween the waveguide and ﬁber, any losses from transverse and
+angular misalignment between waveguide and ﬁber was well as
+any Fresnel reﬂection losses due to refractive index mismatches
+at the interfaces. Consequently, the propagation losses can be cal-
+culated as PL = (IL −CL)/L. Accurate determination of the cou-
+pling losses is challenging, as it requires detailed knowledge of
+the waveguide and ﬁber electric-ﬁeld proﬁles in amplitude and
+phase for evaluating the mode-overlap integral and as well as
+knowledge of any transverse and angular misalignment. For sim-
+plicity, it is assumed CL = 0 and hence according to the formula
+for the propagation losses, for CL = 0 the resulting propagation
+loss values are an upper bound of the true propagation losses.
+Moreover, it was noticed that a small percentage (<5%) of cross-
+coupling occurred between neighboring parallel waveguides due
+to their proximity of 50 μm over the length of the sample. Light,
+that coupled to the neighboring waveguide, was not captured by
+the 62.5 μm core diameter multimode optical ﬁber and hence re-
+sults in a slight overestimation of the true insertion and prop-
+agation losses. Nevertheless, the minimum measured insertion
+loss for NCAS was −0.47 ± 0.01 dB at an inscription feedrate
+of 500 mm min−1 and a wavelength of 1310 nm. For KCAS the
+minimum insertion loss was even lower at a value of −0.08 ±
+0.01 dB at 1310 nm using 200 mm min−1 inscription feedrate. For
+NCAS, these values correspond to propagation losses of −0.117
+± 0.003 and −0.179 ± 0.003 dB cm−1 at 1310 nm and 1550 nm,
+respectively, as shown in Figure 10. The lower insertion losses of
+KCAS equate to propagation losses of −0.020 ± 0.003 and −0.037
+± 0.003 dB cm−1 at 1310 and 1550 nm, respectively.
+The near-ﬁeld proﬁles of the waveguides were measured at
+1310 and 1550 nm using a InGaAs camera to verify the modal
+content. For optimum alignment with maximum power trans-
+mission the waveguides exhibited a circular, Gaussian-like mode
+concentrated to the centre of the waveguide core and well
+matched to the single-mode ﬁber. At longer wavelength and with
+decreasing index contrasts (see Figure 5 for the measured refrac-
+tive index contrasts) an increasing mode-ﬁeld diameter was ob-
+served. For instance, KCAS features the hightest index contrast
+at 200 mm min−1 with a mode-ﬁeld diameter of 8.7 × 9.7 μm at
+1550 nm, which increase to 14.9 × 17.0 μm at 2000 mm min−1
+feedrate, where the refractive index contrast has dropped from
+10 × 10−3 to 6 × 10−3 (Figure 5). Thus a greater fraction of the
+light was guided in the heat-aﬀected zone, surrounding the cen-
+tral core. Through deliberate misalignment of the injection ﬁber,
+light was injected into the circular heat-aﬀected zone, exhibiting
+various diﬀerent near-ﬁeld proﬁles depending on the alignment.
+Using thermal annealing, the circular heat-aﬀected zone can be
+removed to make the waveguides truly single-mode independent
+of the injection conditions.[19] However, this will reduce the re-
+fractive index contrast by ≈2 × 10−3, the refractive index contrast
+of the heat aﬀected zone, as shown in Figure 4 a2,b2, and lead to
+increased bend losses.
+These measured propagation loss values for NCAS and
+in particular KCAS compare favorably to other laser-written
+waveguides. Some of the lowest propagation losses for single-
+mode waveguides in bulk glass reported to date, with a value
+of 0.053 dB cm−1 at 1550 nm, were demonstrated in Corning
+Gorilla glass (exact type unknown).[20] The waveguides were
+fabricated in a similar regime (1 MHz laser repetition rate
+and rapid feedrates) as in this report and exhibit a similar, but
+signiﬁcantly more elliptical morphology with a much larger 13
+× 35 μm sized central core. This suggests that these single-
+mode waveguides are of low index contrast and numerical
+aperture, making them unsuitable for devices requiring tight
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (8 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 10. Measured propagation losses as a function of inscription feedrate for NCAS and KCAS at 1310 and 1550 nm wavelength, respectively. The
+pictures at the bottom show the measured near-ﬁeld proﬁles for the lowest loss KCAS and NCAS waveguides in comparison to the single-mode optical
+ﬁber. The stated mode-ﬁeld diameters correspond to the 4-sigma value (ISO11146) in the horizontal and vertical direction, respectively, while the values
+in brackets show the 1/e2 diameter based on ﬁtting a Gaussian function. The scale bar is 10 μm.
+bends. In another Corning aluminosilicate glass, Corning
+Willow, Huang et al. reported propagation losses of 0.11 dB
+cm−1 at 1550 nm measured using optical frequency domain
+reﬂectometry.[21] The waveguides were inscribed using a 250 kHz
+repetition rate laser and slit beam-shaping.[22] The propagation
+losses of laser-written single-mode optical waveguides in the
+widely used Corning EagleXG boro-aluminosilicate glass are on
+the order of 0.18 dB cm−1 at 1550 nm wavelength,[23] limited
+by the absorption of iron impurities, intrinsic to this technical
+glass.[24]
+Functional photonic integrated circuits also require waveg-
+uide bends. Hence, the overall loss performance of a photonic
+integrated circuit is not only dependent on the linear propaga-
+tion losses of the waveguides, but also on their bend losses.
+The minimum permissible bend radius determines the compact-
+ness and maximum achievable integration density of a photonic
+waveguide platform. The bend losses for the fundamental mode
+were calculated using the measured refractive index proﬁles (see
+Figure 4 b1 for a refractive index proﬁle example) and a commer-
+cial software package (Synopsy RSoft FemSIM). The refractive
+index proﬁles were measured at a wavelength of 635 nm. How-
+ever, it has been shown that the refractive index contrast of fem-
+tosecond laser-inscribed material modiﬁcations is wavelength
+dependent.[25] Waveguides based on localized changes in compo-
+sition are expected to exhibit a diﬀerent refractive index disper-
+sion compared to the pristine bulk glass, similar to compositional
+changes introduced through dopants.[26] Therefore, a previously
+determined correction factor of 0.76 was applied to correct for the
+index diﬀerence measured using the RNF method at 635 nm and
+the refractive index contrast at 1550 nm. This correction factor
+was obtained empirically for a commercial boro-aluminosilicate
+glass (Corning EagleXG) by simulating bend losses based on
+RNF-measured index proﬁles and comparing them to experi-
+mentally obtained bend losses.[23] The same correction factor was
+also used for the simulation at 1310 nm. The bend losses of the
+KCAS waveguides at 1310 and 1550 nm as a function of inscrip-
+tion feedrate are shown in Figure 11 and the minimum permis-
+sible bend radii for 0.1 and 1 dB cm−1 loss are summarized in
+Table 3. The bend loss values only reﬂect the bending-induced
+losses and exclude any linear propagation losses.
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (9 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+Figure 11. Simulation of the fundamental mode bend loss for the KCAS waveguides at wavelengths of a) 1310 nm and b) 1550 nm as a function of bend
+radius.
+Bend losses are sensitive to the refractive index contrast. The
+lowest bend losses and thus smallest bend radii are possible for
+a feedrate of 200 mm min–1, which corresponds to the largest
+refractive index contrast (see Figure 5). At this feedrate, bend
+radii should to be larger than 8.0 and 7.1 mm to keep the bend
+losses below 0.1 and 1 dB cm−1, respectively, at a wavelength of
+1310 nm. At 1550 mm, due to the longer wavelength, slightly
+larger bend radii must be used, with values of 10.3 mm for
+0.1 dB cm−1 bend loss and 8.8 mm for 1 dB cm−1. Waveguides
+inscribed at 2000 mm min−1 feedrate feature the lowest refrac-
+Table 3. Summary of the simulated minimum bend radii in KCAS for dif-
+ferent feedrates to keep the bend losses below 0.1 and 1 dB cm−1 at wave-
+lengths of 1310 and 1550 nm.
+1310 nm
+1550 nm
+Feedrate (mm min−1)
+0.1 dB cm−1
+1 dB cm−1
+0.1 dB cm−1
+1 dB cm−1
+100
+10.5 mm
+9.5 mm
+13.8 mm
+12.2 mm
+200
+8.0 mm
+7.1 mm
+10.3 mm
+8.8 mm
+500
+10.1 mm
+8.8 mm
+12.7 mm
+10.7 mm
+1000
+13.7 mm
+12.3 mm
+17.5 mm
+15.0 mm
+2000
+25.6 mm
+19.3 mm
+30.1 mm
+22.5 mm
+tive index contrast. Consequently, the bend radii nearly 3× larger
+than at 200 mm min−1 are required to limit bend losses.
+These bend loss are similar to reports for femtoscond laser-
+written waveguide. For instance, Lee et al. demonstrated reduced
+bend losses in laser-written waveguides by exploiting micro-
+cracks and achieved minimum radii of curvature for 1 dB cm−1
+bend loss of 8.4 and 10 mm at 1310 and 1550 nm, respectively,
+in fused silica glass.[27] In Corning EagleXG a two-step inscrip-
+tion process was demonstrated to maximize the waveguide re-
+fractive index contrast. Using the twos-step inscription process,
+the radius for 1 dB cm−1 bend loss reduced to 3.5 at 1550 nm
+wavelength compared to 11 mm for single-step inscription.[23] At
+a shorter wavelength of 920 nm, minium radii of curvatures to
+maintain a maximum bend loss of 0.1 and 1 dB cm−1 of 30 and
+14 mm, respectively, have been reported in fused silica.[28]
+5. Conclusion
+A comprehensive investigation was conducted on the fabrication
+and characterization of waveguides using a novel glass composi-
+tion to address the limitations observed in commercial glasses
+with respect to losses, magnitude of index change and parameter
+window for ultrafast laser inscription. The study presents two
+key custom glass compositions, NCAS and KCAS, exhibiting
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (10 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.advancedsciencenews.com
+www.advopticalmat.de
+promising
+optical,
+thermal,
+and
+mechanical
+properties.
+These glasses were meticulously formulated with a par-
+ticular
+focus
+on
+monovalent
+sodium
+and
+potassium
+content,
+enabling
+ion-exchange
+readiness
+for
+chemical
+strengthening processes akin to commercial display cover
+glass. Experimental results underscored the superior per-
+formance
+of
+these
+novel
+glasses
+in
+generating
+waveg-
+uides
+with
+controlled
+morphology
+and
+reduced
+losses.
+Notably, the waveguide propagation losses of −0.020 ± 0.003 and
+−0.037 ± 0.003 dB cm−1 at key optical wavelengths of 1310 nm
+and 1550 nm, respectively, signiﬁcantly surpass prior reports
+using commercial glasses. The investigation elucidated the
+fundamental role of glass composition in dictating waveguide
+properties. Designing the glass composition with precise ratios,
+especially between aluminium and alkali/alkaline earth compo-
+nents, proved critical in achieving optimal refractive index and
+circular core morphology. Additionally, the role of silicon content
+close to 60 wt.% was highlighted in maintaining the ability for
+signiﬁcant ion migration to facilitate a densiﬁcation-induced
+refractive index change. An intriguing observation surfaced in
+the study of waveguides fabricated in the KCAS glass, revealing
+a distinctive red-shift in Brillouin frequency shift (BFS) within
+the laser-modiﬁed region. This red-shift, not previously observed
+in any femtosecond laser modiﬁed material, signiﬁed a localized
+density change or alterations in the longitudinal modulus.
+Furthermore, electron probe microanalysis (EPMA) provided
+insights into the migration behavior of elements, particularly
+potassium and calcium, inﬂuencing refractive index changes
+within the waveguides. The investigation’s depth and precision,
+especially in correlating elemental migration patterns with
+Brillouin frequency shifts, oﬀer substantial contributions to
+understanding the complex dynamics governing refractive index
+modiﬁcations in laser-inscribed waveguides. This comprehen-
+sive approach highlights the intricate interplay between glass
+composition, elemental migration, and resulting optical proper-
+ties, paving the way for tailored design strategies in fabricating
+high-performance integrated photonics circuits.
+Acknowledgements
+This work was performed in-part at the OptoFab node of the Australian
+National Fabrication Facility, utilizing NCRIS and NSW state government
+funding. The authors acknowledge the use of facilities supported by
+Microscopy Australia at the Electron Microscope Unit within the Mark
+Wainwright Analytical center at UNSW Sydney. S. G. acknowledges fund-
+ing by the Australian Research Council Discovery Program under grant
+FT200100590. I. K. and H. M. are supported by the Australian Research
+Council Centre of Excellence in Optical Microcombs for Breakthrough Sci-
+ence (CE230100006).
+Conﬂict of Interest
+The authors declare no conﬂicts of interest.
+Data Availability Statement
+The data that support the ﬁndings of this study are available from the cor-
+responding author upon reasonable request.
+Keywords
+Brillouin scattering, electron probe microanalysis, photonic integrated cir-
+cuits, refractive index engineering, ultra-low loss optical waveguides, ul-
+trafast light–matter interaction
+Received: January 25, 2025
+Revised: February 13, 2025
+Published online: March 7, 2025
+[1] G. Corrielli, A. Crespi, R. Osellame, Nanophotonics 2021, 10, 3789.
+[2] D. Tan, Z. Wang, B. Xu, J. Qiu, Adv. Photonics 2021, 3, 024002.
+[3] P. J. Winzer, D. T. Neilson, A. R. Chraplyvy, Opt. Express 2018, 26,
+24190.
+[4] T. T. Fernandez, S. Gross, K. Privat, B. Johnston, M. Withford, Adv.
+Funct. Mater. 2022, 32, 2103103.
+[5] T. T. Fernandez, S. Gross, A. Arriola, K. Privat, M. J. Withford, APL
+Mater. 2021, 9, 121109.
+[6] D. Sykes, J. Kubicki, American Minerologist 1996, 81, 265.
+[7] F. Galeener, Solid State Commun. 1982, 44, 1037.
+[8] F. Palombo, D. Fioretto, Chem. Rev. 2019, 119, 7833.
+[9] C. Yang, Z. Wang, K. Xiao, N. Ushakov, S. Kumar, X. Li, R. Min,
+Biomed. Opt. Express 2024, 15, 1630.
+[10] J. Lapointe, F. Parent, E. S. de Lima Filho, S. Loranger, R. Kashyap,
+Opt. Lett. 2015, 40, 5654.
+[11] Y. Liu, A. M. Rollins, R. M. Levenson, F. Fereidouni, M. W. Jenkins,
+Commun. Biol. 2021, 4, 334.
+[12] J. F. C. B. Ramalho, L. D. Carlos, P. S. André, R. A. S. Ferreira, Adv.
+Photonics Res. 2021, 2, 2000211.
+[13] D. B. Dingwell, S. L. Webb, Eur. J. Mineral. 1990, 2, 427.
+[14] T. T. Fernandez, S. Gross, A. Arriola, K. Privat, M. J. Withford, Opt.
+Express 2020, 28, 10153.
+[15] T. T. Fernandez, B. Johnston, S. Gross, S. Cozic, M. Poulain, H.
+Mahmodi, I. Kabakova, M. Withford, A. Fuerbach, Sci. Rep. 2022, 12,
+14674.
+[16] T. T. Fernandez, B. Johnston, H. Mahmodi, K. Privat, I. Kabakova, S.
+Gross, M. Withford, A. Fuerbach, APL Photonics 2022, 7, 126106.
+[17] T. T. Fernandez, Y. Hwang, H. Mahmodi, D. Otten, L. Plenecassagne,
+S. Cozic, S. Gross, I. Kabakova, M. Withford, M. Poulain, A. Fuerbach,
+D. Lancaster, 2024, https://arxiv.org/abs/2409.07674.
+[18] S. Locker, S. Goyal, M. E. McKenzie, S. K. Sundaram, C. Ungaro, Sci.
+Rep. 2021, 11, 1.
+[19] A. Arriola, S. Gross, N. Jovanovic, N. Charles, P. G. Tuthill, S. M.
+Olaizola, A. Fuerbach, M. J. Withford, Opt. Express 2013, 21, 2978.
+[20] J. Lapointe, M. Gagné, M.-J. Li, R. Kashyap, Opt. Express 2014, 22,
+15473.
+[21] S. Huang, M. Li, K. P. Chen, S. M. Garner, M.-j. Li, in: Opti-
+cal Fiber Communication Conference. OSA, Washington, D.C., ISBN
+978-1-55752-993-0, ISSN 21622701, 2014, M3K.4, https://www.
+osapublishing.org/abstract.cfm?uri=OFC-2014-M3K.4.
+[22] M. Ams, G. D. Marshall, D. Spence, M. J. Withford, Opt. Express 2005,
+13, 5676.
+[23] A. Ross-Adams, T. T. Fernandez, M. Withford, S. Gross, Light: Ad-
+vanced Manufacturing 2024, 5, 52.
+[24] T. Meany, S. Gross, N. Jovanovic, A. Arriola, M. J. Steel, M. J. Withford,
+Appl. Phys. A 2014, 114, 113.
+[25] J. Lapointe, J.-P. Bérubé, Y. Ledemi, A. Dupont, V. Fortin, Y.
+Messaddeq, R. Vallée, Light: Sci. Appl. 2020, 9, 64.
+[26] J. W. Fleming, Appl. Opt. 1984, 23, 4486.
+[27] T. Lee, Q. Sun, M. Beresna, G. Brambilla, Sci. Rep. 2021, 11, 23770.
+[28] N. Skryabin, S. Zhuravitskii, I. Dyakonov, S. Straupe, A. Kalinkin, S.
+Kulik, Phys. Rev. Appl. 2024, 22, 064079.
+Adv. Optical Mater. 2025, 13, 2403427
+2403427 (11 of 11)
+© 2025 The Author(s). Advanced Optical Materials published by Wiley-VCH GmbH
+ 21951071, 2025, 20, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427 by Macquarie University, Wiley Online Library on [28/08/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,51 @@
+[0001]
+第一章 绪论
+1.1 光互连技术背景
+1.1.1 光互连技术优势
+数据中心和高性能计算系统需要在计算、存储及交换设备之间传输大量数据，互连带宽逐渐成为影响系统性能的因素。高速电互连受到导体和介质损耗的限制，走线与连接器的不连续性还会引起反射和码间干扰。增加均衡和中继可以改善信号质量，但会增加功耗与电路复杂度；并行通道增多也会加剧串扰和布线空间压力[1]。
+光互连具有传输容量大、抗电磁干扰和支持波分复用等特点。Corning SMF-28 Ultra光纤在1550 nm的最大衰减为0.18 dB/km，体现了通信光纤的长距离传输优势[2]。板级与封装级光连接则更关注接口密度、耦合和弯曲损耗。光互连的能耗收益需要计入光源及光电转换，并结合距离和速率比较，其发展也推动了短距离、高密度光通道的集成。
+1.1.2 光互连技术发展趋势
+光互连已由长距离通信扩展到机柜间、板间及封装周边。Google Jupiter通过光路交换与软件定义网络调整聚合块之间的连接，体现了光连接在数据中心网络中的作用[3]。共封装光学（CPO）则将光引擎移近交换或计算芯片，以缩短高速电走线。Intel于2024年展示的光I/O芯粒，每方向支持64个32 Gb/s通道，采用8对光纤、每纤8个波长，双向汇总带宽约4 Tb/s[4]。
+光学接口逐渐接近计算芯片后，光通道的组织和阵列适配更加重要。动态光路交换负责运行期间改变连接关系，固定光波导则按预定映射连接端口。本课题关注后一类问题，研究在有限空间内实现高密度固定光连接的方法。
+1.1.3 高密度板级光互连研究现状
+聚合物波导能够与电路板或封装基板集成，是板级光互连的重要研究方向。Van Asch等于2025年验证了硅光芯片与聚合物波导的异构集成，在O波段实现氮化硅波导至聚合物波导约1 dB的耦合损耗[5]。光纤阵列和Fiber Shuffle也已用于高密度连接，其中Shuffle按指定关系重排纤序。Molex采用自动FlexPlane工艺的产品系列覆盖72至6400根光纤，说明高纤数固定重排已有成熟实现途径[6]。
+玻璃波导可将光路集成到基板中。Corning的Brusberg等报道了包含超过1024条波导互连的离子交换玻璃电路[7]。飞秒激光直写则能够沿焦点轨迹在玻璃内部形成导光区域，为阵列换序和空间避让提供连续三维自由度，其损耗与加工效率取决于材料及扫描条件[8]。Castro等已利用三维直写芯片实现折叠Clos连接，并开展400 Gb/s业务表征[9]。这些成果提供了器件基础，也提出了大量波导如何合理排布的设计需求。
+国内研究也关注三维器件与接口装配。Yu等制备的四通道玻璃扇入扇出器件，在1550 nm条件下获得组装后平均0.63 dB的插入损耗[10]。这说明端面耦合与装配同样影响互连质量。高通道设计除考虑路径本身，还需适配外部光纤阵列，并评估逐线扫描的加工代价。
+1.2 光波导智能排布技术背景
+1.2.1 高密度光波导智能排布需求
+光背板、光纤重排和阵列扇入扇出通常具有固定端口，而连接顺序可能与空间顺序不同。通道增多后，人工逐条设计难以同时兼顾后续路径的可用空间和整体损耗。自动布线需要在满足端口位置、连接方向、最小间距和最小弯曲半径的条件下，提高布通率并控制路径长度、交叉与串扰。
+三维排布可将投影相交的路径沿高度方向分离，如图1-1所示，但升降仍需预留弯曲过渡空间。因此，系统需要生成符合物理约束的路径，并检验最终几何，而不只是完成CAD绘图。
+图1-1 二维交叉与三维空间分离示意（依据文献[11]、[12]的设计原则自绘）
+1.2.2 光波导自动布线技术研究现状
+电子布线中的迷宫搜索、通道分配和拆线重布为光波导排布提供了基础。Lee提出的迷宫算法通过扩展可达区域寻找路径，是网格布线的代表方法[13]。光波导还需考虑弯曲和交叉损耗，因此需要结合光学几何改造搜索与评价方式。
+黄志杰针对二维多模聚合物波导，以多重无向图表示接口关系，通过条带分配、路径排序和弯曲连接构造布局，并减少不利交叉[14]。相关论文报告了150 mm×150 mm区域内512通道的自动排布[15]。其固定端口建模和损耗评价可供本课题借鉴，三维玻璃路径则需进一步处理高度变化及空间间距。
+这一方法先安排直波导，再用弯曲段连接，降低了平面几何设计的复杂度。扩展到三维后，还需决定高度避让的位置和过渡长度，并检查升降段与其余路径的空间关系，原有二维通道分配不能直接代替这些决策。
+三维光路设计已有实际研究。Charles等研究圆弧与样条构成的光程匹配路径，并加工八通道器件进行干涉验证[11]；Yoo等介绍了兼顾等光程、最小曲率半径和间距的三维设计工具，实现了1×256线阵至16×16阵列的转换[12]。Ling、Yuan和Yoo又报道了采用自动三维路由算法设计的多芯光纤扇入扇出器件，但现有摘要未披露完整算法及规模[16]。
+平面光子电路的自动布线也逐渐考虑曲线几何。APR及后续LiDAR采用曲率感知A*搜索，联合处理端口接入、交叉和拥塞[17][18]。LiDAR 2.0预印本的基准已包含1024及8195条内部连接，表明千连接规模已有算法先例[19]。Deng等进一步将多损耗代价、弯曲前瞻和终端规划用于硅光路由[20]。这些搜索和优化思路值得借鉴，但其平面硅光参数需要根据三维玻璃工艺重新建立。
+这些研究分别侧重光程匹配、阵列转换或平面电路路由，其连接数也具有不同含义。本课题需要围绕独立玻璃波导建立统一的端口和工艺条件，再比较布通率、最坏损耗与运行时间，以评价方法的实际适用性。
+1.2.3 三维光波导排布面临的主要问题
+二维向三维扩展需要构造连续的空间曲线。高度避让能够减少平面冲突，也会增加路径长度和局部曲率，需要在相同端口与工艺条件下比较其收益。几何检验应计算三维中心线的局部曲率和真实最近距离，并检查端面方向、玻璃边界及加工深度，避免仅凭投影或可视化判断可制造性。
+千通道设计还需协调布线顺序、空间分配和冲突检测，兼顾布通率与计算效率。本课题以1024条独立波导为规模目标，用于考察算法可扩展性，通道数本身不作为首创。布局评价还应考虑传播、弯曲及耦合损耗，以及扫描长度、重复次数和运动限制。相关参数需结合本课题工艺标定，模型估算与实测性能应明确区分。
+1.3 本章小结
+本章介绍了光互连的发展背景和高密度光连接需求，梳理了二维聚合物排布、三维光路设计及曲率感知自动布线的进展。本课题拟面向1024通道三维玻璃波导，研究空间路径生成、物理约束检验与加工评价。第二章将介绍相应的几何、损耗及自动布线理论基础。
+参考文献
+D. A. B. Miller. Device Requirements for Optical Interconnects to Silicon Chips[J]. Proceedings of the IEEE, 2009, 97(7): 1166-1185. DOI: 10.1109/JPROC.2009.2014298.
+Corning. Corning SMF-28 Ultra Optical Fiber: PI1424[R/OL]. 2025. [2026-10-29]. https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1424-AEN.pdf.
+L. Poutievski, O. Mashayekhi, J. Ong, et al. Jupiter Evolving: Transforming Google's Datacenter Network via Optical Circuit Switches and Software-Defined Networking[C]//Proceedings of the ACM SIGCOMM 2022 Conference. ACM, 2022: 66-85. DOI: 10.1145/3544216.3544265.
+Intel. Intel Demonstrates First Fully Integrated Optical I/O Chiplet[EB/OL]. 2024-06-26. [2026-10-29]. https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-first-integrated-optical-io-chiplet.html.
+J. Van Asch, J. Missinne, J. He, et al. Low-loss integration of high-density polymer waveguides with silicon photonics for co-packaged optics[J]. Optica, 2025, 12(6): 821-830. DOI: 10.1364/OPTICA.559260.
+Molex. OptoConnect Aggregation Fiber Shuffle Boxes: 987651-1657[R/OL]. [2026-10-29]. https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/datasheets/987651-1657.pdf.
+L. Brusberg, M. Granados-Baez, R. D. Schilling, et al. Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits[J]. IEEE Transactions on Components, Packaging and Manufacturing Technology, 2025, 15(8): 1614-1624. DOI: 10.1109/TCPMT.2025.3526500.
+J. Li, C. Cao, Y. Qiu, et al. Optical Waveguides Fabricated via Femtosecond Direct Laser Writing: Processes, Materials, and Devices[J]. Advanced Materials Technologies, 2023, 8(18): 2300620. DOI: 10.1002/admt.202300620.
+J. Castro, B. Kose, R. Reid, et al. Photonic Chip with Embedded Data Center Fabric[C]//Optical Fiber Communication Conference (OFC) 2025. Optica Publishing Group, 2025: W2A.36. DOI: 10.1364/OFC.2025.W2A.36.
+F. Yu, L. Ma, L. Bai, et al. Fully-assembled low-loss fan-in/fan-out device by laser direct writing for coupled-core fiber[J]. Optics & Laser Technology, 2026, 194: 114521. DOI: 10.1016/j.optlastec.2025.114521.
+N. Charles, N. Jovanovic, S. Gross, et al. Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides[J]. Applied Optics, 2012, 51(27): 6489-6497. DOI: 10.1364/AO.51.006489.
+S. J. B. Yoo, B. Guan, R. P. Scott. Heterogeneous 2D/3D photonic integrated microsystems[J]. Microsystems & Nanoengineering, 2016, 2: 16030. DOI: 10.1038/micronano.2016.30.
+C. Y. Lee. An Algorithm for Path Connections and Its Applications[J]. IRE Transactions on Electronic Computers, 1961, EC-10(3): 346-365. DOI: 10.1109/TEC.1961.5219222.
+黄志杰. 面向板级高速光互连应用的光波导智能排布技术研究[D]. 上海: 上海交通大学, [出版年不详].
+Z. Huang, L. Ma, W. Kuang, et al. Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect[C]//2020 Opto-Electronics and Communications Conference (OECC). IEEE, 2020: 1-3. DOI: 10.1109/OECC48412.2020.9273659.
+Y. C. Ling, S. Yuan, S. J. Ben Yoo. Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration[C]//Optical Fiber Communication Conference (OFC) 2021. Optica Publishing Group, 2021: Th1A.37. DOI: 10.1364/OFC.2021.Th1A.37.
+H. Zhou, K. Zhu, J. Gu. Automated Curvy Waveguide Routing for Large-Scale Photonic Integrated Circuits[EB/OL]. 2024. [2026-10-29]. https://arxiv.org/html/2410.01260v1. arXiv:2410.01260v1.
+H. Zhou, K. Zhu, J. Gu. LiDAR: Automated Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits[C]//Proceedings of the 2025 International Symposium on Physical Design. ACM, 2025: 64-72. DOI: 10.1145/3698364.3705355.
+H. Zhou, H. Yang, Z. Yin, et al. LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits[EB/OL]. 2025. [2026-10-29]. https://arxiv.org/html/2505.17239v1. arXiv:2505.17239v1.
+J. Deng, X. Tang, K. Fan, et al. Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect[J]. Journal of Lightwave Technology, 2025, 43(15): 7208-7218. DOI: 10.1109/JLT.2025.3566775.

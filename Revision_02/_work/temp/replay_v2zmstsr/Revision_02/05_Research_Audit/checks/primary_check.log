@@ -1,0 +1,16 @@
+Source records verified 122
+Map, cold source and manual assignments verified
+Construction receipts [('initial', 1024, 1848), ('seed11', 1024, 1866), ('seed23', 1022, 1866), ('seed37', 1023, 1854), ('seed51', 1024, 1870)]
+Lineage 56 verified inputs including 9427 unique routes
+Figure inputs, poses and reference format verified
+Port-matched route library and optical selectors verified 1.0466030224956082 1.0222895317844272
+V 1.0399699181117843 2.3403551048383093 623 155.05422759739247 0.7892729636645404
+Z8204 1.3208317661767721 3.0413380817588647 644 157.45728926990623 0.7427297270916743
+O0 0.8041130909709607 1.4272062917454522 610 126.05663700799728 0.8324303468785257
+O2 0.7955218278285335 1.3944207920416587 610 126.16162711553517 0.8340289706120362
+Audited gains {'original': 'V', 'alternative': 'O0', 'mean_reduction_db': 0.23585682714082357, 'propagation_db': 0.1415897977997811, 'crossing_db': 0.07796682339209586, 'bends_and_height_changes_db': 0.0163002059489466, 'propagation_share': 0.600320963849996, 'crossing_share': 0.3305684399186123, 'bends_and_height_changes_share': 0.06911059623139168, 'equal_input_relative_increase': 0.05467992089024376}
+Board metrics verified.
+Six leads and matched route-610 component costs verified
+Archived 12499 recipes, 10403 component keys and 9427 x 22 costs
+Reconstructed 207,394 integer prices across all 22 profiles, including 19 original response ledgers.
+265 source records matched. Optical and height certificates exported.

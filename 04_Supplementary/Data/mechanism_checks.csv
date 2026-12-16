@@ -1,0 +1,18 @@
+model,quantity,value
+legacy,"change in mean loss, dB",-0.017749117971887385
+legacy,"relative decrease in crossing term, %",15.412045926187313
+legacy,"relative decrease per arm, %",17.37010041863676
+legacy,"per-arm decrease needed to break even for crossing term, %",2.314814814814814
+legacy,"fraction of crossing saving from <=20 deg, %",79.64262447036582
+v3,"matched mean control excess loss, dB",0.17457055763046875
+v3,"matched mean replacement excess loss, dB",0.11013109999916143
+v3,"matched mean contrast, dB",-0.06443945763130728
+v3,matched cases with lower cost,8.0
+v3,"O2 - O1 mean loss, dB",6.047824846633354e-05
+v3,"O2 - O0 P99, dB",0.012959029174093972
+v3,"O2 - O0 worst loss, dB",-0.03278549970379352
+v3,"O0 to O2, percent change in mean linear power",0.19204294263237554
+v3,"O3 - O1 mean loss, dB",-0.0023451293086007574
+v3,O2 - O0 favorable peak cases,11.0
+geometry,"Fifty-micron shift at R15, footprint in mm",1.7313289693180787
+geometry,"Threshold a at R15, mm",6.213203435596427

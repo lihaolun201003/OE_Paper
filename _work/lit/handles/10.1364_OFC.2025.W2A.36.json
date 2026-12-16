@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1364/OFC.2025.W2A.36",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://opg.optica.org/abstract.cfm?URI=OFC-2025-W2A.36"
+   },
+   "ttl": 86400,
+   "timestamp": "2025-06-03T14:57:24Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20250603103427"
+   },
+   "ttl": 86400,
+   "timestamp": "2025-06-03T14:57:24Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1364",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2025-06-03T14:57:24Z"
+  }
+ ]
+}

@@ -1,0 +1,789 @@
+{
+ "id": "https://openalex.org/W2097381560",
+ "doi": "https://doi.org/10.1109/tmtt.2007.914637",
+ "title": "Exact Equivalent Straight Waveguide Model for Bent and Twisted Waveguides",
+ "display_name": "Exact Equivalent Straight Waveguide Model for Bent and Twisted Waveguides",
+ "alternate_titles": [],
+ "publication_year": 2008,
+ "publication_date": "2008-01-01",
+ "publication_date_precision": "year",
+ "ids": {
+  "openalex": "https://openalex.org/W2097381560",
+  "doi": "https://doi.org/10.1109/tmtt.2007.914637",
+  "mag": "2097381560"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/tmtt.2007.914637",
+  "doi": "https://doi.org/10.1109/tmtt.2007.914637",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/tmtt.2007.914637",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S198879913",
+   "display_name": "IEEE Transactions on Microwave Theory and Techniques",
+   "issn_l": "0018-9480",
+   "issn": [
+    "0018-9480",
+    "1557-9670"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320754",
+   "host_organization_name": "IEEE Microwave Theory and Techniques Society",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320754",
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "IEEE Microwave Theory and Techniques Society",
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "IEEE Transactions on Microwave Theory and Techniques",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2097381560"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://orbit.dtu.dk/en/publications/5dd9e9f6-538d-495c-82c0-ae706bd0bb5e",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5044401235",
+    "display_name": "Dzmitry M. Shyroki",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I96673099",
+     "display_name": "Technical University of Denmark",
+     "ror": "https://ror.org/04qtj9h94",
+     "country_code": "DK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I96673099"
+     ]
+    }
+   ],
+   "countries": [
+    "DK"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Dzmitry M. Shyroki",
+   "raw_affiliation_strings": [
+    "Department of Communications, Optics and Materials, Technical University of Denmark, Lyngby, Denmark",
+    "Tech. Univ. of Denmark, Kgs Lyngby"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Communications, Optics and Materials, Technical University of Denmark, Lyngby, Denmark",
+     "institution_ids": [
+      "https://openalex.org/I96673099"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Tech. Univ. of Denmark, Kgs Lyngby",
+     "institution_ids": [
+      "https://openalex.org/I96673099"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5044401235"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I96673099"
+ ],
+ "apc_list": {
+  "value": 2645,
+  "currency": "USD",
+  "value_usd": 2645
+ },
+ "apc_paid": null,
+ "fwci": 3.9311,
+ "has_fulltext": false,
+ "cited_by_count": 40,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.93084782,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 91,
+  "max": 92
+ },
+ "biblio": {
+  "volume": "56",
+  "issue": "2",
+  "first_page": "414",
+  "last_page": "419"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10262",
+  "display_name": "Microwave Engineering and Waveguides",
+  "score": 0.8065999746322632,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10262",
+   "display_name": "Microwave Engineering and Waveguides",
+   "score": 0.8065999746322632,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11263",
+   "display_name": "Electromagnetic Simulation and Numerical Methods",
+   "score": 0.09809999912977219,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.041099999099969864,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/waveguide-bends",
+   "display_name": "waveguide bends",
+   "score": 0.8799999952316284
+  },
+  {
+   "id": "https://openalex.org/keywords/twisted-waveguides",
+   "display_name": "twisted waveguides",
+   "score": 0.996999979019165
+  },
+  {
+   "id": "https://openalex.org/keywords/curved-waveguides",
+   "display_name": "curved waveguides",
+   "score": 0.7110000252723694
+  },
+  {
+   "id": "https://openalex.org/keywords/torsion",
+   "display_name": "torsion",
+   "score": 0.7609999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/refractive-index-contrast",
+   "display_name": "refractive index contrast",
+   "score": 0.6650000214576721
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-cross-section",
+   "display_name": "waveguide cross-section",
+   "score": 0.5410000085830688
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.7023597955703735
+  },
+  {
+   "id": "https://openalex.org/C195065555",
+   "wikidata": "https://www.wikidata.org/wiki/Q214881",
+   "display_name": "Curvature",
+   "level": 2,
+   "score": 0.6944447159767151
+  },
+  {
+   "id": "https://openalex.org/C138211643",
+   "wikidata": "https://www.wikidata.org/wiki/Q675211",
+   "display_name": "Bent molecular geometry",
+   "level": 2,
+   "score": 0.6756523847579956
+  },
+  {
+   "id": "https://openalex.org/C184050105",
+   "wikidata": "https://www.wikidata.org/wiki/Q273163",
+   "display_name": "Isotropy",
+   "level": 2,
+   "score": 0.651383638381958
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.6381039619445801
+  },
+  {
+   "id": "https://openalex.org/C77461463",
+   "wikidata": "https://www.wikidata.org/wiki/Q7827201",
+   "display_name": "Torsion (gastropod)",
+   "level": 2,
+   "score": 0.589659571647644
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.49748948216438293
+  },
+  {
+   "id": "https://openalex.org/C2776000941",
+   "wikidata": "https://www.wikidata.org/wiki/Q7307565",
+   "display_name": "Refractive index contrast",
+   "level": 4,
+   "score": 0.4557376503944397
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.44717004895210266
+  },
+  {
+   "id": "https://openalex.org/C134306372",
+   "wikidata": "https://www.wikidata.org/wiki/Q7754",
+   "display_name": "Mathematical analysis",
+   "level": 1,
+   "score": 0.44681763648986816
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.3548486530780792
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.31706973910331726
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.1257532238960266
+  },
+  {
+   "id": "https://openalex.org/C66938386",
+   "wikidata": "https://www.wikidata.org/wiki/Q633538",
+   "display_name": "Structural engineering",
+   "level": 1,
+   "score": 0.07468369603157043
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.074282705783844
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C141071460",
+   "wikidata": "https://www.wikidata.org/wiki/Q40821",
+   "display_name": "Surgery",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1109/tmtt.2007.914637",
+   "doi": "https://doi.org/10.1109/tmtt.2007.914637",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmtt.2007.914637",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S198879913",
+    "display_name": "IEEE Transactions on Microwave Theory and Techniques",
+    "issn_l": "0018-9480",
+    "issn": [
+     "0018-9480",
+     "1557-9670"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320754",
+    "host_organization_name": "IEEE Microwave Theory and Techniques Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320754",
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "IEEE Microwave Theory and Techniques Society",
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Microwave Theory and Techniques",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pure.atira.dk:publications/5dd9e9f6-538d-495c-82c0-ae706bd0bb5e",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://orbit.dtu.dk/en/publications/5dd9e9f6-538d-495c-82c0-ae706bd0bb5e",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400705",
+    "display_name": "Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I96673099",
+    "host_organization_name": "Technical University of Denmark",
+    "host_organization_lineage": [
+     "https://openalex.org/I96673099"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Shyroki , D 2008 , ' Exact equivalent straight waveguide model for bent and twisted waveguides ' , IEEE Transactions on Microwave Theory and Techniques , vol. 56 , no. 2 , pp. 414-419 . https://doi.org/10.1109/TMTT.2007.914637",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:pure.atira.dk:publications/5dd9e9f6-538d-495c-82c0-ae706bd0bb5e",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "https://orbit.dtu.dk/en/publications/5dd9e9f6-538d-495c-82c0-ae706bd0bb5e",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4306400705",
+   "display_name": "Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I96673099",
+   "host_organization_name": "Technical University of Denmark",
+   "host_organization_lineage": [
+    "https://openalex.org/I96673099"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": "Shyroki , D 2008 , ' Exact equivalent straight waveguide model for bent and twisted waveguides ' , IEEE Transactions on Microwave Theory and Techniques , vol. 56 , no. 2 , pp. 414-419 . https://doi.org/10.1109/TMTT.2007.914637",
+  "raw_type": "article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 29,
+ "referenced_works": [
+  "https://openalex.org/W77203608",
+  "https://openalex.org/W1534573938",
+  "https://openalex.org/W1970382690",
+  "https://openalex.org/W1972486946",
+  "https://openalex.org/W1987469901",
+  "https://openalex.org/W1995312392",
+  "https://openalex.org/W2006825871",
+  "https://openalex.org/W2015195222",
+  "https://openalex.org/W2018365360",
+  "https://openalex.org/W2019442444",
+  "https://openalex.org/W2035223094",
+  "https://openalex.org/W2039605549",
+  "https://openalex.org/W2046048201",
+  "https://openalex.org/W2070946616",
+  "https://openalex.org/W2075975107",
+  "https://openalex.org/W2085105464",
+  "https://openalex.org/W2095809764",
+  "https://openalex.org/W2100351033",
+  "https://openalex.org/W2105425851",
+  "https://openalex.org/W2112035280",
+  "https://openalex.org/W2116614998",
+  "https://openalex.org/W2117730288",
+  "https://openalex.org/W2127499937",
+  "https://openalex.org/W2139382659",
+  "https://openalex.org/W2142063750",
+  "https://openalex.org/W2146862892",
+  "https://openalex.org/W2147104891",
+  "https://openalex.org/W2148943573",
+  "https://openalex.org/W2163792206"
+ ],
+ "related_works": [
+  "https://openalex.org/W1655313114",
+  "https://openalex.org/W2059510899",
+  "https://openalex.org/W2148124179",
+  "https://openalex.org/W1987613561",
+  "https://openalex.org/W2121051221",
+  "https://openalex.org/W2801056683",
+  "https://openalex.org/W2096570060",
+  "https://openalex.org/W2971903141",
+  "https://openalex.org/W2127597090",
+  "https://openalex.org/W2163202260"
+ ],
+ "abstract_inverted_index": {
+  "Exact": [
+   0
+  ],
+  "equivalent": [
+   1
+  ],
+  "straight": [
+   2,
+   52
+  ],
+  "waveguide": [
+   3,
+   9,
+   29
+  ],
+  "representation": [
+   4
+  ],
+  "is": [
+   5
+  ],
+  "given": [
+   6
+  ],
+  "for": [
+   7,
+   51
+  ],
+  "a": [
+   8
+  ],
+  "of": [
+   10,
+   22,
+   39,
+   48,
+   57
+  ],
+  "arbitrary": [
+   11
+  ],
+  "curvature": [
+   12
+  ],
+  "and": [
+   13
+  ],
+  "torsion.": [
+   14
+  ],
+  "No": [
+   15
+  ],
+  "assumptions": [
+   16
+  ],
+  "regarding": [
+   17
+  ],
+  "refractive": [
+   18
+  ],
+  "index": [
+   19
+  ],
+  "contrast,": [
+   20
+  ],
+  "isotropy": [
+   21
+  ],
+  "materials,": [
+   23
+  ],
+  "or": [
+   24,
+   42
+  ],
+  "particular": [
+   25
+  ],
+  "morphology": [
+   26
+  ],
+  "in": [
+   27
+  ],
+  "the": [
+   28,
+   55,
+   58
+  ],
+  "cross": [
+   30
+  ],
+  "section": [
+   31
+  ],
+  "are": [
+   32
+  ],
+  "made.": [
+   33
+  ],
+  "This": [
+   34
+  ],
+  "enables": [
+   35
+  ],
+  "rigorous": [
+   36
+  ],
+  "full-vector": [
+   37
+  ],
+  "modeling": [
+   38
+  ],
+  "in-plane": [
+   40
+  ],
+  "curved": [
+   41
+  ],
+  "helically": [
+   43
+  ],
+  "wound": [
+   44
+  ],
+  "waveguides": [
+   45,
+   53
+  ],
+  "with": [
+   46
+  ],
+  "use": [
+   47
+  ],
+  "available": [
+   49
+  ],
+  "simulators": [
+   50
+  ],
+  "without": [
+   54
+  ],
+  "restrictions": [
+   56
+  ],
+  "known": [
+   59
+  ],
+  "approximate": [
+   60
+  ],
+  "equivalent-index": [
+   61
+  ],
+  "formulas.": [
+   62
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2097381560",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2013,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2012,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2016-06-24T00:00:00"
+}

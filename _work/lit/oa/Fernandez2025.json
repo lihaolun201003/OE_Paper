@@ -1,0 +1,1112 @@
+{
+ "id": "https://openalex.org/W4408272705",
+ "doi": "https://doi.org/10.1002/adom.202403427",
+ "title": "High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices",
+ "display_name": "High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-03-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4408272705",
+  "doi": "https://doi.org/10.1002/adom.202403427"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/adom.202403427",
+  "doi": "https://doi.org/10.1002/adom.202403427",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adom.202403427",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S108229257",
+   "display_name": "Advanced Optical Materials",
+   "issn_l": "2195-1071",
+   "issn": [
+    "2195-1071"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Optical Materials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4408272705"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://doi.org/10.1002/adom.202403427",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5084824037",
+    "display_name": "Toney Teddy Fernandez",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6161-6496",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6161-6496"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "T Toney Fernandez",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5034266580",
+    "display_name": "Andrew Ross‐Adams",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-5089-8224",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-5089-8224"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Andrew Ross‐Adams",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5091540088",
+    "display_name": "Mark Bakovic",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mark Bakovic",
+   "raw_affiliation_strings": [
+    "Modular Photonics Pty. Ltd.  16 University Avenue North Ryde NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Modular Photonics Pty. Ltd.  16 University Avenue North Ryde NSW 2109 Australia",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080864108",
+    "display_name": "Jens Ulrich Thomas",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-9194-4967",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-9194-4967"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I160414472",
+     "display_name": "Schott (Germany)",
+     "ror": "https://ror.org/000q08p21",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I160414472"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jens Ulrich Thomas",
+   "raw_affiliation_strings": [
+    "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany",
+     "institution_ids": [
+      "https://openalex.org/I160414472"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5006134259",
+    "display_name": "Oliver Hochrein",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I160414472",
+     "display_name": "Schott (Germany)",
+     "ror": "https://ror.org/000q08p21",
+     "country_code": "DE",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I160414472"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Oliver Hochrein",
+   "raw_affiliation_strings": [
+    "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Schott AG  Hattenbergstrasse 10 55122 Mainz Germany",
+     "institution_ids": [
+      "https://openalex.org/I160414472"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060732714",
+    "display_name": "Hadi Mahmodi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4820-5614",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4820-5614"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114017466",
+     "display_name": "University of Technology Sydney",
+     "ror": "https://ror.org/03f0f6041",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114017466"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hadi Mahmodi",
+   "raw_affiliation_strings": [
+    "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia",
+     "institution_ids": [
+      "https://openalex.org/I114017466"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080525056",
+    "display_name": "Irina V. Kabakova",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6831-9478",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6831-9478"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114017466",
+     "display_name": "University of Technology Sydney",
+     "ror": "https://ror.org/03f0f6041",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114017466"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Irina Kabakova",
+   "raw_affiliation_strings": [
+    "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Mathematical and Physical Sciences University of Technology Sydney  Ultimo NSW 2007 Australia",
+     "institution_ids": [
+      "https://openalex.org/I114017466"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5014261558",
+    "display_name": "Karen L. Privat",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6311-0990",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6311-0990"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405259150",
+     "display_name": "Mark Wainwright Analytical Centre",
+     "ror": "https://ror.org/01trzbr20",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I31746571",
+      "https://openalex.org/I4405259150"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Karen Privat",
+   "raw_affiliation_strings": [
+    "Electron Microscope Unit Mark Wainwright Analytical Centre University of New South Wales  Sydney 2052 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Electron Microscope Unit Mark Wainwright Analytical Centre University of New South Wales  Sydney 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571",
+      "https://openalex.org/I4405259150"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5022182574",
+    "display_name": "Michael J. Withford",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6414-8739",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6414-8739"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Michael Withford",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre School of Mathematical and Physical Sciences Macquarie University  NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5051460511",
+    "display_name": "Simon Gross",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5130-183X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5130-183X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Simon Gross",
+   "raw_affiliation_strings": [
+    "School of Engineering Macquarie University  NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering Macquarie University  NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 5,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5084824037"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I99043593"
+ ],
+ "apc_list": {
+  "value": 4880,
+  "currency": "USD",
+  "value_usd": 4880
+ },
+ "apc_paid": {
+  "value": 4880,
+  "currency": "USD",
+  "value_usd": 4880
+ },
+ "fwci": 1.5746,
+ "has_fulltext": true,
+ "cited_by_count": 6,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.80121876,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 91,
+  "max": 92
+ },
+ "biblio": {
+  "volume": "13",
+  "issue": "20",
+  "first_page": "2403427",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10732",
+  "display_name": "Laser Material Processing Techniques",
+  "score": 0.9491999745368958,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2209",
+   "display_name": "Industrial and Manufacturing Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.9491999745368958,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10544",
+   "display_name": "Glass properties and applications",
+   "score": 0.04479999840259552,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2503",
+    "display_name": "Ceramics and Composites"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.002899999963119626,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/optical-waveguides",
+   "display_name": "optical waveguides",
+   "score": 0.8930000066757202
+  },
+  {
+   "id": "https://openalex.org/keywords/femtosecond-laser-writing",
+   "display_name": "femtosecond laser direct writing",
+   "score": 0.9380000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/refractive-index-change",
+   "display_name": "refractive index change",
+   "score": 0.7059999704360962
+  },
+  {
+   "id": "https://openalex.org/keywords/raman-scattering",
+   "display_name": "Raman scattering",
+   "score": 0.6869999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/brillouin-scattering",
+   "display_name": "Brillouin scattering",
+   "score": 0.9900000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/photonic-devices",
+   "display_name": "photonic devices",
+   "score": 0.6069999933242798
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.8947951793670654
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.7131737470626831
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.5831901431083679
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.4117323160171509
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1002/adom.202403427",
+   "doi": "https://doi.org/10.1002/adom.202403427",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/adom.202403427",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S108229257",
+    "display_name": "Advanced Optical Materials",
+    "issn_l": "2195-1071",
+    "issn": [
+     "2195-1071"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Optical Materials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:https://researchers.mq.edu.au:publications/95173342-905a-4d86-a286-b3b97e84d277",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://researchers.mq.edu.au/en/publications/95173342-905a-4d86-a286-b3b97e84d277",
+   "pdf_url": "https://researchers.mq.edu.au/files/448190114/Advanced_Optical_Materials_-_2025_-_Fernandez_-_High_Fidelity_Waveguides_Through_Vitreous_Media_Recomposition_for_Next.pdf",
+   "source": {
+    "id": "https://openalex.org/S7407050580",
+    "display_name": "Macquarie University",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I99043593",
+    "host_organization_name": "Macquarie University",
+    "host_organization_lineage": [
+     "https://openalex.org/I99043593"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Fernandez, T T, Ross-Adams, A, Bakovic, M, Thomas, J U, Hochrein, O, Mahmodi, H, Kabakova, I, Privat, K, Withford, M & Gross, S 2025, 'High fidelity waveguides through vitreous media recomposition for next generation photonic devices', Advanced Optical Materials, vol. 13, no. 20, 2403427, pp. 1-11. https://doi.org/10.1002/adom.202403427",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:digital.library.adelaide.edu.au:11541.2/44414",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://hdl.handle.net/11541.2/44414",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401835",
+    "display_name": "Adelaide Research & Scholarship (AR&S) (University of Adelaide)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I5681781",
+    "host_organization_name": "The University of Adelaide",
+    "host_organization_lineage": [
+     "https://openalex.org/I5681781"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "https://doi.org/10.1002/adom.202403427",
+   "raw_type": "Journal article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/adom.202403427",
+  "doi": "https://doi.org/10.1002/adom.202403427",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adom.202403427",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S108229257",
+   "display_name": "Advanced Optical Materials",
+   "issn_l": "2195-1071",
+   "issn": [
+    "2195-1071"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Optical Materials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1910843709",
+   "display_name": "Routing shapes of light for the next generation of fibre optic networks",
+   "funder_award_id": "FT200100590",
+   "funder_id": "https://openalex.org/F4320334704",
+   "funder_display_name": "Australian Research Council"
+  },
+  {
+   "id": "https://openalex.org/G7141811782",
+   "display_name": "ARC Centre of Excellence in Optical Microcombs for Breakthrough Science",
+   "funder_award_id": "CE230100006",
+   "funder_id": "https://openalex.org/F4320334704",
+   "funder_display_name": "Australian Research Council"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320310184",
+   "display_name": "Australian National Fabrication Facility",
+   "ror": "https://ror.org/04ypnrn45"
+  },
+  {
+   "id": "https://openalex.org/F4320320965",
+   "display_name": "University of New South Wales",
+   "ror": "https://ror.org/03r8z3t63"
+  },
+  {
+   "id": "https://openalex.org/F4320334704",
+   "display_name": "Australian Research Council",
+   "ror": "https://ror.org/05mmh0f86"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4408272705.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4408272705.grobid-xml"
+ },
+ "referenced_works_count": 27,
+ "referenced_works": [
+  "https://openalex.org/W1782394495",
+  "https://openalex.org/W1970291330",
+  "https://openalex.org/W1978251471",
+  "https://openalex.org/W2041458691",
+  "https://openalex.org/W2051412903",
+  "https://openalex.org/W2076025633",
+  "https://openalex.org/W2081353780",
+  "https://openalex.org/W2174198691",
+  "https://openalex.org/W2186547292",
+  "https://openalex.org/W2888918761",
+  "https://openalex.org/W2910410680",
+  "https://openalex.org/W3011253609",
+  "https://openalex.org/W3013022097",
+  "https://openalex.org/W3016960864",
+  "https://openalex.org/W3118577024",
+  "https://openalex.org/W3134769625",
+  "https://openalex.org/W3162152006",
+  "https://openalex.org/W3187872489",
+  "https://openalex.org/W3204610632",
+  "https://openalex.org/W4200030335",
+  "https://openalex.org/W4200330583",
+  "https://openalex.org/W4293678033",
+  "https://openalex.org/W4310102609",
+  "https://openalex.org/W4391691600",
+  "https://openalex.org/W4392269338",
+  "https://openalex.org/W4403963287",
+  "https://openalex.org/W4405656222"
+ ],
+ "related_works": [
+  "https://openalex.org/W3129909130",
+  "https://openalex.org/W2731778018",
+  "https://openalex.org/W2754321783",
+  "https://openalex.org/W1988891567",
+  "https://openalex.org/W4408181386",
+  "https://openalex.org/W2076273084",
+  "https://openalex.org/W1982279660",
+  "https://openalex.org/W2322915793",
+  "https://openalex.org/W4293079320",
+  "https://openalex.org/W4200030335"
+ ],
+ "abstract_inverted_index": {
+  "A": [
+   0
+  ],
+  "newly": [
+   1
+  ],
+  "designed": [
+   2
+  ],
+  "optical": [
+   3,
+   13
+  ],
+  "aluminosilicate": [
+   4
+  ],
+  "glass": [
+   5,
+   45
+  ],
+  "that": [
+   6
+  ],
+  "supports": [
+   7
+  ],
+  "femotsecond": [
+   8
+  ],
+  "laser": [
+   9
+  ],
+  "written": [
+   10
+  ],
+  "ultra‐low": [
+   11
+  ],
+  "loss": [
+   12
+  ],
+  "waveguides": [
+   14
+  ],
+  "is": [
+   15
+  ],
+  "presented": [
+   16
+  ],
+  "in": [
+   17
+  ],
+  "this": [
+   18
+  ],
+  "paper.": [
+   19
+  ],
+  "Propagation": [
+   20
+  ],
+  "losses": [
+   21
+  ],
+  "as": [
+   22,
+   24
+  ],
+  "low": [
+   23
+  ],
+  "−0.020": [
+   25
+  ],
+  "±": [
+   26,
+   30
+  ],
+  "0.003": [
+   27,
+   31
+  ],
+  "and": [
+   28,
+   36,
+   49
+  ],
+  "−0.037": [
+   29
+  ],
+  "dB": [
+   32
+  ],
+  "cm−1": [
+   33
+  ],
+  "at": [
+   34
+  ],
+  "1310": [
+   35
+  ],
+  "1550": [
+   37
+  ],
+  "nm,": [
+   38
+  ],
+  "respectively,": [
+   39
+  ],
+  "are": [
+   40,
+   52
+  ],
+  "enabled": [
+   41
+  ],
+  "by": [
+   42
+  ],
+  "engineering": [
+   43
+  ],
+  "the": [
+   44,
+   56
+  ],
+  "composition.": [
+   46
+  ],
+  "Raman,": [
+   47
+  ],
+  "Brillouin": [
+   48
+  ],
+  "electron": [
+   50
+  ],
+  "microscopies": [
+   51
+  ],
+  "used": [
+   53
+  ],
+  "to": [
+   54
+  ],
+  "understand": [
+   55
+  ],
+  "origins": [
+   57
+  ],
+  "of": [
+   58
+  ],
+  "femtosecond": [
+   59
+  ],
+  "laser‐induced": [
+   60
+  ],
+  "refractive": [
+   61
+  ],
+  "index": [
+   62
+  ],
+  "changes.": [
+   63
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408272705",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-10T08:27:13.731797",
+ "created_date": "2025-03-10T00:00:00"
+}

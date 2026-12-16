@@ -1,0 +1,21 @@
+Timestamp	Process	TID	Area	Category	EventID	Level	Message	Correlation
+12/16/2026 04:44:49.878	WINWORD (0x58D8)	0x1E90	Microsoft Word	Next user licensing	9g9kv	Monitorable	DoesDirectoryExist - Directory does not exist and will not be created {"Path":"C:\\ProgramData\\Microsoft\\Office\\Licenses\\5\\Perpetual"}	
+12/16/2026 04:44:49.879	WINWORD (0x58D8)	0x1E90	Microsoft Word	Next user licensing	9g9kv	Monitorable	DoesDirectoryExist - Directory does not exist and will not be created {"Path":"C:\\Users\\lihao\\AppData\\Local\\Microsoft\\Office\\Licenses\\5\\Grace\\0"}	
+12/16/2026 04:44:49.879	WINWORD (0x58D8)	0x8EDC	Microsoft Word	WebServiceApi	4qhrp	Medium	[ServiceRequest] Cache Record Found {"CacheKey":"https://officeclient.microsoft.com/config16/?rs=zh-CN&build=16.0.20625&telemetryRegion=GLOBAL&crev=3"}	8F68D3DD-4B2B-4FD4-B916-30BEB8968A58
+12/16/2026 04:44:49.882	WINWORD (0x58D8)	0x8EDC	Microsoft Word	WebServiceApi	4qhrm	Medium	[ServiceRequest] Cache Data Found | [FileRequest] Succeed {"CacheKey":"https://officeclient.microsoft.com/config16/?rs=zh-CN&build=16.0.20625&telemetryRegion=GLOBAL&crev=3"}	8F68D3DD-4B2B-4FD4-B916-30BEB8968A58
+12/16/2026 04:44:49.971	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":""}	
+12/16/2026 04:44:51.650	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 04:44:52.133	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjsw	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.133	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjsr	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.133	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjsl	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.133	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjrt	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.133	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.138	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.138	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.141	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjr1	Medium	CreateDCPrinter {"prDriver":"null","prName":"???WPS PDF","Port":"null"}	
+12/16/2026 04:44:52.148	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.149	WINWORD (0x58D8)	0x3644	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.149	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.150	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.185	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 04:44:52.185	WINWORD (0x58D8)	0x3068	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	

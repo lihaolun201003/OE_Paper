@@ -1,0 +1,904 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 1933968,
+  "items": [
+   {
+    "DOI": "10.1109/cleo.2005.202363",
+    "title": [
+     "Three dimensional waveguide splitters fabricated in glass using a femtosecond laser oscillator"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "container-title": [
+     "(CLEO). Conference on Lasers and Electro-Optics, 2005."
+    ],
+    "author": [
+     {
+      "given": "V.",
+      "family": "Sharma",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.M.",
+      "family": "Kowalevicz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Huber",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.G.",
+      "family": "Fujimoto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Minoshima",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "2046-2048 Vol. 3"
+   },
+   {
+    "DOI": "10.1063/1.4796335",
+    "title": [
+     "Three-dimensional waveguide junctions inside glass"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2010,
+       8,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Physics Today"
+    ],
+    "author": [
+     {
+      "given": "Stephen G.",
+      "family": "Benka",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "63",
+    "issue": "8",
+    "page": "19-19"
+   },
+   {
+    "DOI": "10.1063/1.1655071",
+    "title": [
+     "Nd-glass laser with three-dimensional optical waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1974,
+       6,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics Letters"
+    ],
+    "author": [
+     {
+      "given": "Masatoshi",
+      "family": "Saruwatari",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Musashino Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Musashino-shi, Tokyo 180, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tatsuo",
+      "family": "Izawa",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Musashino Electrical Communication Laboratory, Nippon Telegraph and Telephone Public Corporation, Musashino-shi, Tokyo 180, Japan"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "24",
+    "issue": "12",
+    "page": "603-605"
+   },
+   {
+    "DOI": "10.1117/12.763824",
+    "title": [
+     "Three dimensional waveguide fabrication in PMMA using femtosecond laser micromachining system"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       2,
+       7
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Micromachining and Microfabrication Process Technology XIII"
+    ],
+    "author": [
+     {
+      "given": "Nitin",
+      "family": "Uppal",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Panos S.",
+      "family": "Shiakolas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Mohsin",
+      "family": "Rizwan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "6882",
+    "page": "68820I"
+   },
+   {
+    "DOI": "10.1007/s00339-003-2088-6",
+    "title": [
+     "Femtosecond waveguide writing: a new avenue to three-dimensional integrated optics"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       6,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Applied Physics A: Materials Science &amp; Processing"
+    ],
+    "author": [
+     {
+      "given": "S.",
+      "family": "Nolte",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Will",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Burghoff",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Tuennermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "77",
+    "issue": "1",
+    "page": "109-111"
+   },
+   {
+    "DOI": "10.1002/lpor.200810074",
+    "title": [
+     "Three‐dimensional femtosecond laser micromachining of photosensitive glass for biomicrochips"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       23
+      ]
+     ]
+    },
+    "container-title": [
+     "Laser &amp; Photonics Reviews"
+    ],
+    "author": [
+     {
+      "given": "K.",
+      "family": "Sugioka",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Hanada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Midorikawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "4",
+    "issue": "3",
+    "page": "386-400"
+   },
+   {
+    "DOI": "10.1007/978-3-030-65193-0_4",
+    "title": [
+     "Three-Dimensional Waveguide"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2021
+      ]
+     ]
+    },
+    "container-title": [
+     "Graduate Texts in Physics",
+     "Principles of Photonic Integrated Circuits"
+    ],
+    "author": [
+     {
+      "given": "Richard",
+      "family": "Osgood",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiang",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "57-77"
+   },
+   {
+    "DOI": "10.1109/mmet.2002.1106898",
+    "title": [
+     "Solution of three-dimensional electromagnetic problems [infinite waveguide antenna array]"
+    ],
+    "container-title": [
+     "International Conference on Mathematical Methods in Electromagnetic Theory"
+    ],
+    "author": [
+     {
+      "given": "V.M.",
+      "family": "Morozov",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "V.I.",
+      "family": "Magro",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Guarab",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "1",
+    "page": "325-327"
+   },
+   {
+    "DOI": "10.1364/ome.5.001274",
+    "title": [
+     "Three-dimensional femtosecond laser fabrication of waveguide beam splitters in LiNbO_3 crystal"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "Optical Materials Express"
+    ],
+    "author": [
+     {
+      "given": "Jinman",
+      "family": "Lv",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yazhou",
+      "family": "Cheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Weihao",
+      "family": "Yuan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaotao",
+      "family": "Hao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Feng",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "5",
+    "issue": "6",
+    "page": "1274"
+   },
+   {
+    "DOI": "10.1109/ofc.2005.193033",
+    "title": [
+     "Three-dimensional waveguide interconnection formed with femtosecond laser in planar lightwave circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "container-title": [
+     "OFC/NFOEC Technical Digest. Optical Fiber Communication Conference, 2005."
+    ],
+    "author": [
+     {
+      "given": "Y.",
+      "family": "Nasu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Kohtoku",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Hibino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Inoue",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "3 pp. Vol. 4"
+   },
+   {
+    "DOI": "10.1364/ps.2010.pwa4",
+    "title": [
+     "Waveguide Array Devices for Modulation and Routing"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2010
+      ]
+     ]
+    },
+    "container-title": [
+     "Integrated Photonics Research, Silicon and Nanophotonics and Photonics in Switching"
+    ],
+    "author": [
+     {
+      "given": "C. R.",
+      "family": "Doerr",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "PWA4"
+   },
+   {
+    "DOI": "10.1364/josaa.32.001032",
+    "title": [
+     "Mimicking photon propagation through two-dimensional waveguide array by a one-dimensional waveguide array"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       4
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of the Optical Society of America A"
+    ],
+    "author": [
+     {
+      "given": "Surajit",
+      "family": "Paul",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "K.",
+      "family": "Thyagarajan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "32",
+    "issue": "6",
+    "page": "1032"
+   },
+   {
+    "DOI": "10.1364/ol.29.002007",
+    "title": [
+     "Microfluidic laser embedded in glass by three-dimensional femtosecond laser microprocessing"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       9,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Letters"
+    ],
+    "author": [
+     {
+      "given": "Ya",
+      "family": "Cheng",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Koji",
+      "family": "Sugioka",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Katsumi",
+      "family": "Midorikawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "29",
+    "issue": "17",
+    "page": "2007"
+   },
+   {
+    "DOI": "10.1016/j.optcom.2008.10.053",
+    "title": [
+     "Fabrication of three-dimensional microfluidic channels in glass by femtosecond pulses"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       2
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Communications"
+    ],
+    "author": [
+     {
+      "given": "Cunxia",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Xu",
+      "family": "Shi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jinhai",
+      "family": "Si",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tao",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Feng",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Aiqin",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Xun",
+      "family": "Hou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "282",
+    "issue": "4",
+    "page": "657-660"
+   },
+   {
+    "DOI": "10.1109/memsys.2013.6474421",
+    "title": [
+     "Integrated multi-LED array with three-dimensional polymer waveguide for optogenetics"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       1
+      ]
+     ]
+    },
+    "container-title": [
+     "2013 IEEE 26th International Conference on Micro Electro Mechanical Systems (MEMS)"
+    ],
+    "author": [
+     {
+      "given": "K.",
+      "family": "Kwon",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "W.",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1017-1020"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

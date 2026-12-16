@@ -1,0 +1,54 @@
+{
+  "validator": "four_side_1024.fanout1024.reheight21.validate21",
+  "validated_at": "2026-12-16T13:55:07",
+  "routes_file_sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+  "routed": 1024,
+  "failed": 0,
+  "geometry_pass": true,
+  "contract_pass": true,
+  "validation_pass": true,
+  "validator_consistency_passed": true,
+  "counts": {
+    "records": 1024,
+    "routed": 1024,
+    "failed": 0,
+    "routed_by_plane": {
+      "z1": 512,
+      "z2": 512
+    },
+    "direct_routes": 100,
+    "direct_by_interface_plane": {
+      "1001": 52,
+      "1002": 48
+    },
+    "non_direct_routes": 924,
+    "transitions": 1848,
+    "transition_total_length_mm": 5743.025804048,
+    "total_length_mm": 157368.794636457,
+    "max_route_length_mm": 282.321952412,
+    "flat_arc_count": 1700,
+    "min_flat_arc_radius_mm": 15.0,
+    "min_transition_sampled_radius_mm": 14.999999980101123,
+    "min_3d_clearance_mm": 0.086498778,
+    "min_3d_clearance_lower_bound_mm": 0.05,
+    "same_plane_crossings": 12338,
+    "same_plane_crossing_pairs": 10133,
+    "same_plane_crossing_violations": 0,
+    "min_non_crossing_centerline_mm": 0.080748117,
+    "per_route_crossing_distribution": {
+      "routes": 640,
+      "max": 83,
+      "p95": 68.0,
+      "mean": 38.55625,
+      "median": 37.5,
+      "routes_with_crossings": 640
+    },
+    "planes_audited": 20,
+    "min_centerline_glass_margin_mm": 0.0,
+    "min_edge_glass_margin_mm": -0.025,
+    "violation_total": 0
+  },
+  "violation_count": 0,
+  "violation_counts_by_check": {},
+  "runtime_seconds": 25.01
+}

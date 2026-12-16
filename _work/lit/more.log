@@ -1,0 +1,9 @@
+ok cr/Virtanen2020.json
+ok cr/Huangfu2018.json
+ok oa/Virtanen2020.json
+ok oa/Huangfu2018.json
+ok query/xia.json
+ok other/xia.html
+ok other/agent.html
+FAIL pubmed/summary.json HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with u
+ok pubmed/summary_europe.json

@@ -1,0 +1,814 @@
+{
+ "id": "https://openalex.org/W2018663761",
+ "doi": "https://doi.org/10.1364/ol.17.001426",
+ "title": "Wide-angle beam propagation using Padé approximant operators",
+ "display_name": "Wide-angle beam propagation using Padé approximant operators",
+ "alternate_titles": [],
+ "publication_year": 1992,
+ "publication_date": "1992-10-15",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2018663761",
+  "doi": "https://doi.org/10.1364/ol.17.001426",
+  "mag": "2018663761",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/19798202"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/ol.17.001426",
+  "doi": "https://doi.org/10.1364/ol.17.001426",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1364/ol.17.001426",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S134390580",
+   "display_name": "Optics Letters",
+   "issn_l": "0146-9592",
+   "issn": [
+    "0146-9592",
+    "1071-2763",
+    "1539-4794"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "ki-jl-2",
+    "medline",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Letters",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2018663761"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5109079402",
+    "display_name": "G. Ronald Hadley",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210104735",
+     "display_name": "Sandia National Laboratories",
+     "ror": "https://ror.org/01apwpt12",
+     "country_code": "US",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1330989302",
+      "https://openalex.org/I198811213",
+      "https://openalex.org/I4210104735"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "G. Ronald Hadley",
+   "raw_affiliation_strings": [
+    "Sandia National Laboratories, Albuquerque, New Mexico 87185-5800"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Sandia National Laboratories, Albuquerque, New Mexico 87185-5800",
+     "institution_ids": [
+      "https://openalex.org/I4210104735"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5109079402"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I4210104735"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 7.8031,
+ "has_fulltext": false,
+ "cited_by_count": 475,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.98056739,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "17",
+  "issue": "20",
+  "first_page": "1426",
+  "last_page": "1426"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12304",
+  "display_name": "Radiative Heat Transfer Studies",
+  "score": 0.1282999962568283,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2206",
+   "display_name": "Computational Mechanics"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12304",
+   "display_name": "Radiative Heat Transfer Studies",
+   "score": 0.1282999962568283,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2206",
+    "display_name": "Computational Mechanics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11263",
+   "display_name": "Electromagnetic Simulation and Numerical Methods",
+   "score": 0.12399999797344208,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11416",
+   "display_name": "Numerical Solvers for Ordinary Differential Equations",
+   "score": 0.09059999883174896,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2612",
+    "display_name": "Numerical Analysis"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/26",
+    "display_name": "Mathematics"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/beam-propagation",
+   "display_name": "beam propagation",
+   "score": 0.7210000157356262
+  },
+  {
+   "id": "https://openalex.org/keywords/pade-approximants",
+   "display_name": "Padé approximants",
+   "score": 0.871999979019165
+  },
+  {
+   "id": "https://openalex.org/keywords/helmholtz-equation",
+   "display_name": "Helmholtz equation",
+   "score": 0.9020000100135803
+  },
+  {
+   "id": "https://openalex.org/keywords/refractive-index-discontinuity",
+   "display_name": "refractive index discontinuity",
+   "score": 0.7670000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-waveguide-simulation",
+   "display_name": "optical waveguide simulation",
+   "score": 0.367000013589859
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C18591234",
+   "wikidata": "https://www.wikidata.org/wiki/Q860615",
+   "display_name": "Helmholtz equation",
+   "level": 3,
+   "score": 0.7574610710144043
+  },
+  {
+   "id": "https://openalex.org/C135562815",
+   "wikidata": "https://www.wikidata.org/wiki/Q4876189",
+   "display_name": "Beam propagation method",
+   "level": 3,
+   "score": 0.6132214069366455
+  },
+  {
+   "id": "https://openalex.org/C73000952",
+   "wikidata": "https://www.wikidata.org/wiki/Q17007827",
+   "display_name": "Discretization",
+   "level": 2,
+   "score": 0.6031367778778076
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.5824147462844849
+  },
+  {
+   "id": "https://openalex.org/C153150388",
+   "wikidata": "https://www.wikidata.org/wiki/Q2452504",
+   "display_name": "Padé approximant",
+   "level": 2,
+   "score": 0.5818713903427124
+  },
+  {
+   "id": "https://openalex.org/C44886760",
+   "wikidata": "https://www.wikidata.org/wiki/Q1758425",
+   "display_name": "Wave propagation",
+   "level": 2,
+   "score": 0.5644044876098633
+  },
+  {
+   "id": "https://openalex.org/C134306372",
+   "wikidata": "https://www.wikidata.org/wiki/Q7754",
+   "display_name": "Mathematical analysis",
+   "level": 1,
+   "score": 0.5499054789543152
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.5365102291107178
+  },
+  {
+   "id": "https://openalex.org/C57691317",
+   "wikidata": "https://www.wikidata.org/wiki/Q1289248",
+   "display_name": "Scalar (mathematics)",
+   "level": 2,
+   "score": 0.5265648365020752
+  },
+  {
+   "id": "https://openalex.org/C168834538",
+   "wikidata": "https://www.wikidata.org/wiki/Q3705329",
+   "display_name": "Beam (structure)",
+   "level": 2,
+   "score": 0.4495753049850464
+  },
+  {
+   "id": "https://openalex.org/C205318122",
+   "wikidata": "https://www.wikidata.org/wiki/Q72277",
+   "display_name": "Refraction",
+   "level": 2,
+   "score": 0.4293639361858368
+  },
+  {
+   "id": "https://openalex.org/C93779851",
+   "wikidata": "https://www.wikidata.org/wiki/Q271977",
+   "display_name": "Partial differential equation",
+   "level": 2,
+   "score": 0.4254961311817169
+  },
+  {
+   "id": "https://openalex.org/C27592594",
+   "wikidata": "https://www.wikidata.org/wiki/Q865821",
+   "display_name": "Helmholtz free energy",
+   "level": 2,
+   "score": 0.4241310656070709
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.35795319080352783
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.3193209767341614
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.22238364815711975
+  },
+  {
+   "id": "https://openalex.org/C182310444",
+   "wikidata": "https://www.wikidata.org/wiki/Q1332643",
+   "display_name": "Boundary value problem",
+   "level": 2,
+   "score": 0.19062218070030212
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.08939602971076965
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/ol.17.001426",
+   "doi": "https://doi.org/10.1364/ol.17.001426",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1364/ol.17.001426",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S134390580",
+    "display_name": "Optics Letters",
+    "issn_l": "0146-9592",
+    "issn": [
+     "0146-9592",
+     "1071-2763",
+     "1539-4794"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Letters",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:19798202",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/19798202",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics letters",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 8,
+ "referenced_works": [
+  "https://openalex.org/W1976833809",
+  "https://openalex.org/W2046517005",
+  "https://openalex.org/W2101359604",
+  "https://openalex.org/W2104660259",
+  "https://openalex.org/W2108276453",
+  "https://openalex.org/W2110741292",
+  "https://openalex.org/W2127728919",
+  "https://openalex.org/W2146327760"
+ ],
+ "related_works": [
+  "https://openalex.org/W2328296211",
+  "https://openalex.org/W2095095652",
+  "https://openalex.org/W2127719553",
+  "https://openalex.org/W2048512192",
+  "https://openalex.org/W2023478994",
+  "https://openalex.org/W2132220750",
+  "https://openalex.org/W1996066398",
+  "https://openalex.org/W2156417721",
+  "https://openalex.org/W2100758734",
+  "https://openalex.org/W2142500169"
+ ],
+ "abstract_inverted_index": {
+  "A": [
+   0
+  ],
+  "new": [
+   1
+  ],
+  "beam-propagation": [
+   2
+  ],
+  "method": [
+   3
+  ],
+  "is": [
+   4,
+   13,
+   50
+  ],
+  "presented": [
+   5
+  ],
+  "whereby": [
+   6
+  ],
+  "the": [
+   7,
+   76
+  ],
+  "exact": [
+   8
+  ],
+  "scalar": [
+   9
+  ],
+  "Helmholtz": [
+   10
+  ],
+  "propagation": [
+   11,
+   67,
+   77,
+   82
+  ],
+  "operator": [
+   12
+  ],
+  "replaced": [
+   14
+  ],
+  "by": [
+   15,
+   52
+  ],
+  "any": [
+   16
+  ],
+  "one": [
+   17
+  ],
+  "of": [
+   18,
+   21,
+   44,
+   70,
+   89
+  ],
+  "a": [
+   19,
+   41
+  ],
+  "sequence": [
+   20
+  ],
+  "higher-order": [
+   22
+  ],
+  "(n,": [
+   23
+  ],
+  "n)": [
+   24
+  ],
+  "Padé": [
+   25
+  ],
+  "approximant": [
+   26
+  ],
+  "operators.": [
+   27
+  ],
+  "The": [
+   28,
+   58
+  ],
+  "resulting": [
+   29
+  ],
+  "differential": [
+   30
+  ],
+  "equation": [
+   31,
+   43
+  ],
+  "may": [
+   32
+  ],
+  "then": [
+   33
+  ],
+  "be": [
+   34
+  ],
+  "discretized": [
+   35
+  ],
+  "to": [
+   36
+  ],
+  "obtain": [
+   37
+  ],
+  "(in": [
+   38
+  ],
+  "two": [
+   39
+  ],
+  "dimensions)": [
+   40
+  ],
+  "matrix": [
+   42
+  ],
+  "bandwidth": [
+   45
+  ],
+  "2n": [
+   46
+  ],
+  "+": [
+   47
+  ],
+  "1": [
+   48
+  ],
+  "that": [
+   49
+  ],
+  "solvable": [
+   51
+  ],
+  "using": [
+   53
+  ],
+  "Standard": [
+   54
+  ],
+  "implicit": [
+   55
+  ],
+  "solution": [
+   56
+  ],
+  "techniques.": [
+   57
+  ],
+  "final": [
+   59
+  ],
+  "algorithm": [
+   60
+  ],
+  "allows": [
+   61
+  ],
+  "(for": [
+   62
+  ],
+  "n": [
+   63
+  ],
+  "=": [
+   64
+  ],
+  "2)": [
+   65
+  ],
+  "accurate": [
+   66
+  ],
+  "at": [
+   68
+  ],
+  "angles": [
+   69
+  ],
+  "greater": [
+   71
+  ],
+  "than": [
+   72
+  ],
+  "55": [
+   73
+  ],
+  "deg": [
+   74
+  ],
+  "from": [
+   75
+  ],
+  "axis": [
+   78
+  ],
+  "as": [
+   79,
+   81
+  ],
+  "well": [
+   80
+  ],
+  "through": [
+   83
+  ],
+  "materials": [
+   84
+  ],
+  "with": [
+   85
+  ],
+  "widely": [
+   86
+  ],
+  "differing": [
+   87
+  ],
+  "indices": [
+   88
+  ],
+  "refraction.": [
+   90
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2018663761",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2013,
+   "cited_by_count": 18
+  },
+  {
+   "year": 2012,
+   "cited_by_count": 16
+  }
+ ],
+ "updated_date": "2026-12-14T07:07:11.269271",
+ "created_date": "2016-06-24T00:00:00"
+}

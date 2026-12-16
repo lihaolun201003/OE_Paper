@@ -1,0 +1,19 @@
+Timestamp	Process	TID	Area	Category	EventID	Level	Message	Correlation
+12/16/2026 07:31:48.589	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":""}	
+12/16/2026 07:31:50.262	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:31:50.795	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjsw	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.795	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjsr	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.795	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjsl	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.795	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjrt	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.795	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.799	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.799	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.803	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjr1	Medium	CreateDCPrinter {"prDriver":"null","prName":"???WPS PDF","Port":"null"}	
+12/16/2026 07:31:50.810	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.810	WINWORD (0x75FC)	0x4FE8	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.811	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.812	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.863	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:50.863	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:53.430	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:31:53.431	WINWORD (0x75FC)	0x24CC	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	

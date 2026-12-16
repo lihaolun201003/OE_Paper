@@ -1,0 +1,3 @@
+group,pairs,off_mean,on_mean,mean_difference,sd_difference,decrease_pct_ratio_of_means,mean_pair_decrease_pct,off_mean_length_mm,on_mean_length_mm
+primary,3,4064.0,2126.333333,1937.666667,49.893219,47.678806,47.677032,164915.745188,157178.098227
+auxiliary,3,4125.0,2643.333333,1481.666667,63.216559,35.919192,35.947596,164948.238585,158681.170946

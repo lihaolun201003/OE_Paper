@@ -1,0 +1,1339 @@
+{
+ "id": "https://openalex.org/W2081353780",
+ "doi": "https://doi.org/10.1364/oe.21.002978",
+ "title": "Low bend loss waveguides enable compact, efficient 3D photonic chips",
+ "display_name": "Low bend loss waveguides enable compact, efficient 3D photonic chips",
+ "alternate_titles": [],
+ "publication_year": 2013,
+ "publication_date": "2013-01-31",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2081353780",
+  "doi": "https://doi.org/10.1364/oe.21.002978",
+  "mag": "2081353780",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/23481756",
+  "arxiv": "https://arxiv.org/abs/1302.2658"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.21.002978",
+  "doi": "https://doi.org/10.1364/oe.21.002978",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.21.002978",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2081353780"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "crossref",
+  "datacite",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.21.002978",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5073361301",
+    "display_name": "Alexander Arriola",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7082-3315",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7082-3315"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Alexander Arriola",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre, Dept. of Physics and Astronomy, Macquarie University, NSW 2109, Australia. alex.arriola@mq.edu.au",
+    "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre, Dept. of Physics and Astronomy, Macquarie University, NSW 2109, Australia. alex.arriola@mq.edu.au",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    },
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5051460511",
+    "display_name": "Simon Gross",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5130-183X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5130-183X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Simon Gross",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5016450011",
+    "display_name": "Nemanja Jovanović",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5213-6207",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5213-6207"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nemanja Jovanovic",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5081948486",
+    "display_name": "Ned Charles",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I129604602",
+     "display_name": "The University of Sydney",
+     "ror": "https://ror.org/0384j8v12",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I129604602"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ned Charles",
+   "raw_affiliation_strings": [
+    "Sydney Institute for Astronomy (SIfA), School of Physics, University of Sydney 2006, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Sydney Institute for Astronomy (SIfA), School of Physics, University of Sydney 2006, Australia",
+     "institution_ids": [
+      "https://openalex.org/I129604602"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5016960997",
+    "display_name": "Peter Tuthill",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7026-6291",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7026-6291"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I129604602",
+     "display_name": "The University of Sydney",
+     "ror": "https://ror.org/0384j8v12",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I129604602"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Peter G. Tuthill",
+   "raw_affiliation_strings": [
+    "Sydney Institute for Astronomy (SIfA), School of Physics, University of Sydney 2006, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Sydney Institute for Astronomy (SIfA), School of Physics, University of Sydney 2006, Australia",
+     "institution_ids": [
+      "https://openalex.org/I129604602"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5081336868",
+    "display_name": "Santiago M. Olaizola",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8152-4222",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8152-4222"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I170828890",
+     "display_name": "Centro de Estudios e Investigaciones Técnicas de Gipuzkoa",
+     "ror": "https://ror.org/022wqqf69",
+     "country_code": "ES",
+     "type": "nonprofit",
+     "lineage": [
+      "https://openalex.org/I170828890"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I88155538",
+     "display_name": "Universidad de Navarra",
+     "ror": "https://ror.org/02rxc7m23",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I88155538"
+     ]
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Santiago M. Olaizola",
+   "raw_affiliation_strings": [
+    "CEIT and Tecnun, University of Navarra, P° Manuel de Lardizabal 15,Donostia-San Sebastian, 20018, Spain"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "CEIT and Tecnun, University of Navarra, P° Manuel de Lardizabal 15,Donostia-San Sebastian, 20018, Spain",
+     "institution_ids": [
+      "https://openalex.org/I170828890",
+      "https://openalex.org/I88155538"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088356420",
+    "display_name": "Alex Fuerbach",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8908-9176",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8908-9176"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Alexander Fuerbach",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5022182574",
+    "display_name": "Michael J. Withford",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6414-8739",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6414-8739"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99043593",
+     "display_name": "Macquarie University",
+     "ror": "https://ror.org/01sf06y89",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Michael J. Withford",
+   "raw_affiliation_strings": [
+    "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "MQ Photonics Research Centre Dept. of Physics and Astronomy, Macquarie University NSW 2109 Australia",
+     "institution_ids": [
+      "https://openalex.org/I99043593"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5073361301"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I99043593"
+ ],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "fwci": 25.8429,
+ "has_fulltext": true,
+ "cited_by_count": 178,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99766108,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "21",
+  "issue": "3",
+  "first_page": "2978",
+  "last_page": "2986"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10732",
+  "display_name": "Laser Material Processing Techniques",
+  "score": 0.8511000275611877,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2209",
+   "display_name": "Industrial and Manufacturing Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.8511000275611877,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.09690000116825104,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11788",
+   "display_name": "Two-Photon Absorption and Optical Limiting",
+   "score": 0.009600000455975533,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/bending-loss",
+   "display_name": "bending loss",
+   "score": 0.7429999709129333
+  },
+  {
+   "id": "https://openalex.org/keywords/annealing",
+   "display_name": "annealing",
+   "score": 0.6039999723434448
+  },
+  {
+   "id": "https://openalex.org/keywords/laser-induced-refractive-index-modification",
+   "display_name": "laser-induced refractive index modification",
+   "score": 0.8159999847412109
+  },
+  {
+   "id": "https://openalex.org/keywords/single-mode-waveguides",
+   "display_name": "single-mode waveguides",
+   "score": 0.7730000019073486
+  },
+  {
+   "id": "https://openalex.org/keywords/c-band",
+   "display_name": "C-band",
+   "score": 0.6610000133514404
+  },
+  {
+   "id": "https://openalex.org/keywords/compact-photonic-devices",
+   "display_name": "compact photonic devices",
+   "score": 0.5799999833106995
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.7507510781288147
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5589837431907654
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.5459763407707214
+  },
+  {
+   "id": "https://openalex.org/C22799297",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Photonic integrated circuit",
+   "level": 3,
+   "score": 0.5263121128082275
+  },
+  {
+   "id": "https://openalex.org/C2984692560",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Integrated optics",
+   "level": 2,
+   "score": 0.43742474913597107
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.4133962094783783
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.19395315647125244
+  }
+ ],
+ "mesh": [
+  {
+   "descriptor_ui": "D004867",
+   "descriptor_name": "Equipment Design",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": false
+  },
+  {
+   "descriptor_ui": "D007834",
+   "descriptor_name": "Lasers",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D012031",
+   "descriptor_name": "Refractometry",
+   "qualifier_ui": "Q000295",
+   "qualifier_name": "instrumentation",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D019544",
+   "descriptor_name": "Equipment Failure Analysis",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": false
+  },
+  {
+   "descriptor_ui": "D020349",
+   "descriptor_name": "Surface Plasmon Resonance",
+   "qualifier_ui": "Q000295",
+   "qualifier_name": "instrumentation",
+   "is_major_topic": true
+  }
+ ],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.21.002978",
+   "doi": "https://doi.org/10.1364/oe.21.002978",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.21.002978",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:https://researchers.mq.edu.au:publications/31173e02-211b-43c9-9f05-dd159f0dbe08",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://researchers.mq.edu.au/en/publications/31173e02-211b-43c9-9f05-dd159f0dbe08",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407050580",
+    "display_name": "Macquarie University",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I99043593",
+    "host_organization_name": "Macquarie University",
+    "host_organization_lineage": [
+     "https://openalex.org/I99043593"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Arriola, A, Gross, S, Jovanovic, N, Charles, N, Tuthill, P G, Olaizola, S M, Fuerbach, A & Withford, M J 2013, 'Low bend loss waveguides enable compact, efficient 3D photonic chips', Optics Express, vol. 21, no. 3, pp. 2978-2986. https://doi.org/10.1364/OE.21.002978",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmid:23481756",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/23481756",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:arXiv.org:1302.2658",
+   "doi": "https://doi.org/10.48550/arxiv.1302.2658",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/1302.2658",
+   "pdf_url": "https://arxiv.org/pdf/1302.2658",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.21.002978",
+  "doi": "https://doi.org/10.1364/oe.21.002978",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.21.002978",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320310184",
+   "display_name": "Australian National Fabrication Facility",
+   "ror": "https://ror.org/04ypnrn45"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2081353780.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2081353780.grobid-xml"
+ },
+ "referenced_works_count": 20,
+ "referenced_works": [
+  "https://openalex.org/W1964244689",
+  "https://openalex.org/W1971689873",
+  "https://openalex.org/W1972086713",
+  "https://openalex.org/W1973928347",
+  "https://openalex.org/W1976633198",
+  "https://openalex.org/W1997368721",
+  "https://openalex.org/W2004865479",
+  "https://openalex.org/W2010366757",
+  "https://openalex.org/W2018563834",
+  "https://openalex.org/W2030305832",
+  "https://openalex.org/W2034055653",
+  "https://openalex.org/W2040087885",
+  "https://openalex.org/W2056566919",
+  "https://openalex.org/W2060003211",
+  "https://openalex.org/W2060777262",
+  "https://openalex.org/W2074363735",
+  "https://openalex.org/W2105930615",
+  "https://openalex.org/W2136566445",
+  "https://openalex.org/W2162207116",
+  "https://openalex.org/W2952174225"
+ ],
+ "related_works": [
+  "https://openalex.org/W2043355754",
+  "https://openalex.org/W2962707378",
+  "https://openalex.org/W4293484823",
+  "https://openalex.org/W2568995470",
+  "https://openalex.org/W4392269338",
+  "https://openalex.org/W6922456981",
+  "https://openalex.org/W7204210096",
+  "https://openalex.org/W4406740971",
+  "https://openalex.org/W2012239487",
+  "https://openalex.org/W4415634857"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "present": [
+   1
+  ],
+  "a": [
+   2,
+   29,
+   45,
+   99,
+   128
+  ],
+  "novel": [
+   3
+  ],
+  "method": [
+   4
+  ],
+  "to": [
+   5,
+   77,
+   90,
+   124
+  ],
+  "fabricate": [
+   6,
+   91
+  ],
+  "low": [
+   7
+  ],
+  "bend": [
+   8,
+   103
+  ],
+  "loss": [
+   9
+  ],
+  "femtosecond-laser": [
+   10
+  ],
+  "written": [
+   11
+  ],
+  "waveguides": [
+   12,
+   72,
+   123
+  ],
+  "that": [
+   13
+  ],
+  "exploits": [
+   14
+  ],
+  "the": [
+   15,
+   32,
+   40,
+   51,
+   55,
+   64,
+   106
+  ],
+  "differential": [
+   16
+  ],
+  "thermal": [
+   17,
+   46
+  ],
+  "stabilities": [
+   18
+  ],
+  "of": [
+   19,
+   28,
+   44,
+   54,
+   122
+  ],
+  "laser": [
+   20
+  ],
+  "induced": [
+   21
+  ],
+  "refractive": [
+   22,
+   56
+  ],
+  "index": [
+   23,
+   57
+  ],
+  "modifications.": [
+   24
+  ],
+  "The": [
+   25,
+   109
+  ],
+  "technique": [
+   26
+  ],
+  "consists": [
+   27,
+   43
+  ],
+  "two-step": [
+   30
+  ],
+  "process;": [
+   31
+  ],
+  "first": [
+   33,
+   107
+  ],
+  "involves": [
+   34
+  ],
+  "fabricating": [
+   35
+  ],
+  "large": [
+   36
+  ],
+  "multimode": [
+   37
+  ],
+  "waveguides,": [
+   38
+  ],
+  "while": [
+   39
+  ],
+  "second": [
+   41
+  ],
+  "step": [
+   42
+  ],
+  "post-annealing": [
+   47
+  ],
+  "process,": [
+   48
+  ],
+  "which": [
+   49
+  ],
+  "erases": [
+   50
+  ],
+  "outer": [
+   52
+  ],
+  "ring": [
+   53
+  ],
+  "profile,": [
+   58
+  ],
+  "enabling": [
+   59
+  ],
+  "single": [
+   60
+  ],
+  "mode": [
+   61
+  ],
+  "operation": [
+   62
+  ],
+  "in": [
+   63,
+   127
+  ],
+  "C-band.": [
+   65
+  ],
+  "By": [
+   66
+  ],
+  "using": [
+   67
+  ],
+  "this": [
+   68
+  ],
+  "procedure": [
+   69,
+   87
+  ],
+  "we": [
+   70
+  ],
+  "report": [
+   71
+  ],
+  "with": [
+   73,
+   101,
+   132
+  ],
+  "sharp": [
+   74
+  ],
+  "bends": [
+   75
+  ],
+  "(down": [
+   76
+  ],
+  "16.6": [
+   78
+  ],
+  "mm": [
+   79
+  ],
+  "radius)": [
+   80
+  ],
+  "and": [
+   81
+  ],
+  "high": [
+   82
+  ],
+  "(80%)": [
+   83
+  ],
+  "normalized": [
+   84
+  ],
+  "throughputs.": [
+   85
+  ],
+  "This": [
+   86
+  ],
+  "was": [
+   88
+  ],
+  "used": [
+   89
+  ],
+  "an": [
+   92
+  ],
+  "efficient": [
+   93
+  ],
+  "3D,": [
+   94
+  ],
+  "photonic": [
+   95
+  ],
+  "device": [
+   96
+  ],
+  "known": [
+   97
+  ],
+  "as": [
+   98
+  ],
+  "\"pupil-remapper\"": [
+   100
+  ],
+  "negligible": [
+   102
+  ],
+  "losses": [
+   104
+  ],
+  "for": [
+   105,
+   114
+  ],
+  "time.": [
+   108
+  ],
+  "process": [
+   110
+  ],
+  "will": [
+   111
+  ],
+  "also": [
+   112
+  ],
+  "allow": [
+   113
+  ],
+  "complex": [
+   115
+  ],
+  "chips,": [
+   116
+  ],
+  "based": [
+   117
+  ],
+  "on": [
+   118
+  ],
+  "10's": [
+   119
+  ],
+  "-": [
+   120
+  ],
+  "100's": [
+   121
+  ],
+  "be": [
+   125
+  ],
+  "realized": [
+   126
+  ],
+  "compact": [
+   129
+  ],
+  "foot": [
+   130
+  ],
+  "print": [
+   131
+  ],
+  "short": [
+   133
+  ],
+  "fabrication": [
+   134
+  ],
+  "times.": [
+   135
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2081353780",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 16
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2013,
+   "cited_by_count": 12
+  }
+ ],
+ "updated_date": "2026-12-14T07:07:11.269271",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,1162 @@
+{
+ "id": "https://openalex.org/W2216365894",
+ "doi": "https://doi.org/10.1364/oe.23.021334",
+ "title": "Low-loss compact multilayer silicon nitride platform for 3D photonic integrated circuits",
+ "display_name": "Low-loss compact multilayer silicon nitride platform for 3D photonic integrated circuits",
+ "alternate_titles": [],
+ "publication_year": 2015,
+ "publication_date": "2015-08-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2216365894",
+  "doi": "https://doi.org/10.1364/oe.23.021334",
+  "mag": "2216365894",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/26367981"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.23.021334",
+  "doi": "https://doi.org/10.1364/oe.23.021334",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.23.021334",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2216365894"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.23.021334",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5009225825",
+    "display_name": "Kuanping Shang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6183-5322",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6183-5322"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I84218800",
+     "display_name": "University of California, Davis",
+     "ror": "https://ror.org/05rrcem69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kuanping Shang",
+   "raw_affiliation_strings": [
+    "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA",
+     "institution_ids": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056126304",
+    "display_name": "Shibnath Pathak",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6667-2609",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6667-2609"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I84218800",
+     "display_name": "University of California, Davis",
+     "ror": "https://ror.org/05rrcem69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shibnath Pathak",
+   "raw_affiliation_strings": [
+    "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA",
+     "institution_ids": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5108471874",
+    "display_name": "Binbin Guan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I84218800",
+     "display_name": "University of California, Davis",
+     "ror": "https://ror.org/05rrcem69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Binbin Guan",
+   "raw_affiliation_strings": [
+    "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA",
+     "institution_ids": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101471133",
+    "display_name": "Guangyao Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2628-6399",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2628-6399"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I84218800",
+     "display_name": "University of California, Davis",
+     "ror": "https://ror.org/05rrcem69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Guangyao Liu",
+   "raw_affiliation_strings": [
+    "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA",
+     "institution_ids": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5063555231",
+    "display_name": "S. J. Ben Yoo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7420-1871",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7420-1871"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I84218800",
+     "display_name": "University of California, Davis",
+     "ror": "https://ror.org/05rrcem69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "S. J. B. Yoo",
+   "raw_affiliation_strings": [
+    "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Dept. of Electrical and Computer Engineering, University of California, Davis 95616, USA",
+     "institution_ids": [
+      "https://openalex.org/I84218800"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I84218800"
+ ],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "fwci": 5.3157,
+ "has_fulltext": false,
+ "cited_by_count": 156,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.96361414,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "23",
+  "issue": "16",
+  "first_page": "21334",
+  "last_page": "21334"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10666",
+   "display_name": "Photonic Crystals and Applications",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3107",
+    "display_name": "Atomic and Molecular Physics, and Optics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11527",
+   "display_name": "3D IC and TSV technologies",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/silicon-nitride",
+   "display_name": "silicon nitride",
+   "score": 0.9129999876022339
+  },
+  {
+   "id": "https://openalex.org/keywords/low-loss-waveguides",
+   "display_name": "low-loss waveguides",
+   "score": 0.7770000100135803
+  },
+  {
+   "id": "https://openalex.org/keywords/vertical-coupler",
+   "display_name": "vertical coupler",
+   "score": 0.7850000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/arrayed-waveguide-grating",
+   "display_name": "arrayed waveguide grating",
+   "score": 0.8190000057220459
+  },
+  {
+   "id": "https://openalex.org/keywords/star-coupler",
+   "display_name": "star coupler",
+   "score": 0.8560000061988831
+  },
+  {
+   "id": "https://openalex.org/keywords/compact-photonic-devices",
+   "display_name": "compact photonic devices",
+   "score": 0.8180000185966492
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7706798911094666
+  },
+  {
+   "id": "https://openalex.org/C22799297",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Photonic integrated circuit",
+   "level": 3,
+   "score": 0.7388814687728882
+  },
+  {
+   "id": "https://openalex.org/C21792228",
+   "wikidata": "https://www.wikidata.org/wiki/Q5178039",
+   "display_name": "Coupling loss",
+   "level": 3,
+   "score": 0.6818511486053467
+  },
+  {
+   "id": "https://openalex.org/C161690185",
+   "wikidata": "https://www.wikidata.org/wiki/Q16984090",
+   "display_name": "Bend radius",
+   "level": 3,
+   "score": 0.6624600291252136
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.6428881883621216
+  },
+  {
+   "id": "https://openalex.org/C90327742",
+   "wikidata": "https://www.wikidata.org/wiki/Q947396",
+   "display_name": "Insertion loss",
+   "level": 2,
+   "score": 0.6116311550140381
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.5868918895721436
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.5714055299758911
+  },
+  {
+   "id": "https://openalex.org/C2777431650",
+   "wikidata": "https://www.wikidata.org/wiki/Q413828",
+   "display_name": "Silicon nitride",
+   "level": 3,
+   "score": 0.5227422714233398
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.4956752061843872
+  },
+  {
+   "id": "https://openalex.org/C134146338",
+   "wikidata": "https://www.wikidata.org/wiki/Q1815901",
+   "display_name": "Electronic circuit",
+   "level": 2,
+   "score": 0.48570069670677185
+  },
+  {
+   "id": "https://openalex.org/C6260449",
+   "wikidata": "https://www.wikidata.org/wiki/Q41364",
+   "display_name": "Wavelength",
+   "level": 2,
+   "score": 0.4571831226348877
+  },
+  {
+   "id": "https://openalex.org/C132943942",
+   "wikidata": "https://www.wikidata.org/wiki/Q2562511",
+   "display_name": "Footprint",
+   "level": 2,
+   "score": 0.43925777077674866
+  },
+  {
+   "id": "https://openalex.org/C530198007",
+   "wikidata": "https://www.wikidata.org/wiki/Q80831",
+   "display_name": "Integrated circuit",
+   "level": 2,
+   "score": 0.43809840083122253
+  },
+  {
+   "id": "https://openalex.org/C119423029",
+   "wikidata": "https://www.wikidata.org/wiki/Q3749103",
+   "display_name": "Silicon photonics",
+   "level": 3,
+   "score": 0.4117297828197479
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.3543444871902466
+  },
+  {
+   "id": "https://openalex.org/C87210426",
+   "wikidata": "https://www.wikidata.org/wiki/Q1072476",
+   "display_name": "Bending",
+   "level": 2,
+   "score": 0.24337172508239746
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.1727113425731659
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.09992378950119019
+  },
+  {
+   "id": "https://openalex.org/C151730666",
+   "wikidata": "https://www.wikidata.org/wiki/Q7205",
+   "display_name": "Paleontology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.23.021334",
+   "doi": "https://doi.org/10.1364/oe.23.021334",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.23.021334",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:26367981",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/26367981",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.23.021334",
+  "doi": "https://doi.org/10.1364/oe.23.021334",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.23.021334",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2269637093",
+   "display_name": null,
+   "funder_award_id": "HR0011-11-1-0005",
+   "funder_id": "https://openalex.org/F4320332180",
+   "funder_display_name": "Defense Advanced Research Projects Agency"
+  },
+  {
+   "id": "https://openalex.org/G2799194231",
+   "display_name": "Adaptive and High-Spectral Efficiency Communications by Optical Arbitrary Waveform Generation and Measurements",
+   "funder_award_id": "1028729",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G7340157597",
+   "display_name": null,
+   "funder_award_id": "W31P4Q-13-1-006",
+   "funder_id": "https://openalex.org/F4320332180",
+   "funder_display_name": "Defense Advanced Research Projects Agency"
+  },
+  {
+   "id": "https://openalex.org/G827550163",
+   "display_name": null,
+   "funder_award_id": "W911NF-12-1-0311",
+   "funder_id": "https://openalex.org/F4320332180",
+   "funder_display_name": "Defense Advanced Research Projects Agency"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320332180",
+   "display_name": "Defense Advanced Research Projects Agency",
+   "ror": "https://ror.org/02caytj08"
+  },
+  {
+   "id": "https://openalex.org/F4320332564",
+   "display_name": "University of California, Davis",
+   "ror": "https://ror.org/05rrcem69"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 8,
+ "referenced_works": [
+  "https://openalex.org/W1969948398",
+  "https://openalex.org/W1975912905",
+  "https://openalex.org/W1976590877",
+  "https://openalex.org/W2008493894",
+  "https://openalex.org/W2022192452",
+  "https://openalex.org/W2090801615",
+  "https://openalex.org/W2110951325",
+  "https://openalex.org/W2143202771"
+ ],
+ "related_works": [
+  "https://openalex.org/W1587165498",
+  "https://openalex.org/W4316127381",
+  "https://openalex.org/W2889384822",
+  "https://openalex.org/W2772954263",
+  "https://openalex.org/W4402574291",
+  "https://openalex.org/W2770966813",
+  "https://openalex.org/W1999318413",
+  "https://openalex.org/W7125950582",
+  "https://openalex.org/W2528013431",
+  "https://openalex.org/W1916681486"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0,
+   53
+  ],
+  "design,": [
+   1
+  ],
+  "fabricate,": [
+   2
+  ],
+  "and": [
+   3,
+   14,
+   29,
+   40,
+   90
+  ],
+  "demonstrate": [
+   4,
+   107
+  ],
+  "a": [
+   5,
+   108
+  ],
+  "silicon": [
+   6
+  ],
+  "nitride": [
+   7
+  ],
+  "(Si(3)N(4))": [
+   8
+  ],
+  "multilayer": [
+   9,
+   16,
+   64,
+   114
+  ],
+  "platform": [
+   10
+  ],
+  "optimized": [
+   11
+  ],
+  "for": [
+   12,
+   36
+  ],
+  "low-loss": [
+   13
+  ],
+  "compact": [
+   15,
+   44
+  ],
+  "photonic": [
+   17,
+   45
+  ],
+  "integrated": [
+   18
+  ],
+  "circuits.": [
+   19
+  ],
+  "The": [
+   20
+  ],
+  "designed": [
+   21,
+   104
+  ],
+  "platform,": [
+   22,
+   105
+  ],
+  "with": [
+   23,
+   59
+  ],
+  "200": [
+   24
+  ],
+  "nm": [
+   25,
+   31,
+   99
+  ],
+  "thick": [
+   26
+  ],
+  "waveguide": [
+   27,
+   50
+  ],
+  "core": [
+   28
+  ],
+  "700": [
+   30
+  ],
+  "interlayer": [
+   32,
+   95
+  ],
+  "gap,": [
+   33
+  ],
+  "is": [
+   34
+  ],
+  "compatible": [
+   35
+  ],
+  "active": [
+   37
+  ],
+  "thermal": [
+   38
+  ],
+  "tuning": [
+   39
+  ],
+  "applicable": [
+   41
+  ],
+  "to": [
+   42,
+   87
+  ],
+  "realizing": [
+   43
+  ],
+  "devices": [
+   46
+  ],
+  "such": [
+   47
+  ],
+  "as": [
+   48
+  ],
+  "arrayed": [
+   49
+  ],
+  "gratings": [
+   51
+  ],
+  "(AWGs).": [
+   52
+  ],
+  "achieve": [
+   54
+  ],
+  "ultra-low": [
+   55
+  ],
+  "loss": [
+   56,
+   66
+  ],
+  "vertical": [
+   57
+  ],
+  "couplers": [
+   58
+  ],
+  "0.01": [
+   60
+  ],
+  "dB": [
+   61,
+   69,
+   94
+  ],
+  "coupling": [
+   62
+  ],
+  "loss,": [
+   63
+  ],
+  "crossing": [
+   65,
+   72
+  ],
+  "of": [
+   67
+  ],
+  "0.167": [
+   68
+  ],
+  "at": [
+   70,
+   97
+  ],
+  "90°": [
+   71
+  ],
+  "angle,": [
+   73
+  ],
+  "50": [
+   74
+  ],
+  "μm": [
+   75
+  ],
+  "bending": [
+   76
+  ],
+  "radius,": [
+   77
+  ],
+  "100": [
+   78
+  ],
+  "×": [
+   79,
+   110,
+   112
+  ],
+  "2": [
+   80,
+   113
+  ],
+  "μm(2)": [
+   81
+  ],
+  "footprint,": [
+   82
+  ],
+  "lateral": [
+   83
+  ],
+  "misalignment": [
+   84
+  ],
+  "tolerance": [
+   85
+  ],
+  "up": [
+   86
+  ],
+  "400": [
+   88
+  ],
+  "nm,": [
+   89
+  ],
+  "less": [
+   91
+  ],
+  "than": [
+   92
+  ],
+  "-52": [
+   93
+  ],
+  "crosstalk": [
+   96
+  ],
+  "1550": [
+   98
+  ],
+  "wavelength.": [
+   100
+  ],
+  "Based": [
+   101
+  ],
+  "on": [
+   102
+  ],
+  "the": [
+   103
+  ],
+  "we": [
+   106
+  ],
+  "27": [
+   109
+  ],
+  "32": [
+   111
+  ],
+  "star": [
+   115
+  ],
+  "coupler.": [
+   116
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2216365894",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 16
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 23
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2016-06-24T00:00:00"
+}

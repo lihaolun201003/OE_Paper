@@ -1,0 +1,50 @@
+checking scope
+passed scope {'baseline_sha256': '2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624', 'release': 'e9629879503dfdd9ee49d91f2e7c95dfa7af3d15cdacd8f13f3315b8c0c18379', 'planned_leaves': 1577, 'cancelled': 947, 'in_flight_completed': 15, 'post_stop_native_starts': 0, 'attempts': 2583, 'paired_frozen': 619, 'paired_additional': 10, 'native_xt_covered_directed': 0, 'historical_loss_rows': 24576, 'figures': 49, 'report_pages': 88, 'viewer_boards': 86}
+checking budgets
+passed budgets {'choices': 9427, 'guarded': 276, 'solutions': 74, 'selected_path_occurrences': 75776, 'checked_budgets': 151552, 'max_statistical_difference_db': 0.0}
+checking numeric
+{'solvers': {'bsimw32.exe': Counter({'attempts': 2529, 'launcher_checks_ok': 2518, 'index': 925, 'flagged': 14}), 'femsim.exe': Counter({'attempts': 32, 'flagged': 18, 'launcher_checks_ok': 14}), 'fullwave.exe': Counter({'attempts': 22, 'launcher_checks_ok': 22})}, 'attempts': 2583, 'files': 51521, 'logical_bytes': 18471942027, 'total_indexed_bytes': 18489429710, 'flagged': 32, 'by_disposition': Counter({'failed_exit_payload_diagnostic': 18, 'solver_timeout': 4, 'rechecked_vector_payload': 3, 'interrupted': 2, 'alignment_rejected': 2, 'solver_error': 1, 'index_rejected': 1, 'failed_gate': 1}), 'process_hours': 196.2426972222222, 'paired': {'n': 619, 'references': 38, 'incident_sha256': '9293e60c9d3c09a289124f8ddfdd4b522075b2e3aa342734d385610fc163724a'}, 'supplement': {'n': 10, 'references': 7, 'worst_delta_db': 6.661338147750939e-16, 'input_to_release': False, 'channels': ['fund', 'guided', 'window']}, 'auxiliary': {'files': 154887, 'logical_bytes': 108227281040}}
+{'crossing': {'n_knot_records': 150, 'direction_and_scope_records': 62464, 'physical_crossings': 15616, 'resolution': {'linear_angle': 36540, 'native_angle': 25924}, 'max_aggregate_discrepancy_db': 1.1102230246251565e-16}, 'native': {'deck_count': 657, 'paired_records': 619, 'sources': 657, 'min_launch': 1.0, 'max_difference_db': 1.5959455978986625e-15}, 'boards': {'historical_rows': 24576, 'boards': 12, 'library_covered': 9427, 'max_route_component_delta_db': 2.220446049250313e-15, 'largest_statistic_delta_db': 2.220446049250313e-15}, 'portable': {'portable_complex_fields': 44, 'archived_monitor_rows': 222284, 'full_route_measurements': 11, 'worst_excess_delta_db': 1.0547118733938987e-15, 'maximum_length_difference_um': 7.275957614183426e-12}}
+passed numeric {'masks': 27, 'records': 24576, 'verified_catalogue_entries': 9427, 'reference_fields': 44, 'flagged_attempts': 32}
+checking geometry
+{'inputs': 31, 'instances': 317, 'distinct': 184, 'historical_routes': 24576, 'candidates': 9427, 'matched_Z1778': 1024, 'logical_lifts': 1778, 'interior_z_reversals': 0, 'max_roll_deg': 1.7127817400611562, 'maxima': {'max_xyz_error_um': 1.3649177871061992e-09, 'max_center_error_um': 4.8021838402204e-09, 'max_frame_error': 5.449851820407617e-13, 'max_orthogonality': np.float64(4.848223393854013e-14), 'chord_length_error_um': 4.263256414560601e-11, 'slope_error': np.float64(3.273336462994436e-14), 'travel_error_um': np.float64(5.969695848762058e-10), 'space_angle_error_deg': 5.684341886080802e-14, 'xy_angle_error_deg': 1.4068746168049984e-12, 'roll_error_deg': 1.403988036940973e-12}}
+independent circle reconstruction {'raw_curves': 108577, 'arcs': 60037, 'minimum_radius_mm': 15.0, 'largest_sweep_rad': 1.5707963267948966, 'maximum_endpoint_fit_error_mm': 4.021249644410974e-14, 'maximum_circle_error_mm': 2.4868995751603507e-14, 'largest_sweep_error_rad': 1.3877787807814457e-15, 'route_length_error_mm': 1.1368683772161603e-13, 'maximum_joint_error_mm': 2.619648720506117e-12, 'maximum_joint_tangent_error': 5.399107951823814e-13, 'maximum_port_position_error_mm': 7.97631694493609e-14, 'maximum_port_tangent_error': 5.34207648246778e-16}
+independently confirmed forbidden option pairs {'active_curve_pairs': 245776, 'interval_tests': 574090, 'maximum_depth': 18, 'margin_trials_um': {'0.1': {'needing_check': 1173, 'improved': 350, 'witnessed_at_margin': 62048}, '0.01': {'needing_check': 436, 'improved': 155, 'witnessed_at_margin': 62590}, '0.001': {'needing_check': 142, 'improved': 60, 'witnessed_at_margin': 62789}, '0.0001': {'needing_check': 39, 'improved': 18, 'witnessed_at_margin': 62850}, '1e-05': {'needing_check': 9, 'improved': 6, 'witnessed_at_margin': 62868}, '1e-06': {'needing_check': 0, 'improved': 0, 'witnessed_at_margin': 62871}}, 'confirmed': 62871, 'at_80_um': 40272, 'at_50_um': 22599, 'minimum_shortfall_um': 2.4325609165876116e-06, 'weakest_edge': [6019, 6834]}
+independently checked simultaneous curves {'active_curve_pairs': 248080, 'interval_tests': 368382, 'maximum_depth': 11, 'by_required_mm': {'0.05': 125919, '0.08': 122161}, 'solution_count': 74, 'different_options': 2343, 'distinct_co_selected_option_pairs': 1847648, 'distinct_pairs_needing_projection_including_self': 115886, 'route_pairs_per_board': 523776, 'unresolved': 0, 'violations': 0}
+basis 9427 edges 62871 cliques 15438 full F planar 9151
+evaluated 46 new route pairs 8538 directed choice pairs
+{'catalogue_scores': 9427, 'probe_pairs': 46, 'checked_variant_pairs': 3818, 'pair_constraints': 565, 'peak_power': 4.77027354442543e-15, 'conditional_limit': 4.85139834513135e-15, 'all_directed_screen': 1047552, 'maximum_relative_difference': np.float64(2.220446049250313e-16), 'source_sha256': '5dcc4ea2d4d1d43ea8c5e3972405e2b2c3307cb84a274c821d6c6f0b77cd4582', 'physical_crosstalk_verified': False}
+passed geometry {'boards': 74, 'confirmed_forbidden_edges': 62871, 'co_selected_pairs': 1847648, 'o6_screen': 1047552}
+checking proof
+catalogue and cliques verified 62871 15438 1394420792
+catalogue and cliques verified 62871 15438 1394420792
+probe 1 pruned 71 retained 2119
+verified 10000 states 11.87 s
+verified 20000 states 12.78 s
+verified 30000 states 13.67 s
+verified 40000 states 14.68 s
+verified 50000 states 15.8 s
+verified 60000 states 16.87 s
+verified 70000 states 17.9 s
+verified 80000 states 18.93 s
+verified 90000 states 19.97 s
+verified 100000 states 20.98 s
+verified 110000 states 22.07 s
+verified 120000 states 23.12 s
+verified 130000 states 24.09 s
+verified 32-scenario value {'board': 'R4', 'goal': 'minimize max_s sum_i (cost(i,s) - O0(i,s)) with every scenario peak <= its O0 peak', 'reference': 'O0', 'profiles': 32, 'allowed_options': 8318, 'lifts': 1778, 'root_lower': -2616703457, 'lower': -2615580019, 'upper': -2615580019, 'gap': 0, 'denominator': 1024000000000, 'units': 'dB after division', 'proof': '28164f509b0d54e60da1588a5583a0c9d1182014ccf40488a3425058bd9c6b94', 'certificate': 'minimax_bound.json.gz', 'solution': '817ca63543d457abb5128ad0d0e06d580e03f0ded423782eb900b728854e5e22', 'max_depth': 88, 'prices': 101036, 'states': 133191, 'leaves': 66596, 'tightens': 35851}
+catalogue and cliques verified 62871 15438 1394420792
+probe 1 pruned 71 retained 2119
+verified 10000 states 11.79 s
+verified 20000 states 12.87 s
+verified 30000 states 14.03 s
+verified 40000 states 15.18 s
+verified 50000 states 16.23 s
+verified 60000 states 17.21 s
+verified 70000 states 18.11 s
+verified 80000 states 19.01 s
+verified 90000 states 20.08 s
+verified 100000 states 21.04 s
+verified 110000 states 21.93 s
+verified 32-scenario value {'board': 'R4', 'goal': 'minimize max_s sum_i (cost(i,s) - O0(i,s)) with every scenario peak <= its O0 peak', 'reference': 'O0', 'profiles': 32, 'allowed_options': 8318, 'lifts': 1778, 'root_lower': -2616703457, 'lower': -2615580019, 'upper': -2615580019, 'gap': 0, 'denominator': 1024000000000, 'units': 'dB after division', 'proof': '8c3ed44972ac90150dcf2688a223cd966ccdbeec2fc0e6672e6890a6dbfa8533', 'certificate': 'strict_bound.json.gz', 'solution': '817ca63543d457abb5128ad0d0e06d580e03f0ded423782eb900b728854e5e22', 'max_depth': 86, 'prices': 87497, 'states': 110977, 'leaves': 55489, 'tightens': 33536}
+passed proof {'lower_cliques_for_lifts': 77, 'lift_lower': 1778, 'verified': 74, 'alternate_sum_proofs': 1, 'comparisons': {'lift_front': 38, 'peak_choices': [1394420792, 1414457147, 1422802555], 'cap_combinations': 114, 'certified_front_sources': 59, 'nondominated_triples': 53, 'common_options': 8318, 'robust_profiles': 32, 'minimum_gain_sum_ndb': {'R3': 76174575, 'R4': 2615580019}}, 'r4_tree_states': [133191, 110977], 'nonzero_gaps': 0}

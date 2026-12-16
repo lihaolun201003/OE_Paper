@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1126/science.220.4598.671",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://www.science.org/doi/10.1126/science.220.4598.671"
+   },
+   "ttl": 86400,
+   "timestamp": "2021-10-13T04:35:54Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "2024011200173500591"
+   },
+   "ttl": 86400,
+   "timestamp": "2024-01-12T08:45:29Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1126",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2020-02-05T16:06:14Z"
+  }
+ ]
+}

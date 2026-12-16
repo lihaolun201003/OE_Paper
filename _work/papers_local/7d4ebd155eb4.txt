@@ -1,0 +1,235 @@
+[0001]
+OpticalWaveguideRouter2D：
+旧版 AutoRouter 精确复刻与损耗模型复现
+面向 3D 光波导智能排布毕设的 2D Baseline 构建
+李昊伦   |   导师：Prof. Lin Ma
+阶段成果汇报  ·  2026 年 9 月
+
+[0002]
+背景与动机
+OpticalWaveguideRouter2D  ·  阶段汇报
+02
+黄志杰毕设
+2D 光波导智能排布算法及 AutoRouter 工程实现
+当前毕设
+面向 3D、多层与更高通道数的光波导路由
+需要可复现、可验证、可对比的 2D baseline
+
+[0003]
+原始程序的工程问题
+OpticalWaveguideRouter2D  ·  阶段汇报
+03
+•
+Python 3.8 的 AutoRouter.exe 与反编译源码
+•
+反编译控制流存在缩进、条件链与 return 错位
+•
+原仓库 README 仅声明通过语法检查，行为未验证
+•
+缺少完整工程、真实数据验证与系统损耗分析
+•
+因此无法直接承担 3D Router 的对照基线
+
+[0004]
+复刻范围与处理链
+OpticalWaveguideRouter2D  ·  阶段汇报
+04
+Python 3.10.11  ·  保留旧算法行为
+Port1 / Port2
+Excel
+data/fiberBoard256/512.xlsx
+›
+端口放置
+create_sim_space
+›
+直角布线
+plotter_rect
+›
+弯曲生成
+plotter_bend
+›
+GDS / PNG / Excel
+svg2gds_bend
+›
+长度 / 交叉 / 损耗
+analyze_loss
+GUI、CLI、测试和 exact fidelity gate 覆盖整条链路
+
+[0005]
+Exact Legacy Fidelity：三层证据
+OpticalWaveguideRouter2D  ·  阶段汇报
+05
+证据层
+验证对象
+结果
+原始 bytecode
+控制流、分支与 return
+逐处还原
+Python 3.8 runtime
+原版代码对象真实执行
+作为 ground truth
+Python 3.10 复刻版
+逐阶段数据与 GDS 几何
+512/512 exact
+create_sim_space   512/512
+plotter_rect   512/512
+plotter_bend   512/512
+GDS geometry   512/512
+GDS 文件仅 8 字节时间戳不同（BGNLIB / BGNSTR）
+
+[0006]
+关键反编译错误修复
+OpticalWaveguideRouter2D  ·  阶段汇报
+06
+位置
+反编译产物
+复原依据
+find_next / coarse_sort
+return 缩进；if/elif 误解
+Python 3.8 bytecode
+四个布线函数
+iter / inflection 缩进
+跳转目标与 runtime
+noCross / dir_norm
+条件链；return 错位
+指令级控制流
+theta / Excel
+过滤条件；NumPy repr 不兼容
+字节码与输出解析
+calc_crossing
+DEBUG 缩进吞掉正常路径
+bytecode + 交叉统计
+修复 decompiler artifact，保持原版算法决策
+
+[0007]
+2020 PDF 与原 EXE 的版本差异
+OpticalWaveguideRouter2D  ·  阶段汇报
+07
+266 / 512
+对历史 fiberBoard512_rect.pdf
+512 / 512
+对原版 Python 3.8 runtime
+差异定位：below→below 的 MTbelow / noCross 分支；其后 173 条 above→below 路由整体受影响
+
+[0008]
+仓库发布与可复现工程
+OpticalWaveguideRouter2D  ·  阶段汇报
+08
+v1.0-legacy-exact
+main commit  c1da72ba334a81eff9a610529fa331335ae044f8
+•
+正式工程包含 data / docs / tools / tests 与 GUI、CLI
+•
+提交历史保留旧反编译源码，可追溯修复前状态
+•
+发布排除 .venv、_legacy_runtime 与生成的 results 文件
+•
+损耗模型 v1.1 的本地结果另行标注
+
+[0009]
+论文 3.3.2 节的损耗模型
+OpticalWaveguideRouter2D  ·  阶段汇报
+09
+Lₜ = 2Lᵦ + L₀·lₛ + ΣL𝚌
+分量
+含义
+来源
+2Lᵦ
+两段弯曲损耗
+表 3-1 + 式 3-18
+L₀·lₛ
+直波导传播损耗
+L₀ = 0.05 dB/cm
+ΣL𝚌
+逐交叉角度插入损耗
+图 3-12 近似表
+当前是论文级估计损耗复现，不是物理实验验证
+
+[0010]
+弯曲损耗：由原版 tl / ll 恢复
+OpticalWaveguideRouter2D  ·  阶段汇报
+10
+半径 R
+论文 90° 弯曲损耗
+2 mm
+7.94 dB
+3 mm
+6.81 dB
+4 mm
+4.59 dB
+5 mm
+2.39 dB
+6 mm
+1.90 dB
+原版内部：弯曲密度 = |tl / ll|
+Lᵦ = Σ(θ₁ − θ₀) · R · density
+= L₉₀ · θ / 90°
+R = 5 mm 时，内部精度对应 2.3826 dB；论文表为 2.39 dB
+
+[0011]
+交叉损耗：近似数据与边界
+OpticalWaveguideRouter2D  ·  阶段汇报
+11
+•
+原始 crossing loss 工作簿未在 EXE、PYZ 或本地文件中找到
+•
+图 3-12 的 30 次交叉曲线数字化为逐角度表
+•
+用论文“90°、30 次交叉约 0.05 dB”作量级锚定
+•
+逐次交叉损耗按对应角度表值 / 30 计算
+Legacy Loss Model：PARTIAL
+
+[0012]
+论文关键结果复现
+OpticalWaveguideRouter2D  ·  阶段汇报
+12
+场景
+论文 mean / max
+复现 mean / max
+最大相对误差
+256 · R5
+5.3 / 6.4 dB
+5.2788 / 6.3330 dB
+1.05%
+512 · R5
+5.5 / 6.6 dB
+5.5147 / 6.5761 dB
+0.36%
+512 · R4
+9.8 / 11.0 dB
+9.8096 / 10.9815 dB
+0.17%
+三组 mean / max 均落在论文一位小数的印刷精度内
+未按目标数值调参；crossing 项使用图 3-12 近似表
+
+[0013]
+512 通道 R5：损耗贡献与趋势
+OpticalWaveguideRouter2D  ·  阶段汇报
+13
+弯曲 4.5587 dB · 82.7%    直线 0.6355 dB · 11.5%    交叉 0.3205 dB · 5.8%
+
+[0014]
+当前成果的两个版本
+OpticalWaveguideRouter2D  ·  阶段汇报
+14
+v1.0-legacy-exact
+路由 / 弯曲 / GDS 几何 512/512 exact
+v1.1-loss-model
+论文级损耗评价模型复现；交叉表缺失，状态 PARTIAL
+当前 2D baseline 已具备 3D Router 对比所需的路由与评价口径
+
+[0015]
+下一阶段：OpticalWaveguideRouter3D
+OpticalWaveguideRouter2D  ·  阶段汇报
+15
+三维路由能力
+•
+x / y / z 路由与多层波导
+•
+最小间距、弯曲半径与冲突检测
+•
+rip-up and reroute，目标规模 512 / 1024 通道
+与 2D baseline 的对比指标
+布通率  ·  总长度  ·  最大/平均损耗  ·  损耗均衡性
+交叉/冲突数量  ·  GDS 与可视化输出

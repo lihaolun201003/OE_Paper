@@ -1,0 +1,7 @@
+arm,seed,movable_bodies,d56_evaluations,pre_repair_events,pre_repair_pairs,bodies_repaired,after_repair_events,after_repair_pairs,planar_length_mm,has_complete_geometry_in_audit
+V0_fixed_R15,0,1110,38892,1276,1215,3,1280,1221,150523.4262207,False
+V0_fixed_R15,1,1110,38900,1274,1214,3,1278,1220,150482.779618311,False
+V0_fixed_R15,2,1110,38900,1274,1214,3,1278,1220,150502.800578952,False
+V2_multi_radius,0,1110,30736,1267,1214,16,1273,1219,148789.490265327,False
+V2_multi_radius,1,1110,30395,1265,1213,16,1266,1214,148929.276470884,True
+V2_multi_radius,2,1110,30617,1265,1213,14,1266,1214,149020.780952141,False

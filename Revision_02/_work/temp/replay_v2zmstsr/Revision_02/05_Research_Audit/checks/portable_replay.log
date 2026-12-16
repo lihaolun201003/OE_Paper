@@ -1,0 +1,56 @@
+initial connected 1024 missing IDs [] height changes {2: 924, 0: 100} violations on routed paths 0
+seed11 connected 1024 missing IDs [] height changes {2: 933, 0: 91} violations on routed paths 0
+seed23 connected 1022 missing IDs [201, 228] height changes {2: 933, 0: 89} violations on routed paths 0
+seed37 connected 1023 missing IDs [225] height changes {2: 927, 0: 96} violations on routed paths 0
+seed51 connected 1024 missing IDs [] height changes {2: 935, 0: 89} violations on routed paths 0
+Grouped start and four frozen controls verified. Empty entries for unmeasured budgets retained.
+Rebuilt both receiver budgets for 9,427 candidates using the archived component IDs and prices.
+initial reconstructed length mm 157368.794636 changes 1848 same-level events 12338
+V reconstructed length mm 155054.227597 changes 1950 same-level events 1266
+  fund mean 1.039969918 peak 2.340355105 affected 3 max crossing difference 2.22e-15
+  guided mean 0.978661678 peak 2.210426927 affected 3 max crossing difference 1.22e-15
+Z8204 reconstructed length mm 157457.28927 changes 8204 same-level events 0
+  fund mean 1.320831766 peak 3.041338082 affected 43 max crossing difference 0
+  guided mean 1.204077274 peak 2.665254809 affected 43 max crossing difference 0
+O0 reconstructed length mm 126056.637008 changes 1778 same-level events 0
+  fund mean 0.804113091 peak 1.427206292 affected 9 max crossing difference 0
+  guided mean 0.742491559 peak 1.305586159 affected 6 max crossing difference 0
+O2 reconstructed length mm 126161.627116 changes 1778 same-level events 0
+  fund mean 0.795521828 peak 1.394420792 affected 7 max crossing difference 0
+  guided mean 0.739690043 peak 1.30200335 affected 5 max crossing difference 0
+22 archived price profiles re-evaluated at the same two selections, mean reduced in 22, peak higher in 11
+Peak-first worst channel frequencies {610: 16, 643: 2, 611: 2, 421: 2}
+Running Geometry/check_bounds.py
+Direct subset of the variable-radius reference (geometry label V2): 92 flat routes, 165 observed events, 143 forced pairs and at least 41 routes to change.
+Port relaxation: 1616 transitions. With corner exclusion: 1618 transitions.
+Holding the Z8204 height extrema fixed: 6280 runs and at least 6416 transitions.
+Reduced certificate: 1708 cross-net exclusions and 77 priced cliques. 18570000000 minus 790000000 at scale 10000000 gives 1778 transitions.
+Geometry is a premise here. See geometry_verification.log for the separate full replay.
+Running Geometry/replay_selection.py
+Catalogue, board identities, conflicting choices and both selectors verified.
+Geometric lower bound on the finite library = 1,778 changes.
+Optical integer bounds at fixed cap verified. Peak = 1394420792 total = 814614351730 (units of 1e-9 dB).
+Running Geometry/level_exclusion.py
+Endpoint exclusion 0 mm. All 19 alternatives blocked on 551 of 1024 routes.
+Endpoint exclusion 1 mm. All 19 alternatives blocked on 537 of 1024 routes.
+Endpoint exclusion 2 mm. All 19 alternatives blocked on 522 of 1024 routes.
+Endpoint exclusion 5 mm. All 19 alternatives blocked on 469 of 1024 routes.
+Pass. One longest archived straight per channel. This is a fixed-neighbour test.
+Running Data/paired_reversal.py
+{'receivers': 'fund', 'links': 'all', 'n': 1024, 'nominal': 698, 'above_50_mdB_each': 600, 'all_registered_prices': 531, 'all_prices_and_alpha_004_to_006': 492}
+{'receivers': 'guided', 'links': 'all', 'n': 1024, 'nominal': 794, 'above_50_mdB_each': 655, 'all_registered_prices': 571, 'all_prices_and_alpha_004_to_006': 563}
+{'receivers': 'both', 'links': 'all', 'n': 1024, 'nominal': 690, 'above_50_mdB_each': 587, 'all_registered_prices': 467, 'all_prices_and_alpha_004_to_006': 434}
+PASS 6,144 per-route evaluations, all four board intervals and all paired signs.
+Running Matched_v2/replay.py
+PASS | six matched historical pairs, 12288 included route costs, max absolute replay error 3.13e-14 dB, 54 sensitivity checks.
+Running Write_order/check_screen.py
+Z1778 verified sites 125388 directed pairs 125378 two-cycles 3 disjoint triangles 80
+O2 verified sites 122861 directed pairs 122852 two-cycles 3 disjoint triangles 78
+Running Write_order/verify_order.py
+point,x_mm,y_mm,z9_um,z341_um,gap_um,min_endpoint_distance_mm,first_from_positive_z,second_from_positive_z
+A,144.375,77.875,-75,-25,50,0.9732036197404,9,341
+B,144.375,142.125,25,-25,50,0.24883551534094,341,9
+Conditional write-order cycle confirmed. No inference of fabrication failure.
+Running ../05_Research_Audit/verify_tables.py
+PASS. All 13 manuscript and supplement tables. 322 checked cells including reserved blanks.
+PASS. Portable numerical exhibits agree. This does not validate the optical model experimentally.

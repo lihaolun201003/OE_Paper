@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1002/adom.202403427",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202403427"
+   },
+   "ttl": 86400,
+   "timestamp": "2025-03-10T05:13:33Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "2025100614174900775"
+   },
+   "ttl": 86400,
+   "timestamp": "2025-10-06T23:53:09Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1002",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2025-03-10T05:13:33Z"
+  }
+ ]
+}

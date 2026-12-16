@@ -1,0 +1,306 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T06:08:14Z",
+   "timestamp": 1792735694683,
+   "version": "4.5.0"
+  },
+  "reference-count": 9,
+  "publisher": "Optica Publishing Group",
+  "issue": "5",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1991,
+       5,
+       1
+      ]
+     ],
+     "date-time": "1991-05-01T00:00:00Z",
+     "timestamp": 673056000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       1991,
+       5,
+       1
+      ]
+     ],
+     "date-time": "1991-05-01T00:00:00Z",
+     "timestamp": 673056000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "J. Opt. Soc. Am. A"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1991,
+     5,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1364/josaa.8.000724",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2008,
+     11,
+     5
+    ]
+   ],
+   "date-time": "2008-11-05T18:23:41Z",
+   "timestamp": 1225909421000
+  },
+  "page": "724",
+  "source": "Crossref",
+  "is-referenced-by-count": 133,
+  "title": [
+   "Comparison of finite-difference and Fourier-transform solutions of the parabolic wave equation with emphasis on integrated-optics applications"
+  ],
+  "prefix": "10.1364",
+  "volume": "8",
+  "author": [
+   {
+    "given": "R.",
+    "family": "Scarmozzino",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R. M.",
+    "family": "Osgood",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     1991,
+     5,
+     1
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "josaa-8-5-724-R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1007/BF00896333",
+    "volume": "10",
+    "author": "Fleck",
+    "year": "1976",
+    "journal-title": "Appl. Phys."
+   },
+   {
+    "key": "josaa-8-5-724-R2",
+    "doi-asserted-by": "crossref",
+    "first-page": "3990",
+    "DOI": "10.1364/AO.17.003990",
+    "volume": "17",
+    "author": "Feit",
+    "year": "1978",
+    "journal-title": "Appl. Opt."
+   },
+   {
+    "key": "josaa-8-5-724-R3",
+    "doi-asserted-by": "crossref",
+    "first-page": "489",
+    "DOI": "10.1364/AO.18.000489",
+    "volume": "18",
+    "author": "Yeh",
+    "year": "1979",
+    "journal-title": "Appl. Opt."
+   },
+   {
+    "key": "josaa-8-5-724-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "803",
+    "DOI": "10.1364/JOSA.71.000803",
+    "volume": "71",
+    "author": "Van Roey",
+    "year": "1981",
+    "journal-title": "J. Opt. Soc. Am."
+   },
+   {
+    "key": "josaa-8-5-724-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "141",
+    "DOI": "10.1109/22.46423",
+    "volume": "38",
+    "author": "Scarmozzino",
+    "year": "1990",
+    "journal-title": "IEEE Trans. Microwave Theory Tech."
+   },
+   {
+    "key": "josaa-8-5-724-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "674",
+    "DOI": "10.1109/JLT.1985.1074216",
+    "volume": "LT3",
+    "author": "Kuznetsov",
+    "year": "1985",
+    "journal-title": "IEEE J. Lightwave Technol."
+   },
+   {
+    "key": "josaa-8-5-724-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "461",
+    "DOI": "10.1049/el:19890317",
+    "volume": "25",
+    "author": "Yevick",
+    "year": "1989",
+    "journal-title": "Electron. Lett."
+   },
+   {
+    "key": "josaa-8-5-724-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1109/3.44923",
+    "volume": "26",
+    "author": "Yevick",
+    "year": "1990",
+    "journal-title": "IEEE J. Quantum Electron."
+   },
+   {
+    "key": "josaa-8-5-724-R9",
+    "doi-asserted-by": "crossref",
+    "first-page": "711",
+    "DOI": "10.1049/el:19900464",
+    "volume": "26",
+    "author": "Chung",
+    "year": "1990",
+    "journal-title": "Electron. Lett."
+   }
+  ],
+  "container-title": [
+   "Journal of the Optical Society of America A"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=josaa-8-5-724&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     18
+    ]
+   ],
+   "date-time": "2024-07-18T20:35:13Z",
+   "timestamp": 1721334913000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=josaa-8-5-724"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1991,
+     5,
+     1
+    ]
+   ]
+  },
+  "references-count": 9,
+  "journal-issue": {
+   "issue": "5",
+   "published-online": {
+    "date-parts": [
+     [
+      1991
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      1991
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/josaa.8.000724",
+  "relation": {},
+  "ISSN": [
+   "1084-7529",
+   "1520-8532"
+  ],
+  "issn-type": [
+   {
+    "value": "1084-7529",
+    "type": "print"
+   },
+   {
+    "value": "1520-8532",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1991,
+     5,
+     1
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,850 @@
+
+PAGE 1
+7208
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+Automatic Waveguide Routing With Optimized Loss
+for Silicon Photonics Interconnect
+Jiaren Deng
+, Xin Tang
+, Keyi Fan, Chentong Yang
+, Xinyu Ouyang
+, Yixiong Yan
+, and Yu Zheng
+Abstract—With the rapid advancement of photonic integrated
+circuits (PIC), achieving efﬁcient automatic routing while opti-
+mizing loss has emerged as one of the major challenges in pho-
+tonic design automation. This paper addresses the problem of
+automatic waveguide routing in silicon photonics interconnect,
+implementing micrometer-scale meshing of the routing space and
+parameterizingofobstacles.WeproposeanimprovedA∗algorithm
+based on a multi-loss factor evaluation function, incorporating a
+bending-forward strategy and terminal region planning. Through
+the routing experiments on complex silicon photonic integrated
+circuits (SPIC) of size 1000 µm × 1000 µm, the effectiveness of
+our algorithm has been validated. The improved A∗algorithm
+achieves rapid generation of waveguide routing with optimized
+loss, balancing bends and crossings effectively, and achieving a
+loss as low as 3.72 dB within 44.17 seconds for a single routing
+execution. This research ﬁndings provide a feasible solution for
+automatic waveguide routing in silicon photonics interconnect, and
+offer potential value for the advancement of large-scale PIC.
+Index Terms—Automatic waveguide routing, improved A∗
+algorithm, photonic design automation, photonic integrated
+circuits (PIC), silicon photonics interconnect.
+I. INTRODUCTION
+S
+ILICON photonic integrated circuits (SPIC) have emerged
+as a pivotal technology for next-generation information
+processing, providing high integration density, speed, and low
+power consumption, while ensuring compatibility with CMOS
+processes [1], [2], [3]. These attributes have driven profound
+technological transformations across numerous related ﬁelds.
+Received 16 November 2024; revised 7 February 2025 and 31 March 2025;
+accepted28April2025.Dateofpublication2May2025;dateofcurrentversion4
+August 2025. This work was supported in part by the National Natural Science
+Foundation of China under Grant 52175445 and Grant U22A20200, in part
+by the Natural Science Foundation of Hunan Province, China under Grant
+2022JJ30743, in part by the Key Research and Development Program of Hunan
+Province, China under Grant 2023GK2024, and in part by the Natural Science
+Foundation of Changsha, China under Grant kq2208224. (Jiaren Deng and Xin
+Tang are co-ﬁrst authors.) (Corresponding author: Yu Zheng.)
+Jiaren Deng, Xin Tang, Keyi Fan, Chentong Yang, Xinyu Ouyang, and
+Yu Zheng are with the State Key Laboratory of Precision Manufacturing
+for Extreme Service Performance, the College of Mechanical and Electri-
+cal Engineering, Central South University, Changsha 410083, China (e-mail:
+8203221306@csu.edu.cn; tangxin.cmee@csu.edu.cn; 233712118@csu.edu.cn;
+yang_chentong@csu.edu.cn;
+ouyangxinyu@csu.edu.cn;
+zhengyu@csu.edu.
+cn).
+Yixiong Yan is with the College of Automotive and Mechanical Engineer-
+ing, Changsha University of Science & Technology, Changsha 410114, China
+(e-mail: yyx1111@csust.edu.cn).
+Color versions of one or more ﬁgures in this article are available at
+https://doi.org/10.1109/JLT.2025.3566775.
+Digital Object Identiﬁer 10.1109/JLT.2025.3566775
+The rapid progress of silicon photonics has facilitated the inte-
+gration of an unprecedented number of structures and devices
+on a single chip [4], [5], [6]. However, as integration density
+and level of complexity continue to grow, traditional manual
+routing methods, which are inefﬁcient and difﬁcult to optimize,
+are no longer adequate to meet design demands [7]. Conse-
+quently, the development of efﬁcient automatic routing meth-
+ods tailored for SPIC calls for sustained attention and further
+research.
+Currently, research on automatic routing methods for SPIC
+remains relatively underexplored. Companies such as Synopsys
+andLucedahaveintegratedbasicautomaticroutingmodulesinto
+their products [8], [9], offering functionalities such as waveguide
+routing length minimization and bending number reduction.
+PROTON [10], [11] introduced adaptive crossing penalty weight
+factors to balance waveguide length and the number of crossings,
+whilePlanarONoC[12]andToPro[13]haveimprovedstructural
+layout schemes and waveguide routing sequences, respectively.
+Recent advancements feature non-uniform grid-based routing
+algorithms [14], which help mitigate congestion by considering
+waveguide width, as well as LiDAR [15], which incorporates
+curvy-aware routing algorithms to accommodate various curvy
+structures.
+However, the aforementioned automatic waveguide routing
+algorithms face constraints in the design of highly integrated
+and complex devices. Speciﬁcally, they lack global optimization
+of waveguide length, bend, and crossing numbers along with
+their associated losses, and they encounter challenges in identi-
+fying geometric constraints within complex structural layouts.
+To address these challenges, this paper proposes an improved
+A∗algorithm based on a multi-loss factor evaluation function,
+targeting scenarios of automatic waveguide routing problems in
+complex integrated silicon photonics interconnect. This algo-
+rithm can rapidly and automatically generate waveguide routes
+with optimized loss.
+The following sections of this paper are organized as fol-
+lows: Section II is dedicated to the elaboration of methods,
+we preprocess the routing space and parameterize obstacles,
+propose an improved A∗algorithm based on a multi-loss factor
+evaluation function, the bending-forward strategy and terminal
+region planning are also discussed; In Section III, we conduct
+routing experiments to test and validate the efﬁciency of the
+improved A∗algorithm, followed by an analysis and discussion
+of the experimental results. In the concluding Section IV, we
+summarize this work and present overall remarks.
+0733-8724 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artiﬁcial intelligence and similar technologies.
+Personal use is permitted, but republication/redistribution requires IEEE permission. See https://www.ieee.org/publications/rights/index.html for more information.
+
+
+PAGE 2
+DENG et al.: AUTOMATIC WAVEGUIDE ROUTING WITH OPTIMIZED LOSS FOR SILICON PHOTONICS INTERCONNECT
+7209
+Fig. 1.
+(a) Base space for automatic waveguide routing; (b) routing space after obstacle parameterization.
+II. METHODS
+A. Routing Space Meshing and Obstacle Parameterization
+Routing space meshing and obstacle parameterization are
+essential preprocessing steps for automatic waveguide rout-
+ing. Based on the dimensional characteristics of typical silicon
+photonic devices and commonly waveguide widths, we have
+adopted a meshing interval of 1 µm, effectively balancing
+routing precision with algorithm efﬁciency. Single-mode silicon
+waveguides typically measure 450 nm or 500 nm in width, and
+a 1 µm meshing interval effectively captures the essential geo-
+metrical features of the waveguides and related structures. An
+overly coarse meshing interval may lead to the misidentiﬁcation
+of small routable regions or redundant routing paths, whereas
+an excessively ﬁne interval would signiﬁcantly increase the grid
+count and computational runtime.
+We illustrate these processes by applying them to a routing
+space of a size measuring 300 µm × 300 µm, which is applicable
+throughout Section II. First, the existing micro-nano structures
+within the routing space are mapped onto a computable grid
+model to generate the base space, as shown in Fig. 1(a). Then,
+the base space is initialized as a two-dimensional grid array
+with a meshing interval of 1 µm. Each grid cell is assigned
+a value of either 0 or 1, where 0 indicates the absence while
+1 indicates the presence of any obstacle structures within that
+grid cell, respectively. Finally, the minimal rectangular bound-
+ary boxes of the existing structures are extracted and mapped
+onto the two-dimensional grid array, with the routing space
+after obstacle parameterization shown in Fig. 1(b). The green
+rectangular blocks represent existing waveguides, whereas the
+blue ones represent existing structures. Both types of blocks
+are treated as obstacle blocks during the routing process. While
+obstacle blocks are deﬁned with rectangular boundaries in this
+study, alternative shapes such as triangles, polygons, or circles
+may be employed in practical design scenarios to more closely
+conform to the geometry of existing structures and to maximize
+the available routing space. Obstacle block sizes may slightly
+vary with the meshing interval of the routing space. Although
+variations in micro-nano structures often lead to differences in
+these sizes within silicon photonic waveguide auto-routing, this
+study achieves a uniﬁed parametric representation by mapping
+them onto a uniformly spaced micron-scale grid. This approach
+ensures the adaptability and stability of the routing strategy.
+B. Improved A∗Algorithm
+One of the primary objectives in automatic waveguide rout-
+ing for silicon photonics interconnect is to optimize the total
+loss, which requires the consideration of straight, bending, and
+crossing waveguide structures [16]. To achieve this objective,
+we propose a multi-loss factor evaluation function, as shown in
+(1):
+Losstotal = Lossstraight + Lossbend + Losscrossing
++ (ws + wb + wc) Lossmanhattan
+(1)
+where Losstotal represents the total loss, Lossstraight represents
+the loss from straight waveguides, Lossbend represents the loss
+from bends, Losscrossing represents the loss from crossings, and
+Lossmanhattan represents the loss associated with Manhattan
+distance, ws, wb, and wc are the penalty weight factors for
+Lossstraight, Lossbend, and Losscrossing, respectively.
+Lossstraight exhibits a relatively small value [17], [18], and
+its corresponding penalty weight factor ws generally accounts
+for a minor proportion. Lossbend is typically much larger than
+Lossstraight and serves as a primary contributor to total loss
+[19], [20], [21]. By assigning the bend penalty weight factor
+wb greater than ws, the improved A∗algorithm effectively mini-
+mizesbendoccurrencesinautomaticwaveguiderouting,thereby
+reducing total loss. Losscrossing has a larger value compared
+to the previous two factors, with the additionally introduced
+crosstalk degrading performance that severely affects the quality
+of optical signal [22], [23]. Therefore, waveguide auto-routing
+should rigorously minimize the occurrence of crossings, and the
+crossing penalty weight factor wc is set signiﬁcantly higher than
+
+
+PAGE 3
+7210
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+Fig. 2.
+The ﬂowchart of the improved A∗algorithm.
+ws and wb. Although referred to as Manhattan distance loss in
+(1), Lossmanhattan is not an actual incurred loss but rather a
+heuristic function. The penalty weight factors ws, wb, and wc
+serve as coefﬁcients for Lossmanhattan, so that the ﬁnal Manhat-
+tan distance loss is computed as (ws+wb+wc)Lossmanhattan.
+By employing Lossmanhattan, the routing direction consistently
+trendstowardtheoutputport,andthelossrequiredforthecurrent
+grid to reach the terminal grid during automatic waveguide
+routing is evaluated. The smaller its value, the closer the current
+grid is to the terminal grid, and vice versa. Consequently, im-
+posing penalties on the straight, bending, and crossing segments
+that may occur between the current grid and the terminal grid
+is a rational and viable approach. The Manhattan distance is
+calculated as shown in (2):
+Dmanhattan = |xc −xt| + |yc −yt|
+(2)
+where Dmanhattan represents the Manhattan distance, the coor-
+dinates (xc, yc) and (xt, yt) represent the positions of the current
+grid and the terminal grid within the routing space, respectively.
+To achieve automatic waveguide routing with optimized loss,
+we have modiﬁed and enhanced the existing A∗algorithms [14],
+[15]appliedinautomaticwaveguideroutingthroughamulti-loss
+factor evaluation function. The pseudocode of the improved A∗
+algorithm is presented below.
+Fig. 2 illustrates the ﬂowchart of the improved A∗algorithm,
+in which the open list stores pre-explored grids, while the closed
+set contains grids that have already been explored. Initially,
+the algorithm initializes the routing space, the open list, and
+the closed set. If the open list is not empty, the algorithm
+selects the grid with the minimum Losstotal. If the current grid
+reaches the output port position, the algorithm generates the
+waveguide routing and GDS mask. Otherwise, it removes the
+current grid from the open list and adds it to the closed set.
+Subsequently, the algorithm pre-explores traversable neighbor
+grids along the Manhattan directions from the current grid. For
+each neighbor grid, if it has not been explored, the algorithm
+updates its loss and adds it to the open list; if it has already been
+explored, the algorithm skips it. After traversing all neighbor
+grids, the algorithm repeats this process until the open list returns
+Fig. 3.
+Waveguide routing with optimized loss obtained using the improved
+A∗algorithm.
+empty indicating failure, or until it successfully connects to
+the output port and generates the GDS mask. Additionally, the
+generation of the GDS mask is handled externally by Klayout
+and is not part of the improved A∗algorithm. The Generate-
+WaveguideRouting function outputs a sequence of waveguide
+path coordinates, which are then fed into an independent layout
+generator developed with gdsfactory. The resulting layout data
+is subsequently imported into Klayout to create the ﬁnal GDS
+mask.
+We employ the improved A∗algorithm for automatic wave-
+guide routing to the routing space illustrated in Fig. 1(b). The
+routing process begins at the input port located at the top-left
+corner, navigates around existing waveguides and devices based
+on penalty weights, and successfully reaches the output port at
+the bottom-right corner using the shortest possible path while
+minimizing the number of bends. The resulting waveguide rout-
+ing with optimized loss is depicted in Fig. 3.
+
+
+PAGE 4
+DENG et al.: AUTOMATIC WAVEGUIDE ROUTING WITH OPTIMIZED LOSS FOR SILICON PHOTONICS INTERCONNECT
+7211
+Pseudocode of Improved A∗Algorithm.
+Input: inputPort, outputPort, layout
+Output: waveguide routing
+// Initialization of data structures
+routingSpace←InitializeGrid(layout)
+openList←[]
+closedSet←࢝
+startGrid←inputPort
+startGrid←Grid(straight←0, bend←0, crossing←0,
+total←0)
+terminalGrid←outputPort
+Add startGrid to openList
+// Routing with improved A∗algorithm
+while openList is not empty do
+currentGrid←grid with minimum totalLoss in openList
+if currentGrid = = terminalGrid then
+return GenerateWaveguideRouting(currentGrid)
+end if
+Remove currentGrid from openList
+Add currentGrid to closedSet
+for neighbor in GetNeighbors(currentGrid) do
+if NotWithinBounds(neighbor, routingSpace) then
+continue
+elseif IsObstacle(neighbor, routingSpace) then
+continue
+elseif neighbor in closedSet then
+continue
+end if
+// Update loss and openList
+straightLoss←UpdateStraightLoss(currentGrid.straight,
+1)
+if IsBendPoint(currentGrid) then
+bendLoss←UpdateBendLoss(currentGrid.bend)
+else
+bendLoss←currentGrid.bend
+end if
+if IsWaveguide(neighbor, routingSpace) then
+crossingLoss←UpdateCrossingLoss(currentGrid
+.crossing)
+else
+crossingLoss←currentGrid.crossing
+end if
+manhattan←CalculateManhattan(neighbor,
+terminalGrid)
+totalLoss←straightLoss+bendLoss+crossingLoss
++manhattan
+if neighbor not in openList or
+totalLoss<neighbor.total then
+neighbor.straight←straightLoss
+neighbor.bend←bendLoss
+neighbor.crossing←crossingLoss
+neighbor.total←totalLoss
+Add neighbor to openList
+end if
+end for
+end while
+return failure
+C. Bending-Forward Strategy and Terminal Region Planning
+The improved A∗algorithm illustrated in Fig. 3 is designed
+to minimize loss by avoiding crossings as much as possible,
+resulting in automatic waveguide routing passing through nar-
+row regions with limited dimensions. When the routing bend
+radius is excessively large, these narrow regions may not provide
+sufﬁcient space, thereby necessitating the planning of a bending-
+forward strategy. As illustrated in Fig. 4(a), the distance between
+two adjacent bend points should be at least L to ensure adequate
+routing space. If the waveguide routing between two adjacent
+bend points passes regions that do not meet the minimum dis-
+tance L, the improved A∗algorithm would add these regions
+to the closed set, effectively excluding them from further grid
+exploration. The calculation of the distance L is shown in (3).
+L = 2r + [p + qu(x)] u(x) =
+1
+(x = r −rmin ≥0)
+0
+(x = r −rmin < 0)
+(3)
+where L represents the distance between two adjacent bend
+points, r represents the routing bend radius, p+qu(x) represents
+the minimum distance between two adjacent bend waveguides,
+and rmin represents the minimum bend radius set in the improved
+A∗algorithm.
+The minimum distance p+qu(x) is set to maintain the sta-
+bility of the transmission mode within the waveguide, thereby
+preventing mode leakage and loss resulting from frequent wave-
+guide bends. For silicon photonics interconnect applications, the
+reference values for p, q, and rmin used in this study are 2 µm,
+3 µm and 10 µm, respectively [24].
+In automatic waveguide routing, the classic A∗algorithm
+adds explored grids to the closed set to progressively reduce the
+search space and minimize redundant exploration. However, as
+illustrated in Fig. 4(b), if the required bending radius r cannot be
+accommodated near the output port, re-exploration is prohibited
+in the regions around the terminal grid that have already been
+explored, causing premature termination of the routing process
+near the output port. To address this issue, our improved A∗
+algorithm incorporates a terminal region within the routing
+space. Within this terminal region, the algorithm permits limited
+re-evaluation and exploration of grids previously added to the
+closed set, thereby achieving waveguide routing that meets the
+design requirements.
+Subsequently, we apply the improved A algorithm integrated
+with the bending-forward strategy and terminal region planning
+to compute the routing space depicted in Fig. 1(b), and the
+resultant automatic waveguide routing is illustrated in Fig. 4(c).
+Compared to Fig. 3, the waveguide routing in Fig. 4(c) circum-
+vents regions where the adjacent bend point distance L falls
+below the minimum required and forms a crossing by traversing
+through an existing waveguide to achieve minimal additional
+loss. Finally, by conﬁguring the routing bend radius to 10 µm
+and the silicon waveguide width to 500 nm, we implement the
+waveguide structures according to the routing results, which
+generates the GDS mask shown in Fig. 4(d).
+By incorporating the bending-forward strategy, the improved
+A∗algorithm not only enables automatic waveguide routing
+to accommodate bends with various radii but also efﬁciently
+
+
+PAGE 5
+7212
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+Fig. 4.
+(a) Illustration of the bending-forward strategy; (b) Illustration of the terminal region planning; (c) Waveguide routing generated by the improved A∗
+algorithm integrating the bending-forward strategy and terminal region planning; (d) GDS mask generated based on the routing results.
+identiﬁes geometrical constraints in densely integrated SPIC.
+The terminal region planning further prevents premature auto-
+matic waveguide routing termination near the output port. By ef-
+fectively integrating the bending-forward strategy and terminal
+region planning, the applicability and stability of the improved
+A∗algorithm are signiﬁcantly enhanced. The pseudocode for
+these strategies is provided below.
+Fig. 5 illustrates the ﬂowchart of the improved A∗algo-
+rithm, which integrates the bending-forward strategy and ter-
+minal region planning. The blue dashed section illustrates the
+bending-forward strategy, where two adjacent bend points with
+an advance distance of L are considered, and the newly advanced
+grid is added to the open list. If the algorithm fails to advance
+by the required distance L, it adds all grids in that section to the
+closed set. The red dashed section represents the terminal region
+planning, in which each neighboring grid within the closed set
+is evaluated. If a neighboring grid added to the closed set resides
+within the terminal region, the algorithm updates its loss and the
+open list a limited number of times.
+III. ROUTING EXPERIMENTS AND DISCUSSIONS
+To validate the effectiveness of the improved A∗algorithm
+proposed in this paper, we performed automatic waveguide
+routing experiments on SPIC. The experiments involved two
+routing spaces, designated as Routing Space 1 and Routing
+Space 2, and each measures 1000 µm × 1000 µm. These spaces
+are densely populated with various existing structures such as
+multimode interference couplers (MMI), microring resonators
+(MRR), Mach-Zehnder interferometers (MZI), and numerous
+straight waveguides and bends. It is important to note that
+Routing Space 1 and Routing Space 2 are not actual silicon
+photonic device layouts, but rather experimental routing spaces
+designed to emulate typical silicon photonics interconnect sce-
+narios. Although their layout density does not reach saturation,
+the micro-nano structures contained within them exhibit a high
+degree of similarity to those in practical applications. As such,
+Routing Space 1 and Routing Space 2 can, to a certain extent, ef-
+fectively reﬂect key characteristics of practical silicon photonic
+device layouts.
+The routing experiments were executed on a computer con-
+ﬁgured with an AMD Ryzen 7 5800H processor (8 cores, 16
+threads, base frequency 3.2 GHz) and 16 GB of memory. The
+code was developed in Python 3.11.1, integrated with the fol-
+lowing libraries: pqdict for data structure optimization, shapely
+for geometric computations, numpy for numerical computations,
+matplotlib for data visualization, and gdsfactory for photonic
+integrated circuit (PIC) layout design. To comprehensively
+evaluate the performance and loss control capabilities of
+the improved A∗algorithm, we collected statistics on the
+
+
+PAGE 6
+DENG et al.: AUTOMATIC WAVEGUIDE ROUTING WITH OPTIMIZED LOSS FOR SILICON PHOTONICS INTERCONNECT
+7213
+Fig. 5.
+Flowchart of the improved A∗algorithm integrating the bending-forward strategy (blue dashed-line area) and terminal region planning (red dashed-line
+area).
+generated waveguide lengths, number of bends, number
+of crossings, and algorithm runtime from the experimental
+results.
+Fig. 6(a) and (b) illustrate the routing result and GDS mask
+of Routing Space 1 with a routing bend radius of 10 µm. In
+Fig.6(a),althoughroutingthewaveguidedirectlythroughregion
+B would be advantageous in terms of waveguide length and
+number of bends, it is not adopted due to the introduction of 4
+crossing points. Since the multi-loss factor evaluation function
+assigns the highest penalty weight to crossings, the improved
+A∗algorithm decides to take a detour around region A, thereby
+reducing the number of crossings to three. Fig. 6(c) and (d)
+present the routing result and GDS mask of Routing Space 1
+with a routing bend radius increased to 20 µm. In Fig. 6(c),
+the minimum distances between existing structures in regions C
+and D are only 34.49 µm and 38.53 µm, respectively. With the
+bending-forward strategy parameter set to L = 45 µm, regions C
+andDfailedtosatisfytherequiredadvancedistancebetweentwo
+adjacent bend points. Consequently, the improved A∗algorithm
+chooses to detour around region A, resulting in the introduction
+of one additional crossing.
+Fig. 7 presents the routing results and GDS mask for Routing
+Space 2 with a routing bend radius of 10 µm, where this
+space features a higher integration density and more compact
+structures within the SPIC. Under identical routing bend radius,
+we conducted three comparative experiments with the follow-
+ing control variables: considering Lossstraight only; considering
+both Lossstraight and Losscrossing; and considering Lossstraight,
+Lossbend, and Losscrossing. In Fig. 7(a), by considering only
+the straight transmission loss, the routing achieves the shortest
+waveguide length but trespasses numerous existing waveguides
+and introduces a total of ten crossings, resulting in substantial
+loss. Fig. 7(b) incorporates the impact of crossings based on
+Fig. 7(a). However, due to a lack of control over the number of
+bends, the automatic waveguide routing in region E introduces
+unnecessary bends before encountering obstacles, thereby lim-
+iting the available space for subsequent turns. With L = 25 µm
+and a distance of only 20.52 µm between the turning point
+and existing waveguides, the routing is forced to introduce two
+additional crossings to bypass obstacles.
+In contrast to the previous two experiments, Fig. 7(c) com-
+prehensively considers straight waveguide, bend and crossing
+transmission losses, the global loss optimization is achieved.
+In Fig. 7(c), routing the waveguide through region G would
+result in a shorter waveguide length than through region F.
+However, it would require at least 16 bends, whereas only
+8 is required if routing through region F. In the multi-loss
+factor evaluation function, bends carry a higher penalty weight
+than straight waveguides. Consequently, minimizing the num-
+ber of bends would reduce loss, making region F the optimal
+choice. Additionally, by accounting for bending transmission
+loss, the routing depicted in Fig. 7(c) minimizes unnecessary
+bends and crossings compared to region E in Fig. 7(b). Fur-
+thermore, the minimum distance between existing structures in
+region H is only 18.89 µm, which fails to meet the spacing
+requirement between two adjacent bend points. Consequently,
+the improved A∗algorithm identiﬁes geometrical constraints
+in region H that inhibit continuous waveguide bends, thereby
+deciding to route through region J and introduce only two
+crossings.
+
+
+PAGE 7
+7214
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+Fig. 6.
+Routing result and GDS mask for Routing Space 1 with a routing bend radius of (a) & (b) 10 µm; (c) & (d) 20 µm.
+Reducingthenumber of crossings andbends duringautomatic
+waveguide routing is crucial for enhancing the quality of optical
+signal transmission. This paper establishes high penalty factors
+for crossings and bends through a multi-loss factor evaluation
+function,enablingtheimprovedA∗algorithmtoeffectivelymin-
+imize these detrimental factors. In the experiments conducted
+in Routing Space 1, the improved A∗algorithm consistently
+generatedwaveguiderouteswiththefewestcrossings,regardless
+of whether the routing bend radius was 10 µm or 20 µm. The
+results demonstrate that the improved A∗algorithm exhibits
+excellent adaptability to varying bend radii and effectively opti-
+mizes the number of waveguide crossings, resulting in a signif-
+icant reduction in loss and crosstalk. In the experiments within
+Routing Space 2, the improved A∗algorithm when considering
+Lossstraight, Lossbend, and Losscrossing, minimized the required
+bends and crossings in automatic waveguide routing, ensuring
+optimized losses.
+Table I summarizes the parameters and results of the routing
+experiments. For the experiments conducted in Routing Space 2
+under identical parameter settings, the losses for routing with a
+single penalty weight factor and with dual penalty weight factors
+are 14.13 dB and 6.5 dB, respectively. In contrast, the routing of
+multiple penalty weight factors achieves a signiﬁcantly lower
+loss of just 3.72 dB, with ws, wb, and wc set to 0.1, 0.2,
+and 0.7, in order. Furthermore, this approach results in only
+two crossings, which not only minimizes loss but also reduces
+crosstalk associated with these crossings.
+The algorithm’s runtime is primarily dictated by the opti-
+mization process of the multi-loss factor evaluation function.
+Considering only straight transmission loss may reduce the grid
+search volume and shorten runtime, but it neglects the opti-
+mization of bend and crossing losses, resulting in a substantial
+increase in total loss. After incorporating bending and crossing
+transmission losses, the algorithm requires more precise grid
+ﬁltering in high-loss regions, which enlarges the search space
+and increases computational demands. Additionally, integrating
+multiplepenaltyweightfactorsfurtherextendstheruntimeofthe
+improved A∗algorithm, with the degree of increase depending
+on their speciﬁc values. While the routing of multiple penalty
+weight factors took 44.17 seconds for a single routing execution,
+less efﬁcient in terms of runtime, it successfully balances the
+number of bends and crossings, demonstrating its effectiveness
+in optimizing routing performance.
+The bending-forward strategy, combined with the improved
+A∗algorithm, facilitates optimal waveguide routing that is ﬂexi-
+bletoanyspeciﬁedbendingradius.Intheexperimentsconducted
+
+
+PAGE 8
+DENG et al.: AUTOMATIC WAVEGUIDE ROUTING WITH OPTIMIZED LOSS FOR SILICON PHOTONICS INTERCONNECT
+7215
+Fig. 7.
+Routing result of Routing Space 2 with a routing bend radius of 10 µm for (a) Only Lossstraight is considered; (b) both Lossstraight and Losscrossing
+are considered; (c) & (d) Lossstraight, Lossbend, and Losscrossing are considered and the resultant GDS mask.
+in Routing Space 1, the proposed algorithm swiftly adapts
+to both bending radii, effectively navigating complex device
+layouts and yielding waveguide routing results with minimal
+loss, while maintaining stable computation times. Additionally,
+the improved A∗algorithm, in conjunction with the bending-
+forward strategy and terminal region planning, plays a crucial
+role in identifying and addressing geometrical constraints. This
+approach not only ensures that the generated routing results
+comply with bending radius requirements but also effectively
+identiﬁes various spatial limitations within the device layout,
+enabling automatic adjustments in the routing direction. In the
+routing experiments conducted in Routing Space 1 and 2, the
+bending-forward strategy effectively identiﬁes geometrical con-
+straints within the area, and successfully plans optimal loss paths
+even in complex and compact layouts, thereby preventing po-
+tential waveguide conﬂicts caused by restricted space. Terminal
+regionplanningenableswaveguideroutingtoexplorefreelynear
+the output, unhindered by the restrictive rules of the classical
+A∗algorithm, thereby preventing unexpected termination of the
+algorithm.
+To further discuss the inﬂuence of the penalty weight factors
+ws, wb, and wc on routing results, we based our analysis on
+the third experimental set in Routing Space 2 and selected
+four representative performance metrics from Table I for a
+detailed analysis. Fig. 8 demonstrates the inﬂuence of minor
+adjustments to the three penalty weight factors on four repre-
+sentative performance metrics. As ws, wb, and wc incremen-
+tally increase, the four routing performance metrics illustrated
+in Fig. 8(a)–(c) exhibit consistent trends. Both the length of
+routed waveguides and the number of routed bends initially
+increase and then decrease, while Losstotal and the number
+of routed crossings ﬁrst decrease before subsequently rising.
+When ws, wb, and wc are approximately 0.1, 0.2, and 0.7,
+respectively, the routed waveguide length and the number of
+routed bends tend to be relatively high. However, because the
+penalty weight factors for straight and bending transmission
+losses are relatively modest, the improved A∗algorithm can
+tolerate the associated losses. Simultaneously, since the penalty
+weight factor for crossing transmission loss is the highest, the
+improved A∗algorithm preferentially minimizes the number of
+routed crossings, thereby reducing Losstotal. For speciﬁc rout-
+ing applications, the optimal penalty weight factors are deter-
+mined through iterative optimization based on extensive routing
+experiments.
+Table II compares several recent studies on automatic wave-
+guide routing. The comparison reveals that the method proposed
+
+
+PAGE 9
+7216
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+Fig. 8.
+(a), (b)&(c) The inﬂuence of ws, wb, and wc on the routing results in Routing Space 2 with a routing bend radius of 10 µm.
+Pseudocode of Bending-Forward Strategy.
+Input: currentGrid, terminalGrid, openList, closedSet,
+routingSpace, r
+Output: openList, closedSet
+L←CalculateForwardDistance(r)
+if IsBendPoint(currentGrid) then
+// Move forward by L in current direction
+for forwardGrid in
+GenerateForwardGrids(currentGrid, L) do
+if NotWithinBounds(forwardGrid, routingSpace) or
+IsObstacle(forwardGrid, routingSpace) or
+IsWaveguide(forwardGrid, routingSpace) then
+Add all forward grids to closedSet
+return closedSet
+end if
+latestGrid←forwardGrid
+end for
+straightLoss←UpdateStraightLoss(currentGrid.straight,L)
+bendLoss←UpdateBendLoss(currentGrid.bend)
+crossingLoss←currentGrid.crossing
+manhattan←CalculateManhattan(latestGrid, termi-
+nalGrid)
+totalLoss←straightLoss+bendLoss+crossingLoss+manhattan
+if latestGrid not in openList or
+totalLoss<latestGrid.total then
+latestGrid.straight←straightLoss
+latestGrid.bend←bendLoss
+latestGrid.crossing←crossingLoss
+latestGrid.total←totalLoss
+Add latestGrid to openList
+end if
+return openList
+end if
+in this paper offers advantages in global loss optimization, ef-
+fectively performing geometrical constraint identiﬁcation (GCI)
+and achieving bend-aware routing (BAR). While most existing
+studies have optimized losses, they generally lack a comprehen-
+sive approach to globally optimizing straight transmission loss,
+bending transmission loss, and crossing transmission loss [10],
+[11], [12], [13]. Some studies [14] attempt to address routing
+congestion caused by waveguide width but neglect to consider
+Pseudocode of Terminal Region Planning.
+Input: startGrid, currentGrid, terminalGrid, openList,
+closedSet, routingSpace, r
+Output: openList, closedSet
+// Initialization of terminalRegion
+chebyshevDist←CalculateChebyshev(startGrid,
+terminalGrid)
+regionSize←max(chebyshevDist/5, 8∗r)
+terminalRegion←GenerateTerminalRegion(regionSize)
+// Initialize reﬁneTimes for grids
+for each grid in terminalRegion do
+grid.reﬁneTimes←0
+end for
+// Reﬁne Grids Within Terminal Region
+for neighbor in GetNeighbors(currentGrid) do
+if neighbor in closedSet then
+if neighbor in terminalRegion and
+neighbor.reﬁneTimes≤r then
+Remove neighbor from closedSet
+Update straightLoss, bendLoss, crossingLoss and
+totalLoss
+neighbor.straight←straightLoss
+neighbor.bend←bendLoss
+neighbor.crossing←crossingLoss
+neighbor.total←totalLoss
+neighbor.reﬁneTimes←neighbor.reﬁneTimes+1
+Add neighbor to openList
+else
+continue
+end if
+end if
+end for
+the adaptability of bending radius during the routing process.
+Recent research [15] introduced a curvy-aware neighbor gen-
+eration mechanism, enabling the generated waveguide routes
+to better adapt to bend radii. However, the absence of GCI in
+this algorithm results in routing outcomes that are excessively
+dependent on design rule checking and numerous rip-up and
+reroute operations, substantially escalating both routing time
+and complexity.
+
+
+PAGE 10
+DENG et al.: AUTOMATIC WAVEGUIDE ROUTING WITH OPTIMIZED LOSS FOR SILICON PHOTONICS INTERCONNECT
+7217
+TABLE I
+PARAMETERS AND RESULTS OF THE ROUTING EXPERIMENTS
+TABLE II
+COMPARISON OF SEVERAL STUDIES ON AUTOMATIC WAVEGUIDE ROUTING
+The improved A∗algorithm proposed in this study demon-
+strates considerable extensibility for automatic waveguide rout-
+ing in silicon photonics interconnect. Although the current
+work is limited to single-waveguide routing, the multi-loss
+factor evaluation function and the bending-forward strategy
+presented here are readily applicable to multi-waveguide routing
+scenarios. These methods not only support loss optimization
+and crosstalk control but also enable the efﬁcient identiﬁca-
+tion of geometric constraints within complex layouts, thereby
+facilitating collision-free waveguide routing. Furthermore,
+non-orthogonal routing is planned as part of our future work.
+The algorithmic framework of the improved A∗algorithm can
+be further extended to support diagonal routing directions such
+as 45° or 30°. The integration of diagonal grid routing is ex-
+pected to further reduce routing length and associated losses.
+Nevertheless, implementing this extension necessitates algorith-
+mic reﬁnements, particularly in modifying the bending-forward
+strategy to accommodate non-orthogonal routing directions.
+Speciﬁcally, the forward distance calculation must be dynami-
+cally adjusted based on the tangents to circular arcs at the corre-
+sponding angles to ensure accurate path evaluation and routing
+robustness.
+
+
+PAGE 11
+7218
+JOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 43, NO. 15, AUGUST 1, 2025
+IV. CONCLUSION
+This paper focuses on optimizing automatic waveguide rout-
+ing for SPIC by proposing an improved A∗algorithm that
+leverages a multi-loss factor evaluation function. To effectively
+address these inherent challenges of waveguide routing, the
+algorithm integrates a bending-forward strategy and terminal
+region planning. Comparative experiments on automatic wave-
+guide routing for complex integrated SPIC achieved a loss of
+only 3.72 dB using the multi-loss factor evaluation function.
+This approach effectively minimized crosstalk associated with
+crossings while maintaining an optimal balance between the
+number of bends and crossings, all accomplished within a
+runtime of just 44.17 seconds for a single routing execution.
+The experimental results demonstrate that the improved A∗
+algorithm offers both effectiveness and stability, excelling in
+loss control, adaptability to different routing environments, and
+achieving a balance between bends and crossings. Furthermore,
+it efﬁciently facilitates the rapid, automated generation of opti-
+mized waveguide routing for diverse task speciﬁcations. The
+improved A∗algorithm developed for SPIC can be adapted
+to various material platforms and extended to handle routing
+tasks with arbitrary bend angles, offering a practical solution for
+efﬁcient large-scale PIC routing and demonstrating signiﬁcant
+potential for engineering applications.
+REFERENCES
+[1] S. Y. Siew et al., “Review of silicon photonics technology and plat-
+form development,” J. Lightw. Technol., vol. 39, no. 13, pp. 4374–4389,
+Jul. 2021.
+[2] Y. Shi et al., “Silicon photonics for high-capacity data communications,”
+Photon. Res., vol. 10, no. 9, pp. A106–A134, Aug. 2022.
+[3] Y. Zheng et al., “Effects of electron beam lithography process parameters
+on structure of silicon optical waveguide based on SOI,” J. Central South
+Univ., vol. 29, no. 10, pp. 3335–3345, Nov. 2022.
+[4] Z. Xu et al., “Large-scale photonic chiplet Taichi empowers 160-TOPS/W
+artiﬁcial general intelligence,” Science, vol. 384, no. 6692, pp. 202–209,
+Apr. 2024.
+[5] X. Zhang et al., “A large-scale microelectromechanical-systems-based
+silicon photonics LiDAR,” Nature, vol. 603, no. 7900, pp. 253–258,
+Mar. 2022.
+[6] S. Shekhar et al., “Roadmapping the next generation of silicon photonics,”
+Nature Commun., vol. 15, no. 1, Jan. 2024, Art. no. 751.
+[7] W. Bogaerts and L. Chrostowski, “Silicon photonics circuit design: Meth-
+ods, tools and challenges,” Laser Photon. Rev., vol. 12, no. 4, Mar. 2018,
+Art. no. 1700237.
+[8] Synopsys,
+“Autorouting
+module,”
+2024,
+Accessed:
+Nov.
+15,
+2024.
+[Online].
+Available:
+https://www.synopsys.com/photonic-
+solutions/optocompiler/optodesigner/autorouting.html
+[9] Luceda
+Photonics,
+“IPKISS
+routing,”
+2024,
+Accessed:
+Nov.
+15,
+2024. [Online]. Available: https://academy.lucedaphotonics.com/ipkiss/
+picazzo/routing/
+[10] A. Boos, L. Ramini, U. Schlichtmann, and D. Bertozzi, “PROTON: An
+automatic place-and-route tool for optical networks-on-chip,” in Proc.
+2013 IEEE/ACM Int. Conf. Comput.-Aided Des., San Jose, CA, USA,
+Nov. 2013, pp. 138–145.
+[11] A. V. Beuningen et al., “PROTON+ A placement and routing tool for
+3D optical networks-on-chip with a single optical layer,” ACM J. Emerg.
+Technol. Comput. Syst., vol. 12, no. 4, pp. 1–28, Dec. 2015.
+[12] Y. K. Chuang et al., “PlanarONoC: Concurrent placement and routing
+considering crossing minimization for optical networks-on-chip,” in Proc.
+55th Annu. Des. Automat. Conf., San Francisco, CA, USA, Jun. 2018,
+pp. 1–6.
+[13] Z. Zheng, M. Li, T.-M. Tseng, and U. Schlichtmann, “ToPro: A topology
+projector and waveguide router for wavelength-routed optical networks-
+on-chip,” in Proc. 2021 IEEE/ACM Int. Conf. Comput. Aided Des.,
+Munich, Germany, Nov. 2021, pp. 1–9.
+[14] X. Yang et al., “A graph-based global routing method for single pho-
+tonic integrated circuit waveguide connection,” Proc SPIE, vol. 12966,
+Dec. 2023, Art. no. 129661K.
+[15] H. Zhou, K. Zhu, and J. Gu, “Automated curvy waveguide routing for
+large-scale photonic integrated circuits,” in Proc. ISPD’25, New York,
+NY, USA, Mar. 2025, pp. 64–72.
+[16] S. Sharma and S. Roy, “Optimizing bend loss in optical waveguide channel
+routing on photonic integrated circuits,” J. Comput. Electron., vol. 22,
+no. 1, pp. 350–363, Dec. 2023.
+[17] L. Zhang et al., “Ultralow-loss silicon photonics beyond the singlemode
+regime,” Laser Photon. Rev., vol. 16, no. 4, Jan. 2022, Art. no. 2100292.
+[18] A. Bera et al., “Ultra-low loss waveguide platform in silicon photonics,”
+in Proc SPIE, vol. 12006, Mar. 2022, Art. no. 1200603.
+[19] S. Sun et al., “Inverse design of ultra-compact multimode waveguide bends
+basedonthefree-formcurves,”LaserPhoton.Rev.,vol.15,no.9,Jul.2021,
+Art. no. 2100162.
+[20] Y.
+Wang
+and
+D.
+Dai,
+“Multimode
+silicon
+photonic
+waveguide
+corner-bend,” Opt. Exp., vol. 28, no. 7, pp. 9062–9071, Mar. 2020.
+[21] S. H. Badri, M. M. Gilarlue, and S. G. Gavgani, “Ultra-thin silicon-
+on-insulator waveguide bend based on truncated Eaton lens imple-
+mented by varying the guiding layer thickness,” Photon. Nanostructures-
+Fundamentals Appl., vol. 39, May 2020, Art. no. 100766.
+[22] Y. Chen et al., “Low-loss and low-cross talk polarization-insensitive
+multimode silicon waveguide crossing,” Opt. Lett., vol. 49, no. 17,
+pp. 4930–4933, Aug. 2024.
+[23] S. Wu et al., “State-of-the-art and perspectives on silicon waveguide cross-
+ings: A review,” Micromachines, vol. 11, no. 3, Mar. 2020, Art. no. 326.
+[24] T. Sun and M. Xia, “Low loss modiﬁed Bezier bend waveguide,” Opt.
+Exp., vol. 30, no. 7, pp. 10293–10305, Mar. 2022.

@@ -1,0 +1,100 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "EXT_ID:19798202 AND SRC:MED",
+  "internalQuery": "EXT_ID:19798202 AND SRC:MED",
+  "resultType": "CORE",
+  "cursorMark": "*",
+  "pageSize": 25,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "19798202",
+    "source": "MED",
+    "pmid": "19798202",
+    "doi": "10.1364/ol.17.001426",
+    "title": "Wide-angle beam propagation using Pade approximant operators.",
+    "authorString": "Hadley GR.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Hadley GR",
+       "lastName": "Hadley",
+       "firstName": "G R",
+       "initials": "GR"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "20",
+     "volume": "17",
+     "journalIssueId": 1654227,
+     "dateOfPublication": "1992 Oct",
+     "monthOfPublication": 10,
+     "yearOfPublication": 1992,
+     "journal": {
+      "medlineAbbreviation": "Opt Lett",
+      "title": "Optics letters",
+      "essn": "1539-4794",
+      "issn": "0146-9592",
+      "nlmid": "7708433",
+      "isoabbreviation": "Opt Lett"
+     },
+     "printPublicationDate": "1992-10-01"
+    },
+    "pubYear": "1992",
+    "pageInfo": "1426",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1364/ol.17.001426"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 50,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2012-10-02",
+    "dateOfCreation": "2009-10-03",
+    "dateOfRevision": "2019-07-03",
+    "firstPublicationDate": "1992-10-01",
+    "firstIndexDate": "2009-12-25",
+    "hasEvaluations": "N"
+   }
+  ]
+ }
+}

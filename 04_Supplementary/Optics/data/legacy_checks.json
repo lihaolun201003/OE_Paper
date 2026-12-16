@@ -1,0 +1,52 @@
+{
+  "result": "PASS",
+  "audit": "legacy",
+  "checks": {
+    "revision": "a1577233c8feed4131821c05c5550399ae3e0b95",
+    "v2_event_count": 2562,
+    "PCHIP_left_limit_db": 0.03718450495158011,
+    "FullWAVE_at_40_db": 0.05498051341341456,
+    "jump_db": 0.017796008461834455,
+    "crossing_reduction_percent": 15.412045926187357,
+    "shallow_share_of_crossing_saving": 0.7964262447036523,
+    "total_delta_db": -0.01774911797188783,
+    "bridge_delta_range_db": [
+      -0.018407501037582708,
+      -0.016689346932900362
+    ],
+    "separate_angle_only_diagnostic": {
+      "VR_angular_db": 0.07796682339209586,
+      "LA_angular_db": 0.05832425779000587,
+      "delta_db": -0.019642565602089986,
+      "shared_node_low_db": -0.037871540944297656,
+      "shared_node_high_db": 0.00019827273139960455
+    }
+  },
+  "maximum_absolute_residual": {
+    "FullWAVE central paired dB": 0.0,
+    "legacy aggregate dB": 0.0,
+    "legacy equivalent_db": 0.0,
+    "legacy height um": 6.394884621840902e-14,
+    "legacy linear mean": 0.0,
+    "legacy max_db": 4.440892098500626e-16,
+    "legacy mean_db": 2.220446049250313e-16,
+    "legacy p95_db": 2.220446049250313e-16,
+    "legacy p99_db": 2.220446049250313e-16,
+    "v1 archive dB": 2.6645352591003757e-15,
+    "v1 route total dB": 4.440892098500626e-16,
+    "v1 vertical ratio dB": 0.0,
+    "v2 bridge max_db": 4.440892098500626e-16,
+    "v2 bridge mean_db": 2.220446049250313e-16,
+    "v2 bridge p95_db": 4.440892098500626e-16,
+    "v2 bridge p99_db": 4.440892098500626e-16,
+    "v2 complete_lift_db": 5.551115123125783e-17,
+    "v2 crossing_db": 2.220446049250313e-16,
+    "v2 directional price dB": 0.0,
+    "v2 frozen VR dB": 6.661338147750939e-16,
+    "v2 length_mm": 8.526512829121202e-14,
+    "v2 planar_bend_db": 6.776263578034403e-21,
+    "v2 propagation_db": 4.440892098500626e-16,
+    "v2 route total dB": 4.440892098500626e-16,
+    "v2 total_db": 4.440892098500626e-16
+  }
+}

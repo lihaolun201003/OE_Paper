@@ -1,0 +1,62 @@
+Documentation links resolved: 494
+PASS six PDF/DOCX pairs, 43 pages and 25 overview values.
+PASS claim/source counts, no simulated outputs in planned observation fields, all Python parses.
+ZIP passed 导师讨论包.zip 4 entries 10.92 MiB be735436fa8fe47ce052a0a8864b4e6c3a5af72c64f6841cbb679e40dee88676
+ZIP passed OE_Research_Kit.zip 311 entries 59.37 MiB a24dbf4b834c31a5fcc038ac05c9c201981a2bad1dfd2a0ebec9f97d4b0439c7
+Documentation links resolved: 494
+PASS six PDF/DOCX pairs, 43 pages and 25 overview values.
+PASS claim/source counts, no simulated outputs in planned observation fields, all Python parses.
+PASS 12 figures and 36 file hashes
+PASS 04_Supplementary/check_paper.py
+PASS | 133 numeric cells per language in three native tables and all 43,008 v3 component budgets.
+PASS | 162 supplement table entries checked.
+PASS 04_Supplementary/Data/paired_channels.py
+PASS 04_Supplementary/Data/paired_reversal.py
+{'receivers': 'fund', 'links': 'all', 'n': 1024, 'nominal': 698, 'above_50_mdB_each': 600, 'all_registered_prices': 531, 'all_prices_and_alpha_004_to_006': 492}
+{'receivers': 'guided', 'links': 'all', 'n': 1024, 'nominal': 794, 'above_50_mdB_each': 655, 'all_registered_prices': 571, 'all_prices_and_alpha_004_to_006': 563}
+{'receivers': 'both', 'links': 'all', 'n': 1024, 'nominal': 690, 'above_50_mdB_each': 587, 'all_registered_prices': 467, 'all_prices_and_alpha_004_to_006': 434}
+PASS 6,144 per-route evaluations, all four board intervals and all paired signs.
+PASS 06_Review/Validation/check_plan.py
+PASS geometry-only screen: 1024 -> 377 -> 7 -> 5 -> IDs 136 and 511. Repriced seven controls in both receivers.
+PASS 52 pending worksheet entries. Geometry hashes agree. 18 incident V arms. No new propagation calculations.
+PASS 04_Supplementary/Matched_v2/replay.py
+PASS | six matched historical pairs, 12288 included route costs, max absolute replay error 3.13e-14 dB, 54 sensitivity checks.
+PASS 04_Supplementary/Geometry/test_geometry.py
+PASS 04_Supplementary/Geometry/check_bounds.py
+PASS 04_Supplementary/Write_order/verify_order.py --standalone
+PASS 04_Supplementary/Optics/replay.py
+PASS | 16 tables | 481 numerical entries | 112 local links | 71 evidence entries | 8 saved check results
+PASS 03_References/verify_references.py
+PASS 69 claim entries and 129 distinct linked local assets.
+PASS 04_Supplementary/Data/partial_coverage.py
+PASS 04_Supplementary/Data/scenario_screen.py
+PASS 04_Supplementary/Data/contrasts.py
+PASS 04_Supplementary/Data/analyze_order.py
+PASS 02_Figures/code/build_figures.py
+PASS 02_Figures/code/check_figures.py
+PASS 12 figures and 36 file hashes
+PASS 04_Supplementary/check_paper.py
+PASS | 133 numeric cells per language in three native tables and all 43,008 v3 component budgets.
+PASS | 162 supplement table entries checked.
+PASS 04_Supplementary/Data/paired_channels.py
+PASS 04_Supplementary/Data/paired_reversal.py
+{'receivers': 'fund', 'links': 'all', 'n': 1024, 'nominal': 698, 'above_50_mdB_each': 600, 'all_registered_prices': 531, 'all_prices_and_alpha_004_to_006': 492}
+{'receivers': 'guided', 'links': 'all', 'n': 1024, 'nominal': 794, 'above_50_mdB_each': 655, 'all_registered_prices': 571, 'all_prices_and_alpha_004_to_006': 563}
+{'receivers': 'both', 'links': 'all', 'n': 1024, 'nominal': 690, 'above_50_mdB_each': 587, 'all_registered_prices': 467, 'all_prices_and_alpha_004_to_006': 434}
+PASS 6,144 per-route evaluations, all four board intervals and all paired signs.
+PASS 06_Review/Validation/check_plan.py
+PASS geometry-only screen: 1024 -> 377 -> 7 -> 5 -> IDs 136 and 511. Repriced seven controls in both receivers.
+PASS 52 pending worksheet entries. Geometry hashes agree. 18 incident V arms. No new propagation calculations.
+PASS 04_Supplementary/Matched_v2/replay.py
+PASS | six matched historical pairs, 12288 included route costs, max absolute replay error 3.13e-14 dB, 54 sensitivity checks.
+PASS 04_Supplementary/Geometry/test_geometry.py
+PASS 04_Supplementary/Geometry/check_bounds.py
+PASS 04_Supplementary/Write_order/verify_order.py --standalone
+PASS 04_Supplementary/Optics/replay.py
+PASS | 16 tables | 481 numerical entries | 112 local links | 71 evidence entries | 8 saved check results
+PASS 03_References/verify_references.py
+PASS 69 claim entries and 129 distinct linked local assets.
+Byte-identical regenerated figures by format {'PDF': 12, 'PNG': 12, 'SVG': 12}
+PASS full offline rebuild in isolated copy
+
+PASS clean unpack & digest checks, original sources excluded. Checked entries 310

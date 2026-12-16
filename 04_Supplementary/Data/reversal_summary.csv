@@ -1,0 +1,10 @@
+﻿receivers,links,n,nominal,above_50_mdB_each,all_registered_prices,all_prices_and_alpha_004_to_006
+fund,all,1024,698,600,531,492
+fund,V_zero,377,220,190,213,208
+fund,V_positive,647,478,410,318,284
+guided,all,1024,794,655,571,563
+guided,V_zero,377,283,213,279,274
+guided,V_positive,647,511,442,292,289
+both,all,1024,690,587,467,434
+both,V_zero,377,220,189,212,207
+both,V_positive,647,470,398,255,227

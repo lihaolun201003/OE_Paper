@@ -1,0 +1,1023 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 4141556,
+  "items": [
+   {
+    "DOI": "10.1109/date.2006.244180",
+    "title": [
+     "Optical Routing for 3D System-On-Package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2006
+      ]
+     ]
+    },
+    "container-title": [
+     "Proceedings of the Design Automation &amp; Test in Europe Conference"
+    ],
+    "author": [
+     {
+      "given": "J.R.",
+      "family": "Minz",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Thyagaraja",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Sung Kyu Lim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "1-2"
+   },
+   {
+    "DOI": "10.1109/tcapt.2007.906300",
+    "title": [
+     "Optical Routing for 3-D System-On-Package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2007,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Transactions on Components and Packaging Technologies"
+    ],
+    "author": [
+     {
+      "given": "J.R.",
+      "family": "Minz",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Thyagara",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Sung Kyu Lim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "30",
+    "issue": "4",
+    "page": "805-812"
+   },
+   {
+    "DOI": "10.1117/12.2308597",
+    "title": [
+     "Optical data self-routing system"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1993,
+       7,
+       26
+      ]
+     ]
+    },
+    "container-title": [
+     "16th Congress of the International Commission for Optics: Optics as a Key to High Technology"
+    ],
+    "author": [
+     {
+      "given": "P.",
+      "family": "Chavel",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "177"
+   },
+   {
+    "DOI": "10.5104/jiep1995.12.241",
+    "title": [
+     "A BGA Package Routing Algorithm on Sketch Layout System."
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1997
+      ]
+     ]
+    },
+    "container-title": [
+     "The Journal of Japan Institute for Interconnecting and Packaging Electronic Circuits"
+    ],
+    "author": [
+     {
+      "given": "Shuuichi",
+      "family": "SHIBATA",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Kaoru",
+      "family": "UKAI",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nozomu",
+      "family": "TOGAWA",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Masao",
+      "family": "SATO",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tatsuo",
+      "family": "OHTSUKI",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "12",
+    "issue": "4",
+    "page": "241-246"
+   },
+   {
+    "DOI": "10.1007/978-1-4757-3705-9_9",
+    "title": [
+     "Routing Clock On Package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2003
+      ]
+     ]
+    },
+    "container-title": [
+     "High-Speed Clock Network Design"
+    ],
+    "author": [
+     {
+      "given": "Qing K.",
+      "family": "Zhu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "page": "135-146"
+   },
+   {
+    "DOI": "10.1002/j.1538-7305.1978.tb02128.x",
+    "title": [
+     "Atlanta Fiber System Experiment: Optical Detector Package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1978,
+       7,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "Bell System Technical Journal"
+    ],
+    "author": [
+     {
+      "given": "R. G.",
+      "family": "Smith",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C. A.",
+      "family": "Brackett",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "H. W.",
+      "family": "Reinbold",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "57",
+    "issue": "6",
+    "page": "1809-1822"
+   },
+   {
+    "DOI": "10.1109/tcapt.2006.880441",
+    "title": [
+     "Placement and Routing for 3-D System-On-Package Designs"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2006,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "IEEE Transactions on Components and Packaging Technologies"
+    ],
+    "author": [
+     {
+      "given": "J.M.",
+      "family": "Minz",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "E.",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Pathak",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "S.K.",
+      "family": "Lim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "29",
+    "issue": "3",
+    "page": "644-657"
+   },
+   {
+    "DOI": "10.1287/trsc.1080.0255",
+    "title": [
+     "Arc-Routing Models for Small-Package Local Routing"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       2
+      ]
+     ]
+    },
+    "container-title": [
+     "Transportation Science"
+    ],
+    "author": [
+     {
+      "given": "Si",
+      "family": "Chen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "College of Business and Public Affairs, Murray State University, Murray, Kentucky 42071"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bruce",
+      "family": "Golden",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "R.H. Smith School of Business, University of Maryland, College Park, Maryland 20742"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Richard",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "United Parcel Service, Timonium, Maryland 21093"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hongsheng",
+      "family": "Zhong",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "United Parcel Service, Timonium, Maryland 21093"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "volume": "43",
+    "issue": "1",
+    "page": "43-55"
+   },
+   {
+    "DOI": "10.1145/3505170.3511474",
+    "title": [
+     "Challenges for Automating Package Routing"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       13
+      ]
+     ]
+    },
+    "container-title": [
+     "Proceedings of the 2022 International Symposium on Physical Design"
+    ],
+    "author": [
+     {
+      "given": "Wen-Hao",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Cadence Design Systems, San Jose, CA, USA"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Bing",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Cadence Design Systems, Austin, TX, USA"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Hua-Yu",
+      "family": "Chang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Cadence Design Systems, Hsinchu, Taiwan Roc"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Gary",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Cadence Design Systems, Hsinchu, Taiwan Roc"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Zi-Shen",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Cadence Design Systems, Hsinchu, Taiwan Roc"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "193-194"
+   },
+   {
+    "DOI": "10.1364/fio.2005.ftub2",
+    "title": [
+     "Evaluations of Optical Polymer for System-On-Package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005
+      ]
+     ]
+    },
+    "container-title": [
+     "Frontiers in Optics"
+    ],
+    "author": [
+     {
+      "given": "Fuhan",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Fengtao",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Matt",
+      "family": "Moynihan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Bruno",
+      "family": "Sicard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Nancy",
+      "family": "Chiarotto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Ali",
+      "family": "Adibi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jianjun",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Gee-Kung",
+      "family": "Chang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Rao",
+      "family": "Tummala",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "FTuB2"
+   },
+   {
+    "DOI": "10.1364/opticaopen.23668743",
+    "title": [
+     "Juno: a Python-based optical system design package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       13
+      ]
+     ]
+    },
+    "author": [
+     {
+      "given": "Alex",
+      "family": "de Marco",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Alex",
+      "family": "Dierickx",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Alex",
+      "family": "Cleeve",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sergey",
+      "family": "Gorelick",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.1117/12.946442",
+    "title": [
+     "Optical Storage System For Small Software Package Distribution"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1985,
+       4,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "SPIE Proceedings",
+     "Optical Mass Data Storage I"
+    ],
+    "author": [
+     {
+      "given": "Paul J.",
+      "family": "Wehrenberg",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Consultant (United States)"
+       }
+      ],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "0529",
+    "page": "126"
+   },
+   {
+    "DOI": "10.1364/opticaopen.23668743.v1",
+    "title": [
+     "Juno: a Python-based optical system design package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       13
+      ]
+     ]
+    },
+    "author": [
+     {
+      "given": "Alex",
+      "family": "de Marco",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Alex",
+      "family": "Dierickx",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Alex",
+      "family": "Cleeve",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Sergey",
+      "family": "Gorelick",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.1364/ol.20.001904",
+    "title": [
+     "Fast reconfigurable optical image switching/routing system"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1995,
+       9,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "Optics Letters"
+    ],
+    "author": [
+     {
+      "given": "Eung Gi",
+      "family": "Paek",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "John H.",
+      "family": "Hong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tallis Y.",
+      "family": "Chang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "David",
+      "family": "Pletcher",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "volume": "20",
+    "issue": "18",
+    "page": "1904"
+   },
+   {
+    "DOI": "10.1109/icton.2012.6253940",
+    "title": [
+     "Optical I/O couplers for WDM optical-interconnect system in package"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       7
+      ]
+     ]
+    },
+    "container-title": [
+     "2012 14th International Conference on Transparent Optical Networks (ICTON)"
+    ],
+    "author": [
+     {
+      "given": "Shogo",
+      "family": "Ura",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Kenji",
+      "family": "Kintaka",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Junichi",
+      "family": "Inoue",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yasuhiro",
+      "family": "Awatsuji",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "page": "1-4"
+   }
+  ],
+  "items-per-page": 15,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

@@ -1,0 +1,1473 @@
+{
+ "id": "https://openalex.org/W7165854586",
+ "doi": "https://doi.org/10.1002/adpr.70241",
+ "title": "Ultra‐Compact Low‐Loss 3D Glass Waveguide Chip Using Femtosecond Laser Writing Technique",
+ "display_name": "Ultra‐Compact Low‐Loss 3D Glass Waveguide Chip Using Femtosecond Laser Writing Technique",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-06-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W7165854586",
+  "doi": "https://doi.org/10.1002/adpr.70241"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/adpr.70241",
+  "doi": "https://doi.org/10.1002/adpr.70241",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adpr.70241",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70241",
+  "source": {
+   "id": "https://openalex.org/S4210188503",
+   "display_name": "Advanced Photonics Research",
+   "issn_l": "2699-9293",
+   "issn": [
+    "2699-9293"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "poland-20"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Photonics Research",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7165854586"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70241",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5113414484",
+    "display_name": "Fengrui Yu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-2650-714X",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-2650-714X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/formal-analysis",
+     "display_name": "Formal analysis"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/validation",
+     "display_name": "Validation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-original-draft",
+     "display_name": "Writing – original draft"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Fengrui Yu",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0000-2650-714X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5079954741",
+    "display_name": "Lin Ma",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8382-7940",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8382-7940",
+     "https://orcid.org/0000-0002-1619-6912"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/funding-acquisition",
+     "display_name": "Funding acquisition"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/project-administration",
+     "display_name": "Project administration"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/resources",
+     "display_name": "Resources"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/supervision",
+     "display_name": "Supervision"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Lin Ma",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1619-6912",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5053505385",
+    "display_name": "Mingjing Xu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7499-4448",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7499-4448"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Mingjing Xu",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5111554788",
+    "display_name": "Xiaoke Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0001-3395-9619",
+    "observed_orcids": [
+     "https://orcid.org/0009-0001-3395-9619"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiaoke Chen",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0001-3395-9619",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5020280128",
+    "display_name": "Jianmin Wu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0999-9194",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0999-9194",
+     "https://orcid.org/0009-0000-3419-2221",
+     "https://orcid.org/0009-0001-2492-3147",
+     "https://orcid.org/0009-0008-8256-0592",
+     "https://orcid.org/0000-0002-4272-0124",
+     "https://orcid.org/0000-0003-3385-9738",
+     "https://orcid.org/0009-0000-4435-1927",
+     "https://orcid.org/0009-0001-2625-3386",
+     "https://orcid.org/0009-0001-8318-6319",
+     "https://orcid.org/0009-0002-1061-8069",
+     "https://orcid.org/0009-0002-2807-4450",
+     "https://orcid.org/0009-0002-5732-7736",
+     "https://orcid.org/0009-0002-9260-2836",
+     "https://orcid.org/0009-0003-5803-8423",
+     "https://orcid.org/0009-0003-6898-6128",
+     "https://orcid.org/0009-0004-1634-055X",
+     "https://orcid.org/0009-0004-8326-4868",
+     "https://orcid.org/0009-0005-1897-1504",
+     "https://orcid.org/0009-0005-6092-4664",
+     "https://orcid.org/0009-0006-8118-0876",
+     "https://orcid.org/0009-0007-6175-3486",
+     "https://orcid.org/0009-0008-0428-9805",
+     "https://orcid.org/0009-0008-5701-0505",
+     "https://orcid.org/0009-0008-7025-0933",
+     "https://orcid.org/0009-0009-9054-4856"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    }
+   ],
+   "raw_author_name": "Jinhua Wu",
+   "raw_affiliation_strings": [
+    "Shanghai Optoweave Technology Co. Ltd.  Shanghai China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Shanghai Optoweave Technology Co. Ltd.  Shanghai China",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100698811",
+    "display_name": "Zuyuan He",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7499-834X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7499-834X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/project-administration",
+     "display_name": "Project administration"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/resources",
+     "display_name": "Resources"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Zuyuan He",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Photonics and Communications Shanghai Jiao Tong University  Shanghai China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5079954741"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I183067930"
+ ],
+ "apc_list": {
+  "value": 3720,
+  "currency": "USD",
+  "value_usd": 3720
+ },
+ "apc_paid": {
+  "value": 3720,
+  "currency": "USD",
+  "value_usd": 3720
+ },
+ "fwci": 0.0,
+ "has_fulltext": true,
+ "cited_by_count": 0,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.0,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": "7",
+  "issue": "6",
+  "first_page": "e70241",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10732",
+  "display_name": "Laser Material Processing Techniques",
+  "score": 0.8496000170707703,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2209",
+   "display_name": "Industrial and Manufacturing Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.8496000170707703,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.09000000357627869,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.0414000004529953,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/femtosecond-laser-writing",
+   "display_name": "femtosecond laser direct writing",
+   "score": 0.9369999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/fan-in-fan-out-devices",
+   "display_name": "fan-in/fan-out devices",
+   "score": 0.75
+  },
+  {
+   "id": "https://openalex.org/keywords/multicore-fiber",
+   "display_name": "multicore fiber",
+   "score": 0.8550000190734863
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-transceivers",
+   "display_name": "optical transceivers",
+   "score": 0.7789999842643738
+  },
+  {
+   "id": "https://openalex.org/keywords/insertion-loss",
+   "display_name": "insertion loss",
+   "score": 0.7250000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/radiation-loss-suppression",
+   "display_name": "radiation loss suppression",
+   "score": 0.5239999890327454
+  },
+  {
+   "id": "https://openalex.org/keywords/ai-data-centers",
+   "display_name": "AI data centers",
+   "score": 0.574999988079071
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6523000001907349
+  },
+  {
+   "id": "https://openalex.org/C520434653",
+   "wikidata": "https://www.wikidata.org/wiki/Q38867",
+   "display_name": "Laser",
+   "level": 2,
+   "score": 0.5824000239372253
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.5534999966621399
+  },
+  {
+   "id": "https://openalex.org/C2776303644",
+   "wikidata": "https://www.wikidata.org/wiki/Q1020499",
+   "display_name": "Interfacing",
+   "level": 2,
+   "score": 0.5322999954223633
+  },
+  {
+   "id": "https://openalex.org/C167735695",
+   "wikidata": "https://www.wikidata.org/wiki/Q1777507",
+   "display_name": "Femtosecond",
+   "level": 3,
+   "score": 0.5259000062942505
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.49889999628067017
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.49570000171661377
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.4927000105381012
+  },
+  {
+   "id": "https://openalex.org/C2779753020",
+   "wikidata": "https://www.wikidata.org/wiki/Q19929660",
+   "display_name": "Transmission loss",
+   "level": 2,
+   "score": 0.43959999084472656
+  },
+  {
+   "id": "https://openalex.org/C90327742",
+   "wikidata": "https://www.wikidata.org/wiki/Q947396",
+   "display_name": "Insertion loss",
+   "level": 2,
+   "score": 0.4059999883174896
+  },
+  {
+   "id": "https://openalex.org/C146199129",
+   "wikidata": "https://www.wikidata.org/wiki/Q5446365",
+   "display_name": "Fiber optic splitter",
+   "level": 4,
+   "score": 0.37070000171661377
+  },
+  {
+   "id": "https://openalex.org/C6260449",
+   "wikidata": "https://www.wikidata.org/wiki/Q41364",
+   "display_name": "Wavelength",
+   "level": 2,
+   "score": 0.36880001425743103
+  },
+  {
+   "id": "https://openalex.org/C7720470",
+   "wikidata": "https://www.wikidata.org/wiki/Q954187",
+   "display_name": "Transceiver",
+   "level": 3,
+   "score": 0.35510000586509705
+  },
+  {
+   "id": "https://openalex.org/C17163034",
+   "wikidata": "https://www.wikidata.org/wiki/Q390528",
+   "display_name": "Fiber laser",
+   "level": 3,
+   "score": 0.3465000092983246
+  },
+  {
+   "id": "https://openalex.org/C119423029",
+   "wikidata": "https://www.wikidata.org/wiki/Q3749103",
+   "display_name": "Silicon photonics",
+   "level": 3,
+   "score": 0.3327000141143799
+  },
+  {
+   "id": "https://openalex.org/C180861198",
+   "wikidata": "https://www.wikidata.org/wiki/Q3503585",
+   "display_name": "Single-mode optical fiber",
+   "level": 3,
+   "score": 0.3327000141143799
+  },
+  {
+   "id": "https://openalex.org/C45613198",
+   "wikidata": "https://www.wikidata.org/wiki/Q1134091",
+   "display_name": "Optical filter",
+   "level": 2,
+   "score": 0.32749998569488525
+  },
+  {
+   "id": "https://openalex.org/C129404179",
+   "wikidata": "https://www.wikidata.org/wiki/Q1469765",
+   "display_name": "Optical communication",
+   "level": 2,
+   "score": 0.32350000739097595
+  },
+  {
+   "id": "https://openalex.org/C148582644",
+   "wikidata": "https://www.wikidata.org/wiki/Q6840368",
+   "display_name": "Microstructured optical fiber",
+   "level": 5,
+   "score": 0.32089999318122864
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.311599999666214
+  },
+  {
+   "id": "https://openalex.org/C121477167",
+   "wikidata": "https://www.wikidata.org/wiki/Q17154002",
+   "display_name": "Semiconductor laser theory",
+   "level": 3,
+   "score": 0.2978000044822693
+  },
+  {
+   "id": "https://openalex.org/C21792228",
+   "wikidata": "https://www.wikidata.org/wiki/Q5178039",
+   "display_name": "Coupling loss",
+   "level": 3,
+   "score": 0.2973000109195709
+  },
+  {
+   "id": "https://openalex.org/C165005293",
+   "wikidata": "https://www.wikidata.org/wiki/Q1074500",
+   "display_name": "Chip",
+   "level": 2,
+   "score": 0.2883000075817108
+  },
+  {
+   "id": "https://openalex.org/C196129803",
+   "wikidata": "https://www.wikidata.org/wiki/Q241448",
+   "display_name": "Optical cross-connect",
+   "level": 3,
+   "score": 0.2881999909877777
+  },
+  {
+   "id": "https://openalex.org/C2988672794",
+   "wikidata": "https://www.wikidata.org/wiki/Q11475",
+   "display_name": "Free space",
+   "level": 2,
+   "score": 0.26579999923706055
+  },
+  {
+   "id": "https://openalex.org/C58102789",
+   "wikidata": "https://www.wikidata.org/wiki/Q17105111",
+   "display_name": "Optical transistor",
+   "level": 4,
+   "score": 0.263700008392334
+  },
+  {
+   "id": "https://openalex.org/C203637571",
+   "wikidata": "https://www.wikidata.org/wiki/Q812875",
+   "display_name": "Plastic optical fiber",
+   "level": 4,
+   "score": 0.2630999982357025
+  },
+  {
+   "id": "https://openalex.org/C2984692560",
+   "wikidata": "https://www.wikidata.org/wiki/Q523846",
+   "display_name": "Integrated optics",
+   "level": 2,
+   "score": 0.25949999690055847
+  },
+  {
+   "id": "https://openalex.org/C45747243",
+   "wikidata": "https://www.wikidata.org/wiki/Q7209154",
+   "display_name": "Polarization-maintaining optical fiber",
+   "level": 4,
+   "score": 0.25609999895095825
+  },
+  {
+   "id": "https://openalex.org/C26840048",
+   "wikidata": "https://www.wikidata.org/wiki/Q7098880",
+   "display_name": "Optical performance monitoring",
+   "level": 4,
+   "score": 0.2526000142097473
+  },
+  {
+   "id": "https://openalex.org/C101649071",
+   "wikidata": "https://www.wikidata.org/wiki/Q1359305",
+   "display_name": "Optical amplifier",
+   "level": 3,
+   "score": 0.2506999969482422
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1002/adpr.70241",
+   "doi": "https://doi.org/10.1002/adpr.70241",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/adpr.70241",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70241",
+   "source": {
+    "id": "https://openalex.org/S4210188503",
+    "display_name": "Advanced Photonics Research",
+    "issn_l": "2699-9293",
+    "issn": [
+     "2699-9293"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "poland-20"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Photonics Research",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:467520b7fedd4740981d494e81f5cacd",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/467520b7fedd4740981d494e81f5cacd",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Photonics Research, Vol 7, Iss 6, Pp n/a-n/a (2026)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/adpr.70241",
+  "doi": "https://doi.org/10.1002/adpr.70241",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adpr.70241",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70241",
+  "source": {
+   "id": "https://openalex.org/S4210188503",
+   "display_name": "Advanced Photonics Research",
+   "issn_l": "2699-9293",
+   "issn": [
+    "2699-9293"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "poland-20"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Photonics Research",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G7808596265",
+   "display_name": null,
+   "funder_award_id": "62275150",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W7165854586.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W7165854586.grobid-xml"
+ },
+ "referenced_works_count": 54,
+ "referenced_works": [
+  "https://openalex.org/W1963561884",
+  "https://openalex.org/W1964244689",
+  "https://openalex.org/W1978251471",
+  "https://openalex.org/W1997368721",
+  "https://openalex.org/W2001839631",
+  "https://openalex.org/W2002482198",
+  "https://openalex.org/W2006543644",
+  "https://openalex.org/W2024453332",
+  "https://openalex.org/W2033728236",
+  "https://openalex.org/W2052783597",
+  "https://openalex.org/W2055952492",
+  "https://openalex.org/W2077984685",
+  "https://openalex.org/W2081353780",
+  "https://openalex.org/W2116929278",
+  "https://openalex.org/W2136566445",
+  "https://openalex.org/W2159784873",
+  "https://openalex.org/W2163374037",
+  "https://openalex.org/W2181996924",
+  "https://openalex.org/W2461643515",
+  "https://openalex.org/W2510092029",
+  "https://openalex.org/W2549856647",
+  "https://openalex.org/W2568995470",
+  "https://openalex.org/W2606484815",
+  "https://openalex.org/W2794710857",
+  "https://openalex.org/W2794760720",
+  "https://openalex.org/W2807346345",
+  "https://openalex.org/W2945133585",
+  "https://openalex.org/W2962707378",
+  "https://openalex.org/W2980441952",
+  "https://openalex.org/W2980652891",
+  "https://openalex.org/W3004472751",
+  "https://openalex.org/W3009281625",
+  "https://openalex.org/W3011253609",
+  "https://openalex.org/W3027858658",
+  "https://openalex.org/W3093705263",
+  "https://openalex.org/W3133792923",
+  "https://openalex.org/W3193274511",
+  "https://openalex.org/W3196854608",
+  "https://openalex.org/W4200330583",
+  "https://openalex.org/W4221083561",
+  "https://openalex.org/W4284666330",
+  "https://openalex.org/W4289443639",
+  "https://openalex.org/W4313389790",
+  "https://openalex.org/W4365142898",
+  "https://openalex.org/W4380303683",
+  "https://openalex.org/W4391232091",
+  "https://openalex.org/W4392269338",
+  "https://openalex.org/W4394786179",
+  "https://openalex.org/W4399240223",
+  "https://openalex.org/W4399334081",
+  "https://openalex.org/W4404618696",
+  "https://openalex.org/W4406143618",
+  "https://openalex.org/W4406740971",
+  "https://openalex.org/W4417425450"
+ ],
+ "related_works": [
+  "https://openalex.org/W4417425450",
+  "https://openalex.org/W3191851676",
+  "https://openalex.org/W7163123588",
+  "https://openalex.org/W7169862381",
+  "https://openalex.org/W4301184152",
+  "https://openalex.org/W4293484823",
+  "https://openalex.org/W4200473072",
+  "https://openalex.org/W7172482811",
+  "https://openalex.org/W2012239487",
+  "https://openalex.org/W1972641623"
+ ],
+ "abstract_inverted_index": {
+  "Interfacing": [
+   0
+  ],
+  "multicore": [
+   1
+  ],
+  "fiber": [
+   2,
+   60
+  ],
+  "(MCF)": [
+   3
+  ],
+  "with": [
+   4,
+   113,
+   162
+  ],
+  "high‐speed": [
+   5,
+   101
+  ],
+  "optical": [
+   6,
+   36,
+   102,
+   183
+  ],
+  "transceivers": [
+   7,
+   37
+  ],
+  "serves": [
+   8
+  ],
+  "as": [
+   9,
+   72,
+   74,
+   94,
+   169
+  ],
+  "a": [
+   10,
+   45,
+   70,
+   95,
+   114,
+   121,
+   133,
+   177
+  ],
+  "promising": [
+   11
+  ],
+  "solution": [
+   12,
+   179
+  ],
+  "for": [
+   13,
+   26,
+   58,
+   180
+  ],
+  "large‐scale": [
+   14
+  ],
+  "artificial": [
+   15
+  ],
+  "intelligence": [
+   16
+  ],
+  "(AI)": [
+   17
+  ],
+  "data": [
+   18
+  ],
+  "centers.": [
+   19
+  ],
+  "Fan‐in/fan‐out": [
+   20
+  ],
+  "(FI/FO)": [
+   21
+  ],
+  "devices": [
+   22,
+   44
+  ],
+  "are": [
+   23
+  ],
+  "critical": [
+   24,
+   96
+  ],
+  "components": [
+   25
+  ],
+  "interconnection.": [
+   27
+  ],
+  "However,": [
+   28
+  ],
+  "the": [
+   29,
+   39,
+   88,
+   157
+  ],
+  "stringent": [
+   30
+  ],
+  "space": [
+   31
+  ],
+  "and": [
+   32,
+   80,
+   100,
+   106,
+   120,
+   135,
+   172
+  ],
+  "loss": [
+   33,
+   83,
+   116,
+   123
+  ],
+  "budgets": [
+   34
+  ],
+  "in": [
+   35
+  ],
+  "make": [
+   38
+  ],
+  "realization": [
+   40
+  ],
+  "of": [
+   41,
+   84,
+   90,
+   117,
+   124
+  ],
+  "integrable": [
+   42
+  ],
+  "FI/FO": [
+   43,
+   56
+  ],
+  "significant": [
+   46
+  ],
+  "challenge.": [
+   47
+  ],
+  "In": [
+   48,
+   140
+  ],
+  "this": [
+   49,
+   141
+  ],
+  "work,": [
+   50
+  ],
+  "we": [
+   51,
+   109,
+   131
+  ],
+  "demonstrate": [
+   52
+  ],
+  "an": [
+   53,
+   81
+  ],
+  "ultra‐compact": [
+   54
+  ],
+  "low‐loss": [
+   55,
+   111
+  ],
+  "device": [
+   57,
+   68
+  ],
+  "4‐core": [
+   59
+  ],
+  "using": [
+   61
+  ],
+  "femtosecond": [
+   62
+  ],
+  "laser": [
+   63
+  ],
+  "direct": [
+   64
+  ],
+  "writing": [
+   65
+  ],
+  "(FLDW).": [
+   66
+  ],
+  "The": [
+   67
+  ],
+  "features": [
+   69
+  ],
+  "footprint": [
+   71
+  ],
+  "small": [
+   73
+  ],
+  "2.5": [
+   75
+  ],
+  "×": [
+   76
+  ],
+  "2.0": [
+   77
+  ],
+  "mm": [
+   78
+  ],
+  "2": [
+   79
+  ],
+  "insertion": [
+   82
+  ],
+  "0.54": [
+   85
+  ],
+  "dB": [
+   86
+  ],
+  "at": [
+   87
+  ],
+  "wavelength": [
+   89
+  ],
+  "1310": [
+   91
+  ],
+  "nm,": [
+   92
+  ],
+  "serving": [
+   93
+  ],
+  "interface": [
+   97
+  ],
+  "between": [
+   98
+  ],
+  "MCFs": [
+   99
+  ],
+  "transceivers.": [
+   103
+  ],
+  "Through": [
+   104
+  ],
+  "multi‐scan": [
+   105
+  ],
+  "overwriting": [
+   107
+  ],
+  "methods,": [
+   108,
+   167
+  ],
+  "achieve": [
+   110
+  ],
+  "waveguides": [
+   112
+  ],
+  "propagation": [
+   115
+  ],
+  "0.13": [
+   118
+  ],
+  "dB/cm": [
+   119
+  ],
+  "coupling": [
+   122
+  ],
+  "0.06": [
+   125
+  ],
+  "dB/facet.": [
+   126
+  ],
+  "To": [
+   127
+  ],
+  "mitigate": [
+   128
+  ],
+  "bending": [
+   129
+  ],
+  "loss,": [
+   130,
+   148
+  ],
+  "propose": [
+   132
+  ],
+  "trench‐assisted": [
+   134
+  ],
+  "offset‐assisted": [
+   136,
+   150
+  ],
+  "cosine‐shaped": [
+   137
+  ],
+  "waveguide": [
+   138
+  ],
+  "(TOA‐cos).": [
+   139
+  ],
+  "architecture,": [
+   142
+  ],
+  "auxiliary": [
+   143
+  ],
+  "trenches": [
+   144
+  ],
+  "effectively": [
+   145
+  ],
+  "suppress": [
+   146
+  ],
+  "radiation": [
+   147
+  ],
+  "while": [
+   149
+  ],
+  "cosine": [
+   151
+  ],
+  "curves": [
+   152
+  ],
+  "minimize": [
+   153
+  ],
+  "mode‐mismatch": [
+   154
+  ],
+  "loss.": [
+   155
+  ],
+  "Moreover,": [
+   156
+  ],
+  "TOA‐cos": [
+   158
+  ],
+  "model": [
+   159
+  ],
+  "exhibits": [
+   160
+  ],
+  "compatibility": [
+   161
+  ],
+  "existing": [
+   163
+  ],
+  "FLDW": [
+   164
+  ],
+  "bending‐loss": [
+   165
+  ],
+  "reduction": [
+   166
+  ],
+  "such": [
+   168
+  ],
+  "integrated": [
+   170
+  ],
+  "microcracks": [
+   171
+  ],
+  "composite": [
+   173
+  ],
+  "waveguides,": [
+   174
+  ],
+  "making": [
+   175
+  ],
+  "it": [
+   176
+  ],
+  "practical": [
+   178
+  ],
+  "chip‐level": [
+   181
+  ],
+  "three‐dimensional": [
+   182
+  ],
+  "interconnects.": [
+   184
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165854586",
+ "counts_by_year": [],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2026-06-26T00:00:00"
+}

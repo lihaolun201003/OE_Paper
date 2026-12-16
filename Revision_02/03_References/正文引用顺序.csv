@@ -1,0 +1,17 @@
+﻿number,key,title,doi,url,blocks
+1,Brusberg2025,Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits,10.1109/TCPMT.2025.3526500,https://doi.org/10.1109/TCPMT.2025.3526500,I1
+2,Castro2025,Photonic Chip with Embedded Data Center Fabric,10.1364/OFC.2025.W2A.36,https://doi.org/10.1364/OFC.2025.W2A.36,I1
+3,Huang2020,Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect,10.1109/OECC48412.2020.9273659,https://doi.org/10.1109/OECC48412.2020.9273659,I3
+4,Deng2025,Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect,10.1109/JLT.2025.3566775,https://doi.org/10.1109/JLT.2025.3566775,I3
+5,Zhou2026,LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits,10.1109/TCAD.2025.3624197,https://doi.org/10.1109/TCAD.2025.3624197,I3
+6,Weigel2024,Design and Fabrication of Crossing-Free Waveguide Routing Networks Using a Multi-Layer Polymer-Based Photonic Integration Platform,10.1109/JLT.2023.3320908,https://doi.org/10.1109/JLT.2023.3320908,I3
+7,Xia2026,Scalable 3D silicon nitride photonic interposer for high-density optical interconnects,10.48550/arXiv.2604.12566,https://doi.org/10.48550/arXiv.2604.12566,I3
+8,ZhouPHORGE2026,PHORGE: Specification-Driven Inverse Routing Synthesis for Photonic Integrated Circuits,10.48550/arXiv.2612.19748,https://doi.org/10.48550/arXiv.2612.19748,I3
+9,Charles2012,"Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides",10.1364/AO.51.006489,https://doi.org/10.1364/AO.51.006489,"I3,R42"
+10,Ling2021,Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration,10.1364/OFC.2021.Th1A.37,https://doi.org/10.1364/OFC.2021.Th1A.37,I3
+11,Arriola2013,"Low bend loss waveguides enable compact, efficient 3D photonic chips",10.1364/OE.21.002978,https://doi.org/10.1364/OE.21.002978,O11
+12,Fernandez2025,High Fidelity Waveguides Through Vitreous Media Recomposition for Next Generation Photonic Devices,10.1002/adom.202403427,https://doi.org/10.1002/adom.202403427,O13
+13,Bishop1975,There is More than One Way to Frame a Curve,10.1080/00029890.1975.11993807,https://doi.org/10.1080/00029890.1975.11993807,O14
+14,Shyroki2008,Exact Equivalent Straight Waveguide Model for Bent and Twisted Waveguides,10.1109/TMTT.2007.914637,https://doi.org/10.1109/TMTT.2007.914637,O14
+15,Hadley1992,Wide-angle beam propagation using Padé approximant operators,10.1364/OL.17.001426,https://doi.org/10.1364/OL.17.001426,O14
+16,Sacher2017,Tri-layer silicon nitride-on-silicon photonic platform for ultra-low-loss crossings and interlayer transitions,10.1364/OE.25.030862,https://doi.org/10.1364/OE.25.030862,R42

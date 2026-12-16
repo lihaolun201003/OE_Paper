@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1109/TMTT.2007.914637",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "http://ieeexplore.ieee.org/document/4430796/"
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-22T22:19:46Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "15106028801338190"
+   },
+   "ttl": 86400,
+   "timestamp": "2017-11-13T23:45:40Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1109",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2016-09-22T22:19:46Z"
+  }
+ ]
+}

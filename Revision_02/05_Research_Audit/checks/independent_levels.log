@@ -1,0 +1,5 @@
+threshold 1 mm / disagreements 0 all heights except current excluded 537 route 741 367
+Max point error (mm) 4.5496934130773415e-14
+threshold 2 mm / disagreements 0 all heights except current excluded 522 route 741 361
+threshold 5 mm / disagreements 0 all heights except current excluded 469 route 741 320
+Verified cross-check from 2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624 4791 straight records.

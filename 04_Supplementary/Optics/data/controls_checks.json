@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "audit": "controls",
+  "checks": {
+    "deck_count": 703,
+    "fullwave": {
+      "native_transients": 20,
+      "relative_comparisons": 56
+    },
+    "propagation": {
+      "specimens": 21,
+      "straight_references": 8,
+      "native_whole_route_grids": 15,
+      "late_pairs": 10,
+      "late_grid_comparisons": 5
+    }
+  },
+  "maximum_absolute_residual": {
+    "FullWAVE incident power": 2.220446049250313e-16,
+    "FullWAVE paired relative loss": 3.4208746946262636e-15,
+    "FullWAVE temporal shift": 3.9065972678997696e-15,
+    "FullWAVE through power": 2.220446049250313e-16,
+    "common reference plane um": 0.0,
+    "late change": 0.0,
+    "late optical reading": 0.0,
+    "native route plus propagation": 2.220446049250313e-16,
+    "recorded longitudinal grid um": 0.0,
+    "recorded transverse grid um": 0.0,
+    "square domain": 0.0,
+    "supplementary paired loss": 0.0,
+    "time trace end": 0.0,
+    "wavelength um": 0.0,
+    "whole route grid um": 0.0
+  }
+}

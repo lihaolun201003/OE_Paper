@@ -1,0 +1,15 @@
+﻿group,tier,dx_um,dz_um,y_halfwidth_um,pade_order,pade_order_denominator,n
+crossing,F,0.2,0.25,24.0,2,2,75
+crossing,M,0.25,0.35,24.0,2,2,75
+crossing,U,0.175,0.175,24.5,2,2,13
+crossing,lead,0.25,0.35,24.0,2,2,13
+crossing,pad,0.25,0.35,30.0,2,2,13
+frame,C,0.35,1.0,24.5,1,0,68
+frame,F,0.25,0.5,24.0,1,0,95
+frame,M,0.25,1.0,24.0,1,0,243
+frame,U,0.2,0.5,26.0,1,0,86
+frame,X,0.175,0.375,24.5,1,0,12
+vertical,Cartesian,0.0875,1.0,24.037499999999994,1,0,2
+vertical,Cartesian,0.125,1.0,24.0,1,0,3
+vertical,Cartesian,0.175,1.0,24.125,1,0,3
+vertical,Cartesian,0.2,1.0,24.0,1,0,2

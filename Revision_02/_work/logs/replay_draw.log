@@ -1,0 +1,20 @@
+Fig1_space.png (3133, 1666) px 600 dpi
+Fig2_construction.png (3133, 2066) px 600 dpi
+Fig3_layouts.png (3133, 2416) px 600 dpi
+Fig4_loss.png (3133, 2150) px 600 dpi
+FigS1_short_S.png (3133, 1275) px 600 dpi
+FigS2_corner.png (3133, 1325) px 600 dpi
+FigS3_components.png (3133, 2125) px 600 dpi
+FigS4_numerics.png (3133, 2158) px 600 dpi
+FigS5_write_order.png (3133, 1075) px 600 dpi
+Fig1 12 20 38 39 35 7.05
+Fig2 12 20 13 29 59 7.0
+Fig3 12 20 14 38 67 7.1
+Fig4 12 20 12 38 69 7.05
+FigS1 12 20 55 47 38 7.05
+FigS2 12 11 238 31 24 7.0
+FigS3 11 11 38 30 81 6.9
+FigS4 12 11 47 31 68 7.05
+FigS5 12 11 55 54 33 7.1
+PASS. 9 figures each in PDF, SVG and PNG. See figure_preflight.csv.
+

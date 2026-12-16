@@ -1,0 +1,16 @@
+ok Vogelbacher2019.pdf
+ok Condrat2012.pdf
+ok Arriola2013.pdf
+ok PHORGE2026.pdf
+ok Minz2006.pdf
+ok cr/Condrat2012.json
+ok oa/Condrat2012.json
+ok cr/Minz2007.json
+ok oa/Minz2007.json
+ok cr/Chung1991.json
+ok oa/Chung1991.json
+ok cr/OEglass2016.json
+ok oa/OEglass2016.json
+ok cr/Shen2026.json
+ok oa/Shen2026.json
+FAIL ICCAD2025.pdf HTTPSConnectionPool(host='personal.hkust-gz.edu.cn', port=443): Max retries exceeded with 

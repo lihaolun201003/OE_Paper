@@ -1,0 +1,1 @@
+{"paperId": "a493b072a19d2f155017f6e450f5cae4c7dcf35a", "title": "Design and Fabrication of Crossing-Free Waveguide Routing Networks Using a Multi-Layer Polymer-Based Photonic Integration Platform", "openAccessPdf": {"url": "https://ieeexplore.ieee.org/ielx7/50/4357488/10284924.pdf", "status": "HYBRID", "license": "CCBY"}}

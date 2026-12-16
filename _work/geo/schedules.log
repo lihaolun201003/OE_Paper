@@ -1,0 +1,4 @@
+PASS: continuous clearance self-tests
+first_zero.txt 9446 157461.464401 0 True
+low_loss.txt 8230 157457.286022 0 True
+final.txt 8204 157457.28927 0 True

@@ -1,0 +1,40 @@
+{
+ "responseCode": 1,
+ "handle": "10.1364/OE.15.011691",
+ "values": [
+  {
+   "index": 1,
+   "type": "URL",
+   "data": {
+    "format": "string",
+    "value": "https://opg.optica.org/oe/abstract.cfm?uri=oe-15-18-11691"
+   },
+   "ttl": 86400,
+   "timestamp": "2022-01-26T23:08:39Z"
+  },
+  {
+   "index": 700050,
+   "type": "700050",
+   "data": {
+    "format": "string",
+    "value": "20070831013133"
+   },
+   "ttl": 86400,
+   "timestamp": "2016-12-05T22:29:20Z"
+  },
+  {
+   "index": 100,
+   "type": "HS_ADMIN",
+   "data": {
+    "format": "admin",
+    "value": {
+     "handle": "0.na/10.1364",
+     "index": 200,
+     "permissions": "111111110010"
+    }
+   },
+   "ttl": 86400,
+   "timestamp": "2022-01-26T23:08:39Z"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "result": "PASS",
+  "audit": "native",
+  "checks": {
+    "mode_samples": 9409,
+    "native_shape": [
+      193,
+      193
+    ],
+    "neff": 1.503744364,
+    "vector_states": 6,
+    "pairs": 808,
+    "by_group": {
+      "frame": 609,
+      "crossing": 189,
+      "vertical": 10
+    },
+    "distinct_reference_files": 43,
+    "original_receipts_with_false_success_in_pairs": 0,
+    "monitor_count": 851,
+    "monitor_bytes": 2766790419
+  },
+  "maximum_absolute_residual": {
+    "FemSIM n_eff": 0.0,
+    "crossing fund (dB)": 0.0,
+    "crossing guided (dB)": 0.0,
+    "crossing window (dB)": 0.0,
+    "frame fund (dB)": 0.0,
+    "frame guided (dB)": 0.0,
+    "frame window (dB)": 0.0,
+    "input power agreement": 0.0,
+    "native S_z crop (raw units)": 0.0,
+    "paired exit um": 0.0,
+    "vertical exit um": 0.0,
+    "vertical fund (dB)": 0.0,
+    "vertical guided (dB)": 0.0,
+    "vertical reference exit um": 0.0,
+    "vertical window (dB)": 0.0
+  }
+}

@@ -1,0 +1,1217 @@
+{
+ "id": "https://openalex.org/W1972641623",
+ "doi": "https://doi.org/10.1364/oe.15.011691",
+ "title": "Ultrafast-laser inscription of a three dimensional fan-out device for multicore fiber coupling applications",
+ "display_name": "Ultrafast-laser inscription of a three dimensional fan-out device for multicore fiber coupling applications",
+ "alternate_titles": [],
+ "publication_year": 2007,
+ "publication_date": "2007-09-03",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W1972641623",
+  "doi": "https://doi.org/10.1364/oe.15.011691",
+  "mag": "1972641623",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/19547529"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.15.011691",
+  "doi": "https://doi.org/10.1364/oe.15.011691",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.15.011691",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W1972641623"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.15.011691",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5020087277",
+    "display_name": "Robert R. Thomson",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4978-1488",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4978-1488"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "R. R. Thomson",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009883960",
+    "display_name": "Henry T. Bookey",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0095-7630",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0095-7630"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "H. T. Bookey",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008229909",
+    "display_name": "Nicholas D. Psaila",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-8640-3254",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-8640-3254"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "N. D. Psaila",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5047248681",
+    "display_name": "Amanda Fender",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "A. Fender",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "S. Campbell",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "S. Campbell",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5012679360",
+    "display_name": "William N. MacPherson",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5785-4291",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5785-4291"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "W. N. MacPherson",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5111665158",
+    "display_name": "J S Barton",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "J. S. Barton",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088279093",
+    "display_name": "Derryck T. Reid",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0385-4939",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0385-4939"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "D. T. Reid",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5007325312",
+    "display_name": "Ajoy Kumar Kar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8926-4664",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8926-4664"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I32062511",
+     "display_name": "Heriot-Watt University",
+     "ror": "https://ror.org/04mghma93",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "A. K. Kar",
+   "raw_affiliation_strings": [
+    "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering and Physical Sciences, David Brewster Building, Heriot-Watt University, Edinburgh, EH14 4AS, Scotland. http://nlo.eps.hw.ac.uk/ UK",
+     "institution_ids": [
+      "https://openalex.org/I32062511"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I32062511"
+ ],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "fwci": 12.243,
+ "has_fulltext": false,
+ "cited_by_count": 209,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.98346876,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "18",
+  "first_page": "11691",
+  "last_page": "11691"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10732",
+  "display_name": "Laser Material Processing Techniques",
+  "score": 0.9717000126838684,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2209",
+   "display_name": "Industrial and Manufacturing Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.9717000126838684,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.007199999876320362,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10232",
+   "display_name": "Optical Network Technologies",
+   "score": 0.003599999938160181,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/multicore-fiber",
+   "display_name": "multicore fiber",
+   "score": 0.890999972820282
+  },
+  {
+   "id": "https://openalex.org/keywords/fiber-to-fiber-coupling",
+   "display_name": "fiber-to-fiber coupling",
+   "score": 0.7630000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/insertion-loss",
+   "display_name": "insertion loss",
+   "score": 0.890999972820282
+  },
+  {
+   "id": "https://openalex.org/keywords/crosstalk",
+   "display_name": "crosstalk",
+   "score": 0.9390000104904175
+  },
+  {
+   "id": "https://openalex.org/keywords/polarization-dependent-loss",
+   "display_name": "polarization-dependent loss",
+   "score": 0.9549999833106995
+  },
+  {
+   "id": "https://openalex.org/keywords/single-mode-fiber",
+   "display_name": "single-mode fiber",
+   "score": 0.6320000290870667
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7216922640800476
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.6729732155799866
+  },
+  {
+   "id": "https://openalex.org/C17163034",
+   "wikidata": "https://www.wikidata.org/wiki/Q390528",
+   "display_name": "Fiber laser",
+   "level": 3,
+   "score": 0.5741446018218994
+  },
+  {
+   "id": "https://openalex.org/C520434653",
+   "wikidata": "https://www.wikidata.org/wiki/Q38867",
+   "display_name": "Laser",
+   "level": 2,
+   "score": 0.5204046964645386
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.4942774772644043
+  },
+  {
+   "id": "https://openalex.org/C178596936",
+   "wikidata": "https://www.wikidata.org/wiki/Q844471",
+   "display_name": "Ultrashort pulse",
+   "level": 3,
+   "score": 0.49391061067581177
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.4709271788597107
+  },
+  {
+   "id": "https://openalex.org/C2164484",
+   "wikidata": "https://www.wikidata.org/wiki/Q5170150",
+   "display_name": "Core (optical fiber)",
+   "level": 2,
+   "score": 0.46122127771377563
+  },
+  {
+   "id": "https://openalex.org/C21792228",
+   "wikidata": "https://www.wikidata.org/wiki/Q5178039",
+   "display_name": "Coupling loss",
+   "level": 3,
+   "score": 0.4453757107257843
+  },
+  {
+   "id": "https://openalex.org/C107157254",
+   "wikidata": "https://www.wikidata.org/wiki/Q1256244",
+   "display_name": "Photonic-crystal fiber",
+   "level": 3,
+   "score": 0.4443024694919586
+  },
+  {
+   "id": "https://openalex.org/C45747243",
+   "wikidata": "https://www.wikidata.org/wiki/Q7209154",
+   "display_name": "Polarization-maintaining optical fiber",
+   "level": 4,
+   "score": 0.4197113811969757
+  },
+  {
+   "id": "https://openalex.org/C21651689",
+   "wikidata": "https://www.wikidata.org/wiki/Q1397427",
+   "display_name": "Fiber optic sensor",
+   "level": 3,
+   "score": 0.3099520802497864
+  },
+  {
+   "id": "https://openalex.org/C6260449",
+   "wikidata": "https://www.wikidata.org/wiki/Q41364",
+   "display_name": "Wavelength",
+   "level": 2,
+   "score": 0.12218821048736572
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.09602203965187073
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.15.011691",
+   "doi": "https://doi.org/10.1364/oe.15.011691",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.15.011691",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:19547529",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/19547529",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.15.011691",
+  "doi": "https://doi.org/10.1364/oe.15.011691",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.15.011691",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2775768183",
+   "display_name": null,
+   "funder_award_id": "EP/D047269/1",
+   "funder_id": "https://openalex.org/F4320334627",
+   "funder_display_name": "Engineering and Physical Sciences Research Council"
+  },
+  {
+   "id": "https://openalex.org/G5677645427",
+   "display_name": null,
+   "funder_award_id": "EP/C515218/1",
+   "funder_id": "https://openalex.org/F4320334627",
+   "funder_display_name": "Engineering and Physical Sciences Research Council"
+  },
+  {
+   "id": "https://openalex.org/G7077626900",
+   "display_name": "Nano- and Micro-scale Integration of Glass-on-Semiconductor for Photonic Components Engineering",
+   "funder_award_id": "EP/D047269/1",
+   "funder_id": "https://openalex.org/F4320334627",
+   "funder_display_name": "Engineering and Physical Sciences Research Council"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320319993",
+   "display_name": "Leverhulme Trust",
+   "ror": "https://ror.org/012mzw131"
+  },
+  {
+   "id": "https://openalex.org/F4320334627",
+   "display_name": "Engineering and Physical Sciences Research Council",
+   "ror": "https://ror.org/0439y7842"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 0,
+ "referenced_works": [],
+ "related_works": [
+  "https://openalex.org/W2091721789",
+  "https://openalex.org/W3191851676",
+  "https://openalex.org/W7169862381",
+  "https://openalex.org/W4410993261",
+  "https://openalex.org/W4417425450",
+  "https://openalex.org/W4290993912",
+  "https://openalex.org/W4301373734",
+  "https://openalex.org/W2916238099",
+  "https://openalex.org/W2052681102",
+  "https://openalex.org/W4301184152"
+ ],
+ "abstract_inverted_index": {
+  "A": [
+   0
+  ],
+  "fan-out": [
+   1,
+   93
+  ],
+  "device": [
+   2
+  ],
+  "has": [
+   3
+  ],
+  "been": [
+   4
+  ],
+  "fabricated": [
+   5
+  ],
+  "using": [
+   6
+  ],
+  "ultrafast-laser": [
+   7
+  ],
+  "waveguide-inscription": [
+   8
+  ],
+  "that": [
+   9
+  ],
+  "enables": [
+   10
+  ],
+  "each": [
+   11
+  ],
+  "core": [
+   12,
+   81
+  ],
+  "of": [
+   13,
+   41,
+   51,
+   55,
+   61,
+   65,
+   72
+  ],
+  "a": [
+   14,
+   23,
+   29,
+   52,
+   62
+  ],
+  "multicore": [
+   15
+  ],
+  "optical": [
+   16
+  ],
+  "fiber": [
+   17,
+   26,
+   30
+  ],
+  "(MCF)": [
+   18
+  ],
+  "to": [
+   19,
+   69
+  ],
+  "be": [
+   20
+  ],
+  "addressed": [
+   21
+  ],
+  "by": [
+   22
+  ],
+  "single": [
+   24
+  ],
+  "mode": [
+   25
+  ],
+  "held": [
+   27
+  ],
+  "in": [
+   28,
+   85
+  ],
+  "V-groove": [
+   31
+  ],
+  "array": [
+   32,
+   54,
+   64
+  ],
+  "(FVA).": [
+   33
+  ],
+  "By": [
+   34
+  ],
+  "utilizing": [
+   35
+  ],
+  "the": [
+   36,
+   73,
+   76,
+   86,
+   92
+  ],
+  "unique": [
+   37
+  ],
+  "three-dimensional": [
+   38
+  ],
+  "fabrication": [
+   39
+  ],
+  "capability": [
+   40
+  ],
+  "this": [
+   42
+  ],
+  "technique": [
+   43
+  ],
+  "we": [
+   44
+  ],
+  "demonstrate": [
+   45
+  ],
+  "coupling": [
+   46
+  ],
+  "between": [
+   47
+  ],
+  "an": [
+   48,
+   58
+  ],
+  "FVA": [
+   49
+  ],
+  "consisting": [
+   50,
+   60
+  ],
+  "one-dimensional": [
+   53
+  ],
+  "fibers": [
+   56
+  ],
+  "and": [
+   57,
+   97
+  ],
+  "MCF": [
+   59,
+   74
+  ],
+  "two-dimensional": [
+   63
+  ],
+  "cores.": [
+   66
+  ],
+  "When": [
+   67
+  ],
+  "coupled": [
+   68
+  ],
+  "all": [
+   70
+  ],
+  "cores": [
+   71
+  ],
+  "simultaneously,": [
+   75
+  ],
+  "average": [
+   77
+  ],
+  "insertion": [
+   78
+  ],
+  "loss": [
+   79
+  ],
+  "per": [
+   80
+  ],
+  "was": [
+   82
+  ],
+  "5.0": [
+   83
+  ],
+  "dB": [
+   84
+  ],
+  "1.55": [
+   87
+  ],
+  "mum": [
+   88
+  ],
+  "spectral": [
+   89
+  ],
+  "region.": [
+   90
+  ],
+  "Furthermore,": [
+   91
+  ],
+  "exhibited": [
+   94
+  ],
+  "low": [
+   95,
+   98
+  ],
+  "cross-talk": [
+   96
+  ],
+  "polarization": [
+   99
+  ],
+  "dependent": [
+   100
+  ],
+  "loss.": [
+   101
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1972641623",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 16
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 19
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 14
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 20
+  },
+  {
+   "year": 2014,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2013,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2012,
+   "cited_by_count": 10
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,3 @@
+point,x_mm,y_mm,z9_um,z341_um,gap_um,min_endpoint_distance_mm,first_from_positive_z,second_from_positive_z
+A,144.375,77.875,-75,-25,50,0.9732036197404,9,341
+B,144.375,142.125,25,-25,50,0.24883551534094,341,9

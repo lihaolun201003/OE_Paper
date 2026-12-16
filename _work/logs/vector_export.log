@@ -1,0 +1,46 @@
+OE_Internal_Research_Draft_EN 2 Fig1_Architecture
+OE_Internal_Research_Draft_EN 3 Fig2_Topology
+OE_Internal_Research_Draft_EN 4 Fig3_Geometry
+OE_Internal_Research_Draft_EN 6 Fig4_Optical_components
+OE_Internal_Research_Draft_EN 8 Fig5_Routed_layouts
+OE_Internal_Research_Draft_EN 10 Fig6_Optical_tradeoffs
+PASS 12 pages, 6 vector forms, 27 link annotations, identical text/layout streams.
+en 1400549 5413606
+2 0.9524
+3 0.9653
+4 0.9416
+6 0.9926
+8 0.9549
+10 0.9713
+PASS all non-figure pixels identical
+OE_Chinese_Research_Draft 2 Fig1_Architecture
+OE_Chinese_Research_Draft 3 Fig2_Topology
+OE_Chinese_Research_Draft 4 Fig3_Geometry
+OE_Chinese_Research_Draft 6 Fig4_Optical_components
+OE_Chinese_Research_Draft 8 Fig5_Routed_layouts
+OE_Chinese_Research_Draft 10 Fig6_Optical_tradeoffs
+PASS 12 pages, 6 vector forms, 27 link annotations, identical text/layout streams.
+zh 1593357 5653594
+2 0.9584
+3 0.9694
+4 0.9416
+6 0.9926
+8 0.9549
+10 0.976
+PASS all non-figure pixels identical
+Supplement_1 2 FigS1_Corner
+Supplement_1 3 FigS2_Legacy
+Supplement_1 5 FigS3_Numerical_checks
+Supplement_1 7 FigS4_Write_order
+Supplement_1 8 FigS5_Model_sensitivity
+PASS 9 pages, 5 vector forms, 0 link annotations, identical text/layout streams.
+sup 955459 916237
+2 0.9534
+3 0.982
+5 0.9528
+7 0.9563
+8 0.921
+PASS all non-figure pixels identical
+en 12
+zh 12
+sup 9

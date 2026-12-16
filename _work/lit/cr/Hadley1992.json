@@ -1,0 +1,284 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T10:05:41Z",
+   "timestamp": 1796119541617,
+   "version": "4.11.3"
+  },
+  "reference-count": 8,
+  "publisher": "Optica Publishing Group",
+  "issue": "20",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1992,
+       10,
+       15
+      ]
+     ],
+     "date-time": "1992-10-15T00:00:00Z",
+     "timestamp": 719107200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       1992,
+       10,
+       15
+      ]
+     ],
+     "date-time": "1992-10-15T00:00:00Z",
+     "timestamp": 719107200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Opt. Lett."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1992,
+     10,
+     15
+    ]
+   ]
+  },
+  "DOI": "10.1364/ol.17.001426",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2008,
+     11,
+     17
+    ]
+   ],
+   "date-time": "2008-11-17T18:37:10Z",
+   "timestamp": 1226947030000
+  },
+  "page": "1426",
+  "source": "Crossref",
+  "is-referenced-by-count": 346,
+  "title": [
+   "Wide-angle beam propagation using Padé approximant operators"
+  ],
+  "prefix": "10.1364",
+  "volume": "17",
+  "author": [
+   {
+    "given": "G. Ronald",
+    "family": "Hadley",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "285",
+  "published-online": {
+   "date-parts": [
+    [
+     1992,
+     10,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ol-17-20-1426-R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1611",
+    "DOI": "10.1049/el:19891081",
+    "volume": "25",
+    "author": "Yevick",
+    "year": "1989",
+    "journal-title": "Electron. Lett."
+   },
+   {
+    "key": "ol-17-20-1426-R2",
+    "doi-asserted-by": "crossref",
+    "first-page": "174",
+    "DOI": "10.1364/OL.15.000174",
+    "volume": "15",
+    "author": "Yevick",
+    "year": "1990",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "ol-17-20-1426-R3",
+    "doi-asserted-by": "crossref",
+    "first-page": "389",
+    "DOI": "10.1364/JOSAB.8.000389",
+    "volume": "8",
+    "author": "Gerdes",
+    "year": "1991",
+    "journal-title": "J. Opt. Soc. Am. B"
+   },
+   {
+    "key": "ol-17-20-1426-R4",
+    "doi-asserted-by": "crossref",
+    "first-page": "787",
+    "DOI": "10.1364/OL.16.000787",
+    "volume": "16",
+    "author": "Ratowsky",
+    "year": "1991",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "ol-17-20-1426-R5",
+    "doi-asserted-by": "crossref",
+    "first-page": "1397",
+    "DOI": "10.1121/1.396586",
+    "volume": "84",
+    "author": "Halpern",
+    "year": "1988",
+    "journal-title": "J. Acoust. Soc. Am."
+   },
+   {
+    "key": "ol-17-20-1426-R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "772",
+    "DOI": "10.1109/50.143077",
+    "volume": "10",
+    "author": "Hermansson",
+    "year": "1992",
+    "journal-title": "IEEE J. Lightwave Technol."
+   },
+   {
+    "key": "ol-17-20-1426-R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "624",
+    "DOI": "10.1364/OL.16.000624",
+    "volume": "16",
+    "author": "Hadley",
+    "year": "1991",
+    "journal-title": "Opt. Lett."
+   },
+   {
+    "key": "ol-17-20-1426-R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "363",
+    "DOI": "10.1109/3.119536",
+    "volume": "28",
+    "author": "Hadley",
+    "year": "1992",
+    "journal-title": "IEEE J. Quantum Electron."
+   }
+  ],
+  "container-title": [
+   "Optics Letters"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=ol-17-20-1426&seq=0",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     22
+    ]
+   ],
+   "date-time": "2024-07-22T15:19:37Z",
+   "timestamp": 1721661577000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://opg.optica.org/abstract.cfm?URI=ol-17-20-1426"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1992,
+     10,
+     15
+    ]
+   ]
+  },
+  "references-count": 8,
+  "journal-issue": {
+   "issue": "20",
+   "published-online": {
+    "date-parts": [
+     [
+      1992
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      1992
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1364/ol.17.001426",
+  "relation": {},
+  "ISSN": [
+   "0146-9592",
+   "1539-4794"
+  ],
+  "issn-type": [
+   {
+    "value": "0146-9592",
+    "type": "print"
+   },
+   {
+    "value": "1539-4794",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1992,
+     10,
+     15
+    ]
+   ]
+  }
+ }
+}

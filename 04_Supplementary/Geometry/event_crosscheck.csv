@@ -1,0 +1,4 @@
+layout,events,matched_route_ids_and_levels,max_abs_x_error_mm,max_abs_y_error_mm,max_abs_angle_error_deg,events_csv
+G4,1283,1283,2.842e-14,2.842e-14,6.679e-12,LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/G4/crossing_events.csv
+V2,1266,1266,2.842e-14,2.842e-14,2.132e-12,LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/crossing_events.csv
+L1296,1296,1296,2.842e-14,2.842e-14,6.722e-12,LOSS_AWARE_NATIVE_3D_ROUTING_1024/crossing_events.csv

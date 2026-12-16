@@ -1,0 +1,1016 @@
+{
+ "id": "https://openalex.org/W1786881795",
+ "doi": "https://doi.org/10.1364/oe.23.022262",
+ "title": "Index-profile design for low-loss crossed multimode waveguide for optical printed circuit board",
+ "display_name": "Index-profile design for low-loss crossed multimode waveguide for optical printed circuit board",
+ "alternate_titles": [],
+ "publication_year": 2015,
+ "publication_date": "2015-08-14",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W1786881795",
+  "doi": "https://doi.org/10.1364/oe.23.022262",
+  "mag": "1786881795",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/26368198"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.23.022262",
+  "doi": "https://doi.org/10.1364/oe.23.022262",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.23.022262",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W1786881795"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "paratext",
+ "is_traditional": false,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.23.022262",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5087396971",
+    "display_name": "Takaaki Ishigure",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5155-1740",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5155-1740"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I203951103",
+     "display_name": "Keio University",
+     "ror": "https://ror.org/02kn6nx58",
+     "country_code": "JP",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Takaaki Ishigure",
+   "raw_affiliation_strings": [
+    "Faculty of Science and Technology, Keio University, 3‐14‐1 Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Faculty of Science and Technology, Keio University, 3‐14‐1 Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan",
+     "institution_ids": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5091660093",
+    "display_name": "Keishiro Shitanda",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I203951103",
+     "display_name": "Keio University",
+     "ror": "https://ror.org/02kn6nx58",
+     "country_code": "JP",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Keishiro Shitanda",
+   "raw_affiliation_strings": [
+    "Graduate School of Science and Technology, Keio University, 3‐14‐1, Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Graduate School of Science and Technology, Keio University, 3‐14‐1, Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan",
+     "institution_ids": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5089394542",
+    "display_name": "Yutaro Oizmi",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I203951103",
+     "display_name": "Keio University",
+     "ror": "https://ror.org/02kn6nx58",
+     "country_code": "JP",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yutaro Oizmi",
+   "raw_affiliation_strings": [
+    "Graduate School of Science and Technology, Keio University, 3‐14‐1, Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Graduate School of Science and Technology, Keio University, 3‐14‐1, Hiyoshi, Kohoku‐ku, Yokohama 223‐8522, Japan",
+     "institution_ids": [
+      "https://openalex.org/I203951103"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I203951103"
+ ],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": null,
+ "fwci": null,
+ "has_fulltext": false,
+ "cited_by_count": 17,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": null,
+ "cited_by_percentile_year": {
+  "min": 86,
+  "max": 87
+ },
+ "biblio": {
+  "volume": "23",
+  "issue": "17",
+  "first_page": "22262",
+  "last_page": "22262"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": true,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.9746000170707703,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.9746000170707703,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.011900000274181366,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10262",
+   "display_name": "Microwave Engineering and Waveguides",
+   "score": 0.001500000013038516,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/multimode-waveguides",
+   "display_name": "multimode waveguides",
+   "score": 0.9100000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-printed-circuit-boards",
+   "display_name": "optical printed circuit boards",
+   "score": 0.8080000281333923
+  },
+  {
+   "id": "https://openalex.org/keywords/graded-index-waveguides",
+   "display_name": "graded-index waveguides",
+   "score": 0.699999988079071
+  },
+  {
+   "id": "https://openalex.org/keywords/step-index-waveguides",
+   "display_name": "step-index waveguides",
+   "score": 0.9750000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/refractive-index-profile",
+   "display_name": "refractive index profile",
+   "score": 0.6150000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-loss",
+   "display_name": "waveguide loss",
+   "score": 0.4959999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/ray-tracing",
+   "display_name": "ray tracing",
+   "score": 0.6159999966621399
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.7720330357551575
+  },
+  {
+   "id": "https://openalex.org/C42067758",
+   "wikidata": "https://www.wikidata.org/wiki/Q174102",
+   "display_name": "Refractive index",
+   "level": 2,
+   "score": 0.6804714798927307
+  },
+  {
+   "id": "https://openalex.org/C101645829",
+   "wikidata": "https://www.wikidata.org/wiki/Q1781857",
+   "display_name": "Multi-mode optical fiber",
+   "level": 3,
+   "score": 0.5735200047492981
+  },
+  {
+   "id": "https://openalex.org/C2780388253",
+   "wikidata": "https://www.wikidata.org/wiki/Q5421508",
+   "display_name": "Exponent",
+   "level": 2,
+   "score": 0.5153340697288513
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.4980602264404297
+  },
+  {
+   "id": "https://openalex.org/C90327742",
+   "wikidata": "https://www.wikidata.org/wiki/Q947396",
+   "display_name": "Insertion loss",
+   "level": 2,
+   "score": 0.48567068576812744
+  },
+  {
+   "id": "https://openalex.org/C2164484",
+   "wikidata": "https://www.wikidata.org/wiki/Q5170150",
+   "display_name": "Core (optical fiber)",
+   "level": 2,
+   "score": 0.4677562713623047
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.4645267426967621
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.43952158093452454
+  },
+  {
+   "id": "https://openalex.org/C206369100",
+   "wikidata": "https://www.wikidata.org/wiki/Q7307566",
+   "display_name": "Refractive index profile",
+   "level": 3,
+   "score": 0.436078816652298
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.22528809309005737
+  },
+  {
+   "id": "https://openalex.org/C41895202",
+   "wikidata": "https://www.wikidata.org/wiki/Q8162",
+   "display_name": "Linguistics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C138885662",
+   "wikidata": "https://www.wikidata.org/wiki/Q5891",
+   "display_name": "Philosophy",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.23.022262",
+   "doi": "https://doi.org/10.1364/oe.23.022262",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.23.022262",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:26368198",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/26368198",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.23.022262",
+  "doi": "https://doi.org/10.1364/oe.23.022262",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.23.022262",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G893193679",
+   "display_name": null,
+   "funder_award_id": "P12004",
+   "funder_id": "https://openalex.org/F4320321034",
+   "funder_display_name": "New Energy and Industrial Technology Development Organization"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321034",
+   "display_name": "New Energy and Industrial Technology Development Organization",
+   "ror": "https://ror.org/0055k7a87"
+  },
+  {
+   "id": "https://openalex.org/F4320336288",
+   "display_name": "Global Institution for Collaborative Research and Education, Hokkaido University",
+   "ror": "https://ror.org/033301q59"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 12,
+ "referenced_works": [
+  "https://openalex.org/W2001414078",
+  "https://openalex.org/W2013950095",
+  "https://openalex.org/W2064019461",
+  "https://openalex.org/W2100134301",
+  "https://openalex.org/W2103310747",
+  "https://openalex.org/W2105611308",
+  "https://openalex.org/W2107667450",
+  "https://openalex.org/W2152631538",
+  "https://openalex.org/W2159581477",
+  "https://openalex.org/W2161363936",
+  "https://openalex.org/W2169416726",
+  "https://openalex.org/W2170863426"
+ ],
+ "related_works": [
+  "https://openalex.org/W2339769741",
+  "https://openalex.org/W2081756772",
+  "https://openalex.org/W2054121505",
+  "https://openalex.org/W2318233960",
+  "https://openalex.org/W2439793909",
+  "https://openalex.org/W4286582115",
+  "https://openalex.org/W2160674895",
+  "https://openalex.org/W2202263693",
+  "https://openalex.org/W2570386171",
+  "https://openalex.org/W1978958528"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "present": [
+   1
+  ],
+  "an": [
+   2,
+   85
+  ],
+  "index": [
+   3,
+   47,
+   86,
+   127,
+   154
+  ],
+  "profile": [
+   4,
+   155
+  ],
+  "design": [
+   5
+  ],
+  "for": [
+   6,
+   50,
+   90
+  ],
+  "remarkably": [
+   7
+  ],
+  "low": [
+   8,
+   56,
+   78
+  ],
+  "loss": [
+   9,
+   23,
+   58,
+   101,
+   110,
+   131,
+   162
+  ],
+  "multimode": [
+   10
+  ],
+  "optical": [
+   11,
+   161
+  ],
+  "crossed": [
+   12,
+   25,
+   133,
+   164
+  ],
+  "waveguide.": [
+   13
+  ],
+  "In": [
+   14,
+   40
+  ],
+  "this": [
+   15,
+   41
+  ],
+  "paper,": [
+   16
+  ],
+  "we": [
+   17,
+   43,
+   147
+  ],
+  "theoretically": [
+   18
+  ],
+  "calculate": [
+   19
+  ],
+  "the": [
+   20,
+   46,
+   51,
+   61,
+   73,
+   91,
+   109,
+   112,
+   118,
+   149,
+   152,
+   157,
+   160
+  ],
+  "light": [
+   21
+  ],
+  "propagation": [
+   22
+  ],
+  "in": [
+   24,
+   132
+  ],
+  "waveguides": [
+   26,
+   134
+  ],
+  "with": [
+   27,
+   124,
+   135
+  ],
+  "step-index": [
+   28
+  ],
+  "(SI)": [
+   29
+  ],
+  "and": [
+   30
+  ],
+  "graded-index": [
+   31
+  ],
+  "(GI)": [
+   32
+  ],
+  "square": [
+   33
+  ],
+  "cores": [
+   34,
+   123
+  ],
+  "utilizing": [
+   35
+  ],
+  "a": [
+   36,
+   125,
+   136
+  ],
+  "ray": [
+   37
+  ],
+  "tracing": [
+   38
+  ],
+  "simulation.": [
+   39
+  ],
+  "simulation,": [
+   42
+  ],
+  "focus": [
+   44
+  ],
+  "on": [
+   45,
+   159
+  ],
+  "exponent": [
+   48,
+   87,
+   128
+  ],
+  "values": [
+   49
+  ],
+  "GI": [
+   52,
+   92,
+   122
+  ],
+  "profile,": [
+   53
+  ],
+  "which": [
+   54
+  ],
+  "allows": [
+   55
+  ],
+  "crossing": [
+   57,
+   64,
+   74,
+   140
+  ],
+  "even": [
+   59,
+   71
+  ],
+  "if": [
+   60,
+   72
+  ],
+  "number": [
+   62
+  ],
+  "of": [
+   63,
+   88,
+   111,
+   139,
+   151,
+   163
+  ],
+  "is": [
+   65,
+   76,
+   82
+  ],
+  "as": [
+   66,
+   68,
+   77,
+   79
+  ],
+  "large": [
+   67
+  ],
+  "50": [
+   69
+  ],
+  "or": [
+   70
+  ],
+  "angle": [
+   75
+  ],
+  "20°.": [
+   80
+  ],
+  "It": [
+   81
+  ],
+  "revealed": [
+   83
+  ],
+  "that": [
+   84
+  ],
+  "2.0": [
+   89
+  ],
+  "core": [
+   93
+  ],
+  "strongly": [
+   94
+  ],
+  "contributes": [
+   95
+  ],
+  "to": [
+   96,
+   108,
+   144
+  ],
+  "exhibit": [
+   97,
+   129
+  ],
+  "35": [
+   98
+  ],
+  "times": [
+   99
+  ],
+  "lower": [
+   100
+  ],
+  "(0.072": [
+   102
+  ],
+  "dB": [
+   103,
+   116
+  ],
+  "after": [
+   104,
+   117
+  ],
+  "50-perpendicular": [
+   105
+  ],
+  "crosses)": [
+   106
+  ],
+  "compared": [
+   107
+  ],
+  "SI-core": [
+   113
+  ],
+  "counterpart": [
+   114
+  ],
+  "(2.58": [
+   115
+  ],
+  "same": [
+   119
+  ],
+  "crossings).": [
+   120
+  ],
+  "The": [
+   121
+  ],
+  "smaller": [
+   126
+  ],
+  "better": [
+   130
+  ],
+  "wide": [
+   137
+  ],
+  "range": [
+   138
+  ],
+  "angles": [
+   141
+  ],
+  "from": [
+   142
+  ],
+  "30°": [
+   143
+  ],
+  "90°.": [
+   145
+  ],
+  "Furthermore,": [
+   146
+  ],
+  "discuss": [
+   148
+  ],
+  "effect": [
+   150
+  ],
+  "refractive": [
+   153
+  ],
+  "at": [
+   156
+  ],
+  "intersection": [
+   158
+  ],
+  "waveguides.": [
+   165
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1786881795",
+ "counts_by_year": [
+  {
+   "year": 2020,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 5
+  }
+ ],
+ "updated_date": "2026-12-14T07:07:11.269271",
+ "created_date": "2016-06-24T00:00:00"
+}

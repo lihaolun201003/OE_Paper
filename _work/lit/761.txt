@@ -1,0 +1,120 @@
+
+PAGE 1
+Low-Loss Three-Dimensional Fan-in/Fan-out Devices for 
+Multi-Core Fiber Integration 
+Yi-Chun Ling1, Shuyun Yuan1, and S. J. Ben Yoo1* 
+1Department of Electrical and Computer Engineering, University of California, Davis, CA 95616, USA 
+*sbyoo@ucdavis.edu
+Abstract: We demonstrate a 3D fan-in/fan-out device for multi-core fiber integration fabricated by 
+ultrafast laser inscription using an automatic 3D waveguide routing algorithm. The low 
+propagation loss of 0.3 dB/cm and 0.16 dB/cm have been achieved for two types of glasses. 
+1. Introduction
+Multi-core fibers (MCF) offer multi-fold increases in the capacity of optical transmission links by incorporating 
+multiple strands of waveguide cores in the shared cladding [1–4].  Since all current transmission and switching systems 
+use conventional single core fiber (SCF) interfaces, the low-loss coupling between SCFs and MCF becomes a critical 
+issue in future high-capacity optical fiber communications. Due to the dense geometric arrangement of cores in a MCF 
+of a limited diameter, a three-dimensional (3D) packaging method with high alignment accuracy for low-loss 
+interconnections between the optical fibers becomes desirable.   
+Recently, the ultrafast laser inscription (ULI) technology emerged as a viable 3D photonic packaging method [5–
+7] such as low-loss 2D-3D fan-out chips [8]. In this paper, we used the ULI technique to fabricate a 3D fan-in/fan-out
+device that allows a MCF with a circular array of cores to be integrated with a linear array of SCFs.  Further, we
+investigated multi-scan ULI methods on two types of glass materials to achieve low-loss optical coupling with a
+propagation loss of 0.16 dB/cm.
+2. Ultrafast Laser Inscription Technique and Initial Waveguide Characterization
+As Figure 1(a) illustrates, our ULI apparatus focuses the ultrafast laser beam via a microscope objective with 0.55 NA 
+onto the sample on a computer controlled 3-axis stage. The Erbium Ytterbium laser at 1030 nm was frequency doubled 
+Fig. 1. (a) Schematic diagram of 3D waveguide writing by ultrafast laser inscription. (b) Microscopic image of the cross-section of 
+ULI waveguide on the boro-aluminosilicate glass. Measured mode profiles at 1550 nm for the ULI waveguides fabricated by (c) 9 
+scans, (d) 13 scans, and (e) 17 scans. The waveguide propagation loss of the ULI waveguides on the boro-aluminosilicate glass as 
+a function of the laser power at (f) different multi-scan times with the fixed scan speed of 10 mm/s and (g) different scan speeds 
+with the fixed multi-scan times of 13. The waveguide propagation loss of the ULI waveguides on a glass containing germanium 
+oxide doping as a function of the scan speed at the multi-scan times at 5, 9, and 13, achieving a record low loss of 0.16 dB/cm at a 
+scan speed of 2 mm/s and scan times of 13.  
+Th1A.37
+OFC 2021 © OSA 2021
+© 2021 The 
+Author(s)
+
+
+PAGE 2
+to 515 nm, and was operated at the rate of 500 kHz with the pulse duration of 350 fs and the laser pulse energy below 
+3 µJ.  The computer controlled 3-axis stage will control the motion of the sample according to the program to inscribe 
+a 3D fan-in/fan-out device.  We first fabricated the ULI waveguides on the boro-aluminosilicate glass (Eagle2000) 
+sample.  To optimize the transmission efficiency of the waveguide, we used a multi-scan technique where each 
+longitudinal ULI scan along the waveguide will be laterally displaced by 0.4 µm for each subsequent scan to form a 
+rectangular composite cross-sectional ULI profile.  Figure 1(b) shows the cross-section photograph of the fabricated 
+waveguide with 13 scans.  Since the optical index profile results from the composite of the multi-scan ULI profile, the 
+resulting optical mode field profile of the ULI waveguide can be tailored to match that of the single mode fiber or 
+other fibers of different sizes and shapes. Figure 1(c) – (e) show the measured optical mode profile of the fabricated 
+ULI waveguides fabricated by 9 scans, 13 scans, and 17 scans, respectively.  By adjusting the number of scans, the 
+scan speed, the average laser power, and the laser repetition rate, we can find a condition that minimizes the optical 
+propagation loss and maximizes the optical mode matching to the optical fiber. Figure 1(f) and (g) show the 
+propagation loss of the fabricated waveguide under different inscription conditions on the boro-aluminosilicate glass 
+(Eagle2000) sample. These results indicate that we achieved a minimum propagation loss of ~ 0.3 dB/cm when the 
+waveguide was scanned 13 times with an average power of 60 mW and a scan speed of 10 mm/s. Optical coupling 
+loss to a SMF-28 fiber calculated based on the measured optical beam profile was estimated to be ~ 0.8 dB/facet.  We 
+repeated the experiment on another glass substrate containing germanium-oxide doping. Figure 1 (h) shows the 
+waveguide propagation loss of the ULI waveguides as a function of the scan speed at the multi-scan times at 5, 9, and 
+13, achieving a record low loss of 0.16 dB/cm at a scan speed of 2 mm/s and scan times of 13 while the beam profile 
+indicates the coupling loss of 0.13 dB/facet to SMF-28 fiber. 
+3. Design and Fabrication of Fan-in/Fan-out Device 
+Figure 2(a) and (b) illustrate the patterns for the waveguides at the two facets of the proposed fan-in/fan-out device. 
+Given the standard fiber pitch for the optical fiber arrays, the input pattern was designed to be a linear array with a 
+lateral waveguide spacing of 127 µm. The output facet for the MCF has a circular pattern of 8 waveguides with a core 
+pitch of 40 µm. We utilized an automatic waveguide routing algorithm that assures that (a) all ULI waveguides achieve 
+the same optical path lengths (20 mm pathlength-matched waveguide array), (b) each ULI waveguide achieves a 
+bending radius larger than the minimum bending radius (45.2 mm in this design) allowed to avoid bending loss beyond 
+0.1 dB, (c) no ULI waveguide will get closer to another waveguide than an allowed distance (30 µm in this design).  
+Figure 2(c) shows the 3D schematic of the resulting eight waveguide array design and Figure 2(d) – (f) show the 2D 
+projections of the design on the different planes.  The resulting design was verified to show the closest waveguide 
+spacing to be 30.6 µm, which is large enough to avoid appreciable crosstalk between the waveguides. 
+ 
+Fig. 2. (a) The input pattern and (b) the output pattern for the proposed fan-in/fan-out device. (c) The schematic diagram for the waveguide 
+design utilizing a routing algorithm. The 2D projections of the waveguide design on (d) X-Z plane, (e) Y-Z plane and (f) X-Y plane, where 
+light propagation direction is along the Z-axis. 
+The fan-in/fan-out structure was written at 80 ~ 180 m below the surface of the glass substrate to avoid the additional 
+waveguide loss induced by the spherical aberration of the focused 515 nm pulses. Figure 3(a) shows the fabricated 
+Th1A.37
+OFC 2021 © OSA 2021
+
+
+PAGE 3
+fan-in/fan-out device with a footprint of 20 mm by 1 mm. The microscopic images shown in Figure 3(b) and (c) 
+indicate good-quality waveguides inscribed by the optimum parameters chosen after the optimization process 
+described in Figure 2(f) and (g). Figure 3(d) shows the inscribed waveguide at the fan out to eight SMF-28 and Figure 
+3(e) shows the inscribed waveguide at the fan-in to a MCF.  Each cross-sectional profile of the waveguide based on 
+the multi-scan ULI technique shows a distinctive rectangular core and the fabricated patterns show good agreement 
+with the proposed design. 
+ 
+Fig. 3. (a) Photo of the fabricated 3D fan-in/fan-out device for MCF integration. (b) Microscopic image of the interior where waveguides 
+fan-out to a linear array. (c) Microscopic images of the interior where waveguides fan-in to a circular pattern. (d) Facet image of the input 
+showing the linear array of 8 waveguides. (e) Facet image of the output showing the circular pattern of 8 waveguides. Scale bar = 100 µm. 
+4. Conclusion 
+We demonstrate a 3D fan-in/fan-out device for MCF integration with a SMF-28 fiber array. An automatic waveguide 
+routing algorithm for ULI was utilized to maintain the same photonic path lengths while optimizing the waveguide 
+bending radius and inter-distance for compact and low-loss optical fan-in/fan-out. On the boro-aluminosilicate glass, 
+we achieved a low propagation loss of 0.3 dB/cm and 0.8 dB/facet coupling loss to a SMF-28 fiber.  On a glass 
+substrate with germanium-oxide doping, we achieved an even lower propagation loss of 0.16 dB/cm and 0.13 dB/facet 
+coupling loss to a SMF-28 fiber.  These results indicate excellent prospects for realizing flexible and low-loss fan-
+in/fan-out devices and various 3D photonic packaging with MCF enabling high-density and high-capacity future 
+optical communications. 
+5. References 
+[1] T.Hayashi, T.Taru, O.Shimakawa, T.Sasaki, and E.Sasaoka, “Design and fabrication of ultra-low crosstalk and low-loss multi-core fiber,” Opt. 
+Express, vol. 19, no. 17, pp. 16576–16592, 2011. 
+[2] K.Saitoh and S.Matsuo, “Multicore fiber technology,” J. Light. Technol., vol. 34, no. 1, pp. 55–66, 2016. 
+[3] M.Koshiba, K.Saitoh, and Y.Kokubun, “Heterogeneous multi-core fibers: proposal and design principle,” IEICE Electron. Express, vol. 6, no. 
+2, pp. 98–103, 2009. 
+[4] B. J.Puttnam et al., “2.15 Pb/s transmission using a 22 core homogeneous single-mode multi-core fiber and wideband optical comb,” in 2015 
+European Conference on Optical Communication (ECOC), 2015, pp. 1–3. 
+[5] S. J.BenYoo, B.Guan, and R. P.Scott, “Heterogeneous 2D/3D photonic integrated microsystems,” Microsystems Nanoeng., vol. 2, no. 1, pp. 
+1–9, 2016. 
+[6] L.Carroll et al., “Photonic packaging: transforming silicon photonic integrated circuits into photonic devices,” Appl. Sci., vol. 6, no. 12, p. 426, 
+2016. 
+[7] Y.-C.Ling, Y.Zhang, and S. J.BenYoo, “Arbitrary vertical low-loss waveguides in deposited oxide of optical interposers for low-loss 3D 
+photonic packaging,” in CLEO: Science and Innovations, 2018, pp. STh3I-4. 
+[8] R. R.Thomson et al., “Ultrafast-laser inscription of a three dimensional fan-out device for multicore fiber coupling applications,” Opt. Express, 
+vol. 15, no. 18, pp. 11691–11697, 2007. 
+Acknowledgments 
+This work was supported in part by NSF ECCS Award #1611560. 
+Th1A.37
+OFC 2021 © OSA 2021

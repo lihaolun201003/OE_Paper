@@ -1,0 +1,732 @@
+{
+ "id": "https://openalex.org/W4410992052",
+ "doi": "https://doi.org/10.1364/ofc.2025.w2a.36",
+ "title": "Photonic Chip with Embedded Data Center Fabric",
+ "display_name": "Photonic Chip with Embedded Data Center Fabric",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-01-01",
+ "publication_date_precision": "year",
+ "ids": {
+  "openalex": "https://openalex.org/W4410992052",
+  "doi": "https://doi.org/10.1364/ofc.2025.w2a.36"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/ofc.2025.w2a.36",
+  "doi": "https://doi.org/10.1364/ofc.2025.w2a.36",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1364/ofc.2025.w2a.36",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4306420648",
+   "display_name": "Optical Fiber Communication Conference",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": null,
+   "host_organization_name": null,
+   "host_organization_lineage": [],
+   "host_organization_lineage_names": [],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optical Fiber Communication Conference (OFC) 2025",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W7239185248",
+   "display_name": "Optical Fiber Communication Conference (OFC) 2025",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4410992052",
+  "https://openalex.org/W7239185248"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": null,
+    "display_name": "Jose Castro",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210146693",
+     "display_name": "Panduit (United States)",
+     "ror": "https://ror.org/04g4dtf59",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jose Castro",
+   "raw_affiliation_strings": [
+    "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA",
+     "institution_ids": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5055034976",
+    "display_name": "Bülent Köse",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5399-1512",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5399-1512"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210146693",
+     "display_name": "Panduit (United States)",
+     "ror": "https://ror.org/04g4dtf59",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Bulent Kose",
+   "raw_affiliation_strings": [
+    "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA",
+     "institution_ids": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101494288",
+    "display_name": "Robert L. Reid",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2126-3235",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2126-3235"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210146693",
+     "display_name": "Panduit (United States)",
+     "ror": "https://ror.org/04g4dtf59",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Robert Reid",
+   "raw_affiliation_strings": [
+    "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA",
+     "institution_ids": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080574216",
+    "display_name": "Paul J. Huang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210146693",
+     "display_name": "Panduit (United States)",
+     "ror": "https://ror.org/04g4dtf59",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Paul Huang",
+   "raw_affiliation_strings": [
+    "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA",
+     "institution_ids": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5032598964",
+    "display_name": "Brett Lane",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210146693",
+     "display_name": "Panduit (United States)",
+     "ror": "https://ror.org/04g4dtf59",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Brett Lane",
+   "raw_affiliation_strings": [
+    "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Panduit Fiber Labs, Jack Caveney Innovation Center, Panduit Corp., Tinley Park, Illinois Tinley Park, IL, 60467 USA",
+     "institution_ids": [
+      "https://openalex.org/I4210146693"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5051460511",
+    "display_name": "Simon Gross",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5130-183X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5130-183X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Simon Gross",
+   "raw_affiliation_strings": [
+    "Modular Photonics, 16 University Avenue, North Ryde, NSW 2109, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Modular Photonics, 16 University Avenue, North Ryde, NSW 2109, Australia",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5022182574",
+    "display_name": "Michael J. Withford",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6414-8739",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6414-8739"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Michael Withford",
+   "raw_affiliation_strings": [
+    "Modular Photonics, 16 University Avenue, North Ryde, NSW 2109, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Modular Photonics, 16 University Avenue, North Ryde, NSW 2109, Australia",
+     "institution_ids": []
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 2.2826,
+ "has_fulltext": false,
+ "cited_by_count": 2,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.83757142,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 78,
+  "max": 83
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "W2A.36",
+  "last_page": "W2A.36"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.6948000192642212,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.6948000192642212,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.13979999721050262,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10847",
+   "display_name": "Advanced Optical Network Technologies",
+   "score": 0.026799999177455902,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/photonic-integrated-circuits",
+   "display_name": "photonic integrated circuits",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/3d-photonic-integration",
+   "display_name": "3D photonic integration",
+   "score": 0.7929999828338623
+  },
+  {
+   "id": "https://openalex.org/keywords/direct-laser-writing",
+   "display_name": "direct laser writing",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/data-center-networks",
+   "display_name": "data center networks",
+   "score": 0.8090000152587891
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-interconnects",
+   "display_name": "optical interconnects",
+   "score": 0.6909999847412109
+  },
+  {
+   "id": "https://openalex.org/keywords/crosstalk",
+   "display_name": "crosstalk",
+   "score": 0.8889999985694885
+  },
+  {
+   "id": "https://openalex.org/keywords/spectral-response",
+   "display_name": "spectral response",
+   "score": 0.8619999885559082
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C153740404",
+   "wikidata": "https://www.wikidata.org/wiki/Q671224",
+   "display_name": "Data center",
+   "level": 2,
+   "score": 0.6586169004440308
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.5566645860671997
+  },
+  {
+   "id": "https://openalex.org/C165005293",
+   "wikidata": "https://www.wikidata.org/wiki/Q1074500",
+   "display_name": "Chip",
+   "level": 2,
+   "score": 0.5291160941123962
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.5230320692062378
+  },
+  {
+   "id": "https://openalex.org/C2779463800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5062222",
+   "display_name": "Center (category theory)",
+   "level": 2,
+   "score": 0.5026059150695801
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.34838616847991943
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.29390496015548706
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.24651655554771423
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.19484466314315796
+  },
+  {
+   "id": "https://openalex.org/C31258907",
+   "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+   "display_name": "Computer network",
+   "level": 1,
+   "score": 0.15451061725616455
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C8010536",
+   "wikidata": "https://www.wikidata.org/wiki/Q160398",
+   "display_name": "Crystallography",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1364/ofc.2025.w2a.36",
+   "doi": "https://doi.org/10.1364/ofc.2025.w2a.36",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1364/ofc.2025.w2a.36",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306420648",
+    "display_name": "Optical Fiber Communication Conference",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optical Fiber Communication Conference (OFC) 2025",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "score": 0.5378999710083008,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 4,
+ "referenced_works": [
+  "https://openalex.org/W2004865479",
+  "https://openalex.org/W2157187369",
+  "https://openalex.org/W3187872489",
+  "https://openalex.org/W4286652678"
+ ],
+ "related_works": [
+  "https://openalex.org/W2153708673",
+  "https://openalex.org/W2138986770",
+  "https://openalex.org/W1993884845",
+  "https://openalex.org/W2122312392",
+  "https://openalex.org/W7095951384",
+  "https://openalex.org/W3091913021",
+  "https://openalex.org/W2000810532",
+  "https://openalex.org/W7172482811",
+  "https://openalex.org/W2051756874",
+  "https://openalex.org/W4385343333"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "demonstrate": [
+   1
+  ],
+  "3D": [
+   2
+  ],
+  "direct": [
+   3
+  ],
+  "laser-written": [
+   4
+  ],
+  "photonic": [
+   5
+  ],
+  "integrated": [
+   6
+  ],
+  "circuits": [
+   7
+  ],
+  "for": [
+   8
+  ],
+  "deployment": [
+   9
+  ],
+  "of": [
+   10
+  ],
+  "folded": [
+   11
+  ],
+  "CLOS": [
+   12
+  ],
+  "topologies": [
+   13
+  ],
+  "in": [
+   14
+  ],
+  "data": [
+   15
+  ],
+  "center": [
+   16
+  ],
+  "networks.": [
+   17
+  ],
+  "Optical": [
+   18
+  ],
+  "characterization": [
+   19
+  ],
+  "includes": [
+   20
+  ],
+  "losses,": [
+   21
+  ],
+  "crosstalk,": [
+   22
+  ],
+  "spectral": [
+   23
+  ],
+  "responses,": [
+   24
+  ],
+  "and": [
+   25
+  ],
+  "traffic": [
+   26
+  ],
+  "at": [
+   27
+  ],
+  "400Gbps.": [
+   28
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4410992052",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-10T08:27:13.731797",
+ "created_date": "2025-10-10T00:00:00"
+}

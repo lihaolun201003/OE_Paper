@@ -1,0 +1,262 @@
+Timestamp	Process	TID	Area	Category	EventID	Level	Message	Correlation
+12/16/2026 07:24:46.169	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":""}	
+12/16/2026 07:24:47.856	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.875	WINWORD (0x2890)	0x2F34	Microsoft Word	OART Imaging Telemetry	4l5hq	Medium	Blip Properties {"EmbedFormat":"VSO_6096175","LinkFormat":"VSO_6096175"}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.880	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.881	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.882	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.883	WINWORD (0x2890)	0x2F34	Microsoft Word	OART Imaging Telemetry	4l5hq	Medium	Blip Properties {"EmbedFormat":"VSO_6096175","LinkFormat":"VSO_6096175"}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.884	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.885	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.886	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.887	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.888	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.889	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":44}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":45}	
+12/16/2026 07:24:47.890	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":46}	
+12/16/2026 07:24:47.894	WINWORD (0x2890)	0x2F34	Microsoft Word	OART Imaging Telemetry	4l5hq	Medium	Blip Properties {"EmbedFormat":"VSO_6096175","LinkFormat":"VSO_6096175"}	
+12/16/2026 07:24:47.896	WINWORD (0x2890)	0x2F34	Microsoft Word	OART Imaging Telemetry	4l5hq	Medium	Blip Properties {"EmbedFormat":"VSO_6096175","LinkFormat":"VSO_6096175"}	
+12/16/2026 07:24:47.898	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.898	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.899	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.900	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.900	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.900	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.900	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.900	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.901	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.901	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.901	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.901	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:47.901	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Fast Coauth	49y8c	Medium	Missing a Prague MarkerType for a xchar with sprmCFSpec {"xchar":1}	
+12/16/2026 07:24:48.684	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjsw	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.684	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjsr	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.684	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjsl	Medium	GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.684	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjrt	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.684	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.688	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.688	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.691	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjr1	Medium	CreateDCPrinter {"prDriver":"null","prName":"???WPS PDF","Port":"null"}	
+12/16/2026 07:24:48.700	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.701	WINWORD (0x2890)	0x8C74	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.701	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.701	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.815	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:48.815	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:52.707	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:24:52.707	WINWORD (0x2890)	0x2F34	Microsoft Word	Word Print	4qjru	Medium	Prdev GetDefaultPrinter {"prName":"???WPS PDF"}	
+12/16/2026 07:25:00.684	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{1}"}	
+12/16/2026 07:25:00.684	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{2}"}	
+12/16/2026 07:25:00.685	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{3}"}	
+12/16/2026 07:25:00.685	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{4}"}	
+12/16/2026 07:25:00.685	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{5}"}	
+12/16/2026 07:25:00.687	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{6}"}	
+12/16/2026 07:25:00.688	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{7}"}	
+12/16/2026 07:25:00.688	WINWORD (0x2890)	0x8C74	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{8}"}	
+12/16/2026 07:25:00.697	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{9}"}	
+12/16/2026 07:25:00.698	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{10}"}	
+12/16/2026 07:25:00.698	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{11}"}	
+12/16/2026 07:25:00.702	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{12}"}	
+12/16/2026 07:25:00.702	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{13}"}	
+12/16/2026 07:25:00.702	WINWORD (0x2890)	0x8C74	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{14}"}	
+12/16/2026 07:25:00.706	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{15}"}	
+12/16/2026 07:25:00.706	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{16}"}	
+12/16/2026 07:25:00.706	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{17}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{18}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{19}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{20}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{21}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Disco	4vzbo	Medium	SHAM file does not exist, so we will not open it {"Path":"O:{22}"}	
+12/16/2026 07:25:00.707	WINWORD (0x2890)	0x8C74	Microsoft Word	Syzygy	912b2	Medium	Destroying namespace. {"Path":"O:{23}"}	

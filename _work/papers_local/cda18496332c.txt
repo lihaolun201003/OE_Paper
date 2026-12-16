@@ -1,0 +1,2 @@
+[0001]
+SAKAMOTO T, SATO N, SEGAWA T. Photonics-electronics convergence technologies for disaggregated computing[J]. NTT Technical Review, 2021, 19(7): 58-64.

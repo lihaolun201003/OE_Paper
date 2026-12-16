@@ -1,0 +1,5 @@
+run,seed,step,sweeps,baseline,constructed,planar,windows,candidates,control,target,open,min_curved,curved_open,control_dz_mm,target_dz_mm,open_dz_mm,max_sweeps,stop_lifts,biarc_only_from_catalog,through_only_from_catalog,savings_target,savings_open,neither,turn_only,both,control_only
+A,8854,0.286,42,8204,2817,2200,2687,60,2188,2177,2170,11,18,339.8,339.8,339.8,80,2200,2183,2171,11,18,2650,19,5,13
+B,1144,0.251,24,8204,2768,2200,2647,68,2179,2177,2162,2,19,342.4,342.2,342.2,80,2200,2177,2164,2,17,2595,19,5,28
+C,261,0.272,36,8204,2746,2199,2707,62,2181,2177,2159,4,25,343.4,343.4,343.3,80,2200,2175,2163,4,22,2660,24,5,18
+B80,1144,0.251,80,8204,2768,2041,2051,37,2035,2035,2015,0,21,312.0,312.0,311.9,80,0,2028,2018,0,20,2023,22,2,4

@@ -1,0 +1,239 @@
+[0001]
+电 子 科 技 大 学
+UNIVERSITY OF ELECTRONIC SCIENCE AND TECHNOLOGY OF CHINA
+学士学位论文
+BACHELOR THESIS
+论文题目  [填写论文题目]
+学    院  [填写学院全称]
+专    业  [填写专业全称]
+学    号  [填写学号]
+作者姓名  [填写姓名]
+指导教师  [姓名及完整职称]
+电子科技大学
+毕业设计（论文）学术诚信声明
+本人郑重声明：所呈交的毕业设计（论文），是本人在导师的指导下，独立进行研究工作所取得的成果。除文中已经注明引用的内容外，本论文不包含任何其他个人或集体已经发表或撰写过的作品成果。对本文的研究做出重要贡献的个人和集体，均已在文中以明确方式标明。本人完全意识到本声明的法律结果由本人承担。
+作者签名：
+日期：       年    月    日
+摘要
+[在此填写中文摘要，建议300–500字。概述课题设计意义、主要工作、重要结论及成果，突出主要结果与创新性。请以完成后的真实工作和数据替换本提示。]
+关键词：[关键词一]，[关键词二]，[关键词三]
+ABSTRACT
+[Replace this paragraph with the English abstract. Its content should correspond to the Chinese abstract, including the purpose, main work, results, and conclusions.]
+Keywords: [keyword one], [keyword two], [keyword three]
+目 录
+TOC \o "1-4" \h \z \u  HYPERLINK \l "_Toc243921967" 第一章 绪论 PAGEREF _Toc243921967 \h 1
+HYPERLINK \l "_Toc243921968" 1.1 课题背景及意义 PAGEREF _Toc243921968 \h 1
+HYPERLINK \l "_Toc243921969" 1.2 国内外研究现状 PAGEREF _Toc243921969 \h 1
+HYPERLINK \l "_Toc243921970" 1.3 研究内容与关键问题 PAGEREF _Toc243921970 \h 1
+HYPERLINK \l "_Toc243921971" 1.4 论文结构安排 PAGEREF _Toc243921971 \h 1
+HYPERLINK \l "_Toc243921972" 第二章 理论基础与研究方法 PAGEREF _Toc243921972 \h 2
+HYPERLINK \l "_Toc243921973" 2.1 基本原理 PAGEREF _Toc243921973 \h 2
+HYPERLINK \l "_Toc243921974" 2.1.1 模型与符号定义 PAGEREF _Toc243921974 \h 2
+HYPERLINK \l "_Toc243921975" 2.1.1.1 模型假设 PAGEREF _Toc243921975 \h 2
+HYPERLINK \l "_Toc243921976" 2.2 研究方法与技术路线 PAGEREF _Toc243921976 \h 2
+HYPERLINK \l "_Toc243921977" 2.3 本章小结 PAGEREF _Toc243921977 \h 2
+HYPERLINK \l "_Toc243921978" 第三章 方案设计与实现 PAGEREF _Toc243921978 \h 3
+HYPERLINK \l "_Toc243921979" 3.1 需求与方案论证 PAGEREF _Toc243921979 \h 3
+HYPERLINK \l "_Toc243921980" 3.2 具体设计与实现 PAGEREF _Toc243921980 \h 3
+HYPERLINK \l "_Toc243921981" 3.3 本章小结 PAGEREF _Toc243921981 \h 3
+HYPERLINK \l "_Toc243921982" 第四章 实验结果与分析 PAGEREF _Toc243921982 \h 4
+HYPERLINK \l "_Toc243921983" 4.1 实验设置与评价指标 PAGEREF _Toc243921983 \h 4
+HYPERLINK \l "_Toc243921984" 4.2 结果与讨论 PAGEREF _Toc243921984 \h 4
+HYPERLINK \l "_Toc243921985" 4.3 本章小结 PAGEREF _Toc243921985 \h 4
+HYPERLINK \l "_Toc243921986" 第五章 结论 PAGEREF _Toc243921986 \h 5
+HYPERLINK \l "_Toc243921987" 致谢 PAGEREF _Toc243921987 \h 6
+HYPERLINK \l "_Toc243921988" 参考文献 PAGEREF _Toc243921988 \h 7
+HYPERLINK \l "_Toc243921989" 附录 PAGEREF _Toc243921989 \h 8
+HYPERLINK \l "_Toc243921990" 外文资料原文 PAGEREF _Toc243921990 \h 9
+HYPERLINK \l "_Toc243921991" 外文资料译文 PAGEREF _Toc243921991 \h 10
+主要符号表
+[若符号和缩略词数量不多，可删除本部分，并在正文首次出现时说明。保留时，应给出中英文对照。]
+符号或缩略词
+中文含义
+英文含义或单位
+[符号]
+[中文说明]
+[English / unit]
+[缩略词]
+[中文全称]
+[English full name]
+第一章 绪论
+人工智能、大数据及高性能计算的发展对计算机系统的数据处理能力提出了更高要求。中央处理器（CPU）、图形处理器（GPU）计算性能的提升，以及高带宽存储器（HBM）的发展，使计算单元、存储单元和不同计算节点之间的数据传输需求不断增长。传统电互连在传输带宽、距离及功耗等方面面临一定限制，光互连逐渐成为满足高速互连需求的重要技术途径。与此同时，光互连系统集成度的提高使有限空间内大量光路的排布成为需要解决的工程问题。
+1.1 光互连技术背景
+光互连是利用光信号实现不同器件、模块及系统之间信息传输的技术，按照传输方式可分为光纤互连、光波导互连和自由空间光互连。其中，光纤互连广泛应用于通信网络及数据中心，光波导互连适用于板级、封装级及芯片级高密度集成，自由空间光互连则可用于光交换等应用。本文主要研究高密度光互连系统中基于玻璃光波导的固定光路布线问题。
+1.1.1 光互连技术优势
+近年来，高性能计算系统对互连带宽的需求不断增长。以NVIDIA GPU为例，H100的GPU间NVLink双向互连带宽为900 GB/s，而Blackwell架构GPU的对应带宽达到1800 GB/s[1]。计算系统的性能提升不仅要求提高单通道传输速率，也对互连带宽密度和传输能效提出了更高要求。
+传统电互连通过金属传输线传输高速电信号。随着信号频率的升高，趋肤效应、介质损耗及电磁串扰等因素对信号完整性的影响更加显著，使高速电信号的有效传输距离受到限制。为保证信号传输质量，通常需要采用均衡及信号重整等技术进行补偿，从而增加系统功耗[2]。
+相较于电互连，光互连具有较大的可利用频谱范围和较低的长距离传输损耗。通过波分复用（Wavelength Division Multiplexing，WDM）技术，同一物理光路可以同时承载多个不同波长的光信号，有效提高互连带宽密度。此外，光信号不受金属传输线趋肤效应的直接限制，在高速、较长距离的传输场景中具有降低单位比特传输能耗的潜力[2-3]。
+【插入图1-1】
+图1-1 电互连与光互连性能对比
+光互连仍需考虑光源、光电转换及耦合等环节产生的损耗与功耗，在较短距离的互连场景中，电互连仍具有一定优势。因此，充分发挥光、电互连各自的特点，缩短高速电信号的传输距离，成为高速互连系统的发展方向之一。
+1.1.2 光互连技术发展趋势
+光互连早期主要应用于长距离通信，近年来逐渐向数据中心内部、板级及芯片封装级等短距离互连场景发展，其技术架构如图1-2所示。
+传统可插拔光模块通常布置于设备前面板，主芯片与光模块之间通过PCB走线传输高速电信号。板载光学（On-Board Optics，OBO）将光学模块布置于靠近主芯片的位置，以缩短电信号传输距离。近封装光学（Near-Packaged Optics，NPO）及共封装光学（Co-Packaged Optics，CPO）进一步缩小电子芯片与光学器件之间的距离，从而降低高速电连接的损耗及信号补偿需求[3]。
+【插入图1-2】
+图1-2 光互连技术架构发展趋势
+除交换芯片外，光互连也逐渐向计算芯片封装内部延伸。2024年，Intel在OFC会议上展示了与CPU共封装的光计算互连（Optical Compute Interconnect，OCI）芯粒，每个传输方向支持64个速率为32 Gb/s的数据通道，双向总传输带宽约为4 Tb/s[4]，展示了光输入输出技术在计算芯片中的应用潜力。
+光学器件向芯片及封装内部靠近，在缩短高速电连接距离的同时，也对光引擎、光纤阵列及不同光学模块之间的连接密度提出了更高要求。因此，高密度光路的物理集成与合理排布成为光互连系统设计中的重要问题。
+1.1.3 高密度光互连研究现状
+高密度光互连已应用于数据中心网络、光通信设备及先进光电封装等领域。2022年，Google报道了基于光电路交换（Optical Circuit Switching，OCS）和软件定义网络的数据中心互连架构，其Jupiter网络在十年演进过程中实现了约5倍的速率与容量提升[5]，展示了大规模光互连在数据中心中的应用价值。
+在大规模光互连系统中，不同光学模块之间需要按照预定的端口映射关系进行连接，由此产生了光纤重排（Fiber Shuffle）的应用需求。光纤重排通过改变多组光纤之间的连接顺序，实现不同输入端口组与输出端口组之间的固定连接。
+目前，Corning已推出面向数据中心的光纤重排箱及多纤重排组件，用于降低配线复杂度和提高机架空间利用率[6]。Molex推出的OptoConnect光纤重排系列产品可支持不同规模的高密度光纤连接，系列最大规格涉及6400根光纤[7]。在CPO应用中，Asada等针对51.2 Tb/s交换平台提出了包含1024根收发光纤的连接架构，并开展了高密度多光纤连接器研究[8]。
+在光通信网络中，全光交叉连接（Optical Cross-Connect，OXC）同样具有大量固定光路连接需求。典型的两级波长选择开关（Wavelength Selective Switch，WSS）型OXC结构如图1-4所示，输入级与输出级WSS之间通过固定光纤网络进行连接，WSS负责不同波长光信号的动态选择与调度，而级间光纤网络则提供固定的物理传输路径[9]。
+【插入图1-3】
+图1-3 两级WSS型OXC内部光路连接结构
+中兴通讯提出了采用柔性光背板实现OXC内部高密度光纤连接的技术方案，将大量光纤按照预定连接关系集成于光背板中，从而提高设备集成度并降低内部配线复杂度[10]。随着OXC设备维度的增加，其内部光路连接数量也相应增长。
+上述应用表明，有限空间内大量固定光路的连接与排布是高密度光互连系统面临的共性问题。相较于传统光纤配线方式，集成光波导能够利用基板内部空间实现固定光路连接，为进一步提高互连密度提供了新的技术途径。然而，光波导排布需要同时考虑波导间距、弯曲半径、交叉损耗及串扰等因素，因此有必要开展面向高密度光互连应用的光波导自动布线技术研究。
+1.2 光波导自动布线技术背景
+在高密度光互连系统中，当光学器件的位置及端口连接关系确定后，光波导的排布方式将直接影响互连结构的空间利用率及光学传输性能。与传统电互连布线不同，光波导布线除满足端口连接和空间约束外，还需要考虑弯曲、交叉及相邻波导之间的光学耦合等因素。因此，如何在有限空间内实现大量光波导的合理排布，是高密度光互连设计中的重要问题。
+1.2.1 高密度光波导布线需求
+目前，光互连系统的连接规模已达到数百甚至数千通道。中兴通讯于2023年发表的技术资料指出，国内城域光网络的核心节点一般采用32维OXC，非核心节点一般采用16维OXC[10]。对于前文所述的两级WSS结构，当输入级与输出级之间采用完整的组间固定连接时，内部光路数量随连接组数的平方增长，16维和32维结构分别对应256条和1024条固定光路。
+2006年，Tyco Electronics公开的光交叉连接专利提出了一种模块化光纤重排结构，通过组合不同数量的光纤电路模块实现不同规模的固定光路连接。其中，32×32结构由4个托盘组成，每个托盘包含4个8×8光纤电路模块，共具有1024条光纤连接[11]。结合前述CPO设备内部的千纤连接需求，本文选取1024通道作为高密度光波导自动布线系统的主要研究规模。
+传统高密度固定光路主要通过独立光纤配线或柔性光背板实现。当连接数量较多时，需要在有限的布线区域内合理组织大量光纤，同时满足光纤弯曲半径、连接器布局及装配空间等要求。采用集成光波导代替部分固定光纤连接，可以为提高光路的空间集成程度提供新的实现方式。
+然而，随着波导数量的增加，不同波导之间的空间竞争及交叉关系趋于复杂。人工布线难以同时兼顾连接完整性、路径长度、弯曲半径及整体光学性能，也不便于在连接关系或工艺参数发生变化时进行全局调整。因此，有必要建立面向高密度光波导的自动布线系统，实现从端口连接关系到满足几何约束的光波导路径的自动生成，并对布线结果进行光学性能评价与优化。
+1.2.2 光波导自动布线研究现状
+自动布线技术已广泛应用于印制电路板及集成电路设计领域，形成了通道路由、迷宫搜索及启发式路径规划等多种方法。然而，光波导与电导线具有不同的传输特性。光波导弯曲半径过小可能导致较大的弯曲损耗，波导交叉及近距离平行传播也可能引入附加损耗和串扰，因此传统电互连布线方法需要结合光波导的物理特性进行改进。
+近年来，面向光子集成电路的设计自动化技术取得了一定进展。2025年，Zhou等提出了面向大规模光子集成电路的自动曲线波导布线工具LiDAR，在路径规划过程中考虑波导弯曲、端口方向及交叉等约束[12]。随后，该团队进一步提出分层曲线布线方法LiDAR 2.0，以改善大规模光子集成电路的布线效率及可扩展性[13]。Deng等针对硅光互连中的光波导损耗问题，提出基于多损耗因素评价函数的改进A*算法，在自动布线过程中综合考虑波导弯曲及交叉产生的光学损耗[14]。
+在板级光波导互连方面，本课题组前期开展了面向高密度多模聚合物光波导的自动排布研究，通过波导分类、轨道分配及圆弧构造等方法，在150 mm×150 mm的布线区域内完成了512通道光波导自动排布，并建立了基于布通率、波导损耗及排布密度的评价方法[15]。
+上述研究为光波导自动布线提供了算法与理论基础。但对于大尺寸、高通道数的固定光路连接结构，仅利用二维平面进行布线时，不同波导之间容易产生空间竞争和交叉。如何进一步利用高度方向的空间资源，在满足光波导几何约束的同时改善整体光学性能，仍需要开展相应研究。
+1.2.3 三维光波导布线技术研究现状
+目前，板级集成光互连主要采用聚合物光波导及玻璃光波导等技术路线。聚合物光波导具有与印制电路板兼容性较好的特点，可通过光刻等工艺形成光路结构[16]；玻璃光波导则可采用离子交换、飞秒激光直写等方法制备。其中，飞秒激光直写技术通过聚焦超短脉冲激光，使透明材料内部产生局部折射率变化，从而形成具有导光能力的波导结构[17]。通过控制激光焦点在玻璃内部的运动轨迹，可以实现不同深度及复杂空间形状的光波导制备。
+与二维平面布线相比，三维光波导布线能够利用材料厚度方向的空间资源，将部分存在交叉关系的波导分配至不同高度，并通过平滑的升降结构实现层间连接，从而减少同层交叉及平面空间竞争，如图1-6所示。但三维布线也引入了层间距、空间曲率及升降结构损耗等新的约束，增加了路径规划和光学性能评价的复杂程度。
+【插入图1-4】
+图1-4 二维与三维光波导布线方式对比
+在三维光波导设计方面，2012年，Charles等提出了具有等光程约束的三维光子线路设计方法[18]。2016年，Yoo等报道了利用超快激光直写技术实现的256通道三维光波导阵列，将一维输入波导阵列转换为16×16二维输出阵列，并在路径设计过程中考虑波导间距、弯曲半径及光程一致性等约束[19]。2021年，Ling等采用自动三维光波导布线算法设计并制备了面向多芯光纤连接的扇入扇出器件[20]，进一步展示了三维自动布线与玻璃波导制备相结合的可行性。
+2025年，Corning的Brusberg等报道了基于银离子交换工艺的玻璃光波导互连结构，其中面向CPO应用的平面玻璃波导扇出板具有1024条功能波导路径[21]。同年，Castro等报道了采用三维激光直写技术实现的数据中心固定光路重排结构，并开展了光学损耗、串扰及400 Gb/s数据流量测试[22]。国内方面，上海交通大学Yu等也开展了基于飞秒激光直写技术的紧凑型低损耗三维玻璃光波导芯片研究[23]。
+现有研究表明，玻璃光波导具备实现多通道固定光路集成的潜力，三维加工技术也为复杂光路排布提供了更大的空间自由度。然而，面向千通道级复杂固定连接拓扑，如何在有限三维空间内协调高度分配、路径构造、几何约束及光学传输性能，仍值得进一步研究。本文针对上述问题，开展面向1024通道高密度光互连的三维光波导自动布线系统研究。
+1.3 本文主要研究内容
+本文面向高密度固定光路连接需求，以玻璃光波导为研究对象，开展三维光波导布线理论模型、自动布线算法及光学性能评价方法的研究，主要内容如下。
+（1）建立三维光波导布线理论模型。根据光波导端口位置及连接关系，构建三维布线空间，建立直线、圆弧及升降结构的几何描述方法，并确定波导弯曲半径、空间间距及路径连续性等约束条件。
+（2）设计三维光波导自动布线算法。在二维自动布线研究的基础上，引入多高度空间分配及三维路径规划方法，采用交叉冲突图、模拟退火及组合圆弧等方法进行布线优化，提高复杂连接关系下的布通能力与空间利用率。
+（3）开展光波导光学性能分析与建模。研究传播、弯曲、升降及交叉结构对光波导传输性能的影响，结合光学仿真建立损耗与串扰评价方法，为三维布线方案的光学性能分析及进一步优化提供依据。
+（4）开展三维光波导布线实验与结果分析。以1024通道固定光路连接为主要研究对象，对不同布线策略及优化方法进行对照实验，并结合其他连接拓扑开展算法适用性研究，从连接完整性、几何约束及光学性能等方面评价布线结果。
+1.4 本章小结
+本章介绍了光互连技术的优势、发展趋势及高密度光互连系统中的固定光路连接需求，分析了1024通道光波导布线的工程背景。在此基础上，对光波导自动布线及三维玻璃光波导相关研究进行了综述，指出高密度三维光波导布线需要综合考虑空间分配、几何约束及光学传输性能，并明确了本文的主要研究内容。
+第二章 理论基础与研究方法
+[概述本章所涉及的理论、模型、方法及其与课题的关系。]
+2.1 基本原理
+[说明核心理论、基本假设与适用条件。]
+2.1.1 模型与符号定义
+[定义模型、变量、参数及单位。公式另起一行居中，编号在最右侧。]
+y = ax + b(2-1)
+2.1.1.1 模型假设
+[此处演示三级节标题。层次以少为宜，不需要时可删除。]
+2.2 研究方法与技术路线
+[说明方法选择、技术路线、实施步骤及合理性。]
+2.3 本章小结
+[简要总结本章研究内容、方法和结果。主体各章后应设本章小结。]
+第三章 方案设计与实现
+[说明课题方案、系统或算法的设计与实现。]
+3.1 需求与方案论证
+[列明主要任务、功能需求、性能指标，比较备选方案并说明选择依据。]
+3.2 具体设计与实现
+[说明系统结构、模块功能、关键算法或实验装置。图3-1为插图位置与图题的格式示例。]
+[在此插入居中的系统框图或方法示意图]
+图3-1 系统结构示意图
+3.3 本章小结
+[总结本章完成的设计、实现工作及其结果。]
+第四章 实验结果与分析
+4.1 实验设置与评价指标
+[说明实验或仿真环境、数据来源、参数、对比方法和评价指标。]
+4.2 结果与讨论
+[在正文中先引出表格，例如：主要实验结果如表4-1所示。以真实数据替换以下占位内容，分析比较结果及原因。]
+表4-1 实验结果对比
+方法
+评价指标一 [单位]
+评价指标二 [单位]
+[对比方法]
+[实测值]
+[实测值]
+[本文方法]
+[实测值]
+[实测值]
+4.3 本章小结
+[概括主要实验发现、性能表现及结果适用条件。]
+第五章 结论
+[归纳论文核心观点、完成的工作与主要成果，阐明创新点、作用及意义，并指出不足和进一步改进的方向。结论应与绪论呼应，具有独立性，避免简单重复各章小结。]
+致谢
+[以简短文字感谢课题研究和论文撰写过程中给予帮助的人员，字数一般在200字以内。]
+参考文献
+[作者]. [文题][J]. [刊名], [年], [卷号]([期号]): [起止页码].
+[作者]. [文题][C]. [会议论文集名], [会议地点], [会议时间], [起止页码].
+[作者]. [书名][M]. [出版地]: [出版者], [出版年], [起止页码].
+[作者]. [文题][D]. [授予单位所在地]: [授予单位], [授予年], [起止页码].
+[1]
+NVIDIA. NVLink and NVLink Switch.
+HYPERLINK "https://www.nvidia.com/en-us/data-center/nvlink/?utm_source=chatgpt.com" 官方技术资料
+[2]
+Miller D A B. Device Requirements for Optical Interconnects to Silicon Chips. Proceedings of the IEEE, 2009.
+HYPERLINK "https://doi.org/10.1109/JPROC.2009.2014298?utm_source=chatgpt.com" DOI
+[3]
+Co-packaged optics (CPO): status, challenges, and solutions. Frontiers of Optoelectronics, 2023.
+HYPERLINK "https://doi.org/10.1007/s12200-022-00055-y?utm_source=chatgpt.com" DOI
+[4]
+Intel. Intel Demonstrates First Fully Integrated Optical I/O Chiplet. 2024.
+HYPERLINK "https://www.intc.com/news-events/press-releases/detail/1699/intel-demonstrates-first-fully-integrated-optical-io?utm_source=chatgpt.com" 官方发布
+[5]
+Poutievski L, et al. Jupiter Evolving: Transforming Google's Datacenter Network via Optical Circuit Switches and Software-Defined Networking. SIGCOMM, 2022.
+HYPERLINK "https://doi.org/10.1145/3544216.3544265?utm_source=chatgpt.com" DOI
+[6]
+Corning. Data Center Shuffling Solutions.
+HYPERLINK "https://www.corning.com/optical-communications/asean/en/home/products/shuffle-solutions.html?utm_source=chatgpt.com" 官方资料
+[7]
+Molex. OptoConnect Aggregation Fiber Shuffle Boxes.
+HYPERLINK "https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/datasheets/987651-1657.pdf?inline&utm_source=chatgpt.com" 产品数据表
+[8]
+Asada H, et al. Next-Generation Multi-Fiber Ferrule Using 165 Micron Pitch Optical Fiber. SPIE, 2021.
+HYPERLINK "https://doi.org/10.1117/12.2578649?utm_source=chatgpt.com" DOI
+[9]
+Cheng Z, et al. A Three-Phase Modularization Approach of OXC for Large-Scale ROADM. Journal of Lightwave Technology, 2023.
+HYPERLINK "https://doi.org/10.1109/JLT.2023.3301057?utm_source=chatgpt.com" DOI
+[10]
+中兴通讯. 全光交叉技术发展及应用. 2023.
+厂商原始技术文章
+[11]
+VERHAGEN H J, RIETVELD P. Optical cross connect: US7092592B2[P]. 2006.
+HYPERLINK "https://patents.google.com/patent/US7092592B2/en?utm_source=chatgpt.com" 专利原文
+[12]
+ZHOU H, ZHU K, GU J. LiDAR: Automated Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits[C]//ISPD. 2025: 64-72.
+HYPERLINK "https://doi.org/10.1145/3698364.3705355?utm_source=chatgpt.com" DOI
+[13]
+ZHOU H, YANG H, YIN Z, et al. LiDAR 2.0: Hierarchical Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits[J]. IEEE TCAD, 2026, 45(6): 2664-2678.
+HYPERLINK "https://doi.org/10.1109/TCAD.2025.3624197?utm_source=chatgpt.com" DOI
+[14]
+DENG J, TANG X, FAN K, et al. Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect[J]. Journal of Lightwave Technology, 2025, 43(15): 7208-7218.
+HYPERLINK "https://doi.org/10.1109/JLT.2025.3566775?utm_source=chatgpt.com" DOI
+[15]
+黄志杰. 面向板级高速光互连应用的光波导智能排布技术研究[D]. 上海交通大学.
+项目内上传的毕业论文
+[16]
+BAMIEDAKIS N, CHEN J, PENTY R V, et al. High-Bandwidth and Low-Loss Multimode Polymer Waveguides and Waveguide Components for High-Speed Board-Level Optical Interconnects[C]. SPIE, 2016.
+HYPERLINK "https://doi.org/10.1117/12.2212546?utm_source=chatgpt.com" DOI
+[17]
+DAVIS K M, MIURA K, SUGIMOTO N, et al. Writing Waveguides in Glass with a Femtosecond Laser[J]. Optics Letters, 1996, 21(21): 1729-1731.
+HYPERLINK "https://doi.org/10.1364/OL.21.001729?utm_source=chatgpt.com" DOI
+[18]
+CHARLES N, JOVANOVIC N, GROSS S, et al. Design of Optically Path-Length-Matched, Three-Dimensional Photonic Circuits Comprising Uniquely Routed Waveguides[J]. Applied Optics, 2012, 51(27): 6489-6497.
+HYPERLINK "https://doi.org/10.1364/AO.51.006489?utm_source=chatgpt.com" DOI
+[19]
+YOO S J B, GUAN B, SCOTT R P. Heterogeneous 2D/3D Photonic Integrated Microsystems[J]. Microsystems & Nanoengineering, 2016, 2: 16030.
+HYPERLINK "https://doi.org/10.1038/micronano.2016.30?utm_source=chatgpt.com" DOI
+[20]
+LING Y C, YUAN S, YOO S J B. Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration[C]//OFC. 2021: Th1A.37.
+HYPERLINK "https://doi.org/10.1364/OFC.2021.Th1A.37?utm_source=chatgpt.com" DOI
+[21]
+BRUSBERG L, GRANADOS-BAEZ M, SCHILLING R D, et al. Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits[J]. IEEE TCPMT, 2025, 15(8): 1614-1624.
+HYPERLINK "https://doi.org/10.1109/TCPMT.2025.3526500?utm_source=chatgpt.com" DOI
+[22]
+CASTRO J, KOSE B, REID R, et al. Photonic Chip with Embedded Data Center Fabric[C]//OFC. 2025: W2A.36.
+HYPERLINK "https://doi.org/10.1364/OFC.2025.W2A.36?utm_source=chatgpt.com" DOI
+[23]
+YU F, MA L, XU M, et al. Ultra-Compact Low-Loss 3D Glass Waveguide Chip Using Femtosecond Laser Writing Technique[J]. Advanced Photonics Research, 2026, 7(6): e70241.
+HYPERLINK "https://doi.org/10.1002/adpr.70241?utm_source=chatgpt.com" DOI
+附录
+[本部分按需要保留。可放正文不便展开的公式推导、辅助表格、重复数据、程序及说明。]
+外文资料原文
+[填写原文题目、作者、出处，包括期刊名、出版时间及页码。附入原文正文，可使用原文复印件或电子文档截图。]
+外文资料译文
+[填写原文题目与作者。]
+[在此填写对应的中文译文。]

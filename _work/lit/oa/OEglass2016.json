@@ -1,0 +1,1048 @@
+{
+ "id": "https://openalex.org/W2406832905",
+ "doi": "https://doi.org/10.1364/oe.24.012375",
+ "title": "Glass interposer for short reach optical connectivity",
+ "display_name": "Glass interposer for short reach optical connectivity",
+ "alternate_titles": [],
+ "publication_year": 2016,
+ "publication_date": "2016-05-27",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2406832905",
+  "doi": "https://doi.org/10.1364/oe.24.012375",
+  "mag": "2406832905",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/27410152"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1364/oe.24.012375",
+  "doi": "https://doi.org/10.1364/oe.24.012375",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.24.012375",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2406832905"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1364/oe.24.012375",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5043677199",
+    "display_name": "Mehrdad Mirshafiei",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5023651",
+     "display_name": "McGill University",
+     "ror": "https://ror.org/01pxwe438",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I5023651"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mehrdad Mirshafiei",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer, Engineering, McGill University, Montreal, QC H3A 0E9, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer, Engineering, McGill University, Montreal, QC H3A 0E9, Canada",
+     "institution_ids": [
+      "https://openalex.org/I5023651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5112569194",
+    "display_name": "Jean-Philippe Bérubé",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I43406934",
+     "display_name": "Université Laval",
+     "ror": "https://ror.org/04sjchr03",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I43406934"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405291957",
+     "display_name": "Centre d'optique, photonique et laser",
+     "ror": "https://ror.org/04gpbze05",
+     "country_code": "CA",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405291957"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jean-Philippe Bérubé",
+   "raw_affiliation_strings": [
+    "Centre doptique, photonique et laser (COPL), Université Laval, 2375, Rue de la Terrasse, Qubec QC G1V 0A6, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Centre doptique, photonique et laser (COPL), Université Laval, 2375, Rue de la Terrasse, Qubec QC G1V 0A6, Canada",
+     "institution_ids": [
+      "https://openalex.org/I43406934",
+      "https://openalex.org/I4405291957"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5045066159",
+    "display_name": "Stéphane Lessard",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-9899-2708",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-9899-2708"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210094041",
+     "display_name": "Ericsson (Canada)",
+     "ror": "https://ror.org/00nas2c56",
+     "country_code": "CA",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I1306339040",
+      "https://openalex.org/I4210094041"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Stephane Lessard",
+   "raw_affiliation_strings": [
+    "Ericsson Canada, Montreal QC H4P 2N2, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Ericsson Canada, Montreal QC H4P 2N2, Canada",
+     "institution_ids": [
+      "https://openalex.org/I4210094041"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5048883944",
+    "display_name": "Réal Vallée",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8437-2463",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8437-2463"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I43406934",
+     "display_name": "Université Laval",
+     "ror": "https://ror.org/04sjchr03",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I43406934"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405291957",
+     "display_name": "Centre d'optique, photonique et laser",
+     "ror": "https://ror.org/04gpbze05",
+     "country_code": "CA",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405291957"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Réal Vallée",
+   "raw_affiliation_strings": [
+    "Centre doptique, photonique et laser (COPL), Université Laval, 2375, Rue de la Terrasse, Qubec QC G1V 0A6, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Centre doptique, photonique et laser (COPL), Université Laval, 2375, Rue de la Terrasse, Qubec QC G1V 0A6, Canada",
+     "institution_ids": [
+      "https://openalex.org/I43406934",
+      "https://openalex.org/I4405291957"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5080230991",
+    "display_name": "David V. Plant",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5023651",
+     "display_name": "McGill University",
+     "ror": "https://ror.org/01pxwe438",
+     "country_code": "CA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I5023651"
+     ]
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "David V. Plant",
+   "raw_affiliation_strings": [
+    "Department of Electrical and Computer, Engineering, McGill University, Montreal, QC H3A 0E9, Canada"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Electrical and Computer, Engineering, McGill University, Montreal, QC H3A 0E9, Canada",
+     "institution_ids": [
+      "https://openalex.org/I5023651"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "apc_paid": {
+  "value": 2270,
+  "currency": "USD",
+  "value_usd": 2270
+ },
+ "fwci": 0.6652,
+ "has_fulltext": false,
+ "cited_by_count": 19,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.67124836,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 87,
+  "max": 88
+ },
+ "biblio": {
+  "volume": "24",
+  "issue": "11",
+  "first_page": "12375",
+  "last_page": "12375"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "has_ai_disclosure": false,
+ "ai_disclosure": null,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10299",
+  "display_name": "Photonic and Optical Devices",
+  "score": 0.9785000085830688,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.9785000085830688,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10732",
+   "display_name": "Laser Material Processing Techniques",
+   "score": 0.008799999952316284,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11429",
+   "display_name": "Semiconductor Lasers and Optical Devices",
+   "score": 0.007400000002235174,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/glass-interposer",
+   "display_name": "glass interposer",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/femtosecond-laser-writing",
+   "display_name": "femtosecond laser direct writing",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-photonics",
+   "display_name": "silicon photonics",
+   "score": 0.6729999780654907
+  },
+  {
+   "id": "https://openalex.org/keywords/chip-to-chip-interconnects",
+   "display_name": "chip-to-chip interconnects",
+   "score": 0.8050000071525574
+  },
+  {
+   "id": "https://openalex.org/keywords/grating-couplers",
+   "display_name": "grating couplers",
+   "score": 0.7770000100135803
+  },
+  {
+   "id": "https://openalex.org/keywords/insertion-loss",
+   "display_name": "insertion loss",
+   "score": 0.625
+  },
+  {
+   "id": "https://openalex.org/keywords/waveguide-alignment",
+   "display_name": "waveguide alignment",
+   "score": 0.5379999876022339
+  },
+  {
+   "id": "https://openalex.org/keywords/short-reach-optical-links",
+   "display_name": "short-reach optical links",
+   "score": 0.6600000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/single-mode-fiber-coupling",
+   "display_name": "single-mode fiber coupling",
+   "score": 0.531000018119812
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7736567258834839
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.6974096894264221
+  },
+  {
+   "id": "https://openalex.org/C158802814",
+   "wikidata": "https://www.wikidata.org/wiki/Q6056418",
+   "display_name": "Interposer",
+   "level": 4,
+   "score": 0.6961675882339478
+  },
+  {
+   "id": "https://openalex.org/C21792228",
+   "wikidata": "https://www.wikidata.org/wiki/Q5178039",
+   "display_name": "Coupling loss",
+   "level": 3,
+   "score": 0.6868674755096436
+  },
+  {
+   "id": "https://openalex.org/C2777813233",
+   "wikidata": "https://www.wikidata.org/wiki/Q1527816",
+   "display_name": "Grating",
+   "level": 2,
+   "score": 0.6802431344985962
+  },
+  {
+   "id": "https://openalex.org/C167735695",
+   "wikidata": "https://www.wikidata.org/wiki/Q1777507",
+   "display_name": "Femtosecond",
+   "level": 3,
+   "score": 0.5520386099815369
+  },
+  {
+   "id": "https://openalex.org/C90327742",
+   "wikidata": "https://www.wikidata.org/wiki/Q947396",
+   "display_name": "Insertion loss",
+   "level": 2,
+   "score": 0.5036596655845642
+  },
+  {
+   "id": "https://openalex.org/C200687136",
+   "wikidata": "https://www.wikidata.org/wiki/Q11233438",
+   "display_name": "Waveguide",
+   "level": 2,
+   "score": 0.49822044372558594
+  },
+  {
+   "id": "https://openalex.org/C20788544",
+   "wikidata": "https://www.wikidata.org/wiki/Q467054",
+   "display_name": "Photonics",
+   "level": 2,
+   "score": 0.4965086579322815
+  },
+  {
+   "id": "https://openalex.org/C520434653",
+   "wikidata": "https://www.wikidata.org/wiki/Q38867",
+   "display_name": "Laser",
+   "level": 2,
+   "score": 0.4883379638195038
+  },
+  {
+   "id": "https://openalex.org/C119423029",
+   "wikidata": "https://www.wikidata.org/wiki/Q3749103",
+   "display_name": "Silicon photonics",
+   "level": 3,
+   "score": 0.46900129318237305
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.4312681555747986
+  },
+  {
+   "id": "https://openalex.org/C131584629",
+   "wikidata": "https://www.wikidata.org/wiki/Q4308705",
+   "display_name": "Coupling (piping)",
+   "level": 2,
+   "score": 0.41935741901397705
+  },
+  {
+   "id": "https://openalex.org/C44074806",
+   "wikidata": "https://www.wikidata.org/wiki/Q1066790",
+   "display_name": "Inscribed figure",
+   "level": 2,
+   "score": 0.4134209454059601
+  },
+  {
+   "id": "https://openalex.org/C194232370",
+   "wikidata": "https://www.wikidata.org/wiki/Q162",
+   "display_name": "Optical fiber",
+   "level": 2,
+   "score": 0.24842557311058044
+  },
+  {
+   "id": "https://openalex.org/C100460472",
+   "wikidata": "https://www.wikidata.org/wiki/Q2368605",
+   "display_name": "Etching (microfabrication)",
+   "level": 3,
+   "score": 0.08454233407974243
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.07302200794219971
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C2524010",
+   "wikidata": "https://www.wikidata.org/wiki/Q8087",
+   "display_name": "Geometry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C191897082",
+   "wikidata": "https://www.wikidata.org/wiki/Q11467",
+   "display_name": "Metallurgy",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1364/oe.24.012375",
+   "doi": "https://doi.org/10.1364/oe.24.012375",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1364/oe.24.012375",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S178776955",
+    "display_name": "Optics Express",
+    "issn_l": "1094-4087",
+    "issn": [
+     "1094-4087"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315679",
+    "host_organization_name": "Optica Publishing Group",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315679"
+    ],
+    "host_organization_lineage_names": [
+     "Optica Publishing Group"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics Express",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:27410152",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/27410152",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Optics express",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1364/oe.24.012375",
+  "doi": "https://doi.org/10.1364/oe.24.012375",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1364/oe.24.012375",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S178776955",
+   "display_name": "Optics Express",
+   "issn_l": "1094-4087",
+   "issn": [
+    "1094-4087"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315679",
+   "host_organization_name": "Optica Publishing Group",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315679"
+   ],
+   "host_organization_lineage_names": [
+    "Optica Publishing Group"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Optics Express",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  }
+ ],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 19,
+ "referenced_works": [
+  "https://openalex.org/W1923713394",
+  "https://openalex.org/W1965638249",
+  "https://openalex.org/W1997368721",
+  "https://openalex.org/W2005361293",
+  "https://openalex.org/W2015236025",
+  "https://openalex.org/W2016770198",
+  "https://openalex.org/W2019083393",
+  "https://openalex.org/W2028558275",
+  "https://openalex.org/W2038016921",
+  "https://openalex.org/W2041458691",
+  "https://openalex.org/W2076025633",
+  "https://openalex.org/W2081353780",
+  "https://openalex.org/W2127106231",
+  "https://openalex.org/W2131221735",
+  "https://openalex.org/W2133044767",
+  "https://openalex.org/W2145394916",
+  "https://openalex.org/W2147205998",
+  "https://openalex.org/W2157420334",
+  "https://openalex.org/W2162294618"
+ ],
+ "related_works": [
+  "https://openalex.org/W3107549772",
+  "https://openalex.org/W4401084187",
+  "https://openalex.org/W7172482811",
+  "https://openalex.org/W2108298389",
+  "https://openalex.org/W7124875879",
+  "https://openalex.org/W4412673259",
+  "https://openalex.org/W1990041750",
+  "https://openalex.org/W2901435767",
+  "https://openalex.org/W1980666311",
+  "https://openalex.org/W2003546292"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "propose": [
+   1
+  ],
+  "a": [
+   2
+  ],
+  "glass": [
+   3,
+   15,
+   43
+  ],
+  "interposer": [
+   4,
+   16
+  ],
+  "containing": [
+   5
+  ],
+  "femtosecond": [
+   6
+  ],
+  "laser-scribed": [
+   7
+  ],
+  "waveguides": [
+   8
+  ],
+  "to": [
+   9,
+   58
+  ],
+  "interconnect": [
+   10
+  ],
+  "silicon": [
+   11,
+   29
+  ],
+  "photonic": [
+   12,
+   30
+  ],
+  "chips.": [
+   13,
+   31
+  ],
+  "The": [
+   14,
+   60
+  ],
+  "has": [
+   17
+  ],
+  "an": [
+   18
+  ],
+  "insertion": [
+   19,
+   37
+  ],
+  "loss": [
+   20,
+   38,
+   54
+  ],
+  "of": [
+   21,
+   28,
+   55,
+   69
+  ],
+  "about": [
+   22
+  ],
+  "1.5": [
+   23
+  ],
+  "dB/cm,": [
+   24
+  ],
+  "and": [
+   25,
+   76
+  ],
+  "simplifies": [
+   26
+  ],
+  "alignment": [
+   27
+  ],
+  "Our": [
+   32
+  ],
+  "experiment": [
+   33
+  ],
+  "shows": [
+   34
+  ],
+  "that": [
+   35
+  ],
+  "the": [
+   36,
+   40,
+   51,
+   73,
+   77
+  ],
+  "for": [
+   39
+  ],
+  "grating": [
+   41,
+   56,
+   78
+  ],
+  "coupler/inscribed": [
+   42
+  ],
+  "interface": [
+   44
+  ],
+  "was": [
+   45
+  ],
+  "only": [
+   46
+  ],
+  "0.5": [
+   47
+  ],
+  "dB": [
+   48,
+   62
+  ],
+  "higher": [
+   49
+  ],
+  "than": [
+   50
+  ],
+  "estimated": [
+   52
+  ],
+  "coupling": [
+   53,
+   63
+  ],
+  "coupler": [
+   57
+  ],
+  "SMF.": [
+   59
+  ],
+  "3": [
+   61
+  ],
+  "degradation": [
+   64
+  ],
+  "occurs": [
+   65
+  ],
+  "after": [
+   66
+  ],
+  "5": [
+   67
+  ],
+  "µm": [
+   68
+  ],
+  "in-plane": [
+   70
+  ],
+  "displacement": [
+   71
+  ],
+  "between": [
+   72
+  ],
+  "laser-inscribed": [
+   74
+  ],
+  "waveguide": [
+   75
+  ],
+  "coupler.": [
+   79
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2406832905",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2016-06-24T00:00:00"
+}

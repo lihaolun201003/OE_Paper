@@ -1,0 +1,90 @@
+[validate21] run_dir=C:\Users\lihao\Desktop\Graduation Project\OpticalWaveguideRouter2D\experiments\COLD_START_20_HEIGHT_1024\03_fanout_and_xy\run_initial_20h model=21h planes=20 min_pitch=0.04999999999999993
+  records=1024 routed=1024 failed=0 direct=100 transitions=1848
+  structure   violations=0
+  radius      violations=0
+  glass       violations=0
+  clearance   violations=0
+  ports       violations=0
+  assignment  violations=0
+  crossings   violations=0
+  model_violations=0 contract_violations=0
+  crossings_total=12338 pairs=10133 audited_heights=20
+  min_3d_clearance=0.086498778 mm min_radius=15.0 mm
+  consistency_tests=11 passed=True failed=[]
+  geometry_pass=True contract_pass=True validation_pass=True violations=0 runtime=25.01s
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\initial\validation.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\initial\validator_consistency_tests.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\initial\crossing_stats.json
+initial {'routes_file_sha256': '2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c', 'validation_pass': True, 'geometry_pass': True, 'contract_pass': True, 'routed': 1024, 'failed': 0, 'violation_count': 0, 'violation_counts_by_check': {}, 'runtime_seconds': 25.01}
+[validate21] run_dir=C:\Users\lihao\Desktop\Graduation Project\OpticalWaveguideRouter2D\experiments\COLD_START_20_HEIGHT_1024\04_initial_3d_and_e5_repair\nonc4_programme\E3_family_pure_sa_seed11 model=21h planes=20 min_pitch=0.04999999999999993
+  records=1024 routed=1024 failed=0 direct=91 transitions=1866
+  structure   violations=0
+  radius      violations=0
+  glass       violations=0
+  clearance   violations=0
+  ports       violations=0
+  assignment  violations=0
+  crossings   violations=0
+  model_violations=0 contract_violations=183
+  crossings_total=3275 pairs=2774 audited_heights=20
+  min_3d_clearance=0.106265934 mm min_radius=15.0 mm
+  consistency_tests=11 passed=True failed=[]
+  geometry_pass=True contract_pass=False validation_pass=False violations=183 runtime=21.01s
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed11\validation.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed11\validator_consistency_tests.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed11\crossing_stats.json
+seed11 {'routes_file_sha256': '9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877', 'validation_pass': False, 'geometry_pass': True, 'contract_pass': False, 'routed': 1024, 'failed': 0, 'violation_count': 183, 'violation_counts_by_check': {'assignment': 179, 'totals': 4}, 'runtime_seconds': 21.01}
+[validate21] run_dir=C:\Users\lihao\Desktop\Graduation Project\OpticalWaveguideRouter2D\experiments\COLD_START_20_HEIGHT_1024\04_initial_3d_and_e5_repair\nonc4_programme\E3_family_pure_sa_seed51 model=21h planes=20 min_pitch=0.04999999999999993
+  records=1024 routed=1024 failed=0 direct=89 transitions=1870
+  structure   violations=0
+  radius      violations=0
+  glass       violations=0
+  clearance   violations=0
+  ports       violations=0
+  assignment  violations=0
+  crossings   violations=0
+  model_violations=0 contract_violations=180
+  crossings_total=3500 pairs=2887 audited_heights=20
+  min_3d_clearance=0.07491589 mm min_radius=15.0 mm
+  consistency_tests=11 passed=True failed=[]
+  geometry_pass=True contract_pass=False validation_pass=False violations=180 runtime=21.42s
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed51\validation.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed51\validator_consistency_tests.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed51\crossing_stats.json
+seed51 {'routes_file_sha256': 'aba83566d7dcad5596db6df8df2f9e2c91157fb9bf81226ef00bd31bd3830b6d', 'validation_pass': False, 'geometry_pass': True, 'contract_pass': False, 'routed': 1024, 'failed': 0, 'violation_count': 180, 'violation_counts_by_check': {'assignment': 177, 'totals': 3}, 'runtime_seconds': 21.42}
+[validate21] run_dir=C:\Users\lihao\Desktop\Graduation Project\OpticalWaveguideRouter2D\experiments\COLD_START_20_HEIGHT_1024\04_initial_3d_and_e5_repair\nonc4_programme\E3_family_pure_sa_seed23 model=21h planes=20 min_pitch=0.04999999999999993
+  records=1024 routed=1022 failed=2 direct=89 transitions=1866
+  structure   violations=0
+  radius      violations=0
+  glass       violations=0
+  clearance   violations=0
+  ports       violations=0
+  assignment  violations=0
+  crossings   violations=0
+  model_violations=0 contract_violations=177
+  crossings_total=3353 pairs=2809 audited_heights=20
+  min_3d_clearance=0.068714895 mm min_radius=15.0 mm
+  consistency_tests=11 passed=True failed=[]
+  geometry_pass=True contract_pass=False validation_pass=False violations=177 runtime=21.18s
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed23\validation.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed23\validator_consistency_tests.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed23\crossing_stats.json
+seed23 {'routes_file_sha256': '681cc4db81a2e2819b34f96b7622e13815aec73eceb159f7e1034988773168c5', 'validation_pass': False, 'geometry_pass': True, 'contract_pass': False, 'routed': 1022, 'failed': 2, 'violation_count': 177, 'violation_counts_by_check': {'assignment': 177}, 'runtime_seconds': 21.18}
+[validate21] run_dir=C:\Users\lihao\Desktop\Graduation Project\OpticalWaveguideRouter2D\experiments\COLD_START_20_HEIGHT_1024\04_initial_3d_and_e5_repair\nonc4_programme\E3_family_pure_sa_seed37 model=21h planes=20 min_pitch=0.04999999999999993
+  records=1024 routed=1023 failed=1 direct=96 transitions=1854
+  structure   violations=0
+  radius      violations=0
+  glass       violations=0
+  clearance   violations=0
+  ports       violations=0
+  assignment  violations=0
+  crossings   violations=0
+  model_violations=0 contract_violations=179
+  crossings_total=3346 pairs=2809 audited_heights=20
+  min_3d_clearance=0.068714895 mm min_radius=15.0 mm
+  consistency_tests=11 passed=True failed=[]
+  geometry_pass=True contract_pass=False validation_pass=False violations=179 runtime=22.39s
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed37\validation.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed37\validator_consistency_tests.json
+  wrote C:\Users\lihao\Desktop\Graduation Project\OE_Paper\Revision_02\_work\recheck\seed37\crossing_stats.json
+seed37 {'routes_file_sha256': 'efac82eda9165e1943edb9a477261545b3b09374951d83427eb27ab43d990e99', 'validation_pass': False, 'geometry_pass': True, 'contract_pass': False, 'routed': 1023, 'failed': 1, 'violation_count': 179, 'violation_counts_by_check': {'assignment': 179}, 'runtime_seconds': 22.39}

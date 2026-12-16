@@ -1,0 +1,53 @@
+[0001]
+第一章 绪论
+1.1 光互连技术背景
+1.1.1 光互连技术优势
+高速电互连受到趋肤效应、介质损耗和阻抗不连续的影响，距离与速率增加后，均衡和中继会带来额外功耗；密集走线还需处理电磁串扰[1]。光互连以光载波传递信息，介质导光避免了金属导体的电阻损耗。波分复用将不同波长的已调制信号合入同一通道，再在接收端分离，以多波长并行提高总带宽，实际容量仍受收发器件、噪声和色散约束。
+介质光路不依赖导电电流传输，外部常见电磁扰动难以像在金属线中那样感应出信号电压，因而具有抗电磁干扰优势。在适当波长和距离下，光纤的低衰减可减少中继需求[2]；多光纤或多波导并行还可提高汇总通信能力。短距离链路则需计入光源、转换和耦合开销，不能将光传输优势直接等同于整个系统功耗更低。
+1.1.2 光互连技术发展趋势
+光互连由长距离骨干传输扩展到数据中心机架与设备连接，再向板级、封装级及芯片光I/O延伸。数据中心阶段除提高链路容量外，也发展了光电路交换（OCS），通过光开关调整端口连接；Google Jupiter将其与软件定义网络结合，实现网络连接重构[3]。
+板级光连接将光路集成到电路板或光背板，共封装光学（CPO）进一步将光引擎移入芯片封装，缩短高速电连接。硅光集成提供紧凑的调制、导光与探测功能，Intel与CPU共封装的光I/O芯粒原型体现了这一趋势[4]。计算与存储互连也开始探索光连接，但多堆栈高带宽存储器（HBM）等方案仍需结合接口与时延进行建模评价[5]。
+1.1.3 高密度板级光互连研究现状
+光背板、模块间重排和阵列连接需要成组光路。传统光纤阵列以机械定位固定端面，Fiber Shuffle按连接表重排纤序；Molex相关产品已采用自动化工艺组织复杂固定配线[6]。其端接成熟，但纤束固定、弯曲半径和连接器体积限制紧凑集成。聚合物波导通过芯包层折射率差导光，可按图形在基板形成并行通道，并与硅光接口集成[7]，仍需考虑材料稳定性及平面弯曲、交叉的限制。
+玻璃波导可通过离子交换改变局部组分与折射率，形成稳定的集成光路；Corning已报道超过1024条互连的玻璃波导电路[8]。飞秒激光直写利用聚焦脉冲的非线性吸收在玻璃内部形成折射率改性，沿焦点轨迹构造三维波导，适于阵列转换和空间连接[9]，但受加工深度、曲率和逐线写入效率限制。两类工艺的空间能力不同，平面电路规模不能直接证明三维直写的可加工性。高密度实现由此还需要合理的光路径组织。
+1.2 光波导智能排布技术背景
+1.2.1 高密度光波导智能排布需求
+端口的位置、方向与连接映射通常由接口和封装确定。当空间顺序与连接顺序不一致时，路径容易交叉；绕行又会争用相邻波导的弯曲空间。通道增多后，有限区域内的间距、转向和边界约束相互影响，形成拥塞，人工设计难以兼顾全部连接并反复检查修改结果。
+二维排布主要利用平面走向和路径次序，在面积受限时可能需要较长绕行。高度自由度允许部分投影相交的路径在空间中分离，为缓解冲突提供可能，但升降也需要过渡空间。因此，自动排布需要一致地处理连接与约束，并比较空间利用、光学代价和计算效率，而不只是完成单条路径连接。
+1.2.2 光波导自动布线技术研究现状
+电子布线中的网格扩展、启发式搜索和拆线重布为自动连接提供了基础，Lee算法是迷宫布线的代表[10]。但折线路径可达不等于光路可用，转向还需容纳平滑弯曲。二维聚合物波导的512通道研究通过接口图建模、条带分配、排序和弯曲连接组织密集固定光路，减少不利交叉[11,12]；其效率依赖接口结构和布局规则，仍受平面空间限制。
+曲率与损耗感知方法将几何和性能纳入寻路。APR及后续LiDAR在A*搜索中考虑方向、曲线转向、交叉和拥塞[13]；相关损耗优化方法结合传播、弯曲、交叉代价及终端接入[14]。这类方法适于设计规则明确的平面光子电路，参数需要按玻璃工艺重新确定。
+三维玻璃设计已有圆弧、样条光程匹配及兼顾曲率和间距的阵列转换工具[15,16]，扇入扇出研究也采用了自动三维路由[17]。现有成果分别提供平面布局、光学代价优化和空间连接基础，但路径表示、约束与应用条件不同，衔接使用时仍需验证。
+1.2.3 三维光波导排布面临的主要问题
+三维路径不仅要位置连续，还需避免切向突变；局部曲率过大容易增加辐射损耗，二维投影合格不能替代空间曲率检查[15,16]。相邻导模的倏逝场重叠可能造成串扰，其程度与间距、模场及接近长度有关；不同层也可能在升降段相互接近，因此需要检查完整路径的空间最小距离。
+升降高度与过渡长度共同影响曲率：过渡过短可能增加弯曲损耗，延长又会增加传播长度。投影交点不一定对应实际交叉，剩余交叉的损耗还与角度、模式和工艺相关，平面经验系数不能直接用于三维玻璃[9,14]。评价需区分交叉减少、几何合格与实际光学性能改善。
+可用层数受玻璃厚度、聚焦条件和写入深度约束；加工时间除总长度外，还受扫描速度、重复写入与设备运动影响[9]。大规模布线中，逐对路径检查的组合数随通道数平方增长，多候选调整进一步增加计算量。因此需要在检查精度、优化质量、计算预算和加工代价之间协调。
+1.3 本文研究目标与主要内容
+本文面向1024条物理玻璃波导，研究固定端口映射下的自动布线系统。技术路线为二维基础布线、交叉与冲突检测、局部三维抬升及分层避让、完整三维路径检查，以及损耗和综合性能评价。图1-1示意了局部高度调整，曲线与高度不代表实测结果。
+图1-1 二维基础布线与局部三维抬升示意（方案示意，非实验结果）
+目前已有二维布线、局部抬升与空间复检程序，并开展了1024通道数值实验；玻璃损耗标定、加工验证和统一预算效率对照仍待完善。主要研究内容如下。
+（1）整理二维路径与端口映射，明确方向、曲率、间距及边界约束，建立对照基线。
+（2）识别交叉和近距离冲突，研究抬升区段、高度与层分配，比较避让收益和升降代价。
+（3）建立平滑升降与完整路径模型，复检空间曲率、衔接及间距，防止引入新的冲突。
+（4）拟结合玻璃工艺完善传播、弯曲和交叉损耗估算，明确参数假设与适用范围。
+（5）整理1024通道实验，比较布通率、交叉、几何违规、长度与层占用，进一步分析损耗、运行效率及加工代价。
+1.4 本章小结
+本章介绍光互连的技术优势、发展趋势及高密度实现方式，归纳自动布线研究与三维排布的关键约束，据此明确1024通道玻璃波导自动布线系统的研究范围与任务。
+参考文献
+D. A. B. Miller. Device Requirements for Optical Interconnects to Silicon Chips[J]. Proceedings of the IEEE, 2009, 97(7): 1166-1185. DOI: 10.1109/JPROC.2009.2014298.
+Corning. Corning SMF-28 Ultra Optical Fiber: PI1424[R/OL]. 2025. [2026-10-29]. https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1424-AEN.pdf.
+L. Poutievski, O. Mashayekhi, J. Ong, et al. Jupiter Evolving: Transforming Google's Datacenter Network via Optical Circuit Switches and Software-Defined Networking[C]//Proceedings of the ACM SIGCOMM 2022 Conference. ACM, 2022: 66-85. DOI: 10.1145/3544216.3544265.
+Intel. Intel Demonstrates First Fully Integrated Optical I/O Chiplet[EB/OL]. 2024-06-26. [2026-10-29]. https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-first-integrated-optical-io-chiplet.html.
+Y. Ou, H. Zhang, A. Rovinski, et al. Optically Connected Multi-Stack HBM Modules for Large Language Model Training and Inference[J]. IEEE Computer Architecture Letters, 2025, 24(1): 49-52. DOI: 10.1109/LCA.2025.3540058.
+Molex. OptoConnect Aggregation Fiber Shuffle Boxes: 987651-1657[R/OL]. [2026-10-29]. https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/datasheets/987651-1657.pdf.
+J. Van Asch, J. Missinne, J. He, et al. Low-loss integration of high-density polymer waveguides with silicon photonics for co-packaged optics[J]. Optica, 2025, 12(6): 821-830. DOI: 10.1364/OPTICA.559260.
+L. Brusberg, M. Granados-Baez, R. D. Schilling, et al. Optical Design and Applications for Ion-Exchanged Glass Waveguide Circuits[J]. IEEE Transactions on Components, Packaging and Manufacturing Technology, 2025, 15(8): 1614-1624. DOI: 10.1109/TCPMT.2025.3526500.
+J. Li, C. Cao, Y. Qiu, et al. Optical Waveguides Fabricated via Femtosecond Direct Laser Writing: Processes, Materials, and Devices[J]. Advanced Materials Technologies, 2023, 8(18): 2300620. DOI: 10.1002/admt.202300620.
+C. Y. Lee. An Algorithm for Path Connections and Its Applications[J]. IRE Transactions on Electronic Computers, 1961, EC-10(3): 346-365. DOI: 10.1109/TEC.1961.5219222.
+黄志杰. 面向板级高速光互连应用的光波导智能排布技术研究[D]. 上海: 上海交通大学, [出版年不详].
+Z. Huang, L. Ma, W. Kuang, et al. Automatic high-density polymer waveguide layout for on-board high-speed optical interconnect[C]//2020 Opto-Electronics and Communications Conference (OECC). IEEE, 2020: 1-3. DOI: 10.1109/OECC48412.2020.9273659.
+H. Zhou, K. Zhu, J. Gu. LiDAR: Automated Curvy Waveguide Detailed Routing for Large-Scale Photonic Integrated Circuits[C]//Proceedings of the 2025 International Symposium on Physical Design. ACM, 2025: 64-72. DOI: 10.1145/3698364.3705355.
+J. Deng, X. Tang, K. Fan, et al. Automatic Waveguide Routing With Optimized Loss for Silicon Photonics Interconnect[J]. Journal of Lightwave Technology, 2025, 43(15): 7208-7218. DOI: 10.1109/JLT.2025.3566775.
+N. Charles, N. Jovanovic, S. Gross, et al. Design of optically path-length-matched, three-dimensional photonic circuits comprising uniquely routed waveguides[J]. Applied Optics, 2012, 51(27): 6489-6497. DOI: 10.1364/AO.51.006489.
+S. J. B. Yoo, B. Guan, R. P. Scott. Heterogeneous 2D/3D photonic integrated microsystems[J]. Microsystems & Nanoengineering, 2016, 2: 16030. DOI: 10.1038/micronano.2016.30.
+Y. C. Ling, S. Yuan, S. J. B. Yoo. Low-Loss Three-Dimensional Fan-in/Fan-out Devices for Multi-Core Fiber Integration[C]//Optical Fiber Communication Conference (OFC) 2021. Optica Publishing Group, 2021: Th1A.37. DOI: 10.1364/OFC.2021.Th1A.37.

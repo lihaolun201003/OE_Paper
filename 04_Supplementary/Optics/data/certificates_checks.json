@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "audit": "certificates",
+  "checks": {
+    "routes": 1024,
+    "candidates": 9427,
+    "guarded_candidates": 276,
+    "conflicting_pairs": 62871,
+    "conflict_cliques": 15438,
+    "peak_lower_ndb": 1394420792,
+    "peak_binding_route": 610,
+    "materialized_boards": [
+      "O0",
+      "O1",
+      "O2",
+      "O3",
+      "O4",
+      "E1",
+      "E2",
+      "P1779",
+      "Q1779",
+      "R0",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "sum_proofs": 12,
+    "integer_gaps_ndb": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "maximum_absolute_residual": {}
+}

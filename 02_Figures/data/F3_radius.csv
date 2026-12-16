@@ -1,0 +1,7 @@
+﻿arm,seed,crossings,crossings_3d_repaired,d56_evaluations,min_radius_mm,mean_radius_mm
+V0_fixed_R15,0,1280,1280.0,38892,15.0,15.0
+V0_fixed_R15,1,1278,1278.0,38900,15.0,15.0
+V0_fixed_R15,2,1278,1278.0,38900,15.0,15.0
+V2_multi_radius,0,1273,1273.0,30736,15.0,18.630022
+V2_multi_radius,1,1266,1266.0,30395,15.0,18.540278
+V2_multi_radius,2,1266,1266.0,30617,15.0,18.527778
