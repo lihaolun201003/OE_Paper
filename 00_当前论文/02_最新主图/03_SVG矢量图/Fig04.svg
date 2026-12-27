@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="518.4pt" height="478.08pt" viewBox="0 0 720 664" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Routing performance and ablation of geometric optimization strategies</title>
+<path d="M0.0000000,0.0000000L720.0000000,0.0000000 720.0000000,664.0000000 0.0000000,664.0000000Z" fill="#FFFFFF"/>
+<g id="A" inkscape:label="Progressive routing optimization" inkscape:groupmode="layer">
+<text transform="translate(6.000 14.000) rotate(0)" x="0" y="5.780" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-style="normal" font-weight="bold">(a)</text>
+<text transform="translate(37.000 14.500) rotate(0)" x="0" y="5.168" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15.2" font-style="normal" font-weight="normal">Progressive routing optimization</text>
+<g id="stage-crossings" inkscape:label="stage-crossings" >
+<text transform="translate(24.000 40.000) rotate(0)" x="0" y="4.692" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.8" font-style="normal" font-weight="normal">Same-level crossings (log scale)</text>
+<text transform="translate(344.000 40.000) rotate(0)" x="0" y="4.420" fill="#175FA9" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="bold">89.60% reduction</text>
+<path d="M225.0000000,57.0000000L278.0000000,57.0000000 278.0000000,143.0000000 225.0000000,143.0000000Z" fill="#E7F5F3"/>
+<path d="M52.0000000,143.0000000L344.0000000,143.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,143.0000000L52.0000000,143.0000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 143.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">1,000</text>
+<path d="M52.0000000,121.5000000L344.0000000,121.5000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,121.5000000L52.0000000,121.5000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 121.500) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,000</text>
+<path d="M52.0000000,100.0000000L344.0000000,100.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,100.0000000L52.0000000,100.0000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 100.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">4,000</text>
+<path d="M52.0000000,78.5000000L344.0000000,78.5000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,78.5000000L52.0000000,78.5000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 78.500) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">8,000</text>
+<path d="M52.0000000,57.0000000L344.0000000,57.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,57.0000000L52.0000000,57.0000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 57.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">16,000</text>
+<path d="M52.0000000,57.0000000L52.0000000,143.0000000 344.0000000,143.0000000" stroke="#587589" stroke-width="1.05"/>
+<path d="M66.0000000,65.0617121L119.0000000,106.2028595 172.0000000,107.8762305 225.0000000,108.2989345 278.0000000,132.6742999 331.0000000,135.2702948" stroke="#175FA9" stroke-width="2.25"/>
+<path d="M66.0000000,143.0000000L66.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="66.0000000" cy="65.0617121" r="5.050" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(76.000 64.062) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">12,338</text>
+<path d="M119.0000000,143.0000000L119.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="119.0000000" cy="106.2028595" r="4.550" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(125.000 89.203) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">3,275</text>
+<path d="M172.0000000,143.0000000L172.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="172.0000000" cy="107.8762305" r="4.550" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(172.000 90.876) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">3,103</text>
+<path d="M225.0000000,143.0000000L225.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="225.0000000" cy="108.2989345" r="4.550" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(225.000 91.299) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">3,061</text>
+<path d="M278.0000000,143.0000000L278.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="278.0000000" cy="132.6742999" r="5.050" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(282.000 111.674) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">1,395</text>
+<path d="M331.0000000,143.0000000L331.0000000,146.5000000" stroke="#587589" stroke-width="1"/>
+<circle cx="331.0000000" cy="135.2702948" r="5.050" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(328.000 113.270) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">1,283</text>
+</g>
+<g id="stage-transitions" inkscape:label="stage-transitions" >
+<text transform="translate(24.000 170.000) rotate(0)" x="0" y="4.692" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.8" font-style="normal" font-weight="normal">Vertical transitions</text>
+<path d="M225.0000000,187.0000000L278.0000000,187.0000000 278.0000000,267.0000000 225.0000000,267.0000000Z" fill="#E7F5F3"/>
+<path d="M52.0000000,267.0000000L344.0000000,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,267.0000000L52.0000000,267.0000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 267.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">1,800</text>
+<path d="M52.0000000,240.3333333L254.0000000,240.3333333" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,240.3333333L52.0000000,240.3333333" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 240.333) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">1,900</text>
+<path d="M52.0000000,213.6666667L344.0000000,213.6666667" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,213.6666667L52.0000000,213.6666667" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 213.667) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,000</text>
+<path d="M52.0000000,187.0000000L344.0000000,187.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M48.0000000,187.0000000L52.0000000,187.0000000" stroke="#587589" stroke-width="1"/>
+<text transform="translate(44.000 187.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,100</text>
+<path d="M52.0000000,187.0000000L52.0000000,267.0000000 344.0000000,267.0000000" stroke="#587589" stroke-width="1.05"/>
+<path d="M66.0000000,254.2000000L119.0000000,249.4000000 172.0000000,214.2000000 225.0000000,207.8000000 278.0000000,226.4666667 331.0000000,227.0000000" stroke="#D45719" stroke-width="2.25"/>
+<path d="M66.0000000,267.0000000L66.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M61.4550000,249.6550000L70.5450000,249.6550000 70.5450000,258.7450000 61.4550000,258.7450000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(73.000 231.200) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">1,848</text>
+<path d="M119.0000000,267.0000000L119.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M114.9050000,245.3050000L123.0950000,245.3050000 123.0950000,253.4950000 114.9050000,253.4950000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(115.000 231.400) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">1,866</text>
+<path d="M172.0000000,267.0000000L172.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M167.9050000,210.1050000L176.0950000,210.1050000 176.0950000,218.2950000 167.9050000,218.2950000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(172.000 200.200) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">1,998</text>
+<path d="M225.0000000,267.0000000L225.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M220.9050000,203.7050000L229.0950000,203.7050000 229.0950000,211.8950000 220.9050000,211.8950000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(225.000 194.800) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,022</text>
+<path d="M278.0000000,267.0000000L278.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M273.4550000,221.9216667L282.5450000,221.9216667 282.5450000,231.0116667 273.4550000,231.0116667Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(276.000 241.467) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">1,952</text>
+<path d="M331.0000000,267.0000000L331.0000000,270.5000000" stroke="#587589" stroke-width="1"/>
+<path d="M326.4550000,222.4550000L335.5450000,222.4550000 335.5450000,231.5450000 326.4550000,231.5450000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(328.000 242.000) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="bold">1,950</text>
+</g>
+<g id="stage-axis" inkscape:label="stage-axis" >
+<text transform="translate(66.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">Initial</text>
+<text transform="translate(119.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">SA +</text>
+<text transform="translate(119.000 296.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">repair</text>
+<text transform="translate(172.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">3D I</text>
+<text transform="translate(225.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">3D II</text>
+<text transform="translate(278.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">Joint</text>
+<text transform="translate(278.000 296.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">XYZ</text>
+<text transform="translate(331.000 282.000) rotate(0)" x="0" y="4.216" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">G4</text>
+<text transform="translate(198.000 318.000) rotate(0)" x="0" y="4.692" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.8" font-style="normal" font-weight="normal">Routing stage</text>
+</g>
+</g>
+<g id="B" inkscape:label="Multi-arc routing ablation" inkscape:groupmode="layer">
+<text transform="translate(365.000 14.000) rotate(0)" x="0" y="5.780" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-style="normal" font-weight="bold">(b)</text>
+<text transform="translate(396.000 14.500) rotate(0)" x="0" y="5.168" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15.2" font-style="normal" font-weight="normal">Multi-arc routing ablation</text>
+<circle cx="446.0000000" cy="40.0000000" r="5.200" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(457.000 40.000) rotate(0)" x="0" y="4.590" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-style="normal" font-weight="normal">Enabled</text>
+<path d="M569.3200000,35.3200000L578.6800000,35.3200000 578.6800000,44.6800000 569.3200000,44.6800000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<text transform="translate(585.000 40.000) rotate(0)" x="0" y="4.590" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-style="normal" font-weight="normal">Disabled</text>
+<g id="paired-axis" inkscape:label="paired-axis" >
+<path d="M475.4615385,80.0000000L475.4615385,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M475.4615385,267.0000000L475.4615385,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(475.462 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,000</text>
+<path d="M517.9230769,80.0000000L517.9230769,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M517.9230769,267.0000000L517.9230769,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(517.923 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,500</text>
+<path d="M560.3846154,80.0000000L560.3846154,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M560.3846154,267.0000000L560.3846154,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(560.385 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">3,000</text>
+<path d="M602.8461538,80.0000000L602.8461538,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M602.8461538,267.0000000L602.8461538,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(602.846 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">3,500</text>
+<path d="M645.3076923,80.0000000L645.3076923,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M645.3076923,267.0000000L645.3076923,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(645.308 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">4,000</text>
+<path d="M687.7692308,80.0000000L687.7692308,267.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M687.7692308,267.0000000L687.7692308,271.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(687.769 282.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">4,500</text>
+<path d="M433.0000000,267.0000000L709.0000000,267.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(571.000 318.000) rotate(0)" x="0" y="4.692" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.8" font-style="normal" font-weight="normal">Same-level crossings</text>
+</g>
+<g id="matched-primary" inkscape:label="matched-primary" >
+<text transform="translate(367.000 64.000) rotate(0)" x="0" y="4.573" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.45" font-style="normal" font-weight="bold">24,000 evaluations</text>
+<text transform="translate(708.000 64.000) rotate(0)" x="0" y="4.420" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="bold">Mean reduction 47.68%</text>
+<text transform="translate(367.000 90.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 1</text>
+<path d="M485.2276923,90.0000000L651.4221538,90.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="485.2276923" cy="90.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M441.2061982,82.9050000L477.4876923,82.9050000 477.4876923,97.0950000 441.2061982,97.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(475.488 90.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,115</text>
+<path d="M646.5621538,85.1400000L656.2821538,85.1400000 656.2821538,94.8600000 646.5621538,94.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M658.6221538,82.9050000L694.9036480,82.9050000 694.9036480,97.0950000 658.6221538,97.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(660.622 90.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,072</text>
+<text transform="translate(367.000 117.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 2</text>
+<path d="M483.3593846,117.0000000L651.0824615,117.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="483.3593846" cy="117.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M439.3378905,109.9050000L475.6193846,109.9050000 475.6193846,124.0950000 439.3378905,124.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(473.619 117.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,093</text>
+<path d="M646.2224615,112.1400000L655.9424615,112.1400000 655.9424615,121.8600000 646.2224615,121.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M658.2824615,109.9050000L694.5639557,109.9050000 694.5639557,124.0950000 658.2824615,124.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(660.282 117.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,068</text>
+<text transform="translate(367.000 144.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 3</text>
+<path d="M489.9833846,144.0000000L649.7236923,144.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="489.9833846" cy="144.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M445.9618905,136.9050000L482.2433846,136.9050000 482.2433846,151.0950000 445.9618905,151.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(480.243 144.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,171</text>
+<path d="M644.8636923,139.1400000L654.5836923,139.1400000 654.5836923,148.8600000 644.8636923,148.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M656.9236923,136.9050000L693.2051864,136.9050000 693.2051864,151.0950000 656.9236923,151.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(658.924 144.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,052</text>
+</g>
+<g id="matched-auxiliary" inkscape:label="matched-auxiliary" >
+<path d="M365.0000000,160.0000000L713.0000000,160.0000000 713.0000000,190.0000000 365.0000000,190.0000000Z" fill="#FFFFFF"/>
+<path d="M367.0000000,160.0000000L710.0000000,160.0000000" stroke="#D3DFE6" stroke-width="1"/>
+<text transform="translate(367.000 175.000) rotate(0)" x="0" y="4.573" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.45" font-style="normal" font-weight="bold">900 s</text>
+<text transform="translate(708.000 175.000) rotate(0)" x="0" y="4.420" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="bold">Mean reduction 35.92%</text>
+<text transform="translate(367.000 201.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 1</text>
+<path d="M543.9944615,201.0000000L663.6510769,201.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="543.9944615" cy="201.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M499.9729674,193.9050000L536.2544615,193.9050000 536.2544615,208.0950000 499.9729674,208.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(534.254 201.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,807</text>
+<path d="M658.7910769,196.1400000L668.5110769,196.1400000 668.5110769,205.8600000 658.7910769,205.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M670.8510769,193.9050000L707.1325711,193.9050000 707.1325711,208.0950000 670.8510769,208.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(672.851 201.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,216</text>
+<text transform="translate(367.000 228.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 2</text>
+<path d="M524.7169231,228.0000000L653.1206154,228.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="524.7169231" cy="228.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M480.6954289,220.9050000L516.9769231,220.9050000 516.9769231,235.0950000 480.6954289,235.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(514.977 228.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,580</text>
+<path d="M648.2606154,223.1400000L657.9806154,223.1400000 657.9806154,232.8600000 648.2606154,232.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M660.3206154,220.9050000L696.6021095,220.9050000 696.6021095,235.0950000 660.3206154,235.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(662.321 228.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,092</text>
+<text transform="translate(367.000 255.000) rotate(0)" x="0" y="4.420" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-style="normal" font-weight="normal">Seed 3</text>
+<path d="M521.5747692,255.0000000L650.9975385,255.0000000" stroke="#98ADBA" stroke-width="1.55"/>
+<circle cx="521.5747692" cy="255.0000000" r="5.400" fill="#008B85" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M477.5532751,247.9050000L513.8347692,247.9050000 513.8347692,262.0950000 477.5532751,262.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(511.835 255.000) rotate(0)" x="0" y="4.386" fill="#007570" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2,543</text>
+<path d="M646.1375385,250.1400000L655.8575385,250.1400000 655.8575385,259.8600000 646.1375385,259.8600000Z" fill="#577287" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M658.1975385,247.9050000L694.4790326,247.9050000 694.4790326,262.0950000 658.1975385,262.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(660.198 255.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">4,067</text>
+</g>
+</g>
+<g id="C" inkscape:label="Ablation of height-changing bends" inkscape:groupmode="layer">
+<text transform="translate(6.000 353.000) rotate(0)" x="0" y="5.780" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-style="normal" font-weight="bold">(c)</text>
+<text transform="translate(37.000 353.500) rotate(0)" x="0" y="5.168" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15.2" font-style="normal" font-weight="normal">Ablation of height-changing bends</text>
+<text transform="translate(44.000 386.000) rotate(0)" x="0" y="4.352" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Control</text>
+<path d="M79.0000000,382.0000000L91.0000000,382.0000000 91.0000000,390.0000000 79.0000000,390.0000000Z" fill="#91BCE0"/>
+<text transform="translate(96.000 386.000) rotate(0)" x="0" y="4.352" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Inclined biarc</text>
+<path d="M181.0000000,382.0000000L193.0000000,382.0000000 193.0000000,390.0000000 181.0000000,390.0000000Z" fill="#E77A38"/>
+<text transform="translate(198.000 386.000) rotate(0)" x="0" y="4.352" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Through-ramp</text>
+<path d="M291.0000000,382.0000000L303.0000000,382.0000000 303.0000000,390.0000000 291.0000000,390.0000000Z" fill="#007872"/>
+<text transform="translate(308.000 386.000) rotate(0)" x="0" y="4.352" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Both</text>
+<path d="M89.0000000,405.0000000L89.0000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M89.0000000,619.0000000L89.0000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(89.000 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">0</text>
+<path d="M139.6000000,405.0000000L139.6000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M139.6000000,619.0000000L139.6000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(139.600 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">5</text>
+<path d="M190.2000000,405.0000000L190.2000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M190.2000000,619.0000000L190.2000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(190.200 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">10</text>
+<path d="M240.8000000,405.0000000L240.8000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M240.8000000,619.0000000L240.8000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(240.800 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">15</text>
+<path d="M291.4000000,405.0000000L291.4000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M291.4000000,619.0000000L291.4000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(291.400 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">20</text>
+<path d="M342.0000000,405.0000000L342.0000000,619.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M342.0000000,619.0000000L342.0000000,623.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(342.000 634.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">25</text>
+<path d="M89.0000000,619.0000000L342.0000000,619.0000000" stroke="#587589" stroke-width="1.05"/>
+<path d="M89.0000000,405.0000000L89.0000000,619.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(215.500 652.000) rotate(0)" x="0" y="4.692" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.8" font-style="normal" font-weight="normal">Transitions saved relative to control</text>
+<g id="case-A" inkscape:label="case-A" >
+<text transform="translate(44.000 423.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">A</text>
+<text transform="translate(44.000 439.000) rotate(0)" x="0" y="4.284" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.6" font-style="normal" font-weight="normal">2,188</text>
+<path d="M89.0000000,412.6000000L139.6000000,412.6000000 139.6000000,422.0000000 89.0000000,422.0000000Z" fill="#91BCE0"/>
+<path d="M143.3000000,410.2050000L154.4743652,410.2050000 154.4743652,424.3950000 143.3000000,424.3950000Z" fill="#FFFFFF"/>
+<text transform="translate(145.300 417.300) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">5</text>
+<path d="M89.0000000,426.3000000L261.0400000,426.3000000 261.0400000,435.7000000 89.0000000,435.7000000Z" fill="#E77A38"/>
+<path d="M264.7400000,423.9050000L283.0887305,423.9050000 283.0887305,438.0950000 264.7400000,438.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(266.740 431.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">17</text>
+<path d="M89.0000000,440.0000000L271.1600000,440.0000000 271.1600000,449.4000000 89.0000000,449.4000000Z" fill="#007872"/>
+<path d="M274.8600000,437.6050000L293.2087305,437.6050000 293.2087305,451.7950000 274.8600000,451.7950000Z" fill="#FFFFFF"/>
+<text transform="translate(276.860 444.700) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">18</text>
+</g>
+<g id="case-B" inkscape:label="case-B" >
+<text transform="translate(44.000 477.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">B</text>
+<text transform="translate(44.000 493.000) rotate(0)" x="0" y="4.284" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.6" font-style="normal" font-weight="normal">2,179</text>
+<path d="M89.0000000,466.6000000L109.2400000,466.6000000 109.2400000,476.0000000 89.0000000,476.0000000Z" fill="#91BCE0"/>
+<path d="M112.9400000,464.2050000L124.1143652,464.2050000 124.1143652,478.3950000 112.9400000,478.3950000Z" fill="#FFFFFF"/>
+<text transform="translate(114.940 471.300) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2</text>
+<path d="M89.0000000,480.3000000L240.8000000,480.3000000 240.8000000,489.7000000 89.0000000,489.7000000Z" fill="#E77A38"/>
+<path d="M244.5000000,477.9050000L262.8487305,477.9050000 262.8487305,492.0950000 244.5000000,492.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(246.500 485.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">15</text>
+<path d="M89.0000000,494.0000000L261.0400000,494.0000000 261.0400000,503.4000000 89.0000000,503.4000000Z" fill="#007872"/>
+<path d="M264.7400000,491.6050000L283.0887305,491.6050000 283.0887305,505.7950000 264.7400000,505.7950000Z" fill="#FFFFFF"/>
+<text transform="translate(266.740 498.700) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">17</text>
+</g>
+<g id="case-C" inkscape:label="case-C" >
+<text transform="translate(44.000 531.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">C</text>
+<text transform="translate(44.000 547.000) rotate(0)" x="0" y="4.284" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.6" font-style="normal" font-weight="normal">2,181</text>
+<path d="M89.0000000,520.6000000L149.7200000,520.6000000 149.7200000,530.0000000 89.0000000,530.0000000Z" fill="#91BCE0"/>
+<path d="M153.4200000,518.2050000L164.5943652,518.2050000 164.5943652,532.3950000 153.4200000,532.3950000Z" fill="#FFFFFF"/>
+<text transform="translate(155.420 525.300) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">6</text>
+<path d="M89.0000000,534.3000000L271.1600000,534.3000000 271.1600000,543.7000000 89.0000000,543.7000000Z" fill="#E77A38"/>
+<path d="M274.8600000,531.9050000L293.2087305,531.9050000 293.2087305,546.0950000 274.8600000,546.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(276.860 539.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">18</text>
+<path d="M89.0000000,548.0000000L311.6400000,548.0000000 311.6400000,557.4000000 89.0000000,557.4000000Z" fill="#007872"/>
+<path d="M315.3400000,545.6050000L333.6887305,545.6050000 333.6887305,559.7950000 315.3400000,559.7950000Z" fill="#FFFFFF"/>
+<text transform="translate(317.340 552.700) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">22</text>
+</g>
+<g id="case-B80" inkscape:label="case-B80" >
+<text transform="translate(44.000 585.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">B (extended)</text>
+<text transform="translate(44.000 601.000) rotate(0)" x="0" y="4.284" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.6" font-style="normal" font-weight="normal">2,035</text>
+<path d="M89.0000000,574.6000000L159.8400000,574.6000000 159.8400000,584.0000000 89.0000000,584.0000000Z" fill="#91BCE0"/>
+<path d="M163.5400000,572.2050000L174.7143652,572.2050000 174.7143652,586.3950000 163.5400000,586.3950000Z" fill="#FFFFFF"/>
+<text transform="translate(165.540 579.300) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">7</text>
+<path d="M89.0000000,588.3000000L261.0400000,588.3000000 261.0400000,597.7000000 89.0000000,597.7000000Z" fill="#E77A38"/>
+<path d="M264.7400000,585.9050000L283.0887305,585.9050000 283.0887305,600.0950000 264.7400000,600.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(266.740 593.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">17</text>
+<path d="M89.0000000,602.0000000L291.4000000,602.0000000 291.4000000,611.4000000 89.0000000,611.4000000Z" fill="#007872"/>
+<path d="M295.1000000,599.6050000L313.4487305,599.6050000 313.4487305,613.7950000 295.1000000,613.7950000Z" fill="#FFFFFF"/>
+<text transform="translate(297.100 606.700) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">20</text>
+</g>
+</g>
+<g id="D" inkscape:label="Routing on a second 512-channel port map" inkscape:groupmode="layer">
+<text transform="translate(365.000 353.000) rotate(0)" x="0" y="5.780" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-style="normal" font-weight="bold">(d)</text>
+<text transform="translate(396.000 353.500) rotate(0)" x="0" y="5.168" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15.2" font-style="normal" font-weight="normal">Routing on a second 512-channel port map</text>
+<text transform="translate(532.000 378.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">Same-level crossings</text>
+<text transform="translate(532.000 396.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">(log scale)</text>
+<text transform="translate(658.000 378.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="normal">Vertical transitions</text>
+<text transform="translate(658.000 396.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">(linear scale)</text>
+<text transform="translate(365.000 396.000) rotate(0)" x="0" y="4.352" fill="#425F72" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Stage</text>
+<text transform="translate(457.000 396.000) rotate(0)" x="0" y="4.352" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.8" font-style="normal" font-weight="normal">Heights</text>
+<g id="transfer-axes" inkscape:label="transfer-axes" >
+<path d="M490.9571799,409.0000000L490.9571799,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M490.9571799,636.0000000L490.9571799,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(490.957 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">300</text>
+<path d="M534.0000000,409.0000000L534.0000000,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M534.0000000,636.0000000L534.0000000,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(534.000 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">3,000</text>
+<path d="M577.0428201,409.0000000L577.0428201,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M577.0428201,636.0000000L577.0428201,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(577.043 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">30,000</text>
+<path d="M513.4633557,636.0000000L513.4633557,638.9000000" stroke="#587589" stroke-width="0.9"/>
+<path d="M556.5061757,636.0000000L556.5061757,638.9000000" stroke="#587589" stroke-width="0.9"/>
+<path d="M478.0000000,636.0000000L590.0000000,636.0000000" stroke="#587589" stroke-width="1.05"/>
+<path d="M614.0000000,409.0000000L614.0000000,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M614.0000000,636.0000000L614.0000000,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(614.000 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">0</text>
+<path d="M657.0000000,409.0000000L657.0000000,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M657.0000000,636.0000000L657.0000000,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(657.000 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">1,000</text>
+<path d="M700.0000000,409.0000000L700.0000000,636.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M700.0000000,636.0000000L700.0000000,640.0000000" stroke="#587589" stroke-width="1.05"/>
+<text transform="translate(700.000 651.000) rotate(0)" x="0" y="4.216" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.4" font-style="normal" font-weight="normal">2,000</text>
+<path d="M614.0000000,636.0000000L700.0000000,636.0000000" stroke="#587589" stroke-width="1.05"/>
+</g>
+<g id="transfer-E1" inkscape:label="transfer-E1" >
+<text transform="translate(365.000 431.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="bold">E1</text>
+<text transform="translate(387.000 431.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">Fixed</text>
+<text transform="translate(457.000 431.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">2</text>
+<path d="M478.0000000,431.0000000L590.0000000,431.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M614.0000000,431.0000000L700.0000000,431.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<circle cx="577.2078365" cy="431.0000000" r="5.100" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M525.7519771,423.9050000L569.2078365,423.9050000 569.2078365,438.0950000 525.7519771,438.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(567.208 431.000) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">30,266</text>
+<path d="M609.4100000,426.4100000L618.5900000,426.4100000 618.5900000,435.5900000 609.4100000,435.5900000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M621.5000000,423.9050000L632.6743652,423.9050000 632.6743652,438.0950000 621.5000000,438.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(623.500 431.000) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">0</text>
+</g>
+<g id="transfer-E2" inkscape:label="transfer-E2" >
+<text transform="translate(365.000 485.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="bold">E2</text>
+<text transform="translate(387.000 485.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">Global</text>
+<text transform="translate(457.000 485.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">20</text>
+<path d="M478.0000000,485.0000000L590.0000000,485.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M614.0000000,485.0000000L700.0000000,485.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<circle cx="513.0283892" cy="485.0000000" r="5.100" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M521.0283892,477.9050000L546.5514849,477.9050000 546.5514849,492.0950000 521.0283892,492.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(523.028 485.000) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">977</text>
+<path d="M647.5940000,480.4100000L656.7740000,480.4100000 656.7740000,489.5900000 647.5940000,489.5900000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M659.6840000,477.9050000L685.2070957,477.9050000 685.2070957,492.0950000 659.6840000,492.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(661.684 485.000) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">888</text>
+</g>
+<g id="transfer-E3" inkscape:label="transfer-E3" >
+<text transform="translate(365.000 539.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="bold">E3</text>
+<text transform="translate(387.000 539.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">Local 3D</text>
+<text transform="translate(457.000 539.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">20</text>
+<path d="M478.0000000,539.0000000L590.0000000,539.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M614.0000000,539.0000000L700.0000000,539.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<circle cx="491.9875393" cy="539.0000000" r="5.100" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M499.9875393,531.9050000L525.5106350,531.9050000 525.5106350,546.0950000 499.9875393,546.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(501.988 539.000) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">317</text>
+<path d="M686.1220000,534.4100000L695.3020000,534.4100000 695.3020000,543.5900000 686.1220000,543.5900000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M646.9305059,531.9050000L683.2120000,531.9050000 683.2120000,546.0950000 646.9305059,546.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(681.212 539.000) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">1,784</text>
+</g>
+<g id="transfer-E4" inkscape:label="transfer-E4" >
+<text transform="translate(365.000 593.000) rotate(0)" x="0" y="4.488" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13.2" font-style="normal" font-weight="bold">E4</text>
+<text transform="translate(387.000 593.000) rotate(0)" x="0" y="4.386" fill="#132B40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">Multi-arc</text>
+<text transform="translate(457.000 593.000) rotate(0)" x="0" y="4.386" fill="#425F72" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">20</text>
+<path d="M478.0000000,593.0000000L590.0000000,593.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<path d="M614.0000000,593.0000000L700.0000000,593.0000000" stroke="#D3DFE6" stroke-width="0.8"/>
+<circle cx="491.9284768" cy="593.0000000" r="5.100" fill="#175FA9" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M499.9284768,585.9050000L525.4515725,585.9050000 525.4515725,600.0950000 499.9284768,600.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(501.928 593.000) rotate(0)" x="0" y="4.386" fill="#175FA9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">316</text>
+<path d="M686.1220000,588.4100000L695.3020000,588.4100000 695.3020000,597.5900000 686.1220000,597.5900000Z" fill="#D45719" stroke="#FFFFFF" stroke-width="1.1"/>
+<path d="M646.9305059,585.9050000L683.2120000,585.9050000 683.2120000,600.0950000 646.9305059,600.0950000Z" fill="#FFFFFF"/>
+<text transform="translate(681.212 593.000) rotate(0)" x="0" y="4.386" fill="#AF430F" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12.9" font-style="normal" font-weight="normal">1,784</text>
+</g>
+</g>
+</svg>
