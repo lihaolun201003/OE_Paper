@@ -1,0 +1,5 @@
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\outputs\01a2d64d-f27e-7181-b428-20ade277d71b\Fig5b.xlsx.inspect.ndjson
+{"kind":"table","sheet":"Fig5b","address":"B5:J9","rows":5,"cols":9,"values":[["Method","Layer optimization","Geometric optimization","Crossing-free routing","Routed channels","Crossings","Transitions","Length (m)","Runtime (s)"],["B1  Crossing-free routing only","OFF","OFF","ON",641,0,"n.a.","n.a.",299.8245972000004],["B2  Without geometric optimization","ON","OFF","ON",619,0,"n.a.","n.a.",299.8574593999947],["B3  Without layer optimization","OFF","ON","ON",805,0,"n.a.","n.a.",299.8966065999994],["B4  Full method","ON","ON","ON",868,0,"n.a.","n.a.",299.9453504999983]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+Reopened and checked sheet data, formulas, zero and missing-input behavior. C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\outputs\01a2d64d-f27e-7181-b428-20ade277d71b\Fig5b.xlsx

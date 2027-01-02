@@ -1,0 +1,13 @@
+error: AccessDenied
+Traceback (most recent call last):
+  File "C:\Users\lihao\Fig5a_Replication_20270102_201059\experiments\zero_crossing_1024\reproduce.py", line 76, in <module>
+    main()
+  File "C:\Users\lihao\Fig5a_Replication_20270102_201059\experiments\zero_crossing_1024\reproduce.py", line 57, in main
+    solution = search(args.zig, dest) if args.solve else EVIDENCE/'final.txt'
+  File "C:\Users\lihao\Fig5a_Replication_20270102_201059\experiments\zero_crossing_1024\reproduce.py", line 37, in search
+    run(zig, 'c++', '-O3', '-std=c++17', '-DNDEBUG', HERE/'weave.cpp', '-o', exe)
+  File "C:\Users\lihao\Fig5a_Replication_20270102_201059\experiments\zero_crossing_1024\reproduce.py", line 24, in run
+    subprocess.run(cmd, cwd=HERE, check=True)
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\zig.exe', 'c++', '-O3', '-std=c++17', '-DNDEBUG', 'C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\experiments\\zero_crossing_1024\\weave.cpp', '-o', 'C:\\Users\\lihao\\AppData\\Local\\Temp\\tmpubfmh5xb\\weave.exe']' returned non-zero exit status 1.

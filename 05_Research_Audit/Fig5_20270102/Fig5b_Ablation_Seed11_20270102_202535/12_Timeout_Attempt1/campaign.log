@@ -1,0 +1,16 @@
+2027-01-02T12:39:55.669566+00:00 B1 starting
+2027-01-02T12:44:55.916314+00:00 B1 exit 0
+2027-01-02T12:44:55.917240+00:00 B2 starting
+2027-01-02T12:49:56.176276+00:00 B2 exit 0
+2027-01-02T12:49:56.176276+00:00 B3 starting
+2027-01-02T12:54:56.746663+00:00 B3 exit 1
+ograms\Python\Python310\lib\subprocess.py", line 1173, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1509, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\02_Router\\router.exe', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\catalogue\\catalog.bin', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\labels.in', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\native', 'factorial', '11', '0.286', '100', '20480', '1', '1', '0', '1', '23', '0', '0', '0', '-', '4']' timed out after 296.1330087999813 seconds
+
+2027-01-02T12:54:56.756505+00:00 B4 starting
+2027-01-02T12:59:57.211664+00:00 B4 exit 0

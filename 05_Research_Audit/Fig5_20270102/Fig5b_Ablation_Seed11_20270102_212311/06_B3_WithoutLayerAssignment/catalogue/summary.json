@@ -1,0 +1,14 @@
+{
+  "options": 3412,
+  "by_family": {
+    "basic": 1024,
+    "short_s": 144,
+    "skew_turn": 800,
+    "unused": 0,
+    "variable_radius": 1444
+  },
+  "basic_sha": "cd6e5f318e9df7d623a55e45954d96c55274c44f8a7bbea7102b428e14ac65b5",
+  "catalog_sha": "7a3486533ba935de33afdf8f7d2959c4df75b2d32306ab64e1af68be1c3a460d",
+  "paths_sha": "fe71877dcabd9d6ce1aa9eff42d315a09982d32b860d25302581e03b4cdd60e3",
+  "u_arms_sha": "87a560254f478fc4a6cd8c9a3f59a4b02dff3a61fc64c68959f3b1aec2e8f590"
+}

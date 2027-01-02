@@ -1,0 +1,5 @@
+B1 ok 257 crossings_1024 496 native residual 1506 time 1126.63962860001 checks []
+B2 ok 226 crossings_1024 529 native residual 1583 time 886.651228600007 checks []
+B3 ok 793 crossings_1024 44 native residual 168 time 288.212203999981 checks []
+B4 ok 885 crossings_1024 20 native residual 92 time 247.271311399993 checks []
+controls {'B1 vs B2': True, 'B1 vs B3': True, 'B2 vs B4': True, 'B3 vs B4': True} OK True

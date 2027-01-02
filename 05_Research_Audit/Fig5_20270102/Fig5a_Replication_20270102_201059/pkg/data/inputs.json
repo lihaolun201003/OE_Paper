@@ -1,0 +1,87 @@
+{
+  "schema": "Historical same-height crossing count replay v1",
+  "boards": {
+    "C4": {
+      "url": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/run_initial_20h/routes_l3d.json",
+      "sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+      "paper_raw_sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+      "reference_totals": [
+        1024,
+        12338,
+        10133,
+        1848,
+        157.368794636
+      ]
+    },
+    "E3": {
+      "url": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E5_joint_repair_final/routes_l3d.json",
+      "sha256": "9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877",
+      "paper_raw_sha256": "9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877",
+      "reference_totals": [
+        1024,
+        3275,
+        2774,
+        1866,
+        157.448208935
+      ]
+    },
+    "V2": {
+      "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/variable_bend_radius_1024/routes_l3d.json",
+      "sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "paper_raw_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+      "reference_totals": [
+        1024,
+        1266,
+        1214,
+        1950,
+        155.054227597
+      ]
+    },
+    "Z8204": {
+      "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/ZERO_CROSSING_1024/support/zero_crossing_1024/result/routes_l3d.json",
+      "sha256": "d9b7b2634fe4d697783477807e6700051a7ea502e49bb709c8330f3daf43bd5a",
+      "paper_raw_sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+      "reference_totals": [
+        1024,
+        0,
+        0,
+        8204,
+        157.45728927
+      ]
+    },
+    "G4": {
+      "url": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/10_best_valid/routes_l3d.json",
+      "sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "paper_raw_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+      "reference_totals": [
+        1024,
+        1283,
+        1221,
+        1950,
+        156.597221522
+      ]
+    }
+  },
+  "reference_fields": [
+    "channels",
+    "crossings",
+    "unordered_pairs",
+    "transitions",
+    "length_m"
+  ],
+  "netlist_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "input_assignment_sha256": "62fa6b8cb21e1d13c9e25b07db7f74a188c3940937fcd7b76fdf1027f2e6de3e",
+  "primitives_sha256": "1a38765f01eb2f250e16d007de1754c2458def49890eb3be9ee2b123555844bd",
+  "port_map_sha256": "37bfd7fd13ad7ff4760da2190ada257facd561aab54b0a8c0f15a487f30bf187",
+  "sources": {
+    "netlist": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/6dbc11c375df43be6d444716a9f30385fbdf651d/10_Fig5_Experiments/Fig5_ReDesign_20270101/01_Inputs/connections.csv",
+    "ports": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/run_initial_20h/assignment_1024.csv",
+    "history": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/04_Supplementary/Geometry/layouts.csv",
+    "methods": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/04_Supplementary/Geometry/Algorithm_details.md",
+    "crosscheck": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/04_Supplementary/Geometry/curve_metrics.py",
+    "channels": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/04_Supplementary/Geometry/route_metrics.csv",
+    "per_height": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/04_Supplementary/Geometry/per_height_events.csv",
+    "clearance": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/ZERO_CROSSING_1024/support/zero_crossing_1024/certify.py",
+    "rules": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/variable_bend_radius_1024/00_baseline_frozen/process_rules.json"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "condition": "external timeout before native terminal write",
+  "board_pass": false,
+  "terminal_solution_available": false,
+  "same_frozen_config": true,
+  "same_catalogue_and_labels": true,
+  "matching_complete_evaluation_prefix": 72853,
+  "checkpoint": {
+    "process": "12_Timeout_Attempt1",
+    "group": "B3",
+    "nonterminal": true,
+    "stage": "pack",
+    "iteration": 8,
+    "dp_calls": 86904,
+    "elapsed_s": 277.6675276000169,
+    "routed": 814,
+    "crossings": 0,
+    "violations": 0,
+    "unresolved": 0,
+    "geometry_valid": true,
+    "board_pass": false,
+    "schedule_sha256": "5786fded694a4c0606f324840d4ed8641e9986234cf0d3434e6914b6d9ebb0ee",
+    "geometry_sha256": "04c88f9a6758d70a2d13410e85ff626c1bfa0be4ce5ef8e77b8600a4c721b0d3"
+  },
+  "checkpoint_view": "08_Validation/Saved_Pack/12_Timeout_Attempt1/B3",
+  "use_in_main_table": false
+}

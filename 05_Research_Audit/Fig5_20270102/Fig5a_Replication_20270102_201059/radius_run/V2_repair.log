@@ -1,0 +1,4 @@
+[repair] round 0: 16 bodies violate the frozen 3D clearance / same-plane rules
+[repair] round 0: repaired 16, failed 0
+[repair] round 1: 0 bodies violate the frozen 3D clearance / same-plane rules
+[repair] V2_multi_radius_s1 -> crossings 1266, remaining unrouted 0

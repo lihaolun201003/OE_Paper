@@ -1,0 +1,9 @@
+Running V2_current_search
+Running V2_current_repair
+Running V2_current_validate
+Running V2_search
+Running V2_repair
+Running V2_validate
+['G4', 1024, 1283, 1221, 1950, 156.597221522, True, '35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753']
+['V2_current', 1024, 1267, 1215, 1950, 155.049896092, False, 'e7ae33feee347537481ea6dd92773644524f86e188f54b2ab6edfdf7a2ddea9d']
+['V2', 1024, 1266, 1214, 1950, 155.054227597, True, '047e45a649c5108c571fa46299a6c7633b3c1c930aacb7d73facbb0711fac745']

@@ -1,0 +1,29 @@
+{
+  "board": "E3",
+  "sha256": "36574a008eb27a4512d470b790b072944bd958a65b1edcb814f355b45c9f0fae",
+  "channels": 1024,
+  "identical_parts": 935,
+  "manual_count": 368,
+  "manual_exact": 368,
+  "manual_max_error": 0.0,
+  "parts_error_over_1e_7": [],
+  "max_absolute_error": 5.684341886080802e-14,
+  "metrics": {
+    "routed": 1024,
+    "failed": 0,
+    "same_height_events": 3275,
+    "unordered_pairs": 2774,
+    "route_incidence": 6550,
+    "affected_routes": 585,
+    "min_angle_deg": 7.5186213,
+    "transitions": 1866,
+    "flat_routes": 91,
+    "max_transitions": 2,
+    "length_mm": 157448.208935,
+    "vertical_travel_mm": 328.5,
+    "planar_arcs": 1584,
+    "planar_opposite_arc_joins": 144,
+    "opposite_arc_regions": 144,
+    "non_R15_arcs": 0
+  }
+}

@@ -1,0 +1,88 @@
+--- pre/02_Router/kernel.cpp
++++ active/02_Router/kernel.cpp
+@@ -392,6 +392,7 @@
+     if(fixed&&best.moves.size()==2&&best.moves[0].to==r.assigned)++firstFixed;
+     return true;
+ }
++void joint_pack(int pass);
+ bool construct(bool fixedInitially,bool strictBody,int early){
+     vector<int> missing;int lifted[N+1]{};
+     for(int i=1;i<=N;i++){
+@@ -445,6 +446,10 @@
+         }
+         missing=next;stats("pack",pass);snapshot("pack.moves");
+         if(strictBody)break;
++        if(!missing.empty()&&!expired()){
++            joint_pack(pass);
++            stats("joint_pack",pass);
++        }
+     }
+     ofstream missingLog(dir+"/missing.txt");for(int j:missing)missingLog<<j<<" ";
+     return missing.empty();
+@@ -467,6 +472,22 @@
+     return keys[(ticket/100+pass)%keys.size()];
+ }
+ #include "advanced.hpp"
++// Same joint transaction during construction. Only touch already-installed
++// nets. Unrouted nets are neither fabricated nor used as transaction inputs.
++void joint_pack(int pass){
++    vector<int>order;
++    for(int i=1;i<=N;++i)if(!nets[i].bins.empty()&&!nets[i].locked)order.push_back(i);
++    mt19937 tickets(uint32_t(seed)+38219u+uint32_t(pass)*0x9e3779b9u);
++    shuffle(order.begin(),order.end(),tickets);
++    budget=numeric_limits<int>::max();
++    for(int id:order){
++        if(expired())break;
++        int ticket=tickets()%1000000;
++        double x=double(tickets())/4294967296.;(void)tickets();
++        int key=selectKey(id,ticket,pass,-1);
++        chain(id,key,x,pass,0.);
++    }
++}
+ void improve(int skip,int iterations){
+     vector<int>order;
+     for(int i=1;i<=N;i++)if(!nets[i].locked)order.push_back(i);
+--- pre/freeze.py
++++ active/freeze.py
+@@ -19,7 +19,7 @@
+ if __name__=='__main__':
+  require(not(C/'locked.json').exists(),'already locked')
+  require((CODE/'02_Router/router.exe').is_file(),'build first')
+- cfg=dict(groups=groups,seed=11,wall_limit_s=300,construction_rounds=100,post_dp_calls=20480,step_mm=.286,sa_steps=60000,T0=6.,Tf=.03,label_fee=.12,regular_slots=32,short_slots=10,spatial_steps=[-1,1,-2,2,-4,4,-6,6,-8,8,-9,9],variable_radii_mm=[17,20,23,25,30,40,50],initial_slots=1,threads=1,locks=0,allow_crossings=False,loss=False,kernel='factorial/chain',max_displaced=6,objective='zero crossings and complete routing, then transitions, then length at equal transitions; construction DP uses 0.003/level, 0.008/mm, optional initial label mismatch 0.12',stop='First of 300 wall seconds from raw input including SA and catalogue (250 ms safety reserve for next atomic operation), 100 unsuccessful pack rounds, or 20480 joint DP probes after full routing. Validation and export excluded.',budget_basis='Local January performance audit uses 100 pack rounds, 0.286 mm steps and 20480 joint trials. Its F0 seed 8854 packing took 38.45 s. Wall limit allows longer orthogonal paths, cold generation and SA; no seed trials or tuning.',physical=read(INP/'physics.json'),sources={rel(f):sha(f)for f in fixed_files()},locked_at=timestamp())
++ cfg=dict(groups=groups,seed=11,wall_limit_s=300,construction_rounds=100,post_dp_calls=20480,step_mm=.286,sa_steps=60000,T0=6.,Tf=.03,label_fee=.12,regular_slots=32,short_slots=10,spatial_steps=[-1,1,-2,2,-4,4,-6,6,-8,8,-9,9],variable_radii_mm=[17,20,23,25,30,40,50],initial_slots=1,threads=1,locks=0,allow_crossings=False,loss=False,kernel='factorial/chain',joint_during_construction='one visit per installed route after each nonfull pack, inside the same 300 s; rollback or lexicographic acceptance unchanged',max_displaced=6,objective='zero crossings and complete routing, then transitions, then length at equal transitions; construction DP uses 0.003/level, 0.008/mm, optional initial label mismatch 0.12',stop='First of 300 wall seconds from raw input including SA and catalogue (250 ms safety reserve for next atomic operation), 100 unsuccessful pack rounds, or 20480 joint DP probes after full routing. Validation and export excluded.',budget_basis='Local January performance audit uses 100 pack rounds, 0.286 mm steps and 20480 joint trials. Its F0 seed 8854 packing took 38.45 s. Wall limit allows longer orthogonal paths, cold generation and SA; no seed trials or tuning.',physical=read(INP/'physics.json'),sources={rel(f):sha(f)for f in fixed_files()},locked_at=timestamp())
+  write(C/'locked.json',cfg)
+  (C/'locked.sha256').write_text(sha(C/'locked.json')+'\n')
+  build=BASE/'_build'
+--- pre/compare.py
++++ active/compare.py
+@@ -47,13 +47,20 @@
+                 no_diagonal&=all(min(abs(a-b)for a,b in zip(p['p0'],p['p1']))<1e-7 for p in ps if p['kind']=='line')
+     check('all_candidates',rid==1024 and cg.total()==cat['options'] and all(cg[i]==cat['by_family'][k]for i,k in enumerate(families)) and cc[0]==1024)
+     check('orthogonal',no_diagonal)
++    # The pre-completion transaction uses no label penalty, identical to chain after completion.
++    joint_intervals=[];prev=0
++    for trace in rows(nat/'progress.csv'):
++        k=int(trace['calls'])
++        if trace['stage']=='joint_pack':joint_intervals.append((prev,k))
++        prev=k
++    check('joint_exercised',bool(joint_intervals)and int(stat['multi_attempted'])>0)
+     attempts=Counter();bias_ok=True;mode_ok=True
+     with (nat/'evaluations.csv').open(encoding='utf-8-sig',newline='')as f:
+         for j,row in enumerate(csv.DictReader(f),1):
+             i=int(row['route_id']);fam=int(row['family']);evaluation[fam]+=1;evalnets[fam].add(i);evkeys[fam].add((i,int(row['key'])))
+             attempts[i]+=1
+             mode_ok&=(int(row['mode'])==0 and int(row['call'])==j)
+-            bias_ok&=(int(row['assigned'])==labs[i] and abs(float(row['bias'])-(cfg['label_fee']if layer and j<=t['construction_dp'] else 0.))<1e-8)
++            bias_ok&=(int(row['assigned'])==labs[i] and abs(float(row['bias'])-(cfg['label_fee']if layer and j<=t['construction_dp'] and not any(start<j<=end for start,end in joint_intervals) else 0.))<1e-8)
+     check('calls',int(stat['calls'])==t['calls']==j==int(stat['ordinary_dp'])+int(stat['spatial_dp']) and all(int(stat['evaluated'+str(k)])==evaluation[k]for k in range(5)))
+     check('dp_mode',mode_ok);check('label_consumption',bias_ok)
+     check('geometry_use',all((cg[k]>0 and evaluation[k]>0)if geom else (cg[k]==evaluation[k]==0) for k in [1,2,4]) and cg[3]==0)
+@@ -96,7 +103,7 @@
+     status='complete' if valid else 'partial' if not vf['board_pass'] and vf['routed']<1024 else 'failed validation'
+     switches=dict(**flags,seed=cfg['seed'],kernel_sha256=t['kernel_sha256'],wall_cap_s=cfg['wall_limit_s'],threads=1,round_limit=cfg['construction_rounds'],post_dp_cap=cfg['post_dp_calls'],label_penalty=cfg['label_fee']if layer else 0,sa_steps=cfg['sa_steps'] if layer else 0,preferred_labels=1024 if layer else 0,retained=retained,retention_denominator=len(chan) if layer else None,retention_fraction=rawfinal['retained_fraction'],retained_from_first_full=rawfinal['match_from_first'],pre_routed=0,diagonal=False,optical=False,original_input_sha256=RAW_SHA,labels_sha256=t['labels_sha256'],ordinary_sha256=digest.hexdigest(),catalog_sha256=cat['sha256'])
+     result=dict(**flags,routed_channels=vf['routed'],crossings=vf['crossings'],transitions=vf['transitions']if valid else None,length_m=vf['length_m']if valid else None,runtime_s=t['solver_runtime_s'],seed=11,unrouted=vf['unrouted'],routed_fraction=vf['routed_fraction'],unique_pairs=vf['unique_pairs'],max_transitions=vf['max_transitions']if valid else None,vertical_mm=vf['vertical_mm']if valid else None,min_3d_radius_mm=vf['min_3d_radius_mm'],min_3d_clearance_um=vf['min_3d_clearance_um'],geometry_violations=vf['violations'],unresolved=vf['unresolved'],first_full_s=t['first_full_s'] if phase_ok else None,dp_calls=t['calls'],candidate_evaluations=j,independent_geometry_pass=vf['geometry_valid'],board_pass=valid,scope=vf['scope'],status=status,retained_labels=retained,label_fraction=rawfinal['retained_fraction'],termination=t['stop_reason'])
+-    runtime=dict(group=g,**{k:v for k,v in t.items()if k.endswith('_s')or k.endswith('_dp')},dp_calls=j,generated=cat['options'],evaluated=j,ejected=int(stat['ejected']),joint_attempts=int(stat['multi_attempted']),committed=int(stat['multi_committed']),rollbacks=int(stat['rolled_back']),stop_reason=t['stop_reason'])
++    runtime=dict(group=g,**{k:v for k,v in t.items()if k.endswith('_s')or k.endswith('_dp')},dp_calls=j,construction_joint_dp=sum(b-a for a,b in joint_intervals),generated=cat['options'],evaluated=j,ejected=int(stat['ejected']),joint_attempts=int(stat['multi_attempted']),committed=int(stat['multi_committed']),rollbacks=int(stat['rolled_back']),stop_reason=t['stop_reason'])
+     hist=[];prev=0;prevk=0;best=None
+     for x in prog:
+         sec=float(x['elapsed_s']);n=int(x['routed']);calls=int(x['calls']);rm=int(x['ejected'])+int(x['joint_displaced'])

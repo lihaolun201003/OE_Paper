@@ -1,0 +1,17 @@
+﻿group,structure,unit,generated_candidates,generated_components,candidate_channels,dp_evaluations,distinct_evaluated_candidates,evaluated_channels,installed_cumulative,adopted_components,adopted_channels,scope
+B1,ordinary,projection,30660,30660,1024,71926,22955,1024,3291,641,641,subset
+B1,short_s,reverse_arc_pair,0,0,0,0,0,0,0,0,0,subset
+B1,skew_turn,skew_turn,0,0,0,0,0,0,0,0,0,subset
+B1,variable_radius,variable_radius_arc,0,0,0,0,0,0,0,0,0,subset
+B2,ordinary,projection,30660,30660,1024,99444,25247,1024,4268,619,619,subset
+B2,short_s,reverse_arc_pair,0,0,0,0,0,0,0,0,0,subset
+B2,skew_turn,skew_turn,0,0,0,0,0,0,0,0,0,subset
+B2,variable_radius,variable_radius_arc,0,0,0,0,0,0,0,0,0,subset
+B3,ordinary,projection,30660,30660,1024,39609,17006,1024,1929,438,438,subset
+B3,short_s,reverse_arc_pair,6139,7154,632,15461,4901,632,833,179,175,subset
+B3,skew_turn,skew_turn,4800,4800,400,731,690,400,7,3,3,subset
+B3,variable_radius,variable_radius_arc,4104,5652,760,17052,3661,760,681,207,189,subset
+B4,ordinary,projection,30660,30660,1024,39829,17038,1024,1954,472,472,subset
+B4,short_s,reverse_arc_pair,6139,7154,632,15123,4798,632,808,217,212,subset
+B4,skew_turn,skew_turn,4800,4800,400,779,716,400,7,0,0,subset
+B4,variable_radius,variable_radius_arc,4104,5652,760,16837,3590,760,619,196,184,subset

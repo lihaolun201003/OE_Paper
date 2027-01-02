@@ -1,0 +1,5 @@
+B1 partial 641 0 None None 299.8245972000004
+B2 partial 619 0 None None 299.8574593999947
+B3 partial 805 0 None None 299.8966065999994
+B4 partial 868 0 None None 299.9453504999983
+fairness True {'B1 vs B2': True, 'B1 vs B3': True, 'B2 vs B4': True, 'B3 vs B4': True} [[], [], [], []]

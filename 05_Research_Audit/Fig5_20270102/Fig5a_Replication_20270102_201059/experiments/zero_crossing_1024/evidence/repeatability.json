@@ -1,0 +1,35 @@
+{
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "shapely": "2.1.2",
+  "compiler": "ziglang 0.13.0 c++ -O3 -std=c++17 -DNDEBUG",
+  "primary_input_g4": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+  "control_1266": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+  "prepared_input": "a0b362d7154655758a9db507e5784fa6e4ef7c64a1b5a6e3f2076db95f8d50e1",
+  "solver": "dc1b31c3b0fd958c088984d81b2047deab3ee3166f4b479a7b5acbbce84f3879",
+  "identical_first_search_log": true,
+  "hashes": {
+    "first_zero.txt": {
+      "original": "16eff2d34b89b8f61b5a946732936bca51bd027543d78cbdfc002d08f71d1661",
+      "repeated": "16eff2d34b89b8f61b5a946732936bca51bd027543d78cbdfc002d08f71d1661",
+      "equal": true
+    },
+    "low_loss.txt": {
+      "original": "ef21c037fc8910c0726ae1c6e24d546abb85efeb252df8a37509e9ac89bad9fc",
+      "repeated": "ef21c037fc8910c0726ae1c6e24d546abb85efeb252df8a37509e9ac89bad9fc",
+      "equal": true
+    },
+    "final.txt": {
+      "original": "3bb37fa46c3d392d83d205a3a5cf3bde6c68f363c60a8d37e7a5bd4a43c2f078",
+      "repeated": "3bb37fa46c3d392d83d205a3a5cf3bde6c68f363c60a8d37e7a5bd4a43c2f078",
+      "equal": true
+    },
+    "result/routes_l3d.json": {
+      "original": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+      "repeated": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+      "equal": true
+    }
+  }
+}

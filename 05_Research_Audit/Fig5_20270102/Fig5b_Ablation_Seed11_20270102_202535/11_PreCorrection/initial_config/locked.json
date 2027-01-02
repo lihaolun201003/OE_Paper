@@ -1,0 +1,160 @@
+{
+  "groups": [
+    [
+      "B1",
+      "Crossing-free routing only",
+      false,
+      false,
+      "04_B1_CrossingFreeOnly"
+    ],
+    [
+      "B2",
+      "Without geometric optimization",
+      true,
+      false,
+      "05_B2_WithoutGeometry"
+    ],
+    [
+      "B3",
+      "Without layer optimization",
+      false,
+      true,
+      "06_B3_WithoutLayerAssignment"
+    ],
+    [
+      "B4",
+      "Full method",
+      true,
+      true,
+      "07_B4_FullMethod"
+    ]
+  ],
+  "seed": 11,
+  "wall_limit_s": 300,
+  "construction_rounds": 100,
+  "post_dp_calls": 20480,
+  "step_mm": 0.286,
+  "sa_steps": 60000,
+  "T0": 6.0,
+  "Tf": 0.03,
+  "label_fee": 0.12,
+  "regular_slots": 32,
+  "short_slots": 10,
+  "spatial_steps": [
+    -1,
+    1,
+    -2,
+    2,
+    -4,
+    4,
+    -6,
+    6,
+    -8,
+    8,
+    -9,
+    9
+  ],
+  "variable_radii_mm": [
+    17,
+    20,
+    23,
+    25,
+    30,
+    40,
+    50
+  ],
+  "initial_slots": 1,
+  "threads": 1,
+  "locks": 0,
+  "allow_crossings": false,
+  "loss": false,
+  "kernel": "factorial/chain",
+  "max_displaced": 6,
+  "objective": "zero crossings and complete routing, then transitions, then length at equal transitions; construction DP uses 0.003/level, 0.008/mm, optional initial label mismatch 0.12",
+  "stop": "First of 300 wall seconds from raw input including SA and catalogue (250 ms safety reserve for next atomic operation), 100 unsuccessful pack rounds, or 20480 joint DP probes after full routing. Validation and export excluded.",
+  "budget_basis": "Local January performance audit uses 100 pack rounds, 0.286 mm steps and 20480 joint trials. Its F0 seed 8854 packing took 38.45 s. Wall limit allows longer orthogonal paths, cold generation and SA; no seed trials or tuning.",
+  "physical": {
+    "input_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "n_routes": 1024,
+    "n_ports": 2048,
+    "board_mm": [
+      150,
+      150,
+      1
+    ],
+    "glass_z_mm": [
+      -0.35,
+      0.65
+    ],
+    "levels_um": [
+      -325,
+      -275,
+      -225,
+      -175,
+      -125,
+      -75,
+      -25,
+      25,
+      75,
+      125,
+      175,
+      225,
+      275,
+      325,
+      375,
+      425,
+      475,
+      525,
+      575,
+      625
+    ],
+    "interfaces_um": [
+      25,
+      525
+    ],
+    "connector_pitch_mm": 9,
+    "column_pitch_mm": 0.25,
+    "first_slot_mm": 5.625,
+    "min_3d_radius_mm": 15,
+    "max_rise_um": 450,
+    "coplanar_clearance_um": 80,
+    "other_clearance_um": 50,
+    "crossing_angle_floor_deg": 5,
+    "strict_window_max_half_mm": 4,
+    "wavelength_nm": 1310,
+    "core_um": [
+      7,
+      7
+    ],
+    "n_core": 1.5065,
+    "n_clad": 1.5,
+    "propagation_db_cm": 0.05,
+    "receiver": "fund",
+    "model": "frozen v3, additive device excess + event charges + propagation"
+  },
+  "sources": {
+    "01_Inputs/connections.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "01_Inputs/physics.json": "931dd3ec535eac6fe604dd41d32f281b6891cc8ac38782a7ab4e1571e0274100",
+    "02_SourceCode/02_Router/advanced.hpp": "78c77f33a801474e63668955b2a40dba8beff86e70b119dd63d278e80cc91c46",
+    "02_SourceCode/02_Router/family.py": "8bdebecb67e7176ba5ae7f551d14791746b59ed5adec9f0f97850f03ad11c445",
+    "02_SourceCode/02_Router/kernel.cpp": "93eb957ceac7ac1cbb8a618885cc74e5bccd4f91def2cd310f38938de64ee7cd",
+    "02_SourceCode/02_Router/netlist.py": "0ece6ab36dfb692e0107505e85fc83db9cd905fc6f63d193fbac9cf3a31e6aa7",
+    "02_SourceCode/02_Router/primitives.hpp": "8e344873fe80687ff89bdafe82e231c8c0aa75b5337d50f822469eedf726f067",
+    "02_SourceCode/02_Router/router.exe": "a2a149005efe02ad6c9e34b06a4084354afb6565bb8328e821864da32aee902d",
+    "02_SourceCode/02_Router/weighted.py": "879c3aa7ba42c8d8cdaa6a9b5e26e5a10ba8a174e478c759e94aadb821df701d",
+    "02_SourceCode/03_Geometry/catalogue.py": "744ed0c3b15547b49adfe6a3c15e6bd35050158baddd2003c50ccf9e564aab1b",
+    "02_SourceCode/03_Geometry/devices.py": "777aca1efffb8396281f35a93e2cdab18900265ff8ff2ea91abef3c9ba3442ee",
+    "02_SourceCode/03_Geometry/free_shapes.py": "baddb1dc2b9a11d93db22f485534a5d00d3cae014d54e78285cdff68ec1ad779",
+    "02_SourceCode/03_Geometry/orthogonal.py": "32b050920c72a7f55e8838b062007f534d3f5951b78f448d97a18c2cc91b6d8c",
+    "02_SourceCode/03_Geometry/primitives.py": "87d2d97cbc7b460e0c1ba88bd99409cf8976786fb53cd2b1aace6e80a182eeb9",
+    "02_SourceCode/03_Geometry/tangents.py": "0dbb44c8c6782e9d1f3d0a1df590d383f09dcb90d62ab73c519ecaf767989bc0",
+    "02_SourceCode/06_Validation/continuous.py": "0ec444b7feef5c7967898378f70a5288091e6278661aa035e823372fe6583684",
+    "02_SourceCode/06_Validation/curve_metrics.py": "ee85357cdae8bdbb4077f6b85f58852e540332dab9e7b2caff02ca2e0392ce57",
+    "02_SourceCode/06_Validation/verify.py": "7edb3da337797c5ee0b538d49ec1e4a9b1c46fe828e6ecebb2956564e4bb2878",
+    "02_SourceCode/options_b.py": "fdb3a062ac71fee6a3c884cb07e980b7f08af7da736216c2912ae076635bd43e",
+    "02_SourceCode/run_groups.py": "944ebffeb572e14286c1570debff0c0401ae14750dd0eb4986f08ec8db70c494",
+    "02_SourceCode/solve.py": "c1142a0500039ec598ac556d47b4bf835b6e66b841208608662b34efb10a3416",
+    "02_SourceCode/wg.py": "f63a6403cd1cea4e0cefeedf3db86914bb1beef615eee7107c5f16d82fa98ae2"
+  },
+  "locked_at": "2027-01-02T12:29:32.094688+00:00"
+}

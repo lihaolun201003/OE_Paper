@@ -1,0 +1,5 @@
+﻿module,off,on,delta_uncontested,delta_native_pairs,delta_all_events,both_full,delta_transitions,delta_length_m,delta_first_full_s
+layer,B1,B2,-31,77,33,False,,,
+geometry,B1,B3,536,-1338,-452,False,,,
+geometry,B2,B4,659,-1491,-509,False,,,
+layer,B3,B4,92,-76,-24,False,,,

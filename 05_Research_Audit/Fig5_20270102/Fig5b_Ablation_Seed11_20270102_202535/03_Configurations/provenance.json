@@ -1,0 +1,182 @@
+[
+  {
+    "path": "wg.py",
+    "sha256": "58a298eb542326b9efd47b82aad3e20f918ddfd722082fc93d4a1f2acc94108b",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\wg.py"
+  },
+  {
+    "path": "02_Router/kernel.cpp",
+    "sha256": "66602ded31b4f0f36b89f3e9a6d099e215e99041c0cfaab9716f16ce7fea5cff",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\kernel.cpp"
+  },
+  {
+    "path": "02_Router/primitives.hpp",
+    "sha256": "8f583c1b5eddfd268928724849253c57cd5aeeda0459b32f7b3338c0bd3756a2",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\primitives.hpp"
+  },
+  {
+    "path": "02_Router/advanced.hpp",
+    "sha256": "0a8d822aa13731e389bd9ce737957cfa7e465c671145c912bebf6269acc24769",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\advanced.hpp"
+  },
+  {
+    "path": "02_Router/netlist.py",
+    "sha256": "2f49946ca9079cf744b25d9fc5997f0322542ad3025d4682d30f2d1279f37f95",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\netlist.py"
+  },
+  {
+    "path": "02_Router/family.py",
+    "sha256": "68b11adbc889544cc5f181eb4bf1ffdfe0a15599a3d1345e0ea7305bb2c77b6c",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\family.py"
+  },
+  {
+    "path": "02_Router/weighted.py",
+    "sha256": "879c3aa7ba42c8d8cdaa6a9b5e26e5a10ba8a174e478c759e94aadb821df701d",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\weighted.py"
+  },
+  {
+    "path": "02_Router/returns.py",
+    "sha256": "30d71e5ab3890c1e52a1906792fc0f85bbe673b4baaac64a4f51d8ca558c188e",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\02_Router\\returns.py"
+  },
+  {
+    "path": "03_Geometry/primitives.py",
+    "sha256": "87d2d97cbc7b460e0c1ba88bd99409cf8976786fb53cd2b1aace6e80a182eeb9",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\primitives.py"
+  },
+  {
+    "path": "03_Geometry/orthogonal.py",
+    "sha256": "917eaad9ee3ff3a4b0fdd418ead67972c6705e46244b75bfe214e08da907919a",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\orthogonal.py"
+  },
+  {
+    "path": "03_Geometry/catalogue.py",
+    "sha256": "b1931dc9470887ecbc950a1032f565e2a5593a13af0993030de6f04bd6e5e790",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\catalogue.py"
+  },
+  {
+    "path": "03_Geometry/devices.py",
+    "sha256": "57088036ecd3fe0313091ad984ac6f60fb373ca8bec4177b141589c366210b34",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\devices.py"
+  },
+  {
+    "path": "03_Geometry/tangents.py",
+    "sha256": "0dbb44c8c6782e9d1f3d0a1df590d383f09dcb90d62ab73c519ecaf767989bc0",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\tangents.py"
+  },
+  {
+    "path": "03_Geometry/free_shapes.py",
+    "sha256": "247b400553a8fd7d70882d1767f1cbaeab31c67df5a6c1172b3c91225a39fb5c",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\03_Geometry\\free_shapes.py"
+  },
+  {
+    "path": "06_Validation/continuous.py",
+    "sha256": "cd000283228a2286882cdfe422473a86adbe09ade48494a8edf59e7c05051e42",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\06_Validation\\continuous.py"
+  },
+  {
+    "path": "06_Validation/curve_metrics.py",
+    "sha256": "ee85357cdae8bdbb4077f6b85f58852e540332dab9e7b2caff02ca2e0392ce57",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\06_Validation\\curve_metrics.py"
+  },
+  {
+    "path": "06_Validation/verify.py",
+    "sha256": "1ff3fec97f542a69c7c5a95537ef2f7b354106cdf9d82b40fb65e3db246422d8",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\06_Validation\\verify.py"
+  },
+  {
+    "path": "01_Inputs/connections.csv",
+    "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\01_Inputs\\connections.csv"
+  },
+  {
+    "path": "01_Inputs/physics.json",
+    "sha256": "931dd3ec535eac6fe604dd41d32f281b6891cc8ac38782a7ab4e1571e0274100",
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\01_Inputs\\physics.json"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\性能差距与补充实验报告.md",
+    "sha256": "d0cba12382a9fc4ede776d0f13d291d15057c64a89388406d997747c90305b76",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\history3d\\历史三维布线专项审计.md",
+    "sha256": "86f3807f7affbf02361b8782f2dde95d18497bbd8c42d8182752a4068012be19",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\layer\\分层差距复核.md",
+    "sha256": "aabcd3aab780bf340f0b69b951dc167157f11642487611722cc1c91e56e20746",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\swap\\标签迁移专项报告.md",
+    "sha256": "9f22aaf9a2aeeb914e75b07d1eab82ac57c6a567a4d21722416fca3aeb688667",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\README.md",
+    "sha256": "14c808368a8328e99c12ebb508cc0a11fe9d6246948464ec67fb403b9d62cb16",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\config.json",
+    "sha256": "e7823ce3690953f08e559901f82a2036c6db7167a5e3794fca718cd6f008e8fa",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\fig5_upload_20270101\\repo\\08_补充实验与核验\\实验定义明细_双语.md",
+    "sha256": "eda3a3257672c5f1129f70891ca9cfdaa3bb9a9df73ba735ca65da56ed1ea307",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\fig5_upload_20270101\\repo\\09_Unified_3D_Waveguide_Router\\README.md",
+    "sha256": "742a2f2da23d07e2f0ed4d3996bf3897a5f31de349a419b29846dae910846896",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\fig5_upload_20270101\\repo\\10_Fig5_Experiments\\README.md",
+    "sha256": "6c9db102eb96c70aa08c2ec56e7882de99e7a28c56879693e63bab30584812a0",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\Revision_01\\04_Supplementary\\Geometry\\Algorithm_details.md",
+    "sha256": "9b3366e91da10c8f3bc10ad543628902acc63e932986f0fe63595b46fc530c83",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\COLD_START_20_HEIGHT_1024\\12_reports\\REPRODUCTION.md",
+    "sha256": "3139f3bcb53bd2dbbed3637e145436685b0df4e2f204d66d107dde9ddd57eafd",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\NEW_MANUAL_CSV_1024_FULL_CAMPAIGN\\inputs\\connectivity_1024.csv",
+    "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "reference_only": true
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\router.py",
+    "sha256": "303eb309e25c6d666645c89fd30cfcb5606281db9e1fc48985ef34cbe98af973",
+    "reference_only": true
+  },
+  {
+    "repository": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\fig5_upload_20270101\\repo",
+    "head": "6dbc11c375df43be6d444716a9f30385fbdf651d"
+  },
+  {
+    "repository": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper",
+    "head": "85376430c7a2fa43a2e255ad602501670921b76e"
+  },
+  {
+    "repository": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials",
+    "head": "8c753955674958172792ae50ba9fdd66ea056739"
+  },
+  {
+    "repository": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work",
+    "head": "0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562"
+  },
+  {
+    "repository": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials",
+    "head": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3"
+  }
+]

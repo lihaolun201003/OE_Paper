@@ -1,0 +1,94 @@
+{
+  "archived_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\COLD_START_20_HEIGHT_1024\\03_fanout_and_xy\\run_initial_20h\\routes_l3d.json",
+  "archived_sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+  "regenerated_file": "cold\\experiments\\COLD_START_20_HEIGHT_1024\\03_fanout_and_xy\\run_initial_20h\\routes_l3d.json",
+  "regenerated_sha256": "1554de5ee475424117bdc92d8960be8cdde47577a7929dcacc288f3527ef712a",
+  "raw_equal": false,
+  "identical_route_records": 1024,
+  "identical_parts": 1024,
+  "centerlines_at_1e_9": 1024,
+  "maximum_field_error": 0,
+  "file_metadata_discrepancies": 41,
+  "file_metadata_examples": [
+    {
+      "path": "/joint_repair_history/0/layer_stats/10/seconds",
+      "archived": "0.12343430519104004",
+      "regenerated": "0.0815267562866211"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/1001/seconds",
+      "archived": "0.37448811531066895",
+      "regenerated": "0.2823648452758789"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/1002/seconds",
+      "archived": "0.3384063243865967",
+      "regenerated": "0.11933422088623047"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/11/seconds",
+      "archived": "0.16241836547851562",
+      "regenerated": "0.05573010444641113"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/12/seconds",
+      "archived": "0.5916945934295654",
+      "regenerated": "0.42729973793029785"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/13/seconds",
+      "archived": "0.7171008586883545",
+      "regenerated": "0.5138792991638184"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/14/seconds",
+      "archived": "0.529534101486206",
+      "regenerated": "0.5104703903198242"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/15/seconds",
+      "archived": "0.5460836887359619",
+      "regenerated": "0.5140030384063721"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/16/seconds",
+      "archived": "0.31934094429016113",
+      "regenerated": "0.3035006523132324"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/17/seconds",
+      "archived": "0.4582078456878662",
+      "regenerated": "0.24338150024414062"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/18/seconds",
+      "archived": "0.12150812149047852",
+      "regenerated": "0.32682347297668457"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/2/seconds",
+      "archived": "1.217827320098877",
+      "regenerated": "0.8622682094573975"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/20/seconds",
+      "archived": "0.33030080795288086",
+      "regenerated": "0.24851012229919434"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/3/seconds",
+      "archived": "0.7602488994598389",
+      "regenerated": "0.5417699813842773"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/4/seconds",
+      "archived": "1.276721477508545",
+      "regenerated": "0.9328045845031738"
+    },
+    {
+      "path": "/joint_repair_history/0/layer_stats/5/seconds",
+      "archived": "0.7525320053100586",
+      "regenerated": "0.6742722988128662"
+    }
+  ]
+}

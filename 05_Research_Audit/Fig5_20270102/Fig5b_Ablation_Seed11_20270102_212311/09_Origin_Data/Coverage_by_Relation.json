@@ -1,0 +1,98 @@
+[
+  {
+    "group": "B1",
+    "relation": "same",
+    "total": 368,
+    "uncontested": 182,
+    "pending": 186,
+    "retained": null
+  },
+  {
+    "group": "B1",
+    "relation": "opposite",
+    "total": 256,
+    "uncontested": 18,
+    "pending": 238,
+    "retained": null
+  },
+  {
+    "group": "B1",
+    "relation": "adjacent",
+    "total": 400,
+    "uncontested": 57,
+    "pending": 343,
+    "retained": null
+  },
+  {
+    "group": "B2",
+    "relation": "same",
+    "total": 368,
+    "uncontested": 156,
+    "pending": 212,
+    "retained": 10
+  },
+  {
+    "group": "B2",
+    "relation": "opposite",
+    "total": 256,
+    "uncontested": 9,
+    "pending": 247,
+    "retained": 1
+  },
+  {
+    "group": "B2",
+    "relation": "adjacent",
+    "total": 400,
+    "uncontested": 61,
+    "pending": 339,
+    "retained": 1
+  },
+  {
+    "group": "B3",
+    "relation": "same",
+    "total": 368,
+    "uncontested": 309,
+    "pending": 59,
+    "retained": null
+  },
+  {
+    "group": "B3",
+    "relation": "opposite",
+    "total": 256,
+    "uncontested": 168,
+    "pending": 88,
+    "retained": null
+  },
+  {
+    "group": "B3",
+    "relation": "adjacent",
+    "total": 400,
+    "uncontested": 316,
+    "pending": 84,
+    "retained": null
+  },
+  {
+    "group": "B4",
+    "relation": "same",
+    "total": 368,
+    "uncontested": 334,
+    "pending": 34,
+    "retained": 174
+  },
+  {
+    "group": "B4",
+    "relation": "opposite",
+    "total": 256,
+    "uncontested": 203,
+    "pending": 53,
+    "retained": 33
+  },
+  {
+    "group": "B4",
+    "relation": "adjacent",
+    "total": 400,
+    "uncontested": 348,
+    "pending": 52,
+    "retained": 122
+  }
+]

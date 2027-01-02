@@ -1,0 +1,11 @@
+{
+ "schema": "coldstart20_accepted_solution_v1",
+ "profile": "20_height_raised",
+ "source_experiment": "E3_family_pure_sa_seed11",
+ "routes": 1024,
+ "failed": 0,
+ "crossings": 3275,
+ "crossing_pairs": 2774,
+ "routes_sha256": "fdbfd2bedf9ad7040822c6da4fddbd7a6df8ea129e9ff6b0e19cdb12ab94008b",
+ "validated": true
+}

@@ -1,0 +1,29 @@
+在本地实际复现 Fig. 5(a) 的四组历史数据。只做这四组及其必要的中间步骤，暂不做其他消融，不改正文、不画图、不推送 GitHub、不覆盖任何历史结果。不要停留在任务计划。
+
+项目根目录为 C:\Users\lihao\Desktop\Graduation Project
+请先在项目与下载目录中查找 Fig5a_Reproduction.zip 或已解压的同名目录。如果已找到，阅读 README.md 并在新工作目录执行 recount.py。再根据 data/sources.csv 定位固定版本的代码、原始输入与 G4，运行 rerun_local.py。没有复算包时也按下述流程执行。建议用短路径存放隔离副本，避免 Windows 路径过长。原始仓库只读，输出写入新的 Fig5a_Replication_时间戳 目录。禁止把研究目标数字用于搜索评分、提前停机或筛选。
+
+优先核查第四组缺失的原始求解器。寻找项目根目录下 experiments\zero_crossing_1024\weave.cpp、paths.py、README.md、reproduce.py、evidence\repeatability.json、evidence\u3.log 和各阶段调度表。核对归档的源码版本、命令行、编译环境和参数。若找到，按历史命令在独立目录从冻结的 G4 重新生成 jitter5 投影并实际运行高度序列搜索，不得把归档的零交叉几何、最终调度表或从中提取的升降位置输入独立求解。记录首次零交叉与两次优化的各自结果，最终用原生检查和 certify.py 连续间距验收。若缺失搜索源码，继续完成其余三组，对零交叉组实施调度回放和几何核验，并明确列出所缺文件。
+
+四行对应同一 1024 连接表、150 × 150 × 1 mm³、20 个物理高度、50 μm 层距、Rmin ≥ 15 mm。以高度数值核对 20 层，不能只看旧 JSON 的 layer_model 字符串。统计相同物理高度的真实交叉事件，按无序线路对和交点去重。同一对多次相交要分别计数，同时报告唯一交叉路对数。以下都是结果核对参考值。
+
+1. Baseline，C4。按 1130 的 20 高度 coldstart20 运行 run_initial 和 run_validate。保留原版 368 条同边回返、四重旋转对称分配及 G4_ENABLE_MULTI_ARC=1。参考 12,338 次交叉，1,848 次升降，157.368794636 m。不要使用新版 A0，也不要禁掉平面短 S。
+
+2. Direction-aware layer assignment，E3。使用 C4 的同边回返，解除其余 656 条的旋转绑定，运行方向分族专层和族内模拟退火。按归档的 family_pure、seed 11、order route_id 重跑并验收。区分历史选择的单次结果和种子平均数。参考 3,275 次，1,866 次升降，157.448208935 m。E5 是同一板的交接。
+
+3. Geometric routing optimization，V2。使用经核验的 G4 冻结板作为输入，1,283 次、1,950 次升降。按 1217 的 E2_variable_radius 流程选择 V2_multi_radius_s1，首阶段预算 90、pool 16、rounds 1。先保存现版直接运行结果。历史顺序为先 D56 平面搜索，再由原始 repair_3d_clearance.py 执行 --policy v2 --budget 80 --pool 14。若现版提前检查过渡净距，在独立副本中按历史两段流程重建并记录代码差异，保持最终三维修复与最小半径验证完整。修复前不能当合格结果。参考修复后 1,266 次，1,950 次升降，155.054227597 m。用 R≥15 mm 的 11 项验收。
+
+4. Crossing-free 3D routing，Z8204。使用与 V2 同一 G4 输入单独求解。参考最终 0 次交叉，8,204 次升降，157.457289270 m。首个零交叉解有 9,446 次升降。不要换成后来的 1,778 次紧凑方案或 09、10 目录中的新算法。
+
+资料位置均在 https://github.com/lihaolun201003/ 下。
+1130-report-materials/experiments/COLD_START_20_HEIGHT_1024/12_reports/REPRODUCTION.md
+1130-report-materials/experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024
+11.9-second-report-all-work/experiments/fanout_first_z2_manual_verified_1024
+1217-report-materials/experiments/variable_bend_radius_1024
+1217-report-materials/experiments/ZERO_CROSSING_1024/support/zero_crossing_1024
+OE_Paper/04_Supplementary/Geometry/Algorithm_details.md 与 curve_metrics.py
+OE-Paper-Experiments/06_实验结果与证据索引.csv
+
+本轮允许将冻结 G4 当作第三、四组共同输入，SHA-256 为 35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753。不能据此声称从 E3 重跑了到 G4 的全部中间搜索。V2 与 Z8204 是两个分支。Reduction 的分母用表格上一行，只作四种代表方案的比较，不解释为单模块独立贡献。
+
+交付 Fig5a.csv、逐通道及逐交点数据、四组几何、验证结果、复跑脚本和一页中文说明。保存全部实际结果、配置信息、软件版本、来源散列、失败日志及命令。按组区分独立重跑、冻结中间结果起跑、调度重建、归档复算。几何不完整、未决或校验失败必须标明，禁止回填目标数字。最后仅汇报四行表和差异原因。

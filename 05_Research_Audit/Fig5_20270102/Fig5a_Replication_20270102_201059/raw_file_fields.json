@@ -1,0 +1,24 @@
+{
+  "C4": {
+    "equal_after_lf": false,
+    "changed_fields": [
+      "baseline_run_dir",
+      "seconds"
+    ]
+  },
+  "E3": {
+    "equal_after_lf": false,
+    "changed_fields": [
+      "baseline_run_dir",
+      "seconds"
+    ]
+  },
+  "V2": {
+    "equal_after_lf": true,
+    "changed_fields": []
+  },
+  "Z8204": {
+    "equal_after_lf": true,
+    "changed_fields": []
+  }
+}

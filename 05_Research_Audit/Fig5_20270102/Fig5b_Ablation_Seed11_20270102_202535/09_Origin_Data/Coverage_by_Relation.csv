@@ -1,0 +1,13 @@
+﻿group,relation,total,routed,unrouted,retained,retention_fraction
+B1,same,368,287,81,,
+B1,opposite,256,142,114,,
+B1,adjacent,400,212,188,,
+B2,same,368,263,105,40,0.1520912547528517
+B2,opposite,256,150,106,31,0.20666666666666667
+B2,adjacent,400,206,194,31,0.15048543689320387
+B3,same,368,312,56,,
+B3,opposite,256,186,70,,
+B3,adjacent,400,307,93,,
+B4,same,368,323,45,73,0.2260061919504644
+B4,opposite,256,225,31,78,0.3466666666666667
+B4,adjacent,400,320,80,82,0.25625

@@ -1,0 +1,12 @@
+B1 best_diagnostic channels 1024 real events and pairs 204 204 geometry False board False issues 438 0
+B1 terminal_all channels 1024 real events and pairs 496 492 geometry False board False issues 1140 0
+B1 final channels 257 real events and pairs 0 0 geometry True board False issues 0 0
+B2 best_diagnostic channels 1024 real events and pairs 194 193 geometry False board False issues 407 0
+B2 terminal_all channels 1024 real events and pairs 529 522 geometry False board False issues 1238 0
+B2 final channels 226 real events and pairs 0 0 geometry True board False issues 0 0
+B3 best_diagnostic channels 1024 real events and pairs 7 7 geometry False board False issues 22 0
+B3 terminal_all channels 1024 real events and pairs 44 44 geometry False board False issues 114 0
+B3 final channels 793 real events and pairs 0 0 geometry True board False issues 0 0
+B4 best_diagnostic channels 1024 real events and pairs 4 4 geometry False board False issues 10 0
+B4 terminal_all channels 1024 real events and pairs 20 20 geometry False board False issues 58 0
+B4 final channels 885 real events and pairs 0 0 geometry True board False issues 0 0

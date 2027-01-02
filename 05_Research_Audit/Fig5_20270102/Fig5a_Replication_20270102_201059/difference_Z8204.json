@@ -1,0 +1,13 @@
+{
+  "archived_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\zero_crossing_1024\\result\\routes_l3d.json",
+  "archived_sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+  "regenerated_file": "Znew\\result\\routes_l3d.json",
+  "regenerated_sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+  "raw_equal": true,
+  "identical_route_records": 1024,
+  "identical_parts": 1024,
+  "centerlines_at_1e_9": 1024,
+  "maximum_field_error": 0,
+  "file_metadata_discrepancies": 0,
+  "file_metadata_examples": []
+}

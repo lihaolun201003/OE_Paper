@@ -1,0 +1,27 @@
+{
+  "group": "B1",
+  "exit_code": 2,
+  "stop": "round_limit",
+  "end": "2027-01-02T13:46:43.380561+00:00",
+  "input_s": 0.0150662999949418,
+  "layer_s": 0.014305699995020404,
+  "catalogue_s": 0.176613300020108,
+  "native_load_s": 0.5334147999819838,
+  "construct_s": 1125.8394637000179,
+  "polish_s": 0.060764800000015384,
+  "first_full_s": null,
+  "runtime_s": 1126.63962860001,
+  "exit_s": 1126.7034055000113,
+  "dp_calls": 7186972,
+  "evaluations": 527857,
+  "iteration": 760,
+  "conflict_pairs": 1506,
+  "uncontested": 257,
+  "labels_sha256": "2e4f6c95f6d2428ee6ce44e34bc2740c141a935c55591fdd184e055dbe069bd3",
+  "modules": {
+    "weighted": false,
+    "family": false,
+    "free_shapes": false,
+    "model": false
+  }
+}

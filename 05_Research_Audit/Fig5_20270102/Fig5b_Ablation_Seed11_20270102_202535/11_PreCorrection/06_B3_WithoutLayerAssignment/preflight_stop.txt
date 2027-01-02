@@ -1,0 +1,1 @@
+Preflight stopped before B3. The original driver only invoked multi-route chain() after successful construction. Preserve B1 and B2 as pre-correction logs. Move chain() into incomplete construction as well for all four formal arms, independent of performance. No change to seed, time cap, allowed candidates, objective or physical rules.

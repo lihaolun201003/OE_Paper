@@ -1,0 +1,5 @@
+﻿group,method,layer_optimization,geometric_optimization,crossing_free_routing,routed_channels,crossings,transitions,length_m,runtime_s,seed,unrouted,routed_fraction,unique_pairs,max_transitions,vertical_mm,min_3d_radius_mm,min_3d_clearance_um,geometry_violations,unresolved,first_full_s,dp_calls,candidate_evaluations,independent_geometry_pass,board_pass,scope,status,retained_labels,label_fraction,termination
+B1,Crossing-free routing only,OFF,OFF,ON,641,0,,,299.8245972000004,11,383,0.6259765625,0,,,15.0,50,0,0,,71926,71926,True,False,subset,partial,,,wall
+B2,Without geometric optimization,ON,OFF,ON,619,0,,,299.8574593999947,11,405,0.6044921875,0,,,15.0,50,0,0,,99444,99444,True,False,subset,partial,102,0.16478190630048464,wall
+B3,Without layer optimization,OFF,ON,ON,805,0,,,299.8966065999994,11,219,0.7861328125,0,,,15.0,50,0,0,,72853,72853,True,False,subset,partial,,,wall
+B4,Full method,ON,ON,ON,868,0,,,299.9453504999983,11,156,0.84765625,0,,,15.0,50,0,0,,72568,72568,True,False,subset,partial,233,0.2684331797235023,wall

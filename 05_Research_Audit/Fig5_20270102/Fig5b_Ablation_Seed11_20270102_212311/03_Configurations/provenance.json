@@ -1,0 +1,107 @@
+[
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\zero_crossing_1024\\weave.cpp",
+    "dest": ".\\02_SourceCode\\original_A\\weave.cpp",
+    "sha256": "dc1b31c3b0fd958c088984d81b2047deab3ee3166f4b479a7b5acbbce84f3879"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\zero_crossing_1024\\paths.py",
+    "dest": ".\\02_SourceCode\\original_A\\paths.py",
+    "sha256": "8162923921c1f838810c6d90a5eea2daf6c826f0a0f59d5a5f4a6ad739b4c2ec"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\zero_crossing_1024\\reproduce.py",
+    "dest": ".\\02_SourceCode\\original_A\\reproduce.py",
+    "sha256": "27fddc99d9d7e2ece7fab41d3f0091ccca88ed1488e0659b66c1055c4876ea99"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\zero_crossing_1024\\certify.py",
+    "dest": ".\\02_SourceCode\\original_A\\certify.py",
+    "sha256": "aeb29de14f8adf24925c67c492f2f25169dcce53251ed1bebc706f16669711b2"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\NEW_MANUAL_CSV_1024_FULL_CAMPAIGN\\inputs\\connectivity_1024.csv",
+    "dest": ".\\01_Inputs\\connections.csv",
+    "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\01_Inputs\\physics.json",
+    "dest": ".\\01_Inputs\\physics.json",
+    "sha256": "931dd3ec535eac6fe604dd41d32f281b6891cc8ac38782a7ab4e1571e0274100"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\wg.py",
+    "dest": ".\\02_SourceCode\\wg.py",
+    "sha256": "f63a6403cd1cea4e0cefeedf3db86914bb1beef615eee7107c5f16d82fa98ae2"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\options_b.py",
+    "dest": ".\\02_SourceCode\\options_b.py",
+    "sha256": "fdb3a062ac71fee6a3c884cb07e980b7f08af7da736216c2912ae076635bd43e"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\Fig5_Performance_Audit_20270101\\zero\\port_u.py",
+    "dest": ".\\02_SourceCode\\02_Router\\port_u.py",
+    "sha256": "187e6fdfd3527c247e1c60b7521bd7679393555c46b516fe5f59d338d7b1e3e5"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\02_Router\\family.py",
+    "dest": ".\\02_SourceCode\\02_Router\\family.py",
+    "sha256": "8bdebecb67e7176ba5ae7f551d14791746b59ed5adec9f0f97850f03ad11c445"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\02_Router\\weighted.py",
+    "dest": ".\\02_SourceCode\\02_Router\\weighted.py",
+    "sha256": "879c3aa7ba42c8d8cdaa6a9b5e26e5a10ba8a174e478c759e94aadb821df701d"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\02_Router\\netlist.py",
+    "dest": ".\\02_SourceCode\\02_Router\\netlist.py",
+    "sha256": "0ece6ab36dfb692e0107505e85fc83db9cd905fc6f63d193fbac9cf3a31e6aa7"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\orthogonal.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\orthogonal.py",
+    "sha256": "32b050920c72a7f55e8838b062007f534d3f5951b78f448d97a18c2cc91b6d8c"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\devices.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\devices.py",
+    "sha256": "777aca1efffb8396281f35a93e2cdab18900265ff8ff2ea91abef3c9ba3442ee"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\tangents.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\tangents.py",
+    "sha256": "0dbb44c8c6782e9d1f3d0a1df590d383f09dcb90d62ab73c519ecaf767989bc0"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\primitives.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\primitives.py",
+    "sha256": "87d2d97cbc7b460e0c1ba88bd99409cf8976786fb53cd2b1aace6e80a182eeb9"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\free_shapes.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\free_shapes.py",
+    "sha256": "baddb1dc2b9a11d93db22f485534a5d00d3cae014d54e78285cdff68ec1ad779"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\03_Geometry\\catalogue.py",
+    "dest": ".\\02_SourceCode\\03_Geometry\\catalogue.py",
+    "sha256": "744ed0c3b15547b49adfe6a3c15e6bd35050158baddd2003c50ccf9e564aab1b"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\06_Validation\\verify.py",
+    "dest": ".\\02_SourceCode\\06_Validation\\verify.py",
+    "sha256": "7edb3da337797c5ee0b538d49ec1e4a9b1c46fe828e6ecebb2956564e4bb2878"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\06_Validation\\continuous.py",
+    "dest": ".\\02_SourceCode\\06_Validation\\continuous.py",
+    "sha256": "0ec444b7feef5c7967898378f70a5288091e6278661aa035e823372fe6583684"
+  },
+  {
+    "source": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\06_Validation\\curve_metrics.py",
+    "dest": ".\\02_SourceCode\\06_Validation\\curve_metrics.py",
+    "sha256": "ee85357cdae8bdbb4077f6b85f58852e540332dab9e7b2caff02ca2e0392ce57"
+  }
+]

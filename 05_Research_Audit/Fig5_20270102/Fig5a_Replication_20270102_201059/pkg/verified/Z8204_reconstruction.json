@@ -1,0 +1,23 @@
+{
+  "method": "Intermediate schedule replay from G4 jitter5. The locations and target levels of the transitions were extracted from the 1217 archived Z8204 geometry. No weave optimization.",
+  "max_point_delta_mm": 2.847716647714797e-14,
+  "counts": {
+    "routed": 1024,
+    "failed": 0,
+    "same_height_events": 0,
+    "unordered_pairs": 0,
+    "route_incidence": 0,
+    "affected_routes": 0,
+    "min_angle_deg": "",
+    "transitions": 8204,
+    "flat_routes": 0,
+    "max_transitions": 26,
+    "length_mm": 157457.28927,
+    "vertical_travel_mm": 1188.6,
+    "planar_arcs": 1584,
+    "planar_opposite_arc_joins": 144,
+    "opposite_arc_regions": 144,
+    "non_R15_arcs": 0
+  },
+  "schedule_sha256": "f8db8fac461ae53dcd52d585973f22d1ea1bf7c418880969aadb1ffc38aba7cd"
+}

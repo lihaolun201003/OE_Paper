@@ -1,0 +1,26 @@
+{
+  "group": "B3",
+  "layer": false,
+  "special": true,
+  "method": "Without layer optimization",
+  "seed": 11,
+  "cold": true,
+  "config_sha256": "90dfbe8a1e0b4b5e2490c5bb6f4fc5477acbb0dec7f03507bbe608c1bf1b1a09",
+  "input_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "kernel_sha256": "ffad662249e4787211226f85a4bb22ee1778fb483c52953ecb1380096af98c2b",
+  "command": [
+    "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_212311\\02_SourceCode\\weave.exe",
+    "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_212311\\06_B3_WithoutLayerAssignment\\catalogue\\paths.in",
+    "best.moves",
+    "760",
+    "11",
+    "0.25",
+    "0.23",
+    "1",
+    "0.3",
+    "0.26",
+    "0",
+    "1.25"
+  ],
+  "start": "2027-01-02T14:01:30.449748+00:00"
+}

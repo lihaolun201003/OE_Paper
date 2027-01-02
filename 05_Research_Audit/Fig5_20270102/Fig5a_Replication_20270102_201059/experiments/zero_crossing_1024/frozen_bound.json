@@ -1,0 +1,288 @@
+{
+  "baseline": "V2_multi_radius_s1",
+  "input_sha256": {
+    "LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/routes_l3d.json": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+    "LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/crossing_events.csv": "39b83a1f6a94c9e02604eb3dc88f8663a9d8304de204c5eed087eca01bfc1ccf",
+    "LOSS_AWARE_NATIVE_3D_ROUTING_1024/00_baseline_audit/variable_radius/original_contract/SPEC.md": "868b7eb1f42492552376c8a066b3f8012ca9017e12ccbf2b21297f957e9ae817"
+  },
+  "scope": "原实验 SPEC §2–3 冻结 92 条界面直达的端口配对和全程高度。每条中心线连续、限于 150 mm 方板，同层重叠或相切非法，交叉按路线对逐次计数。",
+  "proof": "从西南角沿西、北、东、南边顺时针展开。四个端口按 ABAB 交替时，由平面分割定理，两条同层板内连线必须相交。每对至少一次。若端口附近有舍入误差，按冻结端口归到板边，误差远小于端口间隔和间距要求。",
+  "certificate": "各层的 pairwise_alternating_groups 把直达路线分为互不重叠的组，组内任意两条端口交替。零交叉最多保留每组一条直达。non_alternating_example 给出达到该数目的无交替子集，仅证明端口组合界可达。",
+  "limitation": "改变直达线路的升降方式后，原交叉下界不再适用。所需改动条数是必要条件，不能保证满足半径、间距和全板其它约束。",
+  "baseline_events": 1266,
+  "lower_bound_if_direct_frozen": 143,
+  "min_direct_routes_to_change_for_zero": 41,
+  "planes": [
+    {
+      "z_mm": 0.025,
+      "direct_routes": 43,
+      "min_port_gap_mm": 0.25,
+      "forced_pairs": 66,
+      "other_observed_direct_events": 10,
+      "max_non_alternating": 25,
+      "min_routes_to_change": 18,
+      "non_alternating_example": [
+        141,
+        144,
+        147,
+        161,
+        198,
+        206,
+        209,
+        212,
+        219,
+        222,
+        233,
+        236,
+        411,
+        425,
+        428,
+        432,
+        435,
+        449,
+        456,
+        459,
+        462,
+        470,
+        483,
+        486,
+        507
+      ],
+      "pairwise_alternating_groups": [
+        [
+          141
+        ],
+        [
+          144
+        ],
+        [
+          147
+        ],
+        [
+          161,
+          148
+        ],
+        [
+          198
+        ],
+        [
+          206,
+          150
+        ],
+        [
+          209,
+          153
+        ],
+        [
+          212,
+          156
+        ],
+        [
+          219,
+          201
+        ],
+        [
+          222,
+          204
+        ],
+        [
+          233,
+          215,
+          159
+        ],
+        [
+          236,
+          218
+        ],
+        [
+          411,
+          225
+        ],
+        [
+          425,
+          239
+        ],
+        [
+          428
+        ],
+        [
+          432,
+          414,
+          228
+        ],
+        [
+          435,
+          417,
+          495
+        ],
+        [
+          449
+        ],
+        [
+          456,
+          438
+        ],
+        [
+          459,
+          441
+        ],
+        [
+          462
+        ],
+        [
+          470
+        ],
+        [
+          483,
+          465
+        ],
+        [
+          486
+        ],
+        [
+          507
+        ]
+      ]
+    },
+    {
+      "z_mm": 0.525,
+      "direct_routes": 49,
+      "min_port_gap_mm": 0.25,
+      "forced_pairs": 77,
+      "other_observed_direct_events": 12,
+      "max_non_alternating": 26,
+      "min_routes_to_change": 23,
+      "non_alternating_example": [
+        520,
+        544,
+        548,
+        572,
+        576,
+        580,
+        604,
+        608,
+        612,
+        616,
+        620,
+        652,
+        656,
+        736,
+        737,
+        768,
+        840,
+        844,
+        848,
+        852,
+        860,
+        864,
+        884,
+        908,
+        932,
+        956
+      ],
+      "pairwise_alternating_groups": [
+        [
+          520,
+          660,
+          632
+        ],
+        [
+          544,
+          524,
+          664
+        ],
+        [
+          548,
+          528,
+          668
+        ],
+        [
+          572,
+          552,
+          532
+        ],
+        [
+          576,
+          556,
+          536
+        ],
+        [
+          580,
+          560
+        ],
+        [
+          604,
+          584
+        ],
+        [
+          608
+        ],
+        [
+          612,
+          839
+        ],
+        [
+          616,
+          843
+        ],
+        [
+          620,
+          847
+        ],
+        [
+          652,
+          624
+        ],
+        [
+          656,
+          628
+        ],
+        [
+          736
+        ],
+        [
+          737
+        ],
+        [
+          768
+        ],
+        [
+          840,
+          868
+        ],
+        [
+          844,
+          872
+        ],
+        [
+          848,
+          876
+        ],
+        [
+          852
+        ],
+        [
+          860,
+          888
+        ],
+        [
+          864,
+          892
+        ],
+        [
+          884,
+          912
+        ],
+        [
+          908
+        ],
+        [
+          932
+        ],
+        [
+          956
+        ]
+      ]
+    }
+  ]
+}

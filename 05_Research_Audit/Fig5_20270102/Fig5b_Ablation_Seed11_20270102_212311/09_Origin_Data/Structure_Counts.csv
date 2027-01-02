@@ -1,0 +1,17 @@
+﻿group,structure,unit,generated_candidates,generated_components,candidate_channels,dp_evaluations,candidate_evaluations,distinct_evaluated_candidates,evaluated_channels,installed_cumulative,selected_components_1024,selected_channels_1024,adopted_components,adopted_channels,scope
+B1,basic,projection,1024,1024,1024,7186972,527857,1024,1024,1024,1024,1024,257,257,subset
+B1,short_s,reverse_arc_pair,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B1,variable_radius,variable_radius_arc,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B1,skew_turn,skew_turn,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B2,basic,projection,1024,1024,1024,7134909,524782,1024,1024,1024,1024,1024,226,226,subset
+B2,short_s,reverse_arc_pair,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B2,variable_radius,variable_radius_arc,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B2,skew_turn,skew_turn,0,0,0,0,0,0,0,0,0,0,0,0,subset
+B3,basic,projection,1024,1024,1024,1577561,114641,1024,1024,661,661,661,523,523,subset
+B3,short_s,reverse_arc_pair,144,144,144,502160,31385,144,144,127,127,127,84,84,subset
+B3,variable_radius,variable_radius_arc,1444,2100,760,494110,42140,1444,760,232,277,232,218,184,subset
+B3,skew_turn,skew_turn,800,800,400,26917,2447,800,400,4,4,4,2,2,subset
+B4,basic,projection,1024,1024,1024,1038156,76374,1024,1024,631,631,631,554,554,subset
+B4,short_s,reverse_arc_pair,144,144,144,301016,18950,144,144,124,124,124,100,100,subset
+B4,variable_radius,variable_radius_arc,1444,2100,760,349141,31600,1444,760,268,315,268,270,231,subset
+B4,skew_turn,skew_turn,800,800,400,4176,1116,800,400,1,1,1,0,0,subset

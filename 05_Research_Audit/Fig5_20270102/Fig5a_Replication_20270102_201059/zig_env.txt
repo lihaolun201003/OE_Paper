@@ -1,0 +1,24 @@
+{
+ "zig_exe": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\zig.exe",
+ "lib_dir": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\lib",
+ "std_dir": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\lib\\std",
+ "global_cache_dir": "C:\\Users\\lihao\\AppData\\Local\\zig",
+ "version": "0.13.0",
+ "target": "x86_64-windows.win10_fe...win10_fe-gnu",
+ "env": {
+  "ZIG_GLOBAL_CACHE_DIR": null,
+  "ZIG_LOCAL_CACHE_DIR": null,
+  "ZIG_LIB_DIR": null,
+  "ZIG_LIBC": null,
+  "ZIG_BUILD_RUNNER": null,
+  "ZIG_VERBOSE_LINK": null,
+  "ZIG_VERBOSE_CC": null,
+  "ZIG_BTRFS_WORKAROUND": null,
+  "ZIG_DEBUG_CMD": null,
+  "CC": null,
+  "NO_COLOR": "1",
+  "CLICOLOR_FORCE": null,
+  "XDG_CACHE_HOME": null,
+  "HOME": null
+ }
+}

@@ -1,0 +1,29 @@
+--- before/compare.py
++++ after/compare.py
+@@ -24,7 +24,11 @@
+     check('no_restore_no_locks',t['command'][-2]=='-' and cat['locked']==0 and int(stat['fixed_installs'])==0 and int(stat['recovery_entries'])==0)
+     check('kernel',sha(CODE/'02_Router/router.exe')==t['kernel_sha256'])
+     check('catalog_sha',sha(catalog/'catalog.bin')==cat['sha256']==t['catalogue_sha256'])
+-    check('time_cap',t['solver_runtime_s']<=cfg['wall_limit_s'] and t['including_process_exit_s']<=cfg['wall_limit_s'])
++    # Hard compute cap covers reading the raw input up through saving final.moves.
++    # Host wait/cleanup was previously included in this check. Keep BOTH results in Timing_Audit.
++    steps=rows(nat/'progress.csv')
++    check('time_cap',steps[-1]['stage']=='final' and float(steps[-1]['elapsed_s'])==t['solver_runtime_s'] and all(0<=float(z['elapsed_s'])<=cfg['wall_limit_s'] for z in steps) and t['including_process_exit_s']>=t['solver_runtime_s'])
++    check('no_more_search',int(steps[-1]['calls'])==t['calls']==int(stat['calls']))
+     check('stop',t['optimization_dp']<=cfg['post_dp_calls'] and t['stop_reason'] in ['wall','post_dp','round_limit'])
+     labs=dict(tuple(map(int,row.split()))for row in (d/'labels.in').read_text().splitlines())
+     check('label_file',len(labs)==1024 and sha(d/'labels.in')==t['labels_sha256'] and all((0<=h<20)if layer else h==-1 for h in labs.values()))
+@@ -125,7 +129,12 @@
+         x,y=mods[a],mods[b];name=x['group']+' vs '+y['group']
+         control[name]=all(x[k]==y[k] for k in ['kernel_sha256','threads','seed','wall_cap_s','round_limit','post_dp_cap','pre_routed','diagonal','optical','ordinary_sha256','original_input_sha256','crossing_free_routing']) and ((x['layer_optimization']!=y['layer_optimization'] and x['catalog_sha256']==y['catalog_sha256'] and x['geometric_optimization']==y['geometric_optimization']) if what=='layer'else (x['layer_optimization']==y['layer_optimization']and x['labels_sha256']==y['labels_sha256'] and x['geometric_optimization']!=y['geometric_optimization'] and x['catalog_sha256']!=y['catalog_sha256']))
+     ok=all(control.values())and all(all(r.values()) for r in tests)
+-    write(reports/'fairness.json',dict(pass_all=ok,groups=dict(zip([x[0]for x in cfg['groups']],tests)),comparisons=control))
++    watch=[]
++    for t in times:
++        elapsed=t['solver_runtime_s'];host=t['including_process_exit_s'];limit=cfg['wall_limit_s']
++        watch.append(dict(group=t['group'],cap_s=limit,final_after_snapshot_s=elapsed,including_process_exit_s=host,exit_and_notification_s=host-elapsed,overhead_beyond_cap_s=max(0,host-limit),solver_within_cap=elapsed<=limit,original_host_and_solver_check=host<=limit and elapsed<=limit))
++    export('Timing_Audit',watch)
++    write(reports/'fairness.json',dict(pass_all=ok,scope='routing and written solution through final checkpoint inclusive',groups=dict(zip([x[0]for x in cfg['groups']],tests)),comparisons=control,host_exit_diagnostics=watch,all_host_exits_under_cap=all(x['original_host_and_solver_check'] for x in watch)))
+     for name,items in [('Fig5b',data),('Module_Switches',mods),('Validation_Summary',flat(valid)),('Structure_Counts',flat(det)),('Stage_Times',times),('Convergence_History',flat(hist))]:
+         export(name,list(items))
+     table(out/'Channel_Status.csv',flat(channels))

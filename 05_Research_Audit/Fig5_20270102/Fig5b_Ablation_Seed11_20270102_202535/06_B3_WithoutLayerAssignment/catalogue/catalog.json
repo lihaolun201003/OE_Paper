@@ -1,0 +1,35 @@
+{
+  "sha256": "175767215a1d27fb4c31295c61a7d5b7da11ac9242d1d54f35d360fb08801bb4",
+  "plans_sha256": "561919cc9e53c9482559c9e9b0dc98c9d2ba8a995fdc31bf0604046468caa5ed",
+  "input_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "features": {
+    "special": true,
+    "regular_slots": 32,
+    "short_slots": 10,
+    "spatial_steps": [
+      -1,
+      1,
+      -2,
+      2,
+      -4,
+      4,
+      -6,
+      6,
+      -8,
+      8,
+      -9,
+      9
+    ],
+    "seed": 11
+  },
+  "generation_s": 3.8231432999891695,
+  "by_family": {
+    "ordinary": 30660,
+    "short_s": 6139,
+    "skew_turn": 4800,
+    "unused": 0,
+    "variable_radius": 4104
+  },
+  "options": 45703,
+  "locked": 0
+}

@@ -1,0 +1,9 @@
+
+Algorithm : SHA256
+Hash      : 2E44AF5BBF7A72EF8CBDAE370284687C95D65A19AFFA469D2AD0364D905B8E84
+Path      : C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\zig.exe
+
+Algorithm : SHA256
+Hash      : 2E44AF5BBF7A72EF8CBDAE370284687C95D65A19AFFA469D2AD0364D905B8E84
+Path      : C:\Users\lihao\AppData\Local\Temp\zero_1024_build\ziglang\zig.exe
+

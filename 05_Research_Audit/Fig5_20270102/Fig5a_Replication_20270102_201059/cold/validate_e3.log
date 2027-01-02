@@ -1,0 +1,40 @@
+20:20:54 [20h-nonc4] [select] candidates: [{"name": "E3_family_pure_sa_seed11", "exp_dir": "C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\cold\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E3_family_pure_sa_seed11", "routes": 1024, "failed": 0, "crossings": 3275, "crossing_pairs": 2774}]
+20:21:29 [20h-nonc4] [validate] validation_pass=True geometry_pass=True contract_pass=True violations=0 crossings=3275
+20:21:29 [20h-nonc4] [select] E3_family_pure_sa_seed11: routed=1024 crossings=3275 validation_pass=True
+20:21:29 [20h-nonc4] [select] ACCEPTED E3_family_pure_sa_seed11 -> C:\Users\lihao\Fig5a_Replication_20270102_201059\cold\experiments\COLD_START_20_HEIGHT_1024\04_initial_3d_and_e5_repair\nonc4_programme\E5_joint_repair_final (crossings=3275)
+{
+ "command": "select",
+ "elapsed_s": 35.8,
+ "result": {
+  "schema": "coldstart20_nonc4_selection_v1",
+  "profile": "20_height_raised",
+  "min_routed": 1024,
+  "candidates": [
+   {
+    "name": "E3_family_pure_sa_seed11",
+    "exp_dir": "C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\cold\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E3_family_pure_sa_seed11",
+    "routes": 1024,
+    "failed": 0,
+    "crossings": 3275,
+    "crossing_pairs": 2774,
+    "validation_pass": true,
+    "geometry_pass": true,
+    "contract_pass": true
+   }
+  ],
+  "chosen": {
+   "name": "E3_family_pure_sa_seed11",
+   "exp_dir": "C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\cold\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E3_family_pure_sa_seed11",
+   "routes": 1024,
+   "failed": 0,
+   "crossings": 3275,
+   "crossing_pairs": 2774,
+   "validation_pass": true,
+   "geometry_pass": true,
+   "contract_pass": true
+  },
+  "accepted_dir": "C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\cold\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E5_joint_repair_final",
+  "accepted_routes_sha256": "fdbfd2bedf9ad7040822c6da4fddbd7a6df8ea129e9ff6b0e19cdb12ab94008b",
+  "accepted_crossings": 3275
+ }
+}

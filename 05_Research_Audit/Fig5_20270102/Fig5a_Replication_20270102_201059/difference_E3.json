@@ -1,0 +1,24 @@
+{
+  "archived_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E5_joint_repair_final\\routes_l3d.json",
+  "archived_sha256": "9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877",
+  "regenerated_file": "cold\\experiments\\COLD_START_20_HEIGHT_1024\\04_initial_3d_and_e5_repair\\nonc4_programme\\E3_family_pure_sa_seed11\\routes_l3d.json",
+  "regenerated_sha256": "fdbfd2bedf9ad7040822c6da4fddbd7a6df8ea129e9ff6b0e19cdb12ab94008b",
+  "raw_equal": false,
+  "identical_route_records": 1024,
+  "identical_parts": 1024,
+  "centerlines_at_1e_9": 1024,
+  "maximum_field_error": 0,
+  "file_metadata_discrepancies": 2,
+  "file_metadata_examples": [
+    {
+      "path": "/joint_repair_history/0/seconds",
+      "archived": "5.502",
+      "regenerated": "4.353"
+    },
+    {
+      "path": "/layer_stack/baseline_run_dir",
+      "archived": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OpticalWaveguideRouter2D\\outputs\\manual_c4_new_connectivity\\FANOUT_FIRST_Z2_MANUAL_VERIFIED_1024",
+      "regenerated": "C:\\Users\\lihao\\Fig5a_Replication_20270102_201059\\cold\\outputs\\manual_c4_new_connectivity\\FANOUT_FIRST_Z2_MANUAL_VERIFIED_1024"
+    }
+  ]
+}

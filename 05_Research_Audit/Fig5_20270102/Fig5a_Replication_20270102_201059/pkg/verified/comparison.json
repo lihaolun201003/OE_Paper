@@ -1,0 +1,62 @@
+[
+  {
+    "layout": "C4",
+    "events": 12338,
+    "unique_pairs": 10133,
+    "matching_channels": 1024,
+    "matching_layers": 20,
+    "max_route_length_delta_mm": 5.000003966415534e-09,
+    "max_event_coordinate_delta_mm": 3.03543989777123e-14,
+    "max_event_angle_delta_deg": 1.1209664307898493e-09,
+    "raw_sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+    "paper_sha_agrees": true
+  },
+  {
+    "layout": "E3",
+    "events": 3275,
+    "unique_pairs": 2774,
+    "matching_channels": 1024,
+    "matching_layers": 20,
+    "max_route_length_delta_mm": 5.000003966415534e-09,
+    "max_event_coordinate_delta_mm": 4.0194366942304644e-14,
+    "max_event_angle_delta_deg": 6.66489086142974e-12,
+    "raw_sha256": "9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877",
+    "paper_sha_agrees": true
+  },
+  {
+    "layout": "V2",
+    "events": 1266,
+    "unique_pairs": 1214,
+    "matching_channels": 1024,
+    "matching_layers": 20,
+    "max_route_length_delta_mm": 5.000003966415534e-09,
+    "max_event_coordinate_delta_mm": 3.1776437161565096e-14,
+    "max_event_angle_delta_deg": 2.1174173525650986e-12,
+    "raw_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+    "paper_sha_agrees": true
+  },
+  {
+    "layout": "Z8204",
+    "events": 0,
+    "unique_pairs": 0,
+    "matching_channels": 1024,
+    "matching_layers": 20,
+    "max_route_length_delta_mm": 5.000003966415534e-09,
+    "max_event_coordinate_delta_mm": null,
+    "max_event_angle_delta_deg": null,
+    "raw_sha256": "d9b7b2634fe4d697783477807e6700051a7ea502e49bb709c8330f3daf43bd5a",
+    "paper_sha_agrees": false
+  },
+  {
+    "layout": "G4",
+    "events": 1283,
+    "unique_pairs": 1221,
+    "matching_channels": 1024,
+    "matching_layers": 20,
+    "max_route_length_delta_mm": 5.000003966415534e-09,
+    "max_event_coordinate_delta_mm": 2.929642751054232e-14,
+    "max_event_angle_delta_deg": 6.66489086142974e-12,
+    "raw_sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+    "paper_sha_agrees": true
+  }
+]

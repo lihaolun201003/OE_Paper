@@ -1,0 +1,5 @@
+[{'id': 'V2_multi_radius_s1', 'name': 'V2_multi_radius seed1', 'config': {'mode': 'best_effort', 'budget': 90, 'pool': 16, 'polish_rounds': 1, 'policy': 'v2', 'radii_mm': [15.0, 17.5, 20.0, 22.5, 25.0, 30.0, 40.0, 50.0]}, 'seed': 1}]
+[E2] 1 jobs
+[V2_multi_radius_s1] routed=1110 failed=0 crossings=1267 len=148924.9 radii=15.0,17.5,20.0,22.5,25.0,30.0,40.0,50.0
+[repair] round 0: 0 bodies violate the frozen 3D clearance / same-plane rules
+[repair] V2_multi_radius_s1 -> crossings 1267, remaining unrouted 0

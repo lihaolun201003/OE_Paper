@@ -1,0 +1,205 @@
+20:19:10 [20h-nonc4] [E3] from-scratch simulated annealing: seed=11 order=route_id counts={'planes': {'Z1V': 2, 'Z1H': 3, 'Z2_NE': 2, 'Z2_SE': 2, 'Z2_NW': 1, 'Z2_SW': 2}}
+20:19:11 [20h-nonc4] [partition] k=2 intra=392 sizes={0: 66, 1: 62}
+20:19:13 [20h-nonc4] [partition] k=3 intra=134 sizes={0: 40, 1: 41, 2: 47}
+20:19:14 [20h-nonc4] [partition] k=2 intra=246 sizes={0: 50, 1: 50}
+20:19:16 [20h-nonc4] [partition] k=2 intra=246 sizes={0: 50, 1: 50}
+20:19:18 [20h-nonc4] [partition] k=2 intra=246 sizes={0: 50, 1: 50}
+20:19:18 [20h-nonc4] [A] experiment=E3_family_pure_sa_seed11 rows=1024 manual=368 direct=91 per_plane={'2': 64, '3': 64, '4': 64, '5': 64, '6': 66, '7': 62, '8': 47, '9': 50, '10': 16, '11': 16, '12': 40, '13': 40, '14': 50, '15': 50, '16': 50, '17': 100, '18': 50, '20': 40, '1001': 41, '1002': 50}
+20:19:18 [20h-nonc4] === STAGE B: fanout (R15 S transitions, manual transitions frozen) ===
+20:19:28 [20h-nonc4] [fanout] endpoints=128/1312 routes=64/656 ok=432 failed=0 checks=432 elapsed=9.3s
+20:19:29 [20h-nonc4] [fanout] endpoints=256/1312 routes=128/656 ok=496 failed=0 checks=496 elapsed=10.3s
+20:19:29 [20h-nonc4] [fanout] endpoints=384/1312 routes=192/656 ok=560 failed=0 checks=560 elapsed=11.1s
+20:19:30 [20h-nonc4] [fanout] endpoints=512/1312 routes=256/656 ok=624 failed=0 checks=624 elapsed=11.7s
+20:19:31 [20h-nonc4] [fanout] endpoints=640/1312 routes=320/656 ok=688 failed=0 checks=688 elapsed=12.2s
+20:19:31 [20h-nonc4] [fanout] endpoints=768/1312 routes=384/656 ok=752 failed=0 checks=752 elapsed=12.5s
+20:19:32 [20h-nonc4] [fanout] endpoints=896/1312 routes=448/656 ok=816 failed=0 checks=816 elapsed=13.3s
+20:19:33 [20h-nonc4] [fanout] endpoints=1024/1312 routes=512/656 ok=880 failed=0 checks=880 elapsed=14.2s
+20:19:33 [20h-nonc4] [fanout] endpoints=1152/1312 routes=576/656 ok=944 failed=0 checks=944 elapsed=14.9s
+20:19:34 [20h-nonc4] [fanout] endpoints=1280/1312 routes=640/656 ok=1008 failed=0 checks=1008 elapsed=15.3s
+20:19:34 [20h-nonc4] [fanout] endpoints=1312/1312 routes=656/656 ok=1024 failed=0 checks=1024 elapsed=15.3s
+20:19:52 [20h-nonc4] [B] fanout done: selected=1024 failures=0 transitions=1866 direct_endpoints=182 validation_ok=True
+20:19:52 [20h-nonc4] [B] fanout done: selected=1024 failures=0 fixed_manual=368 fixed_conflicts=0 transitions=1866 validation_ok=True (33.2s)
+20:19:52 [20h-nonc4] === STAGE C/D iteration 1/2 ===
+20:19:53 [20h-nonc4] [layer2d] routing layer L2 (z=-0.33 mm) tasks=0 obstacles=14464 initial=64
+20:19:53 [20h-nonc4] [layer2d] L2 first pass: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] L2: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] routing layer L3 (z=-0.28 mm) tasks=0 obstacles=26752 initial=64
+20:19:53 [20h-nonc4] [layer2d] L3 first pass: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] L3: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] routing layer L4 (z=-0.23 mm) tasks=0 obstacles=35072 initial=64
+20:19:53 [20h-nonc4] [layer2d] L4 first pass: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] L4: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] routing layer L5 (z=-0.17 mm) tasks=0 obstacles=42272 initial=64
+20:19:53 [20h-nonc4] [layer2d] L5 first pass: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] L5: routed=0/0 failed=0 (0.0s)
+20:19:53 [20h-nonc4] [layer2d] routing layer L6 (z=-0.12 mm) tasks=66 obstacles=50056
+20:19:54 [20h-nonc4] [layer2d] L6 first pass: routed=66/66 failed=0 (0.4s)
+20:19:54 [20h-nonc4] [layer2d] L6: routed=66/66 failed=0 (0.4s)
+20:19:54 [20h-nonc4] [layer2d] routing layer L7 (z=-0.07 mm) tasks=62 obstacles=62320
+20:19:54 [20h-nonc4] [layer2d] L7 first pass: routed=62/62 failed=0 (0.3s)
+20:19:54 [20h-nonc4] [layer2d] L7: routed=62/62 failed=0 (0.3s)
+20:19:54 [20h-nonc4] [layer2d] routing layer L8 (z=+0.07 mm) tasks=47 obstacles=45802
+20:19:54 [20h-nonc4] [layer2d] L8 first pass: routed=47/47 failed=0 (0.3s)
+20:19:54 [20h-nonc4] [layer2d] L8: routed=47/47 failed=0 (0.3s)
+20:19:54 [20h-nonc4] [layer2d] routing layer L9 (z=+0.12 mm) tasks=50 obstacles=12308
+20:19:55 [20h-nonc4] [layer2d] L9 first pass: routed=50/50 failed=0 (0.1s)
+20:19:55 [20h-nonc4] [layer2d] L9: routed=50/50 failed=0 (0.1s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L10 (z=+0.17 mm) tasks=0 obstacles=13216 initial=16
+20:19:55 [20h-nonc4] [layer2d] L10 first pass: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] L10: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L11 (z=+0.23 mm) tasks=0 obstacles=15160 initial=16
+20:19:55 [20h-nonc4] [layer2d] L11 first pass: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] L11: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L12 (z=+0.28 mm) tasks=0 obstacles=19344 initial=40
+20:19:55 [20h-nonc4] [layer2d] L12 first pass: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] L12: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L13 (z=+0.33 mm) tasks=0 obstacles=26060 initial=40
+20:19:55 [20h-nonc4] [layer2d] L13 first pass: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] L13: routed=0/0 failed=0 (0.0s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L14 (z=+0.38 mm) tasks=50 obstacles=33400
+20:19:55 [20h-nonc4] [layer2d] L14 first pass: routed=50/50 failed=0 (0.2s)
+20:19:55 [20h-nonc4] [layer2d] L14: routed=50/50 failed=0 (0.2s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L15 (z=+0.42 mm) tasks=50 obstacles=44696
+20:19:55 [20h-nonc4] [layer2d] L15 first pass: routed=50/50 failed=0 (0.1s)
+20:19:55 [20h-nonc4] [layer2d] L15: routed=50/50 failed=0 (0.1s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L16 (z=+0.47 mm) tasks=50 obstacles=74984
+20:19:55 [20h-nonc4] [layer2d] L16 first pass: routed=50/50 failed=0 (0.2s)
+20:19:55 [20h-nonc4] [layer2d] L16: routed=50/50 failed=0 (0.2s)
+20:19:55 [20h-nonc4] [layer2d] routing layer L17 (z=+0.57 mm) tasks=100 obstacles=54968
+20:19:56 [20h-nonc4] [layer2d] L17 first pass: routed=100/100 failed=0 (0.4s)
+20:19:56 [20h-nonc4] [layer2d] L17: routed=100/100 failed=0 (0.4s)
+20:19:56 [20h-nonc4] [layer2d] routing layer L18 (z=+0.62 mm) tasks=50 obstacles=15600
+20:19:56 [20h-nonc4] [layer2d] L18 first pass: routed=50/50 failed=0 (0.2s)
+20:19:56 [20h-nonc4] [layer2d] L18: routed=50/50 failed=0 (0.2s)
+20:19:56 [20h-nonc4] [layer2d] routing layer L20 (z=-0.03 mm) tasks=40 obstacles=89388
+20:19:57 [20h-nonc4] [layer2d] L20 first pass: routed=40/40 failed=0 (0.3s)
+20:19:57 [20h-nonc4] [layer2d] L20: routed=40/40 failed=0 (0.3s)
+20:19:57 [20h-nonc4] [layer2d] routing layer L1001 (z=+0.03 mm) tasks=41 obstacles=72182 initial=942
+20:19:57 [20h-nonc4] [layer2d] L1001 first pass: routed=41/41 failed=0 (0.3s)
+20:19:57 [20h-nonc4] [layer2d] L1001: routed=41/41 failed=0 (0.3s)
+20:19:57 [20h-nonc4] [layer2d] routing layer L1002 (z=+0.53 mm) tasks=50 obstacles=72984 initial=924
+20:19:57 [20h-nonc4] [layer2d] L1002 first pass: routed=50/50 failed=0 (0.2s)
+20:19:57 [20h-nonc4] [layer2d] L1002: routed=50/50 failed=0 (0.2s)
+20:19:57 [20h-nonc4] [layer2d] all layers: routed=656/656 failed=0 (4.4s)
+20:19:57 [20h-nonc4] [layer2d] planes=20 routed=656 failed=0 (4.4s, seed=0, budget=600)
+20:20:23 [20h-nonc4] [C/D] iteration 1: 2d=656 assembled=1024 world_valid=1024 violations=0 assembly_failures=0
+20:20:23 [20h-nonc4] [checkpoint] best solution: 1024 routes, 0 violations
+20:20:23 [20h-nonc4] [C/D] all 1024 routes valid
+20:20:24 [20h-nonc4] [final] wrote routes_l3d.json: routed=1024 failed=0
+20:20:53 [20h-nonc4] [final] crossings=3275 pairs=2774 world_violations=0
+20:20:53 [20h-nonc4] [E3] seed=11: routed=1024 failed=0 crossings=3275
+{
+ "command": "e3",
+ "elapsed_s": 103.8,
+ "result": {
+  "schema": "coldstart20_nonc4_e3_v1",
+  "profile": "20_height_raised",
+  "experiment": "E3_family_pure_sa_seed11",
+  "seed": 11,
+  "order": "route_id",
+  "allocation": {
+   "Z1V": [
+    6,
+    7
+   ],
+   "Z1H": [
+    20,
+    1001,
+    8
+   ],
+   "Z2_NE": [
+    9,
+    14
+   ],
+   "Z2_SE": [
+    15,
+    16
+   ],
+   "Z2_NW": [
+    17
+   ],
+   "Z2_SW": [
+    18,
+    1002
+   ]
+  },
+  "plan_predicted_crossings": 2273,
+  "plan_families": {
+   "Z1V": {
+    "planes": [
+     6,
+     7
+    ],
+    "predicted_intra": 392,
+    "sizes": {
+     "0": 66,
+     "1": 62
+    }
+   },
+   "Z1H": {
+    "planes": [
+     20,
+     1001,
+     8
+    ],
+    "predicted_intra": 134,
+    "sizes": {
+     "0": 40,
+     "1": 41,
+     "2": 47
+    }
+   },
+   "Z2_NE": {
+    "planes": [
+     9,
+     14
+    ],
+    "predicted_intra": 246,
+    "sizes": {
+     "0": 50,
+     "1": 50
+    }
+   },
+   "Z2_SE": {
+    "planes": [
+     15,
+     16
+    ],
+    "predicted_intra": 246,
+    "sizes": {
+     "0": 50,
+     "1": 50
+    }
+   },
+   "Z2_NW": {
+    "planes": [
+     17
+    ],
+    "predicted_intra": 1009,
+    "sizes": {
+     "0": 100
+    }
+   },
+   "Z2_SW": {
+    "planes": [
+     18,
+     1002
+    ],
+    "predicted_intra": 246,
+    "sizes": {
+     "0": 50,
+     "1": 50
+    }
+   }
+  },
+  "routes": 1024,
+  "failed": 0,
+  "crossing": {
+   "crossings": 3275,
+   "crossing_pairs": 2774,
+   "routed": 1024,
+   "failed": 0
+  },
+  "elapsed_s": 31.78
+ }
+}

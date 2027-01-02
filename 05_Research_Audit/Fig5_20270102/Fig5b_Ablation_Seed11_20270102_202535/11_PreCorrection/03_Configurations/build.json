@@ -1,0 +1,8 @@
+{
+  "ZigSHA256": "2E44AF5BBF7A72EF8CBDAE370284687C95D65A19AFFA469D2AD0364D905B8E84",
+  "Path": "C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\_build\\zig.exe",
+  "ZigLib": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\lib",
+  "ZigVersion": "0.13.0",
+  "KernelSHA256": "A2A149005EFE02AD6C9E34B06A4084354AFB6565BB8328E821864DA32AEE902D",
+  "Command": "zig c++ -O3 -DNDEBUG -std=c++17 -Wall -Wextra 02_Router/kernel.cpp -o 02_Router/router.exe"
+}

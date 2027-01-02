@@ -1,0 +1,121 @@
+{
+  "schema": "vbr_validation_v1",
+  "label": "current",
+  "routes_file": "@work/vbr_trial/trial_results/V2_multi_radius_s1/routes_l3d_repaired.json",
+  "routes_sha256": "c663055d22f6d7e295034d16f6a36e41ecf63ac0498d4059980a852e41198a5b",
+  "theta_min_deg": 5.0,
+  "frozen_contract": {
+    "interfaces": {
+      "z1": 0.025,
+      "z2": 0.525
+    },
+    "body_plane_count": 18,
+    "board_mm": 150.0,
+    "width_mm": 0.05,
+    "edge_gap_mm": 0.03,
+    "min_3d_clearance_mm": 0.05,
+    "min_bend_radius_mm": 15.0,
+    "min_layer_pitch_mm": 0.05
+  },
+  "checks": {
+    "c1_connections": {
+      "checks": 1024,
+      "routes": 1024,
+      "violations": [],
+      "pass": true
+    },
+    "c2_port_positions": {
+      "checks": 2048,
+      "violations": [],
+      "pass": true
+    },
+    "c3_port_directions": {
+      "checks": 2048,
+      "violations": [],
+      "pass": true
+    },
+    "c4_min_bend_radius": {
+      "checks": 3750,
+      "violations": [],
+      "radius_histogram": {
+        "15.0": 3161,
+        "17.5": 145,
+        "20.0": 62,
+        "22.5": 65,
+        "25.0": 224,
+        "30.0": 19,
+        "40.0": 15,
+        "50.0": 59
+      },
+      "min_radius_mm": 15.0,
+      "pass": true
+    },
+    "c5_continuity": {
+      "checks": 8873,
+      "violations": [],
+      "pass": true
+    },
+    "c6_min_3d_clearance": {
+      "checks": 8071215,
+      "sampled_points": 8071215,
+      "sample_step_mm": 0.02,
+      "min_distance_mm": 0.05000000000001927,
+      "violations": [],
+      "violation_count": 0,
+      "pass": true
+    },
+    "c7_layer_pitch": {
+      "checks": 19,
+      "levels": 20,
+      "min_pitch_mm": 0.04999999999999993,
+      "distinct_levels": 20,
+      "unexpected_levels": [],
+      "violations": [],
+      "pass": true
+    },
+    "c8_collision": {
+      "checks": 29859,
+      "collisions": [],
+      "collision_count": 0,
+      "self_intersections": [],
+      "self_intersection_count": 0,
+      "crossings": 1267,
+      "crossing_pairs": 1215,
+      "pass": true
+    },
+    "c9_board": {
+      "checks": 1024,
+      "violations": [],
+      "pass": true
+    },
+    "c10_lift_structure": {
+      "checks": 1024,
+      "violations": [],
+      "pass": true
+    },
+    "c11_crossing_angle": {
+      "theta_min_deg": 5.0,
+      "crossings": 1267,
+      "min_angle_deg": 5.70214845965408,
+      "n_below_theta": 0,
+      "violations": [],
+      "pass": true
+    }
+  },
+  "summary": {
+    "checks_total": 11,
+    "checks_passed": 11,
+    "violation_count": 0,
+    "same_plane_crossings": 1267,
+    "same_plane_crossing_pairs": 1215,
+    "min_crossing_angle_deg": 5.70214845965408,
+    "min_3d_clearance_mm": 0.05000000000001927,
+    "min_bend_radius_mm": 15.0
+  },
+  "supplementary_pass": true,
+  "frozen_project_validator": {
+    "skipped": true
+  },
+  "frozen_validator_pass": null,
+  "minutes": 1.72
+}

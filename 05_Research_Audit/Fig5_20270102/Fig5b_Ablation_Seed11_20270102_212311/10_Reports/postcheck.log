@@ -1,0 +1,24 @@
+{'group': 'B1', 'stage': 'best_diagnostic', 'iteration': 151, 'sweep_s': '207.293173599988', 'native_pairs': 639, 'affected': 527, 'uncontested': 497, 'real_events': 204, 'real_pairs': 204, 'clearance_failing_pairs': 387, 'clearance_only_pairs': 183, 'native_only_pairs': 252, 'verified_violations': 438, 'board_pass': False}
+{'group': 'B1', 'stage': 'terminal_all', 'iteration': 760, 'sweep_s': '1126.57886380001', 'native_pairs': 1506, 'affected': 767, 'uncontested': 257, 'real_events': 496, 'real_pairs': 492, 'clearance_failing_pairs': 1002, 'clearance_only_pairs': 510, 'native_only_pairs': 504, 'verified_violations': 1140, 'board_pass': False}
+{'group': 'B2', 'stage': 'best_diagnostic', 'iteration': 233, 'sweep_s': '275.973898299999', 'native_pairs': 613, 'affected': 541, 'uncontested': 483, 'real_events': 194, 'real_pairs': 193, 'clearance_failing_pairs': 367, 'clearance_only_pairs': 174, 'native_only_pairs': 246, 'verified_violations': 407, 'board_pass': False}
+{'group': 'B2', 'stage': 'terminal_all', 'iteration': 760, 'sweep_s': '886.621430600004', 'native_pairs': 1583, 'affected': 798, 'uncontested': 226, 'real_events': 529, 'real_pairs': 522, 'clearance_failing_pairs': 1092, 'clearance_only_pairs': 570, 'native_only_pairs': 491, 'verified_violations': 1238, 'board_pass': False}
+{'group': 'B3', 'stage': 'best_diagnostic', 'iteration': 265, 'sweep_s': '111.932839999994', 'native_pairs': 35, 'affected': 58, 'uncontested': 966, 'real_events': 7, 'real_pairs': 7, 'clearance_failing_pairs': 19, 'clearance_only_pairs': 12, 'native_only_pairs': 16, 'verified_violations': 22, 'board_pass': False}
+{'group': 'B3', 'stage': 'terminal_all', 'iteration': 760, 'sweep_s': '288.186828199978', 'native_pairs': 168, 'affected': 231, 'uncontested': 793, 'real_events': 44, 'real_pairs': 44, 'clearance_failing_pairs': 98, 'clearance_only_pairs': 54, 'native_only_pairs': 70, 'verified_violations': 114, 'board_pass': False}
+{'group': 'B4', 'stage': 'best_diagnostic', 'iteration': 536, 'sweep_s': '174.165692400013', 'native_pairs': 8, 'affected': 16, 'uncontested': 1008, 'real_events': 4, 'real_pairs': 4, 'clearance_failing_pairs': 6, 'clearance_only_pairs': 2, 'native_only_pairs': 2, 'verified_violations': 10, 'board_pass': False}
+{'group': 'B4', 'stage': 'terminal_all', 'iteration': 760, 'sweep_s': '247.225736599998', 'native_pairs': 92, 'affected': 139, 'uncontested': 885, 'real_events': 20, 'real_pairs': 20, 'clearance_failing_pairs': 53, 'clearance_only_pairs': 33, 'native_only_pairs': 39, 'verified_violations': 58, 'board_pass': False}
+channel validation and log audit passed 4096 1935
+{'relation': 'all', 'total': 1024, 'same_initial_level': 599, 'matched_by_catalogue': 453, 'same_selected_path': 226, 'same_level_and_path': 124}
+{'relation': 'same', 'total': 368, 'same_initial_level': 323, 'matched_by_catalogue': 21, 'same_selected_path': 16, 'same_level_and_path': 9}
+{'relation': 'opposite', 'total': 256, 'same_initial_level': 38, 'matched_by_catalogue': 32, 'same_selected_path': 32, 'same_level_and_path': 10}
+{'relation': 'adjacent', 'total': 400, 'same_initial_level': 238, 'matched_by_catalogue': 400, 'same_selected_path': 178, 'same_level_and_path': 105}
+{'iteration': 0, 'A_native_pairs': 3534, 'A_cells': 12661, 'B1_native_pairs': 4216, 'B2_native_pairs': 5939, 'B3_native_pairs': 2482, 'B4_native_pairs': 4079}
+{'iteration': 50, 'A_native_pairs': 89, 'A_cells': 236, 'B1_native_pairs': 1062, 'B2_native_pairs': 914, 'B3_native_pairs': 215, 'B4_native_pairs': 261}
+{'iteration': 100, 'A_native_pairs': 68, 'A_cells': 154, 'B1_native_pairs': 866, 'B2_native_pairs': 826, 'B3_native_pairs': 140, 'B4_native_pairs': 147}
+{'iteration': 200, 'A_native_pairs': 18, 'A_cells': 36, 'B1_native_pairs': 783, 'B2_native_pairs': 733, 'B3_native_pairs': 58, 'B4_native_pairs': 63}
+{'iteration': 300, 'A_native_pairs': 18, 'A_cells': 28, 'B1_native_pairs': 798, 'B2_native_pairs': 743, 'B3_native_pairs': 81, 'B4_native_pairs': 41}
+{'iteration': 400, 'A_native_pairs': 14, 'A_cells': 32, 'B1_native_pairs': 961, 'B2_native_pairs': 1077, 'B3_native_pairs': 120, 'B4_native_pairs': 32}
+{'iteration': 462, 'A_native_pairs': 0, 'A_cells': 0, 'B1_native_pairs': 953, 'B2_native_pairs': 1113, 'B3_native_pairs': 95, 'B4_native_pairs': 23}
+{'iteration': 536, 'A_native_pairs': None, 'A_cells': None, 'B1_native_pairs': 1260, 'B2_native_pairs': 1272, 'B3_native_pairs': 151, 'B4_native_pairs': 8}
+{'iteration': 760, 'A_native_pairs': None, 'A_cells': None, 'B1_native_pairs': 1506, 'B2_native_pairs': 1583, 'B3_native_pairs': 168, 'B4_native_pairs': 92}
+changed projections when layer enabled 293
+native overlap 0 []

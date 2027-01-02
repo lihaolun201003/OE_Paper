@@ -1,0 +1,5 @@
+﻿layout,strategy,channels,same_height_crossings,unordered_pairs,transitions,length_m,reduction_vs_previous_displayed_pct
+C4,Baseline,1024,12338,10133,1848,157.368794636,
+E3,Direction-aware layer assignment,1024,3275,2774,1866,157.448208935,73.45598963
+V2,Geometric routing optimization,1024,1266,1214,1950,155.054227597,61.34351145
+Z8204,Crossing-free 3D routing,1024,0,0,8204,157.45728927,100.0

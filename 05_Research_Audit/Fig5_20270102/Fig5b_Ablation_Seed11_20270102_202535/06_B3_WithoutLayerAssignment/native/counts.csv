@@ -1,0 +1,2 @@
+routed,calls,ordinary_dp,spatial_dp,accepted,soft_hits,multi_attempted,multi_committed,rolled_back,ejected,fixed_installs,recovery_entries,evaluated0,evaluated1,evaluated2,evaluated3,evaluated4,feasible_or_soft0,feasible_or_soft1,feasible_or_soft2,feasible_or_soft3,feasible_or_soft4,installed0,installed1,installed2,installed3,installed4,retained0,retained1,retained2,retained3,retained4,mode0,mode1,mode2,mode3,mode4
+805,72853,72122,731,313,3018,853,121,732,2002,0,0,39609,15461,731,0,17052,14098,5660,192,0,6112,1929,833,7,0,681,438,175,3,0,189,72853,0,0,0,0

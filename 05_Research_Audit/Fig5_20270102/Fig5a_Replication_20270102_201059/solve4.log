@@ -1,0 +1,221 @@
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1.c:537:1: warning: redeclaration of '_Unwind_DeleteException' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  537 | _Unwind_DeleteException(_Unwind_Exception *exception_object) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:63:13: note: previous declaration is here
+   63 | extern void _Unwind_DeleteException(_Unwind_Exception *exception_object);
+      |             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1.c:547:1: warning: redeclaration of '_Unwind_GetGR' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  547 | _Unwind_GetGR(struct _Unwind_Context *context, int index) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:66:18: note: previous declaration is here
+   66 | extern uintptr_t _Unwind_GetGR(struct _Unwind_Context *context, int index);
+      |                  ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1.c:557:24: warning: redeclaration of '_Unwind_SetGR' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  557 | _LIBUNWIND_EXPORT void _Unwind_SetGR(struct _Unwind_Context *context, int index,
+      |                        ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:67:13: note: previous declaration is here
+   67 | extern void _Unwind_SetGR(struct _Unwind_Context *context, int index,
+      |             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1.c:567:29: warning: redeclaration of '_Unwind_GetIP' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  567 | _LIBUNWIND_EXPORT uintptr_t _Unwind_GetIP(struct _Unwind_Context *context) {
+      |                             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:69:18: note: previous declaration is here
+   69 | extern uintptr_t _Unwind_GetIP(struct _Unwind_Context *context);
+      |                  ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1.c:579:24: warning: redeclaration of '_Unwind_SetIP' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  579 | _LIBUNWIND_EXPORT void _Unwind_SetIP(struct _Unwind_Context *context,
+      |                        ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:70:13: note: previous declaration is here
+   70 | extern void _Unwind_SetIP(struct _Unwind_Context *, uintptr_t new_value);
+      |             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:41:1: warning: redeclaration of '_Unwind_Resume_or_Rethrow' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   41 | _Unwind_Resume_or_Rethrow(_Unwind_Exception *exception_object) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:107:5: note: previous declaration is here
+  107 |     _Unwind_Resume_or_Rethrow(_Unwind_Exception *exception_object);
+      |     ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:65:1: warning: redeclaration of '_Unwind_GetDataRelBase' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   65 | _Unwind_GetDataRelBase(struct _Unwind_Context *context) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:164:18: note: previous declaration is here
+  164 | extern uintptr_t _Unwind_GetDataRelBase(struct _Unwind_Context *context)
+      |                  ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:78:1: warning: redeclaration of '_Unwind_GetTextRelBase' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   78 | _Unwind_GetTextRelBase(struct _Unwind_Context *context) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:166:18: note: previous declaration is here
+  166 | extern uintptr_t _Unwind_GetTextRelBase(struct _Unwind_Context *context)
+      |                  ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:87:25: warning: redeclaration of '_Unwind_FindEnclosingFunction' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   87 | _LIBUNWIND_EXPORT void *_Unwind_FindEnclosingFunction(void *pc) {
+      |                         ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:160:14: note: previous declaration is here
+  160 | extern void *_Unwind_FindEnclosingFunction(void *pc);
+      |              ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:133:1: warning: redeclaration of '_Unwind_Backtrace' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  133 | _Unwind_Backtrace(_Unwind_Trace_Fn callback, void *ref) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:115:28: note: previous declaration is here
+  115 | extern _Unwind_Reason_Code _Unwind_Backtrace(_Unwind_Trace_Fn, void *);
+      |                            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:212:31: warning: redeclaration of '_Unwind_Find_FDE' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  212 | _LIBUNWIND_EXPORT const void *_Unwind_Find_FDE(const void *pc,
+      |                               ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:152:20: note: previous declaration is here
+  152 | extern const void *_Unwind_Find_FDE(const void *pc, struct dwarf_eh_bases *);
+      |                    ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:233:29: warning: redeclaration of '_Unwind_GetCFA' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  233 | _LIBUNWIND_EXPORT uintptr_t _Unwind_GetCFA(struct _Unwind_Context *context) {
+      |                             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:120:18: note: previous declaration is here
+  120 | extern uintptr_t _Unwind_GetCFA(struct _Unwind_Context *);
+      |                  ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\UnwindLevel1-gcc-ext.c:246:29: warning: redeclaration of '_Unwind_GetIPInfo' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  246 | _LIBUNWIND_EXPORT uintptr_t _Unwind_GetIPInfo(struct _Unwind_Context *context,
+      |                             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:129:18: note: previous declaration is here
+  129 | extern uintptr_t _Unwind_GetIPInfo(struct _Unwind_Context *context,
+      |                  ^
+5 warnings generated.
+8 warnings generated.
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:59:1: warning: redeclaration of '_GCC_specific_handler' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   59 | _GCC_specific_handler(PEXCEPTION_RECORD ms_exc, PVOID frame, PCONTEXT ms_ctx,
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:197:30: note: previous declaration is here
+  197 | extern EXCEPTION_DISPOSITION _GCC_specific_handler(EXCEPTION_RECORD *exc,
+      |                              ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:38:36: warning: redeclaration of 'unw_local_addr_space' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   38 | _LIBUNWIND_EXPORT unw_addr_space_t unw_local_addr_space =
+      |                                    ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:134:25: note: previous declaration is here
+  134 | extern unw_addr_space_t unw_local_addr_space;
+      |                         ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:95:41: warning: redeclaration of 'unw_init_local' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+   95 | _LIBUNWIND_WEAK_ALIAS(__unw_init_local, unw_init_local)
+      |                                         ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:110:12: note: previous declaration is here
+  110 | extern int unw_init_local(unw_cursor_t *, unw_context_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:110:38: warning: redeclaration of 'unw_get_reg' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  110 | _LIBUNWIND_WEAK_ALIAS(__unw_get_reg, unw_get_reg)
+      |                                      ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:112:12: note: previous declaration is here
+  112 | extern int unw_get_reg(unw_cursor_t *, unw_regnum_t, unw_word_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:142:38: warning: redeclaration of 'unw_set_reg' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  142 | _LIBUNWIND_WEAK_ALIAS(__unw_set_reg, unw_set_reg)
+      |                                      ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:114:12: note: previous declaration is here
+  114 | extern int unw_set_reg(unw_cursor_t *, unw_regnum_t, unw_word_t) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:157:40: warning: redeclaration of 'unw_get_fpreg' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  157 | _LIBUNWIND_WEAK_ALIAS(__unw_get_fpreg, unw_get_fpreg)
+      |                                        ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:113:12: note: previous declaration is here
+  113 | extern int unw_get_fpreg(unw_cursor_t *, unw_regnum_t, unw_fpreg_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:176:40: warning: redeclaration of 'unw_set_fpreg' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  176 | _LIBUNWIND_WEAK_ALIAS(__unw_set_fpreg, unw_set_fpreg)
+      |                                        ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:115:12: note: previous declaration is here
+  115 | extern int unw_set_fpreg(unw_cursor_t *, unw_regnum_t, unw_fpreg_t)  LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:184:35: warning: redeclaration of 'unw_step' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  184 | _LIBUNWIND_WEAK_ALIAS(__unw_step, unw_step)
+      |                                   ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:111:12: note: previous declaration is here
+  111 | extern int unw_step(unw_cursor_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:206:44: warning: redeclaration of 'unw_get_proc_info' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  206 | _LIBUNWIND_WEAK_ALIAS(__unw_get_proc_info, unw_get_proc_info)
+      |                                            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:128:12: note: previous declaration is here
+  128 | extern int unw_get_proc_info(unw_cursor_t *, unw_proc_info_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:219:37: warning: redeclaration of 'unw_resume' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  219 | _LIBUNWIND_WEAK_ALIAS(__unw_resume, unw_resume)
+      |                                     ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:116:12: note: previous declaration is here
+  116 | extern int unw_resume(unw_cursor_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:232:44: warning: redeclaration of 'unw_get_proc_name' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  232 | _LIBUNWIND_WEAK_ALIAS(__unw_get_proc_name, unw_get_proc_name)
+      |                                            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:131:12: note: previous declaration is here
+  131 | extern int unw_get_proc_name(unw_cursor_t *, char *,C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:352:1 size_t,: unw_ warning: redeclaration of '_Unwind_RaiseException' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  word_t *) LIBUNWI352 | ND_AVAIL;
+      |            ^
+_Unwind_RaiseException(_Unwind_Exception *exception_object) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:60:5: note: previous declaration is here
+   60 |     _Unwind_RaiseException(_Unwind_Exception *exception_object);
+      |     ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:242:39: warning: redeclaration of 'unw_is_fpreg' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  242 | _LIBUNWIND_WEAK_ALIAS(__unw_is_fpreg, unw_is_fpreg)
+      |                                       ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:129:12: note: previous declaration is here
+  129 | extern int unw_is_fpreg(unw_cursor_t *, unw_regnum_t) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:381:1: warning: redeclaration of '_Unwind_Resume' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  381 | _Unwind_Resume(_Unwind_Exception *exception_object) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind_itanium.h:61:13: note: previous declaration is here
+   61 | extern void _Unwind_Resume(_Unwind_Exception *exception_object);
+      |             ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:252:38: warning: redeclaration of 'unw_regname' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  252 | _LIBUNWIND_WEAK_ALIAS(__unw_regname, unw_regname)
+      |                                      ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:127:20: note: previous declaration is here
+  127 | extern const char *unw_regname(unw_cursor_t *, unw_regnum_t) LIBUNWIND_AVAIL;
+      |                    ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\libunwind.cpp:261:46: warning: redeclaration of 'unw_is_signal_frame' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  261 | _LIBUNWIND_WEAK_ALIAS(__unw_is_signal_frame, unw_is_signal_frame)
+      |                                              ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/libunwind.h:130:12: note: previous declaration is here
+  130 | extern int unw_is_signal_frame(unw_cursor_t *) LIBUNWIND_AVAIL;
+      |            ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:420:1: warning: redeclaration of '_Unwind_ForcedUnwind' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  420 | _Unwind_ForcedUnwind(_Unwind_Exception *exception_object,
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:85:5: note: previous declaration is here
+   85 |     _Unwind_ForcedUnwind(_Unwind_Exception *exception_object,
+      |     ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:438:1: warning: redeclaration of '_Unwind_GetLanguageSpecificData' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  438 | _Unwind_GetLanguageSpecificData(struct _Unwind_Context *context) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:78:5: note: previous declaration is here
+   78 |     _Unwind_GetLanguageSpecificData(struct _Unwind_Context *context);
+      |     ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\src\Unwind-seh.cpp:450:1: warning: redeclaration of '_Unwind_GetRegionStart' should not add 'dllexport' attribute [-Wdll-attribute-on-redeclaration]
+  450 | _Unwind_GetRegionStart(struct _Unwind_Context *context) {
+      | ^
+C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\cc\ziglang\lib\libunwind\include/unwind.h:76:18: note: previous declaration is here
+   76 | extern uintptr_t _Unwind_GetRegionStart(struct _Unwind_Context *context);
+      |                  ^
+13 warnings generated.
+6 warnings generated.
+first_zero matches saved schedule: True
+low_loss matches saved schedule: True
+final matches saved schedule: True
+Rebuilt SHA256 be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec matches archive: True
+{"clearance_pass": true, "routes": 1024, "pieces": 39108, "same_plane_required_mm": 0.08, "other_required_mm": 0.05, "guard_mm": 1e-09, "method": "Swept XY boxes, exact half-micrometre monotone Z intervals, adaptive chord separating axes minus both circular sagittas and guard.", "scope": "Distinct routes only. No same-plane crossing exemption. A clearance pass does not check netlist, continuity or self-intersection.", "evidence": "One failing witness per route pair. Tags are [route ID, zero-based part, zero-based primitive or transition half, kind]. Lower bounds refer only to the final subarcs. Unresolved pairs prevent a pass.", "counts": {"xy_box_pairs": 465790, "z_interval_exclusions": 453370, "spatial_tests": 8605, "chord_tests": 19098, "subdivisions": 3339, "same_plane_tests": 3815}, "violation_pairs": 0, "unresolved_pairs": 0, "geometry_sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec", "rules_sha256": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592"}
+{
+  "events": 0,
+  "pairs": 0,
+  "mean_db": 1.2672191642903328,
+  "p95_db": 2.136125148815754,
+  "max_db": 3.0035184344158123,
+  "lift_count": 8204,
+  "lift_db": 0.4983741207774579,
+  "crossing_db": 0.0
+}
+{
+  "validation_pass": true,
+  "zero_crossing_pass": true,
+  "raw_fixed_R15_validator_pass": true,
+  "raw_violation_kinds": {},
+  "independent_crossings": 0,
+  "min_angle_deg": null,
+  "supplementary_11_pass": true
+}
+PASS C:\Users\lihao\Fig5a_Replication_20270102_201059\Znew\result

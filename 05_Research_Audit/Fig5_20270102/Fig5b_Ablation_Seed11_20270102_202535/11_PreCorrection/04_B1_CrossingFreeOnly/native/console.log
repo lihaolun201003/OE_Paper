@@ -1,0 +1,10 @@
+ready 0 calls 0 routed 0 events 0 lifts 0 len 0 accepted 0 joint 0
+pack 0 calls 10960 routed 582 events 0 lifts 2155 len 85813.6 accepted 0 joint 0
+pack 1 calls 22799 routed 646 events 0 lifts 2729 len 97539.6 accepted 0 joint 0
+pack 2 calls 33951 routed 654 events 0 lifts 2913 len 100803 accepted 0 joint 0
+pack 3 calls 45141 routed 658 events 0 lifts 2980 len 100377 accepted 0 joint 0
+pack 4 calls 56916 routed 617 events 0 lifts 2895 len 96026.4 accepted 0 joint 0
+pack 5 calls 69194 routed 613 events 0 lifts 2925 len 96590 accepted 0 joint 0
+timeout 6 calls 69685 routed 612 events 0 lifts 2917 len 96330.8 accepted 0 joint 0
+initial 0 calls 69685 routed 612 events 0 lifts 2917 len 96330.8 accepted 0 joint 0
+final 0 calls 69685 routed 612 events 0 lifts 2917 len 96330.8 accepted 0 joint 0

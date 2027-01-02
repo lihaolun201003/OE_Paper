@@ -1,0 +1,10 @@
+2027-01-02T12:29:32.630213+00:00 B1 starting
+2027-01-02T12:34:33.041812+00:00 B1 exit 0
+2027-01-02T12:34:33.041812+00:00 B2 starting
+Traceback (most recent call last):
+2027-01-02T12:39:33.419570+00:00 B2 exit 0
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\02_SourceCode\run_groups.py", line 9, in <module>
+    require(not list((BASE/directory).iterdir()),'existing result '+group)
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\02_SourceCode\wg.py", line 16, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: existing result B3

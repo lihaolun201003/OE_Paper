@@ -14,6 +14,7 @@
 | 用中文理解研究 | [中文 Word](01_Manuscript/OE_Chinese_Research_Draft.docx) · [PDF](01_Manuscript/OE_Chinese_Research_Draft.pdf) | 第 4 节的六个问题。两种语言采用相同图表和文献顺序。 |
 | 自己动笔 | [作者工作簿](01_Manuscript/OE_Author_Workbook.docx) · [独立写作用空白稿](01_Manuscript/OE_Author_Starter.docx) | 分别有 21、25 个可填写位置。请先另存个人副本，保留首稿和修订记录。 |
 | 追问方法与数字 | [Supplement 1 PDF](04_Supplementary/Supplement_1.pdf) · [Word](04_Supplementary/Supplement_1.docx) · [详细索引](04_Supplementary/README.md) | S2–S3 看下界与证书，S4–S5 看数值局限，S9–S10 看配对证据 |
+| 核对 Fig. 5 实验 | [历史复现与两版消融记录](05_Research_Audit/Fig5_20270102/) | A 的 Z8204 整板零交叉已复现。B 的两版单种子消融均未全通，保留失败几何、日志与独立验收结果。 |
 
 英文题名为 **Loss-aware three-dimensional waveguide routing for a 1024-channel glass interconnect**。标题点明应用材料和固定规模，避免在缺少多种规模与实物比较时暗示普遍的密度优势。中英文正文各 12 页，英文摘要 98 词。补充材料 10 页。全部为内部版本，作者、单位、经费、披露与数据许可仍需确认。
 

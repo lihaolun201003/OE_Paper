@@ -1,0 +1,5 @@
+﻿module,off,on,routed_off,routed_on,change,change_percentage_points,both_routed,on_only,off_only,neither,full_board_comparable
+layer,B1,B2,641,619,-22,-2.1484375,394,225,247,158,False
+layer,B3,B4,805,868,63,6.15234375,685,183,120,36,False
+geometry,B1,B3,641,805,164,16.015625,511,294,130,89,False
+geometry,B2,B4,619,868,249,24.31640625,537,331,82,74,False

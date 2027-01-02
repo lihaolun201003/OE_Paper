@@ -1,0 +1,36 @@
+{
+  "geometry_sha256": "49b0496952ef42404396916f1026db011e4f2bb19f53490d7dc3325e2c29745a",
+  "schedule_sha256": "193ee270365e7fa853d82e247766a64166fba46009f48fa542d63b671720b266",
+  "method": "Crossing-free routing only",
+  "stage": "final",
+  "complete": false,
+  "passed": false,
+  "geometry_valid": true,
+  "routed": 641,
+  "crossings": 0,
+  "unique_pairs": 0,
+  "retained": null,
+  "retained_fraction": null,
+  "match_from_first": null,
+  "adopted_routes": {
+    "ordinary": 641,
+    "short_s": 0,
+    "skew_turn": 0,
+    "unused": 0,
+    "variable_radius": 0
+  },
+  "transitions": 2909,
+  "length_m": 100.22463909900135,
+  "max_transitions": 11,
+  "vertical_mm": 555.7999999999993,
+  "checks": {
+    "native_routed": true,
+    "native_transitions": true,
+    "native_length": true,
+    "native_vertical": true,
+    "native_crossings": true,
+    "step": true,
+    "minimum_radius": true,
+    "twenty_available": true
+  }
+}

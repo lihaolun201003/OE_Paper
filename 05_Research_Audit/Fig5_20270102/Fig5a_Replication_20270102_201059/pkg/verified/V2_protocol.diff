@@ -1,0 +1,14 @@
+--- 02_engine/vbr/router.py	2026-12-31 18:54:35.780519230 -0800
++++ historical_protocol/02_engine/vbr/router.py	2026-12-31 18:55:59.803864517 -0800
+@@ -586,10 +586,7 @@
+                 continue
+             evaluated += 1
+             prims = candidate['primitives']
+-            ok3d, blockers3d = self.obstacles.check(prims, task['route_id'])
+-            if not ok3d:
+-                rejected['transition_3d_clearance'] += 1
+-                continue
++            # Historical E2: enforce 3-D transition clearance separately in the original repair stage.
+             crossing_eval = self.evaluate(task, prims)
+             if not crossing_eval.valid:
+                 rejected[crossing_eval.reason or 'invalid'] += 1

@@ -1,0 +1,13 @@
+{
+  "archived_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\routes_l3d.json",
+  "archived_sha256": "1cc5ba38a8479a860252b2e3d14f54d366cb6c6feee177208f5d0297bb001510",
+  "regenerated_file": "radius_run\\staged_radius\\trial_results\\V2_multi_radius_s1\\routes_l3d_repaired.json",
+  "regenerated_sha256": "047e45a649c5108c571fa46299a6c7633b3c1c930aacb7d73facbb0711fac745",
+  "raw_equal": false,
+  "identical_route_records": 1024,
+  "identical_parts": 1024,
+  "centerlines_at_1e_9": 1024,
+  "maximum_field_error": 0,
+  "file_metadata_discrepancies": 0,
+  "file_metadata_examples": []
+}

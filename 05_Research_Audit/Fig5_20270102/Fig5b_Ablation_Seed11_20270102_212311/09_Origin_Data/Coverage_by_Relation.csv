@@ -1,0 +1,13 @@
+﻿group,relation,total,uncontested,pending,retained
+B1,same,368,182,186,
+B1,opposite,256,18,238,
+B1,adjacent,400,57,343,
+B2,same,368,156,212,10
+B2,opposite,256,9,247,1
+B2,adjacent,400,61,339,1
+B3,same,368,309,59,
+B3,opposite,256,168,88,
+B3,adjacent,400,316,84,
+B4,same,368,334,34,174
+B4,opposite,256,203,53,33
+B4,adjacent,400,348,52,122

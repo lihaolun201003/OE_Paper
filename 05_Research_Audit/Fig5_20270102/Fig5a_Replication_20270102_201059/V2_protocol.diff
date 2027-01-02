@@ -1,0 +1,13 @@
+--- current/router.py
++++ staged/router.py
+@@ -586,10 +586,6 @@
+                 continue
+             evaluated += 1
+             prims = candidate['primitives']
+-            ok3d, blockers3d = self.obstacles.check(prims, task['route_id'])
+-            if not ok3d:
+-                rejected['transition_3d_clearance'] += 1
+-                continue
+             crossing_eval = self.evaluate(task, prims)
+             if not crossing_eval.valid:
+                 rejected[crossing_eval.reason or 'invalid'] += 1

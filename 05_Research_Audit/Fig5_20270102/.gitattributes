@@ -1,0 +1,5 @@
+* -text
+*.csv diff
+*.py diff
+*.cpp diff
+*.md diff

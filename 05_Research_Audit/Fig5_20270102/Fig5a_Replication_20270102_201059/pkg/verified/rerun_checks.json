@@ -1,0 +1,27 @@
+{
+  "C4": {
+    "metrics_equal": true,
+    "raw_sha256": "2551f7dd0c2ed8ae102af7e603689d4e2aa47afdde7f7fdb4dd75422d77feea1",
+    "raw_bytes_equal": false
+  },
+  "E3": {
+    "metrics_equal": true,
+    "raw_sha256": "36574a008eb27a4512d470b790b072944bd958a65b1edcb814f355b45c9f0fae",
+    "raw_bytes_equal": false
+  },
+  "V2": {
+    "metrics_equal": true,
+    "raw_sha256": "0a1568fc0bba608d435719a588dedfee03e30a83bbe508aa78380ca5fe3da18b",
+    "raw_bytes_equal": false
+  },
+  "Z8204": {
+    "metrics_equal": true,
+    "raw_sha256": "a2bff5c7303e80b1f67706d14dd3f9b810626fca99af99bd74f13fddce25be43",
+    "raw_bytes_equal": false
+  },
+  "G4": {
+    "metrics_equal": true,
+    "raw_sha256": null,
+    "raw_bytes_equal": null
+  }
+}

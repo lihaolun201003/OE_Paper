@@ -1,0 +1,1152 @@
+[
+ {
+  "target": "four_side_1024/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/__init__.py",
+  "sha256_lf": "f510cb0c348b4015296b0afb34a625c94306d4f848d180907bc77d3ed9d43703",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\__init__.py",
+  "method": "file",
+  "sha256": "f510cb0c348b4015296b0afb34a625c94306d4f848d180907bc77d3ed9d43703"
+ },
+ {
+  "target": "four_side_1024/abcd/export.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/abcd/export.py",
+  "sha256_lf": "e7d14b0b0724afce488b9c727e9bdeff6609cda2d2858398ed3c2fa92a228f0d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\abcd\\export.py",
+  "method": "file",
+  "sha256": "e7d14b0b0724afce488b9c727e9bdeff6609cda2d2858398ed3c2fa92a228f0d"
+ },
+ {
+  "target": "four_side_1024/abcd/metrics.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/abcd/metrics.py",
+  "sha256_lf": "f2008d7ee967fe9477ac4f5d2faf5283151f08547413b5993df59a8a6ee12bd4",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\abcd\\metrics.py",
+  "method": "file",
+  "sha256": "f2008d7ee967fe9477ac4f5d2faf5283151f08547413b5993df59a8a6ee12bd4"
+ },
+ {
+  "target": "four_side_1024/conflicts.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/conflicts.py",
+  "sha256_lf": "914943e1b6985b99a791fdd3bff5c67c76f622b86c6b207331c092cb70d75d08",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\conflicts.py",
+  "method": "file",
+  "sha256": "914943e1b6985b99a791fdd3bff5c67c76f622b86c6b207331c092cb70d75d08"
+ },
+ {
+  "target": "four_side_1024/d56/candidates.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/candidates.py",
+  "sha256_lf": "4412259f1af50f0f96be917a8b54f8e4e0840f216aaf6abed17d38ce7e61eeec",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\candidates.py",
+  "method": "file",
+  "sha256": "4412259f1af50f0f96be917a8b54f8e4e0840f216aaf6abed17d38ce7e61eeec"
+ },
+ {
+  "target": "four_side_1024/d56/frames.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/frames.py",
+  "sha256_lf": "0d125a71a575d22c11438e7adfc8788b33ab3f91fe9b39c97b4f8c9a70497279",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\frames.py",
+  "method": "file",
+  "sha256": "0d125a71a575d22c11438e7adfc8788b33ab3f91fe9b39c97b4f8c9a70497279"
+ },
+ {
+  "target": "four_side_1024/d56/index.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/index.py",
+  "sha256_lf": "c65e1c28bf4b8ca064267537ca10bcdd0014f1987ddc886ab1c5968876a8b304",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\index.py",
+  "method": "file",
+  "sha256": "c65e1c28bf4b8ca064267537ca10bcdd0014f1987ddc886ab1c5968876a8b304"
+ },
+ {
+  "target": "four_side_1024/d56/outputs_d56.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/outputs_d56.py",
+  "sha256_lf": "ab4f50a6b551eef643ce9264993a115375a508a9f392a0e8dc05e4a3a3cf3071",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\outputs_d56.py",
+  "method": "file",
+  "sha256": "ab4f50a6b551eef643ce9264993a115375a508a9f392a0e8dc05e4a3a3cf3071"
+ },
+ {
+  "target": "four_side_1024/d56/search.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/search.py",
+  "sha256_lf": "2d569cbd100d7cf80ffd749dcebd42d633e13ba02b0ae3ec00c4945b41390e42",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\search.py",
+  "method": "file",
+  "sha256": "2d569cbd100d7cf80ffd749dcebd42d633e13ba02b0ae3ec00c4945b41390e42"
+ },
+ {
+  "target": "four_side_1024/d56/validate_d56.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/d56/validate_d56.py",
+  "sha256_lf": "5934a2c901280cce5ef4589a55adb8599df6c5b9491679267ba220b4ef5a202b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\d56\\validate_d56.py",
+  "method": "file",
+  "sha256": "5934a2c901280cce5ef4589a55adb8599df6c5b9491679267ba220b4ef5a202b"
+ },
+ {
+  "target": "four_side_1024/fanout1024/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/__init__.py",
+  "sha256_lf": "693e0558bc98cb9c4f10062632578742920c81bfc3ce32b9561c44a8ae6a5d88",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\__init__.py",
+  "method": "file",
+  "sha256": "693e0558bc98cb9c4f10062632578742920c81bfc3ce32b9561c44a8ae6a5d88"
+ },
+ {
+  "target": "four_side_1024/fanout1024/assemble.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assemble.py",
+  "sha256_lf": "9f65f06c56a8f696b5f107f6e0f10d4f178440282b4027a3cdf662fd37c41f49",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\assemble.py",
+  "method": "file",
+  "sha256": "9f65f06c56a8f696b5f107f6e0f10d4f178440282b4027a3cdf662fd37c41f49"
+ },
+ {
+  "target": "four_side_1024/fanout1024/assign.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/assign.py",
+  "sha256_lf": "4053c8adf74e3cfe5325e6c8b9d75dc595cde8f937ec5d35205b1a5482e0aee9",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\assign.py",
+  "method": "file",
+  "sha256": "4053c8adf74e3cfe5325e6c8b9d75dc595cde8f937ec5d35205b1a5482e0aee9"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/__init__.py",
+  "sha256_lf": "d1f10b1ba6c522aad16f8192ae5e8ed013215795ebf2d7e7faa917dfc7b98454",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\__init__.py",
+  "method": "file",
+  "sha256": "d1f10b1ba6c522aad16f8192ae5e8ed013215795ebf2d7e7faa917dfc7b98454"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/bootstrap.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/bootstrap.py",
+  "sha256_lf": "9b4dfed77580e210b4354ed5ebee8dce792131f5514ae995e2bc57965da152cb",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\bootstrap.py",
+  "method": "file",
+  "sha256": "13400e727eb40eb1710307d5c4417d02249966152fc765cf12a8928a551a3a6a"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/model20.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/model20.py",
+  "sha256_lf": "f5f780b1f34399fab91b31e44a80ed346abac63ec343d0611045961e55ce29a0",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\model20.py",
+  "method": "file",
+  "sha256": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/paths20.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/paths20.py",
+  "sha256_lf": "6f82260be563ebe93931f76a240973576aafd2b33827010c0a9b8e7ff91282e6",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\paths20.py",
+  "method": "file",
+  "sha256": "6f82260be563ebe93931f76a240973576aafd2b33827010c0a9b8e7ff91282e6"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/profile_env.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/profile_env.py",
+  "sha256_lf": "a3f3b4a31269693861f39ecae0f13735a42439f741553df2fe3259d742438b75",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\profile_env.py",
+  "method": "file",
+  "sha256": "a3f3b4a31269693861f39ecae0f13735a42439f741553df2fe3259d742438b75"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/run_initial.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/run_initial.py",
+  "sha256_lf": "3b2a07232606112f62c072abf955df1f4f0855bdc6575cd6470399717bf62fd1",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\run_initial.py",
+  "method": "file",
+  "sha256": "3b2a07232606112f62c072abf955df1f4f0855bdc6575cd6470399717bf62fd1"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/run_nonc4.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/run_nonc4.py",
+  "sha256_lf": "f1f8b0f1b97a3471140714669f8bb2954e140b7f0fa328462d1d6470a4c7007b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\run_nonc4.py",
+  "method": "file",
+  "sha256": "41b5308b74d3ebd6eee5c6db1f3bdf13b7fa1e53e5a35b0834b3cf1326d5db4c"
+ },
+ {
+  "target": "four_side_1024/fanout1024/coldstart20/run_validate.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/coldstart20/run_validate.py",
+  "sha256_lf": "84b6f676532368a1ef687321dfdbc9350c5e4658bb678099115df871dec09d7c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\coldstart20\\run_validate.py",
+  "method": "file",
+  "sha256": "84b6f676532368a1ef687321dfdbc9350c5e4658bb678099115df871dec09d7c"
+ },
+ {
+  "target": "four_side_1024/fanout1024/common.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/common.py",
+  "sha256_lf": "18a08917fdf4ded9d05fdfeae62168b3ebbe3d332685523d762fab00ef2db70d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\common.py",
+  "method": "file",
+  "sha256": "18a08917fdf4ded9d05fdfeae62168b3ebbe3d332685523d762fab00ef2db70d"
+ },
+ {
+  "target": "four_side_1024/fanout1024/fanout.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/fanout.py",
+  "sha256_lf": "e3156fe22be60beb63fa91abc3a0b38b97daa672e43b4011161b1065a6462465",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\fanout.py",
+  "method": "file",
+  "sha256": "e3156fe22be60beb63fa91abc3a0b38b97daa672e43b4011161b1065a6462465"
+ },
+ {
+  "target": "four_side_1024/fanout1024/layer2d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/layer2d.py",
+  "sha256_lf": "3ab842b575ea1dce04e57241da5bb8a644e0cca2b262e3140ce7182a4cc952b4",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\layer2d.py",
+  "method": "file",
+  "sha256": "3ab842b575ea1dce04e57241da5bb8a644e0cca2b262e3140ce7182a4cc952b4"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/__init__.py",
+  "sha256_lf": "acc6845cbf8c1b49437bb72e6e6052083b9e35a02850994bf5c0e1b15085f150",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\__init__.py",
+  "method": "file",
+  "sha256": "acc6845cbf8c1b49437bb72e6e6052083b9e35a02850994bf5c0e1b15085f150"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/assign_nc.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/assign_nc.py",
+  "sha256_lf": "ae221ede00f01ded3b7d505e1ea1e8b41637f5c4214c48dd2be002356f1da94f",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\assign_nc.py",
+  "method": "file",
+  "sha256": "4819f210a820ed5c98396696ded875ef5b9356c4a8771f0988a16410f87a3c36"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/assign_opt.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/assign_opt.py",
+  "sha256_lf": "dee0b80981a4bd7750628a4e6d046908c8bfbcb5544a55aaaefd4e632c661332",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\assign_opt.py",
+  "method": "file",
+  "sha256": "b166103eadaeb5154497bae0d0759f7096e62a3efa03281090d6f2de0fb7a182"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/cross_router.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/cross_router.py",
+  "sha256_lf": "c9a4ec69fe4c36cdf8397850845c875e8fade840de90ffc06be4618988a42bde",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\cross_router.py",
+  "method": "file",
+  "sha256": "c9a4ec69fe4c36cdf8397850845c875e8fade840de90ffc06be4618988a42bde"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/crossings.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/crossings.py",
+  "sha256_lf": "2b61877b601638248b309d6fa9f100073e99d5d97b3dac1ad295ecb5a824666a",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\crossings.py",
+  "method": "file",
+  "sha256": "2b61877b601638248b309d6fa9f100073e99d5d97b3dac1ad295ecb5a824666a"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/data.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/data.py",
+  "sha256_lf": "b561fba3578651594c198b20a2f0b4a3650e84dc0212ed2adb24e9faf2a1256b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\data.py",
+  "method": "file",
+  "sha256": "57eb01660e8442674ca1e74dbcfe2d1b2282071161f48c0b75023fce4ccbb539"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/experiments.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/experiments.py",
+  "sha256_lf": "8330f0982e12ef4f10527e2f38e5fe4c917736c5e96ed077dfb715bafda753a9",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\experiments.py",
+  "method": "file",
+  "sha256": "8330f0982e12ef4f10527e2f38e5fe4c917736c5e96ed077dfb715bafda753a9"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/paths.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/paths.py",
+  "sha256_lf": "d2e77c356e85605aa8bbc1efbb492806e472bae386e297ad6473a5e51ba8d69d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\paths.py",
+  "method": "file",
+  "sha256": "a210672252c2cf70444aaba63fe77e6f9b2edc6e6f4f33ee71613e9e03d74559"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/run_nc.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/run_nc.py",
+  "sha256_lf": "83b6154f484abbac91a9b1274e559416c998e5599c747767370743d1b4d38f95",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\run_nc.py",
+  "method": "file",
+  "sha256": "83b6154f484abbac91a9b1274e559416c998e5599c747767370743d1b4d38f95"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/search.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/search.py",
+  "sha256_lf": "6aa4b9eae8a1fc132efec40bc5d9e67f0016acef6be1a5c17a3d698c1983d030",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\search.py",
+  "method": "file",
+  "sha256": "6aa4b9eae8a1fc132efec40bc5d9e67f0016acef6be1a5c17a3d698c1983d030"
+ },
+ {
+  "target": "four_side_1024/fanout1024/nonc4/validate_nc.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/nonc4/validate_nc.py",
+  "sha256_lf": "2919da3c7b5728f22958cae34fb4a63555200131cd824494b785776187c1d859",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\nonc4\\validate_nc.py",
+  "method": "file",
+  "sha256": "2919da3c7b5728f22958cae34fb4a63555200131cd824494b785776187c1d859"
+ },
+ {
+  "target": "four_side_1024/fanout1024/patent_structures.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/patent_structures.py",
+  "sha256_lf": "4403dc0548f6a46233526275fcaacaf9c24ad14410503a65ebe6751cde3a5274",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\patent_structures.py",
+  "method": "file",
+  "sha256": "4403dc0548f6a46233526275fcaacaf9c24ad14410503a65ebe6751cde3a5274"
+ },
+ {
+  "target": "four_side_1024/fanout1024/reheight21/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/__init__.py",
+  "sha256_lf": "546932bbcb399a2d55f920b81551781e5b794165cdd597e85674363aa416ef85",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\reheight21\\__init__.py",
+  "method": "file",
+  "sha256": "546932bbcb399a2d55f920b81551781e5b794165cdd597e85674363aa416ef85"
+ },
+ {
+  "target": "four_side_1024/fanout1024/reheight21/assign21.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/assign21.py",
+  "sha256_lf": "03af6b401d3467ac2ba29c518c664dd65bfcc60bd3dfaf63b74738aa39f5195f",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\reheight21\\assign21.py",
+  "method": "file",
+  "sha256": "a35e4b118ca67356b87c8e1c9eeac5ff3fca52a7f8eb559605de8e51be267097"
+ },
+ {
+  "target": "four_side_1024/fanout1024/reheight21/model.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/model.py",
+  "sha256_lf": "2c864699619423ec462558db383be4f14bbe93875d27e67b9764224024b8681c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\reheight21\\model.py",
+  "method": "file",
+  "sha256": "8a5c43f7454d7994702ba6cb9f307a4f4ba9f1674b2894d67cea28f74bbab7fa"
+ },
+ {
+  "target": "four_side_1024/fanout1024/reheight21/run21.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/run21.py",
+  "sha256_lf": "cf8df3ecb795ab4e34e396c008d52e9fd33c72d055aaf1bb4ca79a8a38013edc",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\reheight21\\run21.py",
+  "method": "file",
+  "sha256": "5ee92683e4c1d0d2974902a4fb5ad29aecbfe588ea7f64d00fdbc1e5ff78ab95"
+ },
+ {
+  "target": "four_side_1024/fanout1024/reheight21/validate21.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/reheight21/validate21.py",
+  "sha256_lf": "98786a993ccebfa9b3d88576cac85004e63a8c1b27692ea9abafcee9bbbdb7cd",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\reheight21\\validate21.py",
+  "method": "file",
+  "sha256": "3e66641260d78ac95e4f906ce69bec62873ab2034cf39761e639e03116898d35"
+ },
+ {
+  "target": "four_side_1024/fanout1024/run_all.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/run_all.py",
+  "sha256_lf": "2425cc06abd02faa7ee97038b8d50102976bf3ab0278bddc80ccc4297a6a6bae",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\run_all.py",
+  "method": "file",
+  "sha256": "c98ca4ac8341bb25c9e8fe411a3750585c93e256dc7b5b48d41d368258ee424e"
+ },
+ {
+  "target": "four_side_1024/fanout1024/validate_final.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/validate_final.py",
+  "sha256_lf": "c71e82c138dd0ea69193b4d9a033ca7005a92290c81f0fa2a18a47f5d0cdfae8",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\validate_final.py",
+  "method": "file",
+  "sha256": "c71e82c138dd0ea69193b4d9a033ca7005a92290c81f0fa2a18a47f5d0cdfae8"
+ },
+ {
+  "target": "four_side_1024/fanout1024/verify.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fanout1024/verify.py",
+  "sha256_lf": "3d118792ef508ead4e1e6877e05cc3c5fe0d6888b7bb128c90099a02905452b4",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fanout1024\\verify.py",
+  "method": "file",
+  "sha256": "3d118792ef508ead4e1e6877e05cc3c5fe0d6888b7bb128c90099a02905452b4"
+ },
+ {
+  "target": "four_side_1024/fsd25d/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fsd25d/__init__.py",
+  "sha256_lf": "48f91359b295078cd669533fb41b2c71566d3536c8951029bc1518bc9c382597",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fsd25d\\__init__.py",
+  "method": "file",
+  "sha256": "48f91359b295078cd669533fb41b2c71566d3536c8951029bc1518bc9c382597"
+ },
+ {
+  "target": "four_side_1024/fsd25d/config25d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fsd25d/config25d.py",
+  "sha256_lf": "0c299ffc48b8a2ccda7789f46ec9f126c6e93d850dcbe0ce78ad9cbf5ec8efe0",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fsd25d\\config25d.py",
+  "method": "file",
+  "sha256": "0c299ffc48b8a2ccda7789f46ec9f126c6e93d850dcbe0ce78ad9cbf5ec8efe0"
+ },
+ {
+  "target": "four_side_1024/fsd25d/path3d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fsd25d/path3d.py",
+  "sha256_lf": "6dc021dcc8e4f7cf15ad58601d2e7fe9afb46ed15de697541ef195a00f191b13",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fsd25d\\path3d.py",
+  "method": "file",
+  "sha256": "6dc021dcc8e4f7cf15ad58601d2e7fe9afb46ed15de697541ef195a00f191b13"
+ },
+ {
+  "target": "four_side_1024/fsd25d/world25d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fsd25d/world25d.py",
+  "sha256_lf": "78b9454ecf685c51f76630228f1b452aa75e0ee7217634e14bfe782e3242c51c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fsd25d\\world25d.py",
+  "method": "file",
+  "sha256": "78b9454ecf685c51f76630228f1b452aa75e0ee7217634e14bfe782e3242c51c"
+ },
+ {
+  "target": "four_side_1024/fslw/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/__init__.py",
+  "sha256_lf": "b1b4df1487e394a736126679adf982581248ca624fac1ad4861c9328924f8e8a",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\__init__.py",
+  "method": "file",
+  "sha256": "1db6af052125a2edb4ec4cc339805b737a763530726d10ec817205ed518d3309"
+ },
+ {
+  "target": "four_side_1024/fslw/candidates.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/candidates.py",
+  "sha256_lf": "a86fb0505118d4218fda4484d7eb7fb512a42c3b2c73eb7d1bb16726cd3c471b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\candidates.py",
+  "method": "file",
+  "sha256": "834ddec211106b4ce4fa40992ba5a0376003fa46f666a189784af78220380d97"
+ },
+ {
+  "target": "four_side_1024/fslw/combine.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/combine.py",
+  "sha256_lf": "4d983013f06a7bc9662618ad552886f1f4f2b923cac5cce29c696d321f3fac4a",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\combine.py",
+  "method": "file",
+  "sha256": "4d983013f06a7bc9662618ad552886f1f4f2b923cac5cce29c696d321f3fac4a"
+ },
+ {
+  "target": "four_side_1024/fslw/compare.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/compare.py",
+  "sha256_lf": "96eafd32651d868f3e7cda978436388111e234f037def5b2400e9696fb1801bd",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\compare.py",
+  "method": "file",
+  "sha256": "a71e097f5d38db2ab7b0933ee78b715ce40ea6e70757bea4a0a93b96a4c7efef"
+ },
+ {
+  "target": "four_side_1024/fslw/config.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/config.py",
+  "sha256_lf": "1a054f6c018d2291a794b1b904eaebe4b85d16d5ecb2c9e81fe5c6ab3d4f12f0",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\config.py",
+  "method": "file",
+  "sha256": "1a054f6c018d2291a794b1b904eaebe4b85d16d5ecb2c9e81fe5c6ab3d4f12f0"
+ },
+ {
+  "target": "four_side_1024/fslw/crosscheck_fslw.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/crosscheck_fslw.py",
+  "sha256_lf": "68b3af5f4e5840528e30b16fcb69803b8548844988aae2ce453590fa1d9e34eb",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\crosscheck_fslw.py",
+  "method": "file",
+  "sha256": "05310d84067c948e8d8541ba9be7bb2b2e6e6508c2bf631f000ee24feb57fb4c"
+ },
+ {
+  "target": "four_side_1024/fslw/d_lns.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/d_lns.py",
+  "sha256_lf": "3303fdad85cbe7ecdd35dfa01beb33f39763dbabec131d705b92a6e1bdf0be13",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\d_lns.py",
+  "method": "file",
+  "sha256": "512737efc365b1e9a8d965537df375ec9446341f9a265804db12b14f79aa8df4"
+ },
+ {
+  "target": "four_side_1024/fslw/feasibility.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/feasibility.py",
+  "sha256_lf": "4cb0c8ed098e246d18ffaaa89a71891ff868fbae1e1a9bb6485f7c2f864eec70",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\feasibility.py",
+  "method": "file",
+  "sha256": "1cff88d1322b0ef29c8d72b72de93b59e1e5a610e8276928c6885256756d5600"
+ },
+ {
+  "target": "four_side_1024/fslw/geom.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/geom.py",
+  "sha256_lf": "66ee3cf8ecfc2a6b7d005a25efecea60f6af6f71dacaf0820e330f5678651827",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\geom.py",
+  "method": "file",
+  "sha256": "66ee3cf8ecfc2a6b7d005a25efecea60f6af6f71dacaf0820e330f5678651827"
+ },
+ {
+  "target": "four_side_1024/fslw/metrics.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/metrics.py",
+  "sha256_lf": "817d3ef43868eafc78b536bd525931ddfceef414fa1fc62755286d01458c93bd",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\metrics.py",
+  "method": "file",
+  "sha256": "817d3ef43868eafc78b536bd525931ddfceef414fa1fc62755286d01458c93bd"
+ },
+ {
+  "target": "four_side_1024/fslw/ports.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/ports.py",
+  "sha256_lf": "89a9d16312b6668e606c4896443d53b653617856bce177dc3f7fa4e32962f36a",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\ports.py",
+  "method": "file",
+  "sha256": "d339901f427b8d87c31114ccbdf727fff45b18eeae147f4c7aa3316e44fd44b2"
+ },
+ {
+  "target": "four_side_1024/fslw/ports_audit.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/ports_audit.py",
+  "sha256_lf": "de7cd1a26e81fafe4252f61a68e6505d7c0b240cbf811a8d1e90bcfd2c0d2adc",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\ports_audit.py",
+  "method": "file",
+  "sha256": "de7cd1a26e81fafe4252f61a68e6505d7c0b240cbf811a8d1e90bcfd2c0d2adc"
+ },
+ {
+  "target": "four_side_1024/fslw/search.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/search.py",
+  "sha256_lf": "06d6323c44bb12c25d6aa6f14beea7592b584e6236608514684807e7f4a9e9aa",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\search.py",
+  "method": "file",
+  "sha256": "06d6323c44bb12c25d6aa6f14beea7592b584e6236608514684807e7f4a9e9aa"
+ },
+ {
+  "target": "four_side_1024/fslw/validate_fslw.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/fslw/validate_fslw.py",
+  "sha256_lf": "8ab317a556ce3451e84b4deee14528320ae2a9ac75ad4a791543b2373894c48b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\fslw\\validate_fslw.py",
+  "method": "file",
+  "sha256": "176979026730a895849d45fb50efe90e213a63161987fbfd3e73d9b67043680d"
+ },
+ {
+  "target": "four_side_1024/geometry.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/geometry.py",
+  "sha256_lf": "b9b7dcca9e450348ee849b1678f62400d5d628ba8f85e4639df1606ce15dc345",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\geometry.py",
+  "method": "file",
+  "sha256": "b9b7dcca9e450348ee849b1678f62400d5d628ba8f85e4639df1606ce15dc345"
+ },
+ {
+  "target": "four_side_1024/independent_audit.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/independent_audit.py",
+  "sha256_lf": "48980ed972737a9e446cd79446bedc523b58be43846522265b43bd06c83be4f3",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\independent_audit.py",
+  "method": "file",
+  "sha256": "48980ed972737a9e446cd79446bedc523b58be43846522265b43bd06c83be4f3"
+ },
+ {
+  "target": "four_side_1024/inputs.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/inputs.py",
+  "sha256_lf": "452b3dd8c4078a409ac78599f1d11f7284c1e6ee1cd3adaaf9aa75c6bac01a8d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\inputs.py",
+  "method": "file",
+  "sha256": "452b3dd8c4078a409ac78599f1d11f7284c1e6ee1cd3adaaf9aa75c6bac01a8d"
+ },
+ {
+  "target": "four_side_1024/l3d/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/__init__.py",
+  "sha256_lf": "3fcf7f3a7159ca0bbf2fb8dd18a099a492ef35996a2dc12ed58cb9d70856dc19",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\__init__.py",
+  "method": "file",
+  "sha256": "3fcf7f3a7159ca0bbf2fb8dd18a099a492ef35996a2dc12ed58cb9d70856dc19"
+ },
+ {
+  "target": "four_side_1024/l3d/baseline.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/baseline.py",
+  "sha256_lf": "f4bc084a3352d61ac0adebbc662edd77e19e5b5e64838802e635ee212ad9056c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\baseline.py",
+  "method": "file",
+  "sha256": "f4bc084a3352d61ac0adebbc662edd77e19e5b5e64838802e635ee212ad9056c"
+ },
+ {
+  "target": "four_side_1024/l3d/common.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/common.py",
+  "sha256_lf": "bb70b140c41b8b70736dcb2dfed86e6f1f71f31ffe31b99568718cac244558dc",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\common.py",
+  "method": "file",
+  "sha256": "bb70b140c41b8b70736dcb2dfed86e6f1f71f31ffe31b99568718cac244558dc"
+ },
+ {
+  "target": "four_side_1024/l3d/layers.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/layers.py",
+  "sha256_lf": "2c31076d301dde0d8ab5925b57090aabf26b21f36e18f2fd55056be247f3dc01",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\layers.py",
+  "method": "file",
+  "sha256": "2c31076d301dde0d8ab5925b57090aabf26b21f36e18f2fd55056be247f3dc01"
+ },
+ {
+  "target": "four_side_1024/l3d/paths.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/paths.py",
+  "sha256_lf": "64acad71c225b1e5a92bbe31668e9cd73cc8c1ae93d9c762733b8aa7385ff702",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\paths.py",
+  "method": "file",
+  "sha256": "64acad71c225b1e5a92bbe31668e9cd73cc8c1ae93d9c762733b8aa7385ff702"
+ },
+ {
+  "target": "four_side_1024/l3d/postpass.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/postpass.py",
+  "sha256_lf": "fe1f1e443ad8382f2bde2e2ae826cf077925528c767b02e8398703a1a84a838d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\postpass.py",
+  "method": "file",
+  "sha256": "fe1f1e443ad8382f2bde2e2ae826cf077925528c767b02e8398703a1a84a838d"
+ },
+ {
+  "target": "four_side_1024/l3d/router.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/router.py",
+  "sha256_lf": "ff4f8ec4ef8e9b03a013d5cf13f34fc3c79f9596888c8084d50f478bb15d0c9b",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\router.py",
+  "method": "file",
+  "sha256": "ff4f8ec4ef8e9b03a013d5cf13f34fc3c79f9596888c8084d50f478bb15d0c9b"
+ },
+ {
+  "target": "four_side_1024/l3d/run_l3d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/run_l3d.py",
+  "sha256_lf": "8207fabb3cba1087d2d5ef7f7ca41e0f718de72d6fe01e16305fd0cef6ab2fea",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\run_l3d.py",
+  "method": "file",
+  "sha256": "8207fabb3cba1087d2d5ef7f7ca41e0f718de72d6fe01e16305fd0cef6ab2fea"
+ },
+ {
+  "target": "four_side_1024/l3d/stats_l3d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/stats_l3d.py",
+  "sha256_lf": "9c1a87cb05c2b7f58c5e40c6b5220a7a2b814733eccf9c2a39e421544e5618c5",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\stats_l3d.py",
+  "method": "file",
+  "sha256": "9c1a87cb05c2b7f58c5e40c6b5220a7a2b814733eccf9c2a39e421544e5618c5"
+ },
+ {
+  "target": "four_side_1024/l3d/validate_l3d.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/validate_l3d.py",
+  "sha256_lf": "3e04fa4dd0b3b7dc2dea9260d8c639dc599e2f2b6bf3b67afc29c364256248d8",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\validate_l3d.py",
+  "method": "file",
+  "sha256": "3e04fa4dd0b3b7dc2dea9260d8c639dc599e2f2b6bf3b67afc29c364256248d8"
+ },
+ {
+  "target": "four_side_1024/l3d/validate_l3d_multi.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/validate_l3d_multi.py",
+  "sha256_lf": "c4dd89c53176324f5be0516ead8858c6f3b8152ed78bb1187f1799820e793e14",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\validate_l3d_multi.py",
+  "method": "file",
+  "sha256": "517b09b2d6e74b4b1533da203f9513d8cba2196c5b9c2ca89729ca577891ee26"
+ },
+ {
+  "target": "four_side_1024/l3d/world.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/l3d/world.py",
+  "sha256_lf": "ec373419883f2ef522a5941dabb5c15aa69116a61899e26174e4d658c75691f8",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\l3d\\world.py",
+  "method": "file",
+  "sha256": "ec373419883f2ef522a5941dabb5c15aa69116a61899e26174e4d658c75691f8"
+ },
+ {
+  "target": "four_side_1024/legacy_adapter.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/legacy_adapter.py",
+  "sha256_lf": "91f58c6b95a5239c91fe8f2272fb830d00a9031c362cddd6094ab6414af8c6cb",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\legacy_adapter.py",
+  "method": "file",
+  "sha256": "91f58c6b95a5239c91fe8f2272fb830d00a9031c362cddd6094ab6414af8c6cb"
+ },
+ {
+  "target": "four_side_1024/legacy_geometry.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/legacy_geometry.py",
+  "sha256_lf": "a652328b5d8f64c6b53ae4929ab9cc30e1e312119942b1750fb614bd5de842fa",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\legacy_geometry.py",
+  "method": "file",
+  "sha256": "a652328b5d8f64c6b53ae4929ab9cc30e1e312119942b1750fb614bd5de842fa"
+ },
+ {
+  "target": "four_side_1024/legacy_outputs.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/legacy_outputs.py",
+  "sha256_lf": "db13022a610a0d16a6dd87bb3dfe9b2f0458cceaf1200cc420f2b7c37dbc0ecb",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\legacy_outputs.py",
+  "method": "file",
+  "sha256": "db13022a610a0d16a6dd87bb3dfe9b2f0458cceaf1200cc420f2b7c37dbc0ecb"
+ },
+ {
+  "target": "four_side_1024/legacy_rules.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/legacy_rules.py",
+  "sha256_lf": "c22f7dfa76053a6da2c63d27ea639a95f24d304233df4e9d6cf52945927ba6fe",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\legacy_rules.py",
+  "method": "file",
+  "sha256": "c22f7dfa76053a6da2c63d27ea639a95f24d304233df4e9d6cf52945927ba6fe"
+ },
+ {
+  "target": "four_side_1024/outputs.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/outputs.py",
+  "sha256_lf": "82008ecfdf559a86a2f23dfcc9240863fe576c80f35be4c62365947e4f04595e",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\outputs.py",
+  "method": "file",
+  "sha256": "82008ecfdf559a86a2f23dfcc9240863fe576c80f35be4c62365947e4f04595e"
+ },
+ {
+  "target": "four_side_1024/r15/profile_r15.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/r15/profile_r15.py",
+  "sha256_lf": "0b28eddf8a0cd07c46c8e35a021967d6a991c630ffd7738a7bf3270100ec4591",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\r15\\profile_r15.py",
+  "method": "file",
+  "sha256": "0b28eddf8a0cd07c46c8e35a021967d6a991c630ffd7738a7bf3270100ec4591"
+ },
+ {
+  "target": "four_side_1024/r15/u_geometry.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/r15/u_geometry.py",
+  "sha256_lf": "cfcc09671004a2df6802d26e47751c42e107040ff59068dc30e7d0de8b18769a",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\r15\\u_geometry.py",
+  "method": "file",
+  "sha256": "cfcc09671004a2df6802d26e47751c42e107040ff59068dc30e7d0de8b18769a"
+ },
+ {
+  "target": "four_side_1024/router.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/router.py",
+  "sha256_lf": "6da7e233b9f439e4e580da845272022ed066976fc1a56ebf02eba44a775c7a51",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\router.py",
+  "method": "file",
+  "sha256": "6da7e233b9f439e4e580da845272022ed066976fc1a56ebf02eba44a775c7a51"
+ },
+ {
+  "target": "four_side_1024/v2opt/candext.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/candext.py",
+  "sha256_lf": "4ad09f0c283dab5b7a25d824a9f0c67bb7e2959540c2f9beb59813f3901ba329",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v2opt\\candext.py",
+  "method": "file",
+  "sha256": "4ad09f0c283dab5b7a25d824a9f0c67bb7e2959540c2f9beb59813f3901ba329"
+ },
+ {
+  "target": "four_side_1024/v2opt/config.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/config.py",
+  "sha256_lf": "8c490fd370232872d3cc897a0a180f803f9d1ab4937d6d4e28f4b1111f1571f2",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v2opt\\config.py",
+  "method": "file",
+  "sha256": "8c490fd370232872d3cc897a0a180f803f9d1ab4937d6d4e28f4b1111f1571f2"
+ },
+ {
+  "target": "four_side_1024/v2opt/core.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/core.py",
+  "sha256_lf": "92367787fe8c78a0676afa1258971d3135c35f9d32c8ccfba72565a9b1361fee",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v2opt\\core.py",
+  "method": "file",
+  "sha256": "92367787fe8c78a0676afa1258971d3135c35f9d32c8ccfba72565a9b1361fee"
+ },
+ {
+  "target": "four_side_1024/v2opt/ortho90.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v2opt/ortho90.py",
+  "sha256_lf": "fa3e4ee053f2d27f4a1a1a6f8dadaac5e1237b854afb89fdb5351b702fc9eae9",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v2opt\\ortho90.py",
+  "method": "file",
+  "sha256": "fa3e4ee053f2d27f4a1a1a6f8dadaac5e1237b854afb89fdb5351b702fc9eae9"
+ },
+ {
+  "target": "four_side_1024/v3/config.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v3/config.py",
+  "sha256_lf": "c08c26e86204e9b1280daf8220e3d2fea79d1c677e8ab8cf42fddefe35cccd5d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v3\\config.py",
+  "method": "file",
+  "sha256": "c08c26e86204e9b1280daf8220e3d2fea79d1c677e8ab8cf42fddefe35cccd5d"
+ },
+ {
+  "target": "four_side_1024/v3/inputs.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v3/inputs.py",
+  "sha256_lf": "3bd9b75c1fac004661edfb726857d3ac001fd2eddcbc1e725e0e5ebc6401e8f2",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v3\\inputs.py",
+  "method": "file",
+  "sha256": "0f2c3431d36117ee2a7aba242f3e0e7b037631742a23042f3c1fdf83775a265b"
+ },
+ {
+  "target": "four_side_1024/v3c4/__init__.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v3c4/__init__.py",
+  "sha256_lf": "223985dabefad2db674512d9b1e227e36b68c61636120a26f7d36015f9b4bd07",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v3c4\\__init__.py",
+  "method": "file",
+  "sha256": "223985dabefad2db674512d9b1e227e36b68c61636120a26f7d36015f9b4bd07"
+ },
+ {
+  "target": "four_side_1024/v3c4/inputs.py",
+  "repo": "1130-report-materials",
+  "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+  "path": "experiments/G6_ANGLE45_MULTIARC_SA_20H_1024/01_algorithm/code_snapshot/four_side_1024/v3c4/inputs.py",
+  "sha256_lf": "f1a429510821bf1390db2a263fabdb90e56418d2d6b32e7de26f52f549aa6a3f",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\1130-report-materials\\experiments\\G6_ANGLE45_MULTIARC_SA_20H_1024\\01_algorithm\\code_snapshot\\four_side_1024\\v3c4\\inputs.py",
+  "method": "file",
+  "sha256": "f1a429510821bf1390db2a263fabdb90e56418d2d6b32e7de26f52f549aa6a3f"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/FANOUT_FIRST_Z2_MANUAL_VERIFIED_1024/assignment_1024.csv",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/fanout_first_z2_manual_verified_1024/assignment_1024.csv",
+  "sha256_lf": "023e7cbd59c5b89150f2aa5e3f056f992b1704c33781779d1520bb0b18343691",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\fanout_first_z2_manual_verified_1024\\assignment_1024.csv",
+  "method": "file",
+  "sha256": "4ad5af2d40cf37f5a379567453301bc392f04c0607ffaffacd6431a43602c064"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/FANOUT_FIRST_Z2_MANUAL_VERIFIED_1024/assignment_audit.json",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/fanout_first_z2_manual_verified_1024/assignment_audit.json",
+  "sha256_lf": "ecdaab9c3f151ed19989fbdbe9f596581ae6d6c15e9054b52123c5947171a909",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\fanout_first_z2_manual_verified_1024\\assignment_audit.json",
+  "method": "file",
+  "sha256": "0609965e1ff0768af001a157d631bd2ea26b4308f0300509f88a138f746ef3e0"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/FANOUT_FIRST_Z2_MANUAL_VERIFIED_1024/physical_layer_stack.json",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/fanout_first_z2_manual_verified_1024/physical_layer_stack.json",
+  "sha256_lf": "e1c609c578db4b0098d7510b2514f1d951ee3ce55a52a25de637ab6ce0647a6d",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\fanout_first_z2_manual_verified_1024\\physical_layer_stack.json",
+  "method": "file",
+  "sha256": "0de273f0d8779ddca8a970a41d4e9e7851ead46e58a16b79948ba9400a1335a1"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/phase2_2d_selected/routes_1024.json",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/phase2_2d_selected/routes_1024.json",
+  "sha256_lf": "d4ac052a9af38e9a92e95ce1528e2af49cdbc10bb6509e53c9aa69c8e8f7cf2e",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\NEW_MANUAL_CSV_1024_FULL_CAMPAIGN\\phase2_2d_selected\\routes_1024.json",
+  "method": "file",
+  "sha256": "d4ac052a9af38e9a92e95ce1528e2af49cdbc10bb6509e53c9aa69c8e8f7cf2e"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/inputs/connectivity_1024.csv",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/inputs/connectivity_1024.csv",
+  "sha256_lf": "b77a5e46292029eda14c5b3e68354b39dc48c8e1674cf66dba6406144db4855c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\NEW_MANUAL_CSV_1024_FULL_CAMPAIGN\\inputs\\connectivity_1024.csv",
+  "method": "file",
+  "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1"
+ },
+ {
+  "target": "outputs/manual_c4_new_connectivity/inputs/connectivity_1024.json",
+  "repo": "11.9-second-report-all-work",
+  "revision": "833a009b411c75e327088ee02056f670851d1664",
+  "path": "experiments/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/inputs/connectivity_1024.json",
+  "sha256_lf": "586c9a062f8f9af4896178cdeb005c7d4bcba5bc37bc7b413aa5dc3b9722ff26",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\work\\11.9-second-report-all-work\\experiments\\NEW_MANUAL_CSV_1024_FULL_CAMPAIGN\\inputs\\connectivity_1024.json",
+  "method": "file",
+  "sha256": "586c9a062f8f9af4896178cdeb005c7d4bcba5bc37bc7b413aa5dc3b9722ff26"
+ },
+ {
+  "target": "radius/00_baseline_frozen/layer_planes.json",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/00_baseline_frozen/layer_planes.json",
+  "sha256_lf": "aaf6ec43fa86c58ea46958f60eb8f5c31829d9649b100f3fbeb0e8497b3b4fb1",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\00_baseline_frozen\\layer_planes.json",
+  "method": "file",
+  "sha256": "40e3940260aad26afacd4858f09d39068e14b2117a6217cea4dd66a5e85a099f"
+ },
+ {
+  "target": "radius/00_baseline_frozen/process_rules.json",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/00_baseline_frozen/process_rules.json",
+  "sha256_lf": "4e967cd8dfaefada083af51e25dc354e95ab63a6f6bbc69e1f4206ebeab6698c",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\00_baseline_frozen\\process_rules.json",
+  "method": "file",
+  "sha256": "da223ccd107286d1122db08abc1a46ec569a2be1955ce779f943f17b2c3de592"
+ },
+ {
+  "target": "radius/00_baseline_frozen/routes_l3d.json",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/00_baseline_frozen/routes_l3d.json",
+  "sha256_lf": "dda14b0ba6bd7b77d75099b2a7fadcf8b3aca487a063e5577df05469e3bf30b6",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\LOSS_AWARE_NATIVE_3D_ROUTING_1024\\00_baseline_audit\\G4\\routes_l3d.json",
+  "method": "exact G4",
+  "sha256": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753"
+ },
+ {
+  "target": "radius/02_engine/bootstrap.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/bootstrap.py",
+  "sha256_lf": "0b12742ac07878bc65c7c7e4e7913d7b96c656d707edc81f421fdd29c4b26003",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\bootstrap.py",
+  "method": "file",
+  "sha256": "0b12742ac07878bc65c7c7e4e7913d7b96c656d707edc81f421fdd29c4b26003"
+ },
+ {
+  "target": "radius/02_engine/vbr/__init__.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/__init__.py",
+  "sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\__init__.py",
+  "method": "file",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "target": "radius/02_engine/vbr/experiment.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/experiment.py",
+  "sha256_lf": "02aee7829c9b9e20aa209179c50a7d0cdc252bd21ea6d7929ef19f1b74bfa021",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\experiment.py",
+  "method": "file",
+  "sha256": "02aee7829c9b9e20aa209179c50a7d0cdc252bd21ea6d7929ef19f1b74bfa021"
+ },
+ {
+  "target": "radius/02_engine/vbr/geometry.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/geometry.py",
+  "sha256_lf": "3e523f9c41676d9c91a39e1cdc65318ec87e78c9ecd42fa7ec8c58fa9c425cb5",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\geometry.py",
+  "method": "file",
+  "sha256": "3e523f9c41676d9c91a39e1cdc65318ec87e78c9ecd42fa7ec8c58fa9c425cb5"
+ },
+ {
+  "target": "radius/02_engine/vbr/layer_assign.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/layer_assign.py",
+  "sha256_lf": "216b104e6d2653989676b752068790bc6562a49b366266636eee1c3db7af49f2",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\layer_assign.py",
+  "method": "file",
+  "sha256": "216b104e6d2653989676b752068790bc6562a49b366266636eee1c3db7af49f2"
+ },
+ {
+  "target": "radius/02_engine/vbr/patterns.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/patterns.py",
+  "sha256_lf": "c5029874f1e93b4c312567190f811da085347da88fa291441d515ffce8b22beb",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\patterns.py",
+  "method": "file",
+  "sha256": "c5029874f1e93b4c312567190f811da085347da88fa291441d515ffce8b22beb"
+ },
+ {
+  "target": "radius/02_engine/vbr/router.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/router.py",
+  "sha256_lf": "303eb309e25c6d666645c89fd30cfcb5606281db9e1fc48985ef34cbe98af973",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\router.py",
+  "method": "file",
+  "sha256": "303eb309e25c6d666645c89fd30cfcb5606281db9e1fc48985ef34cbe98af973"
+ },
+ {
+  "target": "radius/02_engine/vbr/tasks.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/02_engine/vbr/tasks.py",
+  "sha256_lf": "3fd8b7d105f8725e514e8ded14591e202bda6c56b1cb5fec9f968a03990667b0",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\02_engine\\vbr\\tasks.py",
+  "method": "file",
+  "sha256": "3fd8b7d105f8725e514e8ded14591e202bda6c56b1cb5fec9f968a03990667b0"
+ },
+ {
+  "target": "radius/03_experiments/run_e2_variable_radius.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/03_experiments/run_e2_variable_radius.py",
+  "sha256_lf": "b31484cc8236d7fe8c87fff3f760da4fa9bc4e157842c6ca5702c1c9a67c84b5",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\03_experiments\\run_e2_variable_radius.py",
+  "method": "file",
+  "sha256": "b31484cc8236d7fe8c87fff3f760da4fa9bc4e157842c6ca5702c1c9a67c84b5"
+ },
+ {
+  "target": "radius/04_validation/validate_candidate.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/04_validation/validate_candidate.py",
+  "sha256_lf": "ef21d0e0f3c3fff7e87eae0c63a8a4490e188cf6d29711b20b8de5d269e355b1",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\04_validation\\validate_candidate.py",
+  "method": "file",
+  "sha256": "ef21d0e0f3c3fff7e87eae0c63a8a4490e188cf6d29711b20b8de5d269e355b1"
+ },
+ {
+  "target": "radius/99_manifest/repair_3d_clearance.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/variable_bend_radius_1024/99_manifest/repair_3d_clearance.py",
+  "sha256_lf": "29c00e3d762daa945fef34f2015ef5303f0afba7f12169130eee9652f0a6b7d2",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\variable_bend_radius_1024\\99_manifest\\repair_3d_clearance.py",
+  "method": "file",
+  "sha256": "29c00e3d762daa945fef34f2015ef5303f0afba7f12169130eee9652f0a6b7d2"
+ },
+ {
+  "target": "rebuild/certify.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/ZERO_CROSSING_1024/support/zero_crossing_1024/certify.py",
+  "sha256_lf": "9cb406a4ff6116799e3c7895eb72ec213b457ee272ae29facdcfb246e97d4791",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\ZERO_CROSSING_1024\\support\\zero_crossing_1024\\certify.py",
+  "method": "git",
+  "sha256": "9cb406a4ff6116799e3c7895eb72ec213b457ee272ae29facdcfb246e97d4791"
+ },
+ {
+  "target": "rebuild/paths.py",
+  "repo": "1217-report-materials",
+  "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+  "path": "experiments/ZERO_CROSSING_1024/support/zero_crossing_1024/paths.py",
+  "sha256_lf": "8ee181b92abead3cbdf0cc423e035f19958547f21e4e5c4655691697b9e53fee",
+  "origin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\1217-report-materials\\experiments\\ZERO_CROSSING_1024\\support\\zero_crossing_1024\\paths.py",
+  "method": "git",
+  "sha256": "8ee181b92abead3cbdf0cc423e035f19958547f21e4e5c4655691697b9e53fee"
+ }
+]

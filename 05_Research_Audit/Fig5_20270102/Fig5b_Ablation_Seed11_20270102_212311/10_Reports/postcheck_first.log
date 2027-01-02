@@ -1,0 +1,12 @@
+{'group': 'B1', 'stage': 'best_diagnostic', 'iteration': 151, 'sweep_s': '207.293173599988', 'native_pairs': 639, 'affected': 527, 'uncontested': 497, 'real_events': 204, 'real_pairs': 204, 'clearance_failing_pairs': 387, 'clearance_only_pairs': 183, 'native_only_pairs': 252, 'verified_violations': 438, 'board_pass': False}
+{'group': 'B1', 'stage': 'terminal_all', 'iteration': 760, 'sweep_s': '1126.57886380001', 'native_pairs': 1506, 'affected': 767, 'uncontested': 257, 'real_events': 496, 'real_pairs': 492, 'clearance_failing_pairs': 1002, 'clearance_only_pairs': 510, 'native_only_pairs': 504, 'verified_violations': 1140, 'board_pass': False}
+Traceback (most recent call last):
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_212311\_build\postcheck.py", line 87, in <module>
+    issues=read(folder/'issues.json')
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_212311\02_SourceCode\wg.py", line 41, in read
+    return json.loads(p.read_bytes())
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_212311\\08_Validation\\B1\\final\\issues.json'

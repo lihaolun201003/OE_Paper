@@ -1,0 +1,9 @@
+﻿group,stage,iteration,sweep_s,native_pairs,affected,uncontested,real_events,real_pairs,clearance_failing_pairs,clearance_only_pairs,native_only_pairs,verified_violations,board_pass
+B1,best_diagnostic,151,207.293173599988,639,527,497,204,204,387,183,252,438,False
+B1,terminal_all,760,1126.57886380001,1506,767,257,496,492,1002,510,504,1140,False
+B2,best_diagnostic,233,275.973898299999,613,541,483,194,193,367,174,246,407,False
+B2,terminal_all,760,886.621430600004,1583,798,226,529,522,1092,570,491,1238,False
+B3,best_diagnostic,265,111.932839999994,35,58,966,7,7,19,12,16,22,False
+B3,terminal_all,760,288.186828199978,168,231,793,44,44,98,54,70,114,False
+B4,best_diagnostic,536,174.165692400013,8,16,1008,4,4,6,2,2,10,False
+B4,terminal_all,760,247.225736599998,92,139,885,20,20,53,33,39,58,False

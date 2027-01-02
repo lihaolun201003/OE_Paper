@@ -1,0 +1,146 @@
+[
+  {
+    "group": "B1",
+    "first_relation": "adjacent",
+    "second_relation": "adjacent",
+    "native_conflicts": 299
+  },
+  {
+    "group": "B1",
+    "first_relation": "adjacent",
+    "second_relation": "opposite",
+    "native_conflicts": 555
+  },
+  {
+    "group": "B1",
+    "first_relation": "adjacent",
+    "second_relation": "same",
+    "native_conflicts": 163
+  },
+  {
+    "group": "B1",
+    "first_relation": "opposite",
+    "second_relation": "opposite",
+    "native_conflicts": 282
+  },
+  {
+    "group": "B1",
+    "first_relation": "opposite",
+    "second_relation": "same",
+    "native_conflicts": 159
+  },
+  {
+    "group": "B1",
+    "first_relation": "same",
+    "second_relation": "same",
+    "native_conflicts": 48
+  },
+  {
+    "group": "B2",
+    "first_relation": "adjacent",
+    "second_relation": "adjacent",
+    "native_conflicts": 304
+  },
+  {
+    "group": "B2",
+    "first_relation": "adjacent",
+    "second_relation": "opposite",
+    "native_conflicts": 530
+  },
+  {
+    "group": "B2",
+    "first_relation": "adjacent",
+    "second_relation": "same",
+    "native_conflicts": 178
+  },
+  {
+    "group": "B2",
+    "first_relation": "opposite",
+    "second_relation": "opposite",
+    "native_conflicts": 309
+  },
+  {
+    "group": "B2",
+    "first_relation": "opposite",
+    "second_relation": "same",
+    "native_conflicts": 204
+  },
+  {
+    "group": "B2",
+    "first_relation": "same",
+    "second_relation": "same",
+    "native_conflicts": 58
+  },
+  {
+    "group": "B3",
+    "first_relation": "adjacent",
+    "second_relation": "adjacent",
+    "native_conflicts": 30
+  },
+  {
+    "group": "B3",
+    "first_relation": "adjacent",
+    "second_relation": "opposite",
+    "native_conflicts": 41
+  },
+  {
+    "group": "B3",
+    "first_relation": "adjacent",
+    "second_relation": "same",
+    "native_conflicts": 19
+  },
+  {
+    "group": "B3",
+    "first_relation": "opposite",
+    "second_relation": "opposite",
+    "native_conflicts": 37
+  },
+  {
+    "group": "B3",
+    "first_relation": "opposite",
+    "second_relation": "same",
+    "native_conflicts": 24
+  },
+  {
+    "group": "B3",
+    "first_relation": "same",
+    "second_relation": "same",
+    "native_conflicts": 17
+  },
+  {
+    "group": "B4",
+    "first_relation": "adjacent",
+    "second_relation": "adjacent",
+    "native_conflicts": 22
+  },
+  {
+    "group": "B4",
+    "first_relation": "adjacent",
+    "second_relation": "opposite",
+    "native_conflicts": 19
+  },
+  {
+    "group": "B4",
+    "first_relation": "adjacent",
+    "second_relation": "same",
+    "native_conflicts": 10
+  },
+  {
+    "group": "B4",
+    "first_relation": "opposite",
+    "second_relation": "opposite",
+    "native_conflicts": 18
+  },
+  {
+    "group": "B4",
+    "first_relation": "opposite",
+    "second_relation": "same",
+    "native_conflicts": 16
+  },
+  {
+    "group": "B4",
+    "first_relation": "same",
+    "second_relation": "same",
+    "native_conflicts": 7
+  }
+]

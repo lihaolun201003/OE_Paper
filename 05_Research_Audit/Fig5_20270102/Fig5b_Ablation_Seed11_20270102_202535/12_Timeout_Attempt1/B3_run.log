@@ -1,0 +1,16 @@
+2027-01-02T12:50:00.513900+00:00 B3 catalogue {'ordinary': 30660, 'short_s': 6139, 'skew_turn': 4800, 'unused': 0, 'variable_radius': 4104} preparation_s 3.8642926000175066
+command: C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\02_SourceCode\02_Router\router.exe C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\06_B3_WithoutLayerAssignment\catalogue\catalog.bin C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\06_B3_WithoutLayerAssignment\labels.in C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\06_B3_WithoutLayerAssignment\native factorial 11 0.286 100 20480 1 1 0 1 23 0 0 0 - 4
+Traceback (most recent call last):
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\02_SourceCode\solve.py", line 57, in <module>
+    if __name__=='__main__':solve(sys.argv[1])
+  File "C:\Users\lihao\Fig5b_Ablation_Seed11_20270102_202535\02_SourceCode\solve.py", line 44, in solve
+    res=subprocess.run(list(map(str,cmd)),cwd=dest,env=env,stdout=f,stderr=subprocess.STDOUT,timeout=max(.01,cfg['wall_limit_s']-(qpc()-start)))
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1173, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "C:\Users\lihao\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1509, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\02_SourceCode\\02_Router\\router.exe', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\catalogue\\catalog.bin', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\labels.in', 'C:\\Users\\lihao\\Fig5b_Ablation_Seed11_20270102_202535\\06_B3_WithoutLayerAssignment\\native', 'factorial', '11', '0.286', '100', '20480', '1', '1', '0', '1', '23', '0', '0', '0', '-', '4']' timed out after 296.1330087999813 seconds
